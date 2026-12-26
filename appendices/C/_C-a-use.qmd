@@ -110,7 +110,7 @@ $$
 
 : بسته‌های لازم {#tbl-app-c-packages}
 
-نخست پرونده‌های کتاب را بگیرید. در صفحه [[github.com/RahmatSaeedi/o2]{.ltr}](https://github.com/RahmatSaeedi/o2) دکمه [Code]{.ltr} و سپس [Download ZIP]{.ltr} را بزنید و پرونده فشرده را باز کنید. پوشه‌ای که `companion` و `data` در آن کنار هم هستند، **پوشه اصلی کتاب** است.
+نخست پرونده‌های کتاب را بگیرید. در صفحه [[github.com/RahmatSaeedi/water]{.ltr}](https://github.com/RahmatSaeedi/water) دکمه [Code]{.ltr} و سپس [Download ZIP]{.ltr} را بزنید و پرونده فشرده را باز کنید. پوشه‌ای که `companion` و `data` در آن کنار هم هستند، **پوشه اصلی کتاب** است.
 
 بسته‌ها را در یک **محیط مجازی** ([virtual environment]{.ltr}) نصب کنید. محیط مجازی پوشه‌ای با بسته‌های جداگانه است. پس بسته‌های لازم برای این کتاب با بسته‌های برنامه‌های دیگر شما تداخل پیدا نمی‌کنند [@python_venv]. در پوشه اصلی کتاب، در [PowerShell]{.ltr}:
 
