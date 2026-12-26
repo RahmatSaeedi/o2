@@ -27,7 +27,7 @@
 | کتاب کامل، ۲۷۶۳ صفحه | [PDF](_book/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A8%D8%AE%D8%A7%D8%B1-%D9%88-%D8%A2%D8%A8-%D8%AE%D8%A7%D9%84%D8%B5-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86.pdf) | رایانه و چاپ |
 | کتاب الکترونیکی | [EPUB](_book/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A8%D8%AE%D8%A7%D8%B1-%D9%88-%D8%A2%D8%A8-%D8%AE%D8%A7%D9%84%D8%B5-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86.epub) | تلفن، تبلت و کتاب‌خوان |
 | کیندل | [EPUB کیندل](_book/book-kindle.epub) | دستگاه و برنامه کیندل |
-| وب‌گاه | `_book/index.html` | مرورگر؛ نخست کل مخزن را دریافت کنید |
+| وب‌گاه | <code dir="ltr">_book/index.html</code> | مرورگر؛ نخست کل مخزن را دریافت کنید |
 
 همین کتاب در پنج جلد:
 
@@ -72,8 +72,8 @@ python -m pytest companion/ch25 -q
 
 | پوشه | محتوا |
 |:---|:---|
-| `_book` | وب‌گاه، PDF کامل، EPUB و نسخه کیندل |
-| `_volumes` | پنج جلد PDF |
+| <code dir="ltr">_book</code> | وب‌گاه، PDF کامل، EPUB و نسخه کیندل |
+| <code dir="ltr">_volumes</code> | پنج جلد PDF |
 | `chapters`، `appendices`، `index.qmd` | متن منبع فصل‌ها، پیوست‌ها و پیش‌گفتار |
 | `companion` | برنامه‌ها و آزمون‌های آن‌ها، فصل به فصل |
 | `data` | ثابت‌های مشترک |
