@@ -1,0 +1,28 @@
+% Chapter 9, the chain of lengths from the centre of the drop pipe to the nozzle, to scale.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\draw[cInkB, line width=0.4pt, fill=cFill] (0.00mm,-3.5mm) rectangle (8.26mm,3.5mm);
+\node[lab] at (4.13mm,-7.5mm) {\T{57}};
+\draw[cInkB, line width=0.4pt, fill=c5] (8.26mm,-3.5mm) rectangle (8.55mm,3.5mm);
+\draw[cInkB, line width=0.4pt, fill=c1!35] (8.55mm,-3.5mm) rectangle (120.78mm,3.5mm);
+\node[lab] at (64.67mm,0.0mm) {\T{774}};
+\draw[cInkB, line width=0.4pt, fill=c5] (120.78mm,-3.5mm) rectangle (121.07mm,3.5mm);
+\draw[cInkB, line width=0.4pt, fill=c4!25] (121.07mm,-6.0mm) rectangle (130.06mm,6.0mm);
+\node[lab] at (125.57mm,-10.0mm) {\T{62}};
+\draw[cInkB, line width=0.4pt, fill=cInk] (130.06mm,-6.0mm) rectangle (130.50mm,6.0mm);
+\draw[dimline] (0,12.0mm)--(130.50mm,12.0mm); \node[lab, anchor=south] at (65.25mm,12.0mm) {\T{900}};
+ \node[lab] at (4mm,-13mm) {زانو}; \node[lab] at (126mm,-15mm) {فلنج}; \node[lab] at (64mm,-9mm) {لوله}; \node[lab, anchor=west] at (132mm,0) {واشر}; 
+\end{tikzpicture}}
+\end{document}

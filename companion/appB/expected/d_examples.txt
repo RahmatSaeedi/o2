@@ -1,0 +1,8 @@
+1: P 78.9: T(70) 89.93, T(80) 93.49: linear 93.10, log 93.12, IF97 93.11
+   mean slope 1/2.814 kPa/K; Kabul standard 94.01
+2: wet 320 kPa, 0.96: v 0.5474, h 2641.6, rho 1.827; vg 0.5702, hf 570.9 hfg
+   2156.9
+3: h1 2768.3; 400 kPa: h150 2752.8, h160 2775.2, h170 2797.1; T2 156.92, IF97
+   156.90, superheat 13.29
+   inlet dryness 0.99: 147.8 C; dry saturated outlet at inlet 0.9852; inlet
+   0.97: outlet 0.985, 143.6 C

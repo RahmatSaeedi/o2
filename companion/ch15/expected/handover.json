@@ -1,0 +1,42 @@
+{
+  "units_day_standard_deviation": {
+    "value": 16.577,
+    "unit": "units/d",
+    "note": "chance spread of the units of an ordinary working day, today",
+    "tag": "computed",
+    "source": "companion/ch15/ch15_workload.py; from assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_day_planning_note_route": {
+    "value": 101.52,
+    "unit": "units/d",
+    "note": "mean working day by the archived Scottish example",
+    "tag": "computed",
+    "source": "companion/ch15/ch15_workload.py; from assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "design_day_most_waiting_four_machines": {
+    "value": 30.925,
+    "unit": "units",
+    "note": "steady-stream model, four sterilizers",
+    "tag": "computed",
+    "source": "companion/ch15/ch15_workload.py; from assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "design_day_longest_wait_four_machines": {
+    "value": 1.0612,
+    "unit": "h",
+    "note": "steady-stream model, four sterilizers",
+    "tag": "computed",
+    "source": "companion/ch15/ch15_workload.py; from assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "years_until_four_machines_are_too_few": {
+    "value": 10.617,
+    "unit": "a",
+    "note": "design-day demand passes four sterilizers",
+    "tag": "computed",
+    "source": "companion/ch15/ch15_workload.py; from assumed inputs",
+    "retrieved": "2026-12-25"
+  }
+}

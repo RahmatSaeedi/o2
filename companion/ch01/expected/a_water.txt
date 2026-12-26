@@ -1,0 +1,15 @@
+rinse                10.0000 L/unit
+steam                 1.7588 L/unit
+permeate             12.1116 L/unit
+ro_feed              17.3023 L/unit
+concentrate           5.1907 L/unit
+pump                 22.4265 L/unit
+cooling              14.7309 L/unit
+washer               25.0000 L/unit
+process              62.1574 L/unit
+soft                 79.4596 L/unit
+regeneration          2.9857 L/unit
+raw                  82.4453 L/unit
+sterilizer_steam      1.8849 L/unit
+at_sterilizer        39.0422 L/unit
+at_department        74.0422 L/unit

@@ -1,0 +1,4 @@
+CO2 12.37 mg/L = 0.2811 mmol/L; summer permeate 28.01 mg/L
+bicarbonate 10.30 mg/L = 0.1689 mmol/L; permeate pH 6.13 (feed 7.6)
+second pass: salt 1.52 mg/L, bicarbonate 9.17 umol/L; H 7.52 umol/L, pH 5.12;
+      conductivity of H with its bicarbonate 2.97 uS/cm

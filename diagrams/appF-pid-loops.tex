@@ -1,0 +1,48 @@
+% Appendix F: P&ID of the permeate tanks, rinse loop, second pass (unit 1 of 2) and dialysis loop. Right to left.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\small #1}}
+\tikzset{st/.style={draw=c2, line width=1.4pt}, wa/.style={draw=c1, line width=1.3pt}, pe/.style={draw=c3, line width=1.3pt},
+  dr/.style={draw=cInkB, line width=1pt, dash pattern=on 4pt off 2pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  vs/.style={draw=cInk, line width=0.7pt, fill=white}, ln/.style={draw=cInk, line width=0.6pt}, ar/.style={-{Stealth[length=2.3mm]}},
+  lab/.style={font=\footnotesize, text=cInk, align=center}, box/.style={draw=cInkB, line width=0.8pt, fill=cFill, align=center, font=\footnotesize, rounded corners=1.5pt},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10.6mm, inner sep=0pt, align=center},
+  smp/.style={circle, draw=c4, line width=0.8pt, fill=white, minimum size=10.6mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[vs] (#1mm-2.8mm,#2mm-1.8mm)--(#1mm+2.8mm,#2mm+1.8mm)--(#1mm+2.8mm,#2mm-1.8mm)--(#1mm-2.8mm,#2mm+1.8mm)--cycle;}
+\newcommand{\Vv}[2]{\draw[vs] (#1mm-1.8mm,#2mm-2.8mm)--(#1mm+1.8mm,#2mm+2.8mm)--(#1mm-1.8mm,#2mm+2.8mm)--(#1mm+1.8mm,#2mm-2.8mm)--cycle;}
+\newcommand{\Act}[2]{\draw[ln] (#1mm,#2mm)--(#1mm,#2mm+3.6mm); \draw[vs] (#1mm-2mm,#2mm+3.6mm) rectangle (#1mm+2mm,#2mm+7mm);}
+\newcommand{\Actv}[2]{\draw[ln] (#1mm,#2mm)--(#1mm+3.6mm,#2mm); \draw[vs] (#1mm+3.6mm,#2mm-2mm) rectangle (#1mm+7mm,#2mm+2mm);}
+\newcommand{\ChkL}[2]{\draw[vs] (#1mm+2.6mm,#2mm-2mm)--(#1mm+2.6mm,#2mm+2mm)--(#1mm-2.6mm,#2mm)--cycle; \draw[cInk, line width=1pt] (#1mm-2.6mm,#2mm-2mm)--(#1mm-2.6mm,#2mm+2mm);}
+\newcommand{\ChkR}[2]{\draw[vs] (#1mm-2.6mm,#2mm-2mm)--(#1mm-2.6mm,#2mm+2mm)--(#1mm+2.6mm,#2mm)--cycle; \draw[cInk, line width=1pt] (#1mm+2.6mm,#2mm-2mm)--(#1mm+2.6mm,#2mm+2mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\small\shortstack{#3}}};}
+\newcommand{\Sm}[3]{\node[smp] at (#1mm,#2mm) {\babelsublr{\small\shortstack{#3}}};}
+\newcommand{\Trap}[2]{\draw[vs] (#1mm-2.4mm,#2mm-2.4mm) rectangle (#1mm+2.4mm,#2mm+2.4mm); \fill[cInk] (#1mm-2.4mm,#2mm-2.4mm)--(#1mm+2.4mm,#2mm-2.4mm)--(#1mm+2.4mm,#2mm+2.4mm)--cycle;}
+\newcommand{\PumpL}[2]{\draw[cInkB, line width=0.9pt, fill=c1!12] (#1mm,#2mm) circle (4.5mm); \draw[cInkB, line width=0.8pt] (#1mm,#2mm+4.5mm)--(#1mm-4.5mm,#2mm)--(#1mm,#2mm-4.5mm);}
+\newcommand{\PumpR}[2]{\draw[cInkB, line width=0.9pt, fill=c1!12] (#1mm,#2mm) circle (4.5mm); \draw[cInkB, line width=0.8pt] (#1mm,#2mm+4.5mm)--(#1mm+4.5mm,#2mm)--(#1mm,#2mm-4.5mm);}
+\newcommand{\Rel}[2]{\draw[vs] (#1mm-2.3mm,#2mm+4mm)--(#1mm+2.3mm,#2mm+4mm)--(#1mm,#2mm)--cycle;}
+\newcommand{\Lb}[4][]{\node[lab,#1] at (#2mm,#3mm) {#4};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % tanks
+  \foreach \x/\n in {150/1,124/2}{\draw[draw=cInk, line width=0.9pt, fill=white] (\x mm-9mm,-12mm) rectangle (\x mm+9mm,12mm); \fill[c3!16] (\x mm-8.6mm,-11.6mm) rectangle (\x mm+8.6mm,5mm); \Lb{\x}{-3}{\T{T-410\n}} \draw[ln] (\x mm-7mm,12mm)--(\x mm-7mm,15mm); \node[box, fill=white] at (\x mm-11.5mm,17.6mm) {\T{F-410\n}};}
+  \draw[pe] (176mm,27mm)--(128mm,27mm); \draw[pe,ar] (154mm,27mm)--(154mm,7mm); \draw[pe,ar] (128mm,27mm)--(128mm,7mm); \Lb[anchor=west]{177}{27}{\T{PW-3306}\\\T{PW-3406}}
+  \draw[ln] (159mm,6mm)--(165mm,6mm); \In{170}{6}{LT\\4101} \draw[ln] (159mm,-7mm)--(165mm,-7mm); \In{170}{-7}{LSLL\\4101} \Lb[anchor=west]{176}{6}{\T{LT-4102}\\\T{LSH-4101}}
+  \draw[pe] (150mm,-12mm)--(150mm,-26mm) (124mm,-12mm)--(124mm,-26mm); \Vv{150}{-19} \Vv{124}{-19} \Lb[anchor=west]{153}{-19}{\T{HV-4101}} \Lb[anchor=west]{127}{-19}{\T{HV-4102}} \draw[pe] (176mm,-26mm)--(106mm,-26mm); \Lb[anchor=north]{137}{-26.5}{\T{PW-4101}} \draw[ln] (115mm,-26mm)--(115mm,-33mm); \Sm{115}{-38}{SN\\4101}
+  % rinse loop to the right
+  \draw[pe] (176mm,-26mm)--(182mm,-26mm)--(182mm,-40mm); \PumpL{182}{-40} \draw[pe] (177.5mm,-40mm)--(170mm,-40mm)--(170mm,-52mm); \Lb[anchor=west]{187.5}{-40}{\T{P-4201}} \draw[pe] (170mm,-52mm)--(170mm,-80mm)--(134mm,-80mm)--(134mm,-54mm);
+  \node[box, fill=white] at (170mm,-50mm) {\T{H-4201}}; \draw[ln] (170mm,-62mm)--(177mm,-62mm); \In{182}{-62}{FT\\4201} \Lb[anchor=north]{152}{-80.5}{\T{PW-4201}} \draw[pe,ar] (161mm,-80mm)--(161mm,-73.2mm); \draw[pe,ar] (146mm,-80mm)--(146mm,-73.2mm); \node[box, fill=c2!10, draw=c2] at (161mm,-70mm) {\T{W-4211}}; \node[box, fill=c2!10, draw=c2] at (146mm,-70mm) {\T{W-4212}};
+  \draw[pe] (134mm,-54mm)--(134mm,-48mm)--(100mm,-48mm)--(100mm,-27.5mm) (100mm,-24.5mm)--(100mm,32mm)--(146mm,32mm)--(146mm,28.5mm); \draw[pe,ar] (146mm,25.5mm)--(146mm,7mm); \draw[pe,ar] (120mm,32mm)--(120mm,7mm); \Vv{134}{-60} \Lb[anchor=west]{137}{-59}{\T{PCV-4202}} \draw[ln] (134mm,-68mm)--(127mm,-68mm); \In{122}{-68}{PT\\4202} \Lb[anchor=south]{118}{-47.5}{\T{PW-4202}} \draw[ln] (127mm,-48mm)--(127mm,-42mm); \In{127}{-37.5}{TT\\4202}
+  % second pass
+  \draw[pe] (106mm,-26mm)--(66mm,-26mm); \Lb[anchor=south]{107.5}{-25.5}{\T{PW-4102}} \draw[ln] (84mm,-26mm)--(84mm,-33mm); \In{84}{-38}{FT\\4102} \Vh{77}{-26} \Act{77}{-26} \Lb{74}{-31}{\T{XV-5101}}
+  \PumpL{62}{-26} \Lb{62}{-33.5}{\T{P-5101}} \draw[pe] (57.5mm,-26mm)--(40mm,-26mm); \ChkL{52}{-26} \Lb{52}{-21.5}{\T{CV-5102}} \draw[ln] (46mm,-26mm)--(46mm,-33mm); \In{46}{-38}{PSH\\5102}
+  \node[box, fill=c1!10, draw=c1, minimum width=20mm, minimum height=14mm] at (30mm,-26mm) {\T{V-5101A–C}\\واحد ۱ از ۲};
+  \draw[wa] (30mm,-19mm)--(30mm,4mm)--(66mm,4mm); \draw[wa,ar] (66mm,4mm)--(90mm,4mm); \Vh{46}{4} \Act{46}{4} \Lb{42}{-1}{\T{FCV-5104}} \ChkR{60}{4} \Lb{60}{8.5}{\T{CV-5104}} \draw[ln] (74mm,4mm)--(74mm,11mm); \In{74}{16}{FT\\5104} \draw[dr,ar] (53mm,4mm)--(53mm,-12mm); \Vv{53}{-4.5} \Actv{53}{-4.5} \Lb[anchor=west]{56}{-9.5}{\T{XV-5108}} \Lb[anchor=north]{52}{-12}{فاضلاب} \Lb[anchor=north]{82}{3}{\T{CN-5109}} \Lb[anchor=south]{83}{5}{به \T{TW-3107}}
+  \draw[pe] (20mm,-26mm)--(-14mm,-26mm)--(-14mm,-80mm)--(94mm,-80mm); \draw[ln] (14mm,-26mm)--(14mm,-16mm); \In{14}{-11}{CT\\5106} \draw[ln] (6mm,-26mm)--(6mm,-33mm); \Sm{6}{-38}{SN\\5106} \Vh{-6}{-26} \Act{-6}{-26} \Lb{-5}{-31}{\T{XV-5106}}
+  \draw[dr,ar] (1mm,-26mm)--(1mm,-3mm); \Vv{1}{-10} \Actv{1}{-10} \Lb[anchor=east]{-2}{-10}{\T{XV-5107}} \Lb[anchor=south]{1}{-2.5}{فاضلاب}
+  % dialysis loop
+  \draw[pe] (94mm,-80mm)--(94mm,-27.5mm) (94mm,-24.5mm)--(94mm,37mm)--(150mm,37mm)--(150mm,33.5mm) (150mm,30.5mm)--(150mm,28.5mm); \draw[pe,ar] (150mm,25.5mm)--(150mm,7mm); \draw[ln] (-14mm,-50mm)--(-7mm,-50mm); \Sm{-2}{-50}{SN\\5301}
+  \foreach \x/\y/\t in {18/16.5/5311,38/36.5/5312,61/59.5/5334}{\draw[pe] (\x mm,-80mm)--(\x mm,-60mm); \node[box, fill=c3!10, draw=c3] at (\x mm,-58mm) {\T{DS-\t}}; \Vv{\x}{-73.5} \Actv{\x}{-73.5} \Lb[anchor=east]{\y}{-67.5}{\T{XV-\t}}} \Lb{49.5}{-58}{...} \Lb[anchor=north]{24}{-80.5}{\T{DW-5301}}
+  \draw[ln] (81mm,-80mm)--(81mm,-73mm); \Sm{81}{-68}{SN\\5302} \Vv{94}{-66} \Lb[anchor=west]{96.5}{-76}{\T{PCV-5302}} \draw[ln] (94mm,-56mm)--(89mm,-56mm); \In{84}{-56}{FT\\5302} \draw[ln] (71mm,-80mm)--(71mm,-54mm); \In{71}{-49}{PT\\5301} \Lb[anchor=north]{82}{-80.5}{\T{DW-5302}}
+  % second-pass water for the final rinse, behind the pressure-holding valve and the flow meter
+  \draw[pe] (94mm,-53mm)--(111mm,-53mm); \fill[c3] (94mm,-53mm) circle (0.8mm); \draw[pe,ar] (111mm,-53mm)--(111mm,-64mm); \Vv{111}{-58} \Actv{111}{-58} \Lb[anchor=east]{108.7}{-58}{\T{XV-5304}} \Lb[anchor=north]{106}{-64.5}{آبکشی نهایی\\با فاصله هوایی} \Lb[anchor=south]{104}{-52.9}{\T{DW-5304}}
+\end{tikzpicture}}
+\end{document}

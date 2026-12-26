@@ -1,0 +1,32 @@
+example 1: P_sat(131) = 278.44, y = 0.0847;
+  sensor -0.5 K: y = 0.0982
+  sensor +0.5 K: y = 0.0710
+  smallest air fraction seen with 0.5 K: 0.0145
+example 2: 4 kg, 11 L, chamber 500 L, 3 pulses to 5 kPa: y = 4.109e-05
+eps 0.761, Mc 0.274 kg, Vb 164 L, share 0.280,
+  sink 0.0816 1/s, Va 5.7 mL, w 28.6 mm, yc 0.0205, T 133.29 C
+  leak 0.05 kPa/min for 1 min: y = 1.644e-04
+eps 0.761, Mc 0.274 kg, Vb 164 L, share 0.280,
+  sink 0.0816 1/s, Va 28.7 mL, w 28.6 mm, yc 0.1026, T 130.34 C
+example 3: k = 9.72; 9 pulses: 1.53e-03; 10 pulses: 8.44e-04
+  start at 90.8 kPa: k = 9.53
+exercise 1: 123.03 C; pure 124.69
+exercise 2: n = 3.06; 3 pulses 1.17e-04; 4: 7.79e-06
+exercise 3: (10/304)^3 = 3.55e-05
+exercise 4: 1.97e-04; with 4 pulses 2.30e-04
+exercise 5: 8/250 = 3.2 %; y = 2.40e-05
+exercise 4: the pack of lesson e with 4 pulses and this leak
+eps 0.721, Mc 0.480 kg, Vb 287 L, share 0.616,
+  sink 0.1005 1/s, Va 42.5 mL, w 27.1 mm, yc 0.1888, T 126.99 C
+exercise 6: 5 kg in 16.5 L, 300 L, 4 pulses
+eps 0.801, Mc 0.343 kg, Vb 205 L, share 0.495,
+  sink 0.0646 1/s, Va 4.9 mL, w 30.6 mm, yc 0.0135, T 133.53 C
+exercise 7: Mc 0.248, flow 7.38e-4 m3/s, A = 0.0543 m2
+exercise 8: T_v 28.96, mean hfg 2302, x 0.1916, lambda 4.516, left 0.038
+exercise 9: herat P_atm 90.8 kPa; gauge -80: 10.8 kPa absolute
+exercise 9: kabul P_atm 81.6 kPa; gauge -80: 1.6 kPa absolute
+  sea level 21.3; ratio of air, 4 pulses: 15.5
+hfg(230) 2188.9; 10 kPa: hfg 2392.1, vg 14.67;
+steam 100 C: 0.598 kg/m3; air 20 C: 1.204
+4 pulses + leak limit: T centre = 118.5
+self-test a3: y = 0.0283

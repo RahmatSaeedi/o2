@@ -1,0 +1,18 @@
+{
+  "workshop_generator_steam_flow": {
+    "value": 14.8,
+    "unit": "kg/h",
+    "note": "invented example of chapter 2",
+    "tag": "computed",
+    "source": "companion/ch02/ch02_boiler.py",
+    "retrieved": "2026-12-25"
+  },
+  "workshop_generator_steam_flow_expanded_uncertainty": {
+    "value": 0.73,
+    "unit": "kg/h",
+    "note": "coverage factor 2, same example",
+    "tag": "computed",
+    "source": "companion/ch02/ch02_boiler.py",
+    "retrieved": "2026-12-25"
+  }
+}

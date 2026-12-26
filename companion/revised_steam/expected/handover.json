@@ -1,0 +1,578 @@
+{
+  "evacuations_per_cycle": {
+    "value": 4,
+    "unit": "",
+    "note": "first value 3; with 3 the pack of chapter 11 stays colder than its limit, with 4 the base pack passes, but not every unfavourable case; only the test on the real machine decides",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pulses_per_cycle": {
+    "value": 3,
+    "unit": "",
+    "note": "first value 3, unchanged: the fourth evacuation has no pulse after it, the heating follows",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "exposure_phase_time": {
+    "value": 4.25,
+    "unit": "min",
+    "note": "first value 4; 15 s equilibration are added so that 4 min can be proved (chapter 22)",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "operating_set_point": {
+    "value": 135.5,
+    "unit": "C",
+    "note": "first value 134, which stays the lower limit of the band; control needs room above it (chapter 22)",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "operating_set_pressure": {
+    "value": 317.7822,
+    "unit": "kPa",
+    "note": "absolute; first value 304.2 at 134 C; saturation pressure at the set point",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "cycle_time": {
+    "value": 48.75,
+    "unit": "min",
+    "note": "first value 46; fourth evacuation 2.5 min and equilibration 0.25 min added",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_occupied_time": {
+    "value": 58.75,
+    "unit": "min",
+    "note": "first value 56; cycle + 10 min loading and unloading",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_admission_masses": {
+    "value": [
+      3.544,
+      1.955,
+      1.253,
+      4.822
+    ],
+    "unit": "kg",
+    "note": "first values 3.536, 1.949, 1.249, 4.552; set point 135.5 C and supply 360 kPa",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_cycle_chamber": {
+    "value": 11.5739,
+    "unit": "kg",
+    "note": "first value 11.286; the heating from 10 kPa now has its own evacuation; higher set point adds the rest",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_cycle_chamber_hot_doors": {
+    "value": 8.3884,
+    "unit": "kg",
+    "note": "first value 11.286 with doors at 90 C; doors at 118 C in continuous work (chapter 19)",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_time_per_cycle": {
+    "value": 33.0,
+    "unit": "min",
+    "note": "first value 30.5; one evacuation more",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "seal_water_per_cycle": {
+    "value": 165.0,
+    "unit": "L",
+    "note": "first value 152.5; 5 L/min for the longer pump time",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "soft_water_per_cycle": {
+    "value": 265.17,
+    "unit": "L",
+    "note": "first value 252.7; seal water + cooling water of the exhaust",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_per_cycle": {
+    "value": 2.0562,
+    "unit": "kWh",
+    "note": "first value 1.908; longer pump and control time, pump 3 kW",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "soft_water_increase_design_day": {
+    "value": 0.675,
+    "unit": "m3/d",
+    "note": "first value 0; 54 loads with one evacuation more",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_flow": {
+    "value": 80.0,
+    "unit": "m3/h",
+    "note": "first value 60; the warm seal water of the summer needs more (chapter 21)",
+    "tag": "assumed",
+    "source": "chapter 21, ch21_pump.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval": {
+    "value": 14.0,
+    "unit": "min",
+    "note": "first value 10; more even steam demand with a full waiting room (chapter 20)",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_cold_machine": {
+    "value": 17,
+    "unit": "min",
+    "note": "no first value; the first cycle of a machine with cooled doors starts this long after the start before it, so that its large first pulse meets no heating",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_without_overlap": {
+    "value": 17.0,
+    "unit": "min",
+    "note": "first value 14.5 (chapter 19); the fourth evacuation moves the heating 2.5 min later",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_needed_design_day": {
+    "value": 4.1471,
+    "unit": "",
+    "note": "first value 3.952; the longer cycle",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_working_design_day": {
+    "value": 5,
+    "unit": "",
+    "note": "first value 4 and one spare; with the longer cycle four are not enough on the design day",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_places": {
+    "value": 7,
+    "unit": "",
+    "note": "first value 5 (chapter 20: 6); the sixth restores a spare, the seventh covers lower filling",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "years_until_four_are_too_few": {
+    "value": 8.1121,
+    "unit": "a",
+    "note": "first value 10.0 with whole loads; the longer cycle",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "least_filling_four_machines": {
+    "value": 0.8824,
+    "unit": "",
+    "note": "first values 0.85, 0.68, 0.565 and 0.49 for four to seven; whole loads by machine time; needs a start at most every 14.69 min",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_limit_four_machines": {
+    "value": 14.69,
+    "unit": "min",
+    "note": "no first value; longest start interval that lets the machines do these loads",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "least_filling_five_machines": {
+    "value": 0.7059,
+    "unit": "",
+    "note": "first values 0.85, 0.68, 0.565 and 0.49 for four to seven; whole loads by machine time; needs a start at most every 11.75 min",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_limit_five_machines": {
+    "value": 11.75,
+    "unit": "min",
+    "note": "no first value; longest start interval that lets the machines do these loads",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "least_filling_six_machines": {
+    "value": 0.5883,
+    "unit": "",
+    "note": "first values 0.85, 0.68, 0.565 and 0.49 for four to seven; whole loads by machine time; needs a start at most every 9.81 min",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_limit_six_machines": {
+    "value": 9.81,
+    "unit": "min",
+    "note": "no first value; longest start interval that lets the machines do these loads",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "least_filling_seven_machines": {
+    "value": 0.5042,
+    "unit": "",
+    "note": "first values 0.85, 0.68, 0.565 and 0.49 for four to seven; whole loads by machine time; needs a start at most every 8.41 min",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_limit_seven_machines": {
+    "value": 8.41,
+    "unit": "min",
+    "note": "no first value; longest start interval that lets the machines do these loads",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "starts_per_day_limit": {
+    "value": 64,
+    "unit": "",
+    "note": "no first value; 15 h with one start every 14 min, for any number of machines",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "least_filling_start_interval": {
+    "value": 0.7169,
+    "unit": "",
+    "note": "no first value; with 14 min between starts, five or more machines; 0.85 if 15 % of the time is lost",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval_band_with_overlap": {
+    "value": [
+      10.5,
+      17.0
+    ],
+    "unit": "min",
+    "note": "first value 14.5 as least gap; limits (excluded) of the start gaps for which the first pulse meets a heating in the revised cycle; 9.5 to 10.5 is free of it, 14 is not",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_quarter_hour_queue_14": {
+    "value": 67.8086,
+    "unit": "kg/h",
+    "note": "first value 61.1 for the first schedule; five machines without pause, 14 min, cold doors, jackets included",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_quarter_hour_queue_10": {
+    "value": 85.4619,
+    "unit": "kg/h",
+    "note": "first value 89 in chapter 20 for the first cycle; the same with 10 min",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "last_load_out_five_machines": {
+    "value": 23.9625,
+    "unit": "h",
+    "note": "first value 23.92 with four machines; clock time",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "last_load_out_four_machines": {
+    "value": 23.9625,
+    "unit": "h",
+    "note": "first value 23.92; clock time, more than 24 = after midnight",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_group_availability_design_day": {
+    "value": 0.8181,
+    "unit": "",
+    "note": "first value 0.9944 (chapter 20) for four of five; five of five on the design day, no spare",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "last_load_out_random_four_machines": {
+    "value": 26.2994,
+    "unit": "h",
+    "note": "first value 25.65 (chapter 20, interval 14); median of 2000 random days with delays, new cycle",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "last_load_out_random_five_machines": {
+    "value": 24.2313,
+    "unit": "h",
+    "note": "first value 24.08 (chapter 20, interval 14); median of 2000 random days with delays, new cycle",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "maintenance_days_per_machine": {
+    "value": 8,
+    "unit": "d/a",
+    "note": "first value 4 (chapter 20); 118 h/a of planned work in chapter 42, on 350 working days",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_group_availability": {
+    "value": 0.9908,
+    "unit": "",
+    "note": "first value 0.9944 (chapter 20) for four of five; repairs and 8 maintenance days",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_supply_pressure": {
+    "value": 360.0,
+    "unit": "kPa",
+    "note": "absolute; first value 400, above the design pressure of jacket and chamber (300 kPa gauge)",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_relief_set_pressure": {
+    "value": 300.0,
+    "unit": "kPa",
+    "note": "gauge, at most; no first value: the first design had no relief valve after the reducing valve",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_relief_closed_again": {
+    "value": 280.0,
+    "unit": "kPa",
+    "note": "gauge, at least; no first value; the normal pressure in Kabul is 278, so the valve may fall at most 7 % below its set pressure; the maker must confirm",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_relief_flow": {
+    "value": 269.78,
+    "unit": "kg/h",
+    "note": "no first value; reducing valve stuck fully open, 900 kPa before it",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_relief_opening": {
+    "value": 189.3474,
+    "unit": "mm2",
+    "note": "no first value; discharge coefficient 0.65 is assumed; the certified capacity of the maker decides",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "inlet_valve_opening": {
+    "value": 90.7449,
+    "unit": "mm2",
+    "note": "first value 81.9 at 400 kPa; the lower supply pressure needs a larger opening",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_size": {
+    "value": 25,
+    "unit": "mm",
+    "note": "nominal; first value DN20, main and branches; too much pressure drop when two machines meet (chapter 25)",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_instant_machines": {
+    "value": 207.826,
+    "unit": "kg/h",
+    "note": "first value 148.0, the highest minute mean of the first schedule; five jackets, two machines together",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_instant_generator_outlet": {
+    "value": 212.356,
+    "unit": "kg/h",
+    "note": "first value 148.0; the same with the condensate of the DN25 lines",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_instant_hot_doors": {
+    "value": 144.2321,
+    "unit": "kg/h",
+    "note": "first value 148.0; two machines together in continuous work, doors at 118 C",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_one_admission": {
+    "value": 149.9624,
+    "unit": "kg/h",
+    "note": "first value 148.0 with four jackets; one first pulse and five jackets",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_line_condensate": {
+    "value": 4.53,
+    "unit": "kg/h",
+    "note": "first value 4.02; DN25 lines have more surface (chapter 25)",
+    "tag": "computed",
+    "source": "chapter 25, ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "lowest_pressure_before_valve": {
+    "value": 689.9064,
+    "unit": "kPa",
+    "note": "no first value; DN25, three generators on line, two machines together",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "pressure_needed_before_valve": {
+    "value": 503.3787,
+    "unit": "kPa",
+    "note": "absolute; first value 520 for a supply of 400 kPa, kept as a rounded limit on the safe side",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "morning_steam_after_night": {
+    "value": 75.4361,
+    "unit": "kg",
+    "note": "first value 0 in the day total; 61.1 (chapter 23) is for four machines, this one for all five of the design day",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "morning_steam_after_days_off": {
+    "value": 138.9361,
+    "unit": "kg",
+    "note": "first value 0 in the day total; five machines, shells and door plates only: a lower bound (112 for four)",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "morning_time_two_generators": {
+    "value": 1.1215,
+    "unit": "h",
+    "note": "first value 0.88 for four machines (chapter 23); five machines, two generators",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "morning_time_three_generators": {
+    "value": 0.7033,
+    "unit": "h",
+    "note": "first value 0.56 for four machines (chapter 23); five machines, three generators",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_force_set_point_kabul": {
+    "value": 190.1796,
+    "unit": "kN",
+    "note": "first value 174.84 at 134 C on 1000 mm; set point 135.5 C, pressure up to 1012.5 mm",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "generators_on_line": {
+    "value": 3,
+    "unit": "",
+    "note": "first value 2 and one cold spare; all three hot and connected in the working hours (chapter 23)",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "generator_steam_reserve": {
+    "value": 4.6261,
+    "unit": "kg",
+    "note": "first value 5.36; feed water runs while the pressure falls from 800 to 650 kPa, two generators",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "generator_steam_reserve_three": {
+    "value": 6.9392,
+    "unit": "kg",
+    "note": "first value 5.36 for two; three hot generators, feed water running",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "generator_water_tds_limit": {
+    "value": 300.0,
+    "unit": "mg/L",
+    "note": "first value 500; less carry-over (chapter 24); the maker's limit rules",
+    "tag": "assumed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "blowdown_design_day": {
+    "value": 72.1425,
+    "unit": "kg/d",
+    "note": "first value 36.2; lower limit of the generator water and more steam",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_design_day": {
+    "value": 916.9214,
+    "unit": "kg/d",
+    "note": "first value 789.3; morning warming of five machines, five jackets, DN25 lines and the revised cycle added",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "makeup_water_design_day": {
+    "value": 772.5688,
+    "unit": "kg/d",
+    "note": "first value 645.6; more steam and more blowdown",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_electric_energy_design_day": {
+    "value": 735.5036,
+    "unit": "kWh/d",
+    "note": "first value 592.1; morning steam, revised cycle and standing losses added; contains 15.7 kWh/d of pipe loss counted twice, kept as a named margin (chapter 45)",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_steam_and_cycles": {
+    "value": 846.5411,
+    "unit": "kWh/d",
+    "note": "first value 695.1 (592.1 + 103.0); the water plant is not in it",
+    "tag": "computed",
+    "source": "companion/revised_steam/revised_steam.py",
+    "retrieved": "2026-12-25"
+  }
+}

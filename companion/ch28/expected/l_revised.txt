@@ -1,0 +1,18 @@
+Herat recovery 0.7: second-pass share 0.160, silica of the drain 61.6,
+      settled ratio 1.022 = factor 1.44, wall silica 88.6 of 86.8
+Herat recovery 0.65: second-pass share 0.148, silica of the drain 53.5,
+      settled ratio 0.890 = factor 1.44, wall silica 77.2 of 86.8
+  second pass off at 0.7: ratio 1.22
+  recovery 0.6 then: feed 2.00 m3/h, carbon 340 L: 10.2 min, two trains 5.1
+      min
+Kabul recovery 0.6: second-pass share 0.137, silica of the drain 60.4,
+      settled ratio 1.038 = factor 1.43, wall silica 86.4 of 83.2
+Kabul recovery 0.55: second-pass share 0.125, silica of the drain 54.4,
+      settled ratio 0.883 = factor 1.35, wall silica 73.4 of 83.2
+  second pass off at 0.6: ratio 1.20
+  recovery 0.5 then: feed 2.00 m3/h, carbon 340 L: 10.2 min, two trains 5.1
+      min
+last element, winter: flux 17.1
+drain at recovery 0.7: Ca 3.6, SO4 483 mg/L; gypsum activity product /
+      constant at 10 C 0.26 %
+  concentrations instead of activities 1.47 %

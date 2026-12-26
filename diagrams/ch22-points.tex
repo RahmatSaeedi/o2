@@ -1,0 +1,36 @@
+% Chapter 22: measuring points of one sterilizer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{ins/.style={circle, draw=cInk, fill=white, line width=0.7pt, minimum size=9mm, inner sep=0pt, align=center, font=\scriptsize},
+           pipe/.style={draw=cInkB, line width=1pt}, tap/.style={draw=cInkB, line width=0.5pt}}
+  % jacket, chamber, load, doors
+  \fill[c2!14] (0,0) rectangle (90mm,40mm); \draw[cInkB, line width=0.8pt] (0,0) rectangle (90mm,40mm);
+  \fill[white] (5mm,6mm) rectangle (85mm,34mm); \draw[cInk, line width=1pt] (5mm,6mm) rectangle (85mm,34mm);
+  \fill[cFill] (-4mm,3mm) rectangle (0,37mm); \draw[cInk, line width=0.8pt] (-4mm,3mm) rectangle (0,37mm);
+  \fill[cFill] (90mm,3mm) rectangle (94mm,37mm); \draw[cInk, line width=0.8pt] (90mm,3mm) rectangle (94mm,37mm);
+  \node[blk, minimum width=46mm, minimum height=12mm] at (45mm,17mm) {محموله};
+  \node[note] at (45mm,28.5mm) {محفظه};
+  \node[note, anchor=south] at (100mm,-9mm) {درِ سمت بارگیری}; \node[note, anchor=south] at (-10mm,-9mm) {درِ سمت استریل};
+  % steam in
+  \draw[pipe] (45mm,56mm)--(45mm,34mm); \node[note, anchor=south] at (45mm,56mm) {بخار ورودی};
+  \node[ins] (p3) at (62mm,51mm) {PT\\[-1pt]103}; \draw[tap] (p3.west)--(45mm,51mm);
+  % chamber pressure
+  \node[ins] (p1) at (13mm,51mm) {PT\\[-1pt]101}; \node[ins] (p2) at (28mm,51mm) {PT\\[-1pt]102};
+  \draw[tap] (p1.south)--(13mm,34mm); \draw[tap] (p2.south)--(28mm,34mm);
+  % doors
+  \node[ins] (d1) at (108mm,31mm) {ZS\\[-1pt]101}; \draw[tap] (d1.west)--(94mm,31mm);
+  \node[ins] (d2) at (-18mm,31mm) {ZS\\[-1pt]102}; \draw[tap] (d2.east)--(-4mm,31mm);
+  \node[ins] (pd) at (108mm,16mm) {PDS\\[-1pt]107}; \draw[tap] (pd.west)--(100mm,16mm)--(100mm,9mm)--(85mm,9mm);
+  \node[note, anchor=west] at (113mm,16mm) {فشار محفظه\\منهای فشار اتاق};
+  % jacket
+  \node[ins] (p4) at (76mm,51mm) {PT\\[-1pt]104}; \draw[tap] (p4.south)--(76mm,40mm);
+  % drain
+  \draw[pipe] (45mm,6mm)--(45mm,-19mm); \node[note, anchor=north] at (45mm,-27mm) {زهکش، به تله بخار و به شیرهای خلأ و تخلیه};
+  \node[ins, draw=c1, line width=1.2pt] (t1) at (28mm,-9mm) {TT\\[-1pt]101}; \draw[tap] (t1.east)--(45mm,-9mm);
+  \node[ins, draw=c1, line width=1.2pt] (t2) at (62mm,-9mm) {TT\\[-1pt]102}; \draw[tap] (t2.west)--(45mm,-9mm);
+  \node[note, anchor=east] at (22.5mm,-9mm) {کنترل};  \node[note, anchor=west] at (67.5mm,-9mm) {رکورد مستقل};
+  \draw[flow] (45mm,-18mm)--(45mm,-24mm);
+\end{tikzpicture}}
+\end{document}

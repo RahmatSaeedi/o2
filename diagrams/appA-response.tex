@@ -1,0 +1,21 @@
+% Appendix A: stirred tank: exact answer and two Euler steps
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=80mm, xmin=0, xmax=18.6, ymin=-450, ymax=650,
+      xtick={0,4,8,12,16}, ytick={-400,-200,0,200,400,600},
+      xlabel={زمان (ساعت)}, ylabel={غلظت نمک در مخزن (میلی‌گرم بر لیتر)}]
+    \draw[sLimit] (axis cs:0,50)--(axis cs:18,50);
+    \addplot[s5, mark=square*, mark options={solid}, mark size=1.8pt] table[col sep=comma, x=t, y=c] {data/appA-euler9.csv};
+    \addplot[s2, mark=*, mark options={solid}, mark size=1.4pt] table[col sep=comma, x=t, y=c] {data/appA-euler1.csv};
+    \addplot[sInk] table[col sep=comma, x=t, y=c] {data/appA-tank.csv};
+    \node[anchor=west] (a) at (axis cs:3.6,400) {پاسخ دقیق};
+    \draw[cInkB, line width=0.5pt] (a.west)--(axis cs:1.6,284.6);
+    \node[anchor=west] at (axis cs:0.4,470) {آغاز: $400$};
+    \node[anchor=south west] at (axis cs:10.2,60) {آب ورودی: $50$};
+    \node[anchor=west] (b) at (axis cs:0.4,-60) {گام $1$ ساعت};
+    \draw[cInkB, line width=0.5pt] (b.north)--(axis cs:2.9,200);
+    \node[anchor=west] at (axis cs:9.6,-370) {گام $9$ ساعت: نتیجه نادرست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

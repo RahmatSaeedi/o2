@@ -1,0 +1,23 @@
+% Chapter 38, map of the lessons.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{blk/.append style={minimum width=30mm, minimum height=13mm}}
+  \node[blkA] (a) at (144mm,0) {بسته خرید};
+  \node[blkA] (b) at (108mm,0) {نیازمندی\\سنجش‌پذیر};
+  \node[blkA] (c) at (72mm,0)  {دامنه کار\\و تضمین};
+  \node[blkD] (d) at (36mm,0)  {بررسی مدرک\\فروشنده};
+  \node[blkD] (e) at (0,0)     {مرزهای\\اتصال};
+  \node[blkD] (f) at (0,-24mm) {مقایسه\\پیشنهادها};
+  \node[blkC] (g) at (36mm,-24mm) {برنامه بازرسی\\و آزمون};
+  \node[blkC] (h) at (72mm,-24mm) {گواهی و\\افراد صاحب صلاحیت};
+  \node[blkC] (i) at (108mm,-24mm){عدم انطباق};
+  \node[blkB] (j) at (144mm,-24mm){آزمون کارخانه\\و ترخیص};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+
+\end{tikzpicture}}
+\end{document}

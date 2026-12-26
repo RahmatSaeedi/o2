@@ -1,0 +1,15 @@
+contact at 1.7143 m3/h: 10.15 min, each 5.07
+if second-pass concentrate returns after it: 1.4408 -> 12.08 min
+both trains: 5.07, each 2.54; carbon needed 571 L
+Kabul 8.70; less concentrate 10.08
+k needed 0.1586; k when bed 1 gives 0.1: 0.3171
+k 0.600: bed 1 0.0238, bed 2 0.0011; both trains 0.1091 0.0238
+k 0.450: bed 1 0.0510, bed 2 0.0052; both trains 0.1596 0.0510
+k 0.317: bed 1 0.1000, bed 2 0.0200; both trains 0.2236 0.1000
+k 0.200: bed 1 0.1812, bed 2 0.0657; both trains 0.3010 0.1812
+k 0.100: bed 1 0.3010, bed 2 0.1812; both trains 0.3879 0.3010
+c0 0.5: when bed 1 gives 0.1, bed 2 gives 0.0200
+c0 1.0: when bed 1 gives 0.1, bed 2 gives 0.0100
+c0 2.0: when bed 1 gives 0.1, bed 2 gives 0.0050
+revised 340 L: 11.90 min at 1.7143; both trains 5.95
+revised, second pass off, recovery 0.60: 10.20 min

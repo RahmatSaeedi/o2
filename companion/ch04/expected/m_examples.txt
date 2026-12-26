@@ -1,0 +1,8 @@
+Example 1, Kabul: 121.1 C -> 124.1 kPa gauge, 134 C -> 222.6 kPa gauge
+  5 kPa absolute -> -76.6; sea-level card 5 kPa -> -96.3 (absolute -14.7)
+  switch left at 104.4 gauge: T = 117.93; at 202.9: 131.72
+  force on the door 0.36 m2 at 202.9 gauge 73.0 kN, at 222.6 80.1 kN
+Example 2: outlet 106 C at Herat: h 2689.29, chi 0.9721
+  outlet 105 C: h 2687.25, chi 0.9711; cp near there 2.034
+Example 3, pressure cooker Kabul 80 gauge: P 161.58, T 113.60, open 94.01
+  thermometer 110: P_sat 143.38, y_a 0.1127

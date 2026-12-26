@@ -1,0 +1,34 @@
+% Chapter 39: map of the lessons in five groups
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \begin{scope}[blk/.append style={minimum width=25mm, minimum height=11mm}]
+  \node[blkA] (a) at (108mm,0) {جرم در\\سه حالت};
+  \node[blkA] (b) at (81mm,0)  {نیروی\\چهار پایه};
+  \node[blkA] (c) at (54mm,0)  {بار کف};
+  \node[blkA] (d) at (27mm,0)  {مهار در\\زلزله};
+  \node[blkB] (e) at (108mm,-17mm) {حمل با\\کامیون};
+  \node[blkB] (f) at (81mm,-17mm)  {بلند کردن};
+  \node[blkB] (g) at (54mm,-17mm)  {گوشه راهرو};
+  \node[blkB] (h) at (27mm,-17mm)  {ترتیب\\کارها};
+  \node[blkC] (i) at (108mm,-34mm) {گرمای\\دو اتاق};
+  \node[blkC] (j) at (81mm,-34mm)  {محل غلاف‌ها};
+  \node[blkC] (k) at (54mm,-34mm)  {تکیه‌گاه‌های\\لوله};
+  \node[blkC] (l) at (27mm,-34mm)  {انبساط لوله};
+  \node[blkD] (m) at (108mm,-51mm) {حلقه\\اتصال زمین};
+  \node[blkD] (n) at (81mm,-51mm)  {سیگنال تا\\صفحه نمایش};
+  \node[blk]  (o) at (108mm,-68mm) {آزمون فشار};
+  \node[blk]  (p) at (81mm,-68mm)  {شست‌وشو و\\خشک کردن};
+  \node[blk]  (q) at (54mm,-68mm)  {کارهای\\هم‌زمان};
+  \node[blk]  (r) at (27mm,-68mm)  {تغییر در محل};
+  \node[blk]  (s) at (0,-68mm)     {سامانه کامل};
+  \end{scope}
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \draw[flow] (i)--(j); \draw[flow] (j)--(k); \draw[flow] (k)--(l);
+  \draw[flow] (m)--(n);
+  \draw[flow] (o)--(p); \draw[flow] (p)--(q); \draw[flow] (q)--(r); \draw[flow] (r)--(s);
+  \foreach \y/\t in {0/{کف آن را\\نگه می‌دارد؟}, -17/{به اتاق\\می‌رسد؟}, -34/{اتاق و لوله\\آماده‌اند؟}, -51/{برق و عدد\\درست‌اند؟}, -68/{می‌توان\\تحویل داد؟}}
+    \node[note, text=cInk, font=\footnotesize\bfseries] at (136mm,\y mm) {\t};
+\end{tikzpicture}}
+\end{document}

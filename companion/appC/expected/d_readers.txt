@@ -1,0 +1,86 @@
+published values 921, read by another folder 518
+
+owner           published   read   by folders
+ch01                   4       0   -
+ch02                   2       0   -
+ch04                   4       0   -
+ch05                   4       0   -
+ch10                   4       0   -
+ch12                   3       0   -
+ch13                   3       1   ch28
+ch14                   2       0   -
+ch15                   5       0   -
+ch18                   5       0   -
+ch19                   4       0   -
+ch20                   9       0   -
+ch21                   1       0   -
+ch23                   4       1   ch20 revised_steam
+ch24                   7       0   -
+ch25                  11       1   revised_steam
+ch26                  14       0   -
+ch27                   5       0   -
+ch29                  10       0   -
+ch30                   7       0   -
+ch33                   8       0   -
+ch34                   6       1   revised_vessel
+ch35                  15       7   ch36 ch39 revised_vessel
+ch36                   9       2   revised_vessel
+ch44                   4       0   -
+design               513     429   ch01 ch13 ch15 ch16 ch17 ch18 ch19 ch20
+                                   ch21 ch22 ch23 ch24 ch25 ch26 ch27 ch28
+                                   ch29 ch30 ch31 ch32 ch33 ch34 ch35 ch36
+                                   ch37 ch38 ch39 ch40 ch41 ch42 ch43 ch44
+                                   ch45 revised_steam revised_vessel
+                                   revised_water
+revised_steam         71      29   ch01 ch15 ch20 ch21 ch22 ch23 ch24 ch25
+                                   ch26 ch32 ch35 ch36 ch37 ch38 ch40 ch41
+                                   ch42 ch44 ch45 revised_vessel revised_water
+revised_vessel        68      15   ch21 ch22 ch35 ch36 ch37 ch40 ch45
+revised_water        119      32   ch16 ch28 ch29 ch30 ch31 ch37 ch38 ch40
+                                   ch42 ch44 ch45
+
+design values read by at least one chapter: 417; the most read:
+  atmospheric_pressure             21  ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch26
+                                       ch29 ch30 ch34 ch35 ch37 ch38 ch39 ch40
+                                       ch41 ch42 ch43 ch44 ch45
+  chamber_volume                   19  ch01 ch17 ch18 ch19 ch21 ch22 ch23 ch24
+                                       ch25 ch35 ch36 ch38 ch39 ch40 ch41 ch42
+                                       ch43 ch44 ch45
+  atmospheric_pressure_kabul       16  ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch26
+                                       ch29 ch30 ch37 ch38 ch40 ch42 ch44 ch45
+  exposure_pressure                16  ch17 ch18 ch21 ch22 ch23 ch24 ch25 ch26
+                                       ch34 ch36 ch39 ch40 ch42 ch43 ch44 ch45
+  room_temperature                 16  ch17 ch18 ch19 ch23 ch24 ch25 ch26 ch32
+                                       ch37 ch38 ch39 ch40 ch42 ch43 ch44 ch45
+  first_pass_permeate_flow         15  ch01 ch13 ch17 ch18 ch28 ch29 ch30 ch31
+                                       ch32 ch33 ch37 ch40 ch42 ch43 ch45
+  pulse_high_pressure              15  ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch26
+                                       ch34 ch36 ch40 ch41 ch43 ch44 ch45
+  sterilizer_occupied_time         15  ch01 ch15 ch17 ch18 ch19 ch20 ch23 ch25
+                                       ch32 ch33 ch38 ch41 ch42 ch44 ch45
+  jacket_steam_flow                14  ch01 ch18 ch20 ch22 ch23 ch24 ch25 ch26
+                                       ch32 ch38 ch40 ch43 ch44 ch45
+  pulse_low_pressure               14  ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch34
+                                       ch36 ch38 ch40 ch41 ch43 ch45
+  generator_pressure               13  ch18 ch22 ch23 ch24 ch25 ch26 ch32 ch37
+                                       ch39 ch40 ch43 ch44 ch45
+  sterilizers_total                12  ch17 ch20 ch22 ch24 ch25 ch33 ch34 ch38
+                                       ch39 ch41 ch42 ch44
+  generator_capacity               11  ch01 ch20 ch23 ch24 ch25 ch26 ch32 ch33
+                                       ch40 ch43 ch45
+  permeate_design_day              11  ch01 ch16 ch17 ch18 ch27 ch28 ch29 ch30
+                                       ch31 ch44 ch45
+  permeate_loss_fraction           11  ch01 ch16 ch17 ch18 ch28 ch29 ch30 ch32
+                                       ch33 ch44 ch45
+
+constants (data/constants.yml) that a chapter uses: 75; the most used:
+  standard_gravity                 23  ch02 ch03 ch04 ch05 ch06 ch08 ch09 ch11
+                                       ch13 ch14 ch17 ch21 ch24 ch25 ch26 ch27
+                                       ch29 ch30 ch31 ch37 ch39 ch44 ch45
+  gas_constant                     18  ch04 ch07 ch10 ch11 ch12 ch14 ch17 ch18
+                                       ch21 ch22 ch23 ch24 ch25 ch27 ch28 ch39
+                                       ch40 ch42
+  thermal_expansion_austenitic_steel 10  ch07 ch25 ch30 ch31 ch34 ch35 ch36
+                                       ch37 ch39 ch40
+  elevation_herat                   8  ch04 ch11 ch17 ch20 ch23 ch26 ch27 ch45
+  elevation_kabul                   8  ch04 ch11 ch17 ch20 ch23 ch26 ch27 ch45

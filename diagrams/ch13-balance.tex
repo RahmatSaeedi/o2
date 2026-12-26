@@ -1,0 +1,22 @@
+% Chapter 13, lesson e: water and salt balance of one element.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!8] (30mm,0) rectangle (100mm,13mm);
+  \fill[c1!3] (30mm,-13mm) rectangle (100mm,0);
+  \draw[cInk, line width=0.8pt] (30mm,-13mm) rectangle (100mm,13mm);
+  \draw[c3!70!black, line width=1.6mm, dash pattern=on 2mm off 0.8mm] (30.5mm,0)--(99.5mm,0);
+  \foreach \x/\y in {95/4,92/9,86/6,81/10,77/3,73/8,69/5,66/10,62/3,60/8,56/5.5,54/10,50/3,49/7.5,46/10.5,44/4.5,41/8,38/3,37/10.5,35/6,33/9,32.5/3}
+     \fill[c2] (\x mm,\y mm) circle (0.7mm);
+  \foreach \x in {90,75,60,45} \draw[flow, draw=c1] (\x mm,-1.5mm)--(\x mm,-8mm);
+  \draw[flow, line width=1.5pt, draw=c1] (124mm,6.5mm)--(101mm,6.5mm);
+  \draw[flow, line width=1.3pt, draw=c2] (29mm,6.5mm)--(6mm,6.5mm);
+  \draw[flow, line width=1pt, draw=c1] (65mm,-13.5mm)--(65mm,-23mm);
+  \node[anchor=south] at (114mm,8mm) {خوراک: $\dot V_f,\ c_f$};
+  \node[anchor=south] at (15mm,8mm) {شورابه: $\dot V_c,\ c_c$};
+  \node[anchor=west] at (68mm,-19mm) {تراوه: $\dot V_p,\ c_p$};
+  \node[anchor=north, text=cInkB] at (114mm,4mm) {$100$ لیتر، $200$ گرم};
+  \node[anchor=north, text=cInkB] at (15mm,4mm) {$85$ لیتر، $199.85$ گرم};
+  \node[anchor=east, text=cInkB] at (62mm,-19mm) {$15$ لیتر، $0.15$ گرم};
+\end{tikzpicture}}
+\end{document}

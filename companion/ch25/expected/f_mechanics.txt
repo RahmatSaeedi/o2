@@ -1,0 +1,30 @@
+shear of the steam on the wall, f rho u^2 / 8, against weight of a layer on
+    slope 1:100
+  jackets  u   1.10 m/s  tau   0.0234 Pa  layer held    0.266 mm
+  hour     u   9.58 m/s  tau   1.2545 Pa  layer held   14.260 mm
+  peak     u  24.85 m/s  tau   7.9375 Pa  layer held   90.231 mm
+  liquid density 897.0 kg/m3
+steel 1.2992 kg/m, 51.97 kg; warm-up steam of the main 1.8836 kg (project
+    1.8777)
+  steam that fills it 0.0662 kg; per metre 47.1 g
+  with 5 kg/h: 22.6 min, front 29 mm/s
+  with 10 kg/h: 11.3 min, front 59 mm/s
+  with 20 kg/h: 5.7 min, front 118 mm/s
+free expansion 2.375 mm/m; restrained stress 475 MPa (proof strength 220)
+  section 162.8 mm2, force 77.3 kN; EI 2473 N m2; Euler, built-in 2.7 m 13.4
+    kN
+runs {'rise': 1.3, 'A': 15.0, 'B': 3.5, 'C': 11.0}: sum 30.8 m; expansion
+    35.6 + 26.1 = 61.7 mm
+  leg for 100 MPa 3.14 m; stress with 3.5 m 81 MPa
+  the same runs in DN25: stress 101 MPa, leg for 100 MPa 3.52 m; DN32 3.95 m
+  branch 1, 7.6 m from the anchor, moves 18 mm; free length of a DN20 branch
+    1.7 m, DN25 1.9 m
+  force of the leg 43 N
+weight per metre: steel 1.30 insulation 1.17 test water 0.40 kg/m
+  span 2.1 m, with water: sag 2.9 mm, end slope 1:228; steam only: 1:264
+  span 2.7 m, with water: sag 7.9 mm, end slope 1:107; steam only: 1:124
+  span 3.5 m, with water: sag 22.2 mm, end slope 1:49; steam only: 1:57
+  largest span for end slope 1:100 with water 2.76 m, steam only 2.90 m
+fittings allowed: 9.2 m = K 10.1 (f 0.0247)
+one unit of K costs 1.28 kPa in the DN20 main, 1.29 in a DN20 branch, 0.55 in
+    a DN25 branch

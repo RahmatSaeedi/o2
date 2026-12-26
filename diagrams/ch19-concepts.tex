@@ -1,0 +1,26 @@
+% Chapter 19, lesson b: pressure in three kinds of cycle (sketch, not to scale in time).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\t in {96/جابه‌جایی گرانشی, 48/پیش‌خلأ, 0/تپ بخار بالاتر از فشار جو} {
+    \begin{scope}[xshift=\x mm]
+      \draw[cRule, line width=0.6pt] (0,0)--(0,36mm) (0,0)--(42mm,0);
+      \draw[sLimit] (0,10mm)--(42mm,10mm);
+      \node[anchor=south] at (21mm,39mm) {\t};
+      \node[anchor=north, text=cInkB, font=\footnotesize] at (21mm,-1mm) {زمان};
+    \end{scope}}
+  \node[anchor=east, text=cInkB, font=\footnotesize] at (-1mm,10mm) {فشار جو};
+  \node[anchor=east, text=cInkB, font=\footnotesize] at (-1mm,1mm) {خلأ};
+  \node[anchor=south, rotate=90, text=cInkB, font=\footnotesize] at (-2mm,25mm) {فشار مطلق};
+  % gravity
+  \begin{scope}[xshift=96mm]
+    \draw[s1] (0,10mm) .. controls (5mm,10.6mm) and (9mm,12mm) .. (13mm,26mm)--(30mm,26mm)--(33mm,10mm)--(42mm,10mm);
+  \end{scope}
+  % prevacuum
+  \begin{scope}[xshift=48mm]
+    \draw[s1] (0,10mm)--(2mm,1mm)--(3.5mm,16mm)--(5.5mm,1mm)--(7mm,16mm)--(9mm,1mm)--(10.5mm,16mm)--(14mm,33mm)--(18mm,33mm)--(20mm,1mm)--(39mm,1mm)--(41mm,10mm)--(42mm,10mm);
+  \end{scope}
+  % pressure pulse
+  \draw[s1] (0,10mm)--(3mm,11mm)--(5mm,20mm)--(7mm,11.5mm)--(9mm,20mm)--(11mm,11.5mm)--(13mm,20mm)--(15mm,11.5mm)--(18mm,33mm)--(22mm,33mm)--(24mm,1mm)--(39mm,1mm)--(41mm,10mm)--(42mm,10mm);
+\end{tikzpicture}}
+\end{document}

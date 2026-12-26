@@ -1,0 +1,20 @@
+% Chapter 42: machines needed on four kinds of day
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ybar, bar width=13mm, width=125mm, height=68mm, xmin=0.4, xmax=4.6, ymin=0, ymax=5.6,
+      xtick={1,2,3,4}, xticklabels={{جمعه،\\بدون فهرست عمل},{روز میانگین،\\سال افتتاح},{روز میانگین،\\سال طراحی},{روز طراحی}},
+      xticklabel style={align=center, text=cInk, execute at begin node=\NodeRTL},
+      ytick={0,1,2,3,4,5}, ylabel={تعداد استریل‌کننده لازم}, nodes near coords={},]
+    \addplot[draw=c1, fill=c1!45] coordinates {(1,0.85) (2,2.36) (3,2.87) (4,3.95)};
+    \draw[c5, line width=1pt, dash pattern=on 3pt off 2pt] (axis cs:0.4,5) -- (axis cs:4.6,5);
+    \draw[cInkB, line width=0.8pt, dash pattern=on 8pt off 3pt] (axis cs:0.4,4) -- (axis cs:4.6,4);
+    \node[anchor=south] at (axis cs:1.2,5) {نصب‌شده: ۵};
+    \node[anchor=south, note] at (axis cs:1.6,4) {با یک دستگاه خارج از خدمت: ۴};
+    \node[anchor=south] at (axis cs:1,0.85) {۰٫۸۵};
+    \node[anchor=south] at (axis cs:2,2.36) {۲٫۳۶};
+    \node[anchor=south] at (axis cs:3,2.87) {۲٫۸۷};
+    \node[anchor=north] at (axis cs:4,3.88) {۳٫۹۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

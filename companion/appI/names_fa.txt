@@ -1,0 +1,342 @@
+# Persian names of the keys printed in appendix I.   key ;; name ;; table (steam, water, vessel) of a revision under another name
+# [constants] every key of data/constants.yml, in groups
+@ ثابت‌های عمومی و محل
+gas_constant ;; ثابت گاز
+standard_gravity ;; شتاب گرانش استاندارد
+stefan_boltzmann_constant ;; ثابت استفان و بولتزمن
+faraday_constant ;; ثابت فاراده
+molar_mass_water ;; جرم مولی آب
+molar_mass_dry_air ;; جرم مولی هوای خشک
+molar_mass_sodium_chloride ;; جرم مولی نمک طعام
+standard_atmosphere_pressure ;; فشار جو استاندارد در سطح دریا
+standard_atmosphere_temperature ;; دمای جو استاندارد در سطح دریا
+standard_atmosphere_lapse_rate ;; آهنگ کاهش دما با ارتفاع
+elevation_herat ;; ارتفاع شهر هرات
+elevation_kabul ;; ارتفاع شهر کابل
+@ استریل‌سازی و بخار
+lethality_reference_temperature ;; دمای مبنای زمان معادل
+lethality_reference_z_value ;; مقدار z در تعریف زمان معادل
+teaching_spore_d_value_121_1 ;; زمان کاهش ده‌دهی هاگ مثال‌ها
+cdc_wrapped_132_time ;; کوتاه‌ترین تماس در 132 درجه، پیش‌خلأ
+cdc_wrapped_121_time ;; کوتاه‌ترین تماس در 121 درجه، جابه‌جایی گرانشی
+cdc_dryness_fraction_min ;; کمترین کسر خشکی بخار
+steam_ncg_limit_ml_per_100ml ;; حد گاز چگالش‌ناپذیر بخار: حجم گاز در 100 میلی‌لیتر آب چگالیده
+leak_test_limit_10min ;; حد افزایش فشار در 10 دقیقه آزمون نشت
+test_pack_temperature_limit ;; حد کاهش دما در مرکز بسته آزمون
+test_pack_mass ;; جرم بسته آزمون
+test_pack_volume ;; حجم بسته آزمون
+equilibration_time_small_chamber ;; بلندترین زمان تعادل، تا 800 لیتر
+diffusivity_water_air_coefficient ;; ضریب $A$ در رابطه پخش بخار آب در هوا، $PD=AT^{s}$، با atm، cm2/s و کلوین
+diffusivity_water_air_exponent ;; نمای $s$ در همان رابطه
+pt100_coefficient_a ;; ضریب خطی دماسنج پلاتینی
+pt100_coefficient_b ;; ضریب درجه دوم همان دماسنج
+@ مواد و گرما
+stainless_304_density ;; چگالی فولاد 304
+stainless_304_conductivity ;; رسانندگی گرمایی فولاد 304
+stainless_304_heat_capacity ;; ظرفیت گرمایی ویژه فولاد 304
+density_steel_304l ;; چگالی فولاد 304L
+density_316l_300k ;; چگالی فولاد 316L در 300 کلوین
+youngs_modulus_austenitic_steel ;; مدول یانگ فولاد 304L و 316L
+youngs_modulus_carbon_steel ;; مدول یانگ فولاد کربنی
+thermal_expansion_austenitic_steel ;; ضریب انبساط فولاد 304L و 316L، تا 100 درجه
+thermal_expansion_austenitic_steel_to_500c ;; ضریب انبساط فولاد آستنیتی، تا 500 درجه
+thermal_expansion_carbon_steel ;; ضریب انبساط فولاد کربنی
+proof_strength_304l_en ;; کمترین تنش تسلیم قراردادی 304L
+proof_strength_316l_en ;; همان برای 316L، استاندارد اروپا
+proof_strength_316l_minimum ;; همان برای 316L، راهنمای دیگر
+mean_thermal_conductivity_316l_to_melting ;; رسانندگی میانگین 316L تا ذوب
+mean_heat_capacity_316l_to_melting ;; ظرفیت گرمایی میانگین 316L تا ذوب
+enthalpy_of_molten_316l ;; گرمای لازم تا ذوب کامل 316L
+melting_temperature_316l ;; دمای ذوب 316L
+arc_efficiency_gtaw ;; بازده قوس جوشکاری تیگ
+mass_attenuation_iron_100kev ;; ضریب تضعیف جرمی آهن در 100 کیلوالکترون‌ولت
+chloride_guide_304_cold_water ;; راهنمای کلرید برای 304، آب سرد
+chloride_guide_316_cold_water ;; راهنمای کلرید برای 316، آب سرد
+chloride_conservative_304 ;; راهنمای محافظه‌کارانه کلرید برای 304
+chloride_conservative_316 ;; راهنمای محافظه‌کارانه کلرید برای 316
+peek_density ;; چگالی پلاستیک PEEK
+peek_conductivity ;; رسانندگی گرمایی PEEK
+peek_heat_capacity ;; ظرفیت گرمایی ویژه PEEK
+stone_wool_conductivity_50C ;; رسانندگی پشم سنگ در 50 درجه
+stone_wool_conductivity_100C ;; رسانندگی پشم سنگ در 100 درجه
+stone_wool_conductivity_150C ;; رسانندگی پشم سنگ در 150 درجه
+stainless_contact_conductance ;; رسانایی تماسی فولاد با فولاد
+emittance_stainless_polished ;; گسیلندگی فولاد صیقلی
+emittance_white_paint ;; گسیلندگی رنگ سفید
+cotton_fibre_conductivity_dry ;; رسانندگی گرمایی رشته پنبه
+cotton_heat_capacity ;; ظرفیت گرمایی ویژه پنبه
+heat_capacity_cotton_dry ;; همان، بر حسب کیلوژول
+density_cotton_fibre ;; چگالی رشته پنبه
+@ غشا و آب
+bw30_test_permeate_flow ;; تراوه المان BW30-400 در آزمون سازنده
+bw30_active_area ;; سطح فعال همان المان
+bw30_test_pressure ;; فشار خوراک همان آزمون، نسبی
+bw30_test_feed_nacl ;; نمک خوراک همان آزمون
+bw30_test_recovery ;; بازیابی همان آزمون
+bw30_salt_rejection ;; پس‌زنی نمک همان آزمون
+filmtec_tcf_above_25c ;; ثابت ضریب تصحیح دما، بالای 25 درجه
+filmtec_tcf_below_25c ;; ثابت ضریب تصحیح دما، زیر 25 درجه
+salt_permeability_ratio_5_to_30c ;; نسبت تراوایی نمک، 30 به 5 درجه
+water_permeability_ratio_5_to_30c ;; نسبت تراوایی آب، 30 به 5 درجه
+dialysis_water_aluminium_limit ;; حد آلومینیم در آب دیالیز
+dialysis_water_total_chlorine_limit ;; حد کلر کل در آب دیالیز
+dialysis_water_bacteria_limit ;; حد باکتری در آب دیالیز
+dialysis_water_endotoxin_limit ;; حد اندوتوکسین در آب دیالیز
+endotoxin_threshold_dose ;; آستانه تب‌زایی، به صورت آهنگ
+@ بار کاری
+planning_chamber_volume_per_case ;; حجم استریل‌کننده برای هر عمل
+planning_chamber_volume_per_bed_week ;; حجم استریل‌کننده برای هر تخت در هفته
+planning_pack_hours_per_case ;; کار بسته‌بندی برای هر عمل
+planning_pack_hours_per_bed_week ;; کار بسته‌بندی برای هر تخت در هفته
+planning_workstation_use ;; ضریب بهره‌برداری میز بسته‌بندی
+planning_chamber_filling ;; ضریب پر شدن در مثال همان راهنما
+dutch_hospital_trays_per_week ;; سینی در هفته، یک بیمارستان هلندی
+dutch_hospital_sterilizer_cycles_per_week ;; چرخه در هفته، همان بیمارستان
+dutch_hospital_beds ;; تعداد تخت همان بیمارستان
+dutch_hospital_tray_stock ;; موجودی سینی همان بیمارستان
+dutch_hospital_trays_per_chamber ;; سینی در هر استریل‌کننده همان بیمارستان
+same_day_cancellation_share ;; سهم عمل‌های لغوشده در همان روز
+elective_admission_monday_excess_seven_day_mean ;; افزونی پذیرش دوشنبه نسبت به میانگین هفته
+elective_admission_highest_day_excess_five_day_mean ;; افزونی پرکارترین روز نسبت به میانگین پنج روز
+# [inputs] every input of companion/design
+@@ محل و آب خام
+site_elevation ;; ارتفاع محل
+room_temperature ;; دمای اتاق
+raw_water_temperature_winter ;; سردترین آب خام
+raw_water_temperature_summer ;; گرم‌ترین آب خام
+raw_calcium ;; کلسیم
+raw_magnesium ;; منیزیم
+raw_sodium ;; سدیم
+raw_potassium ;; پتاسیم
+raw_bicarbonate ;; بی‌کربنات
+raw_sulfate ;; سولفات
+raw_chloride ;; کلرید
+raw_nitrate ;; نیترات
+raw_fluoride ;; فلوئورید
+raw_silica ;; سیلیس
+raw_ph ;; pH در 25 درجه
+raw_free_chlorine ;; کلر آزاد
+raw_silt_density_index ;; اندیس چگالی سیلت پیش از فیلتر
+osmotic_coefficient ;; ضریب اسمزی آب طبیعی
+@@ بار کاری بیمارستان
+hospital_beds ;; تعداد تخت
+bed_occupancy ;; ضریب اشغال تخت
+elective_rooms ;; اتاق عمل برنامه‌ریزی‌شده
+emergency_rooms ;; اتاق عمل اضطراری
+elective_cases_per_room ;; عمل در هر اتاق در روز
+emergency_cases_per_day ;; عمل اضطراری در روز
+units_per_case ;; واحد استریل‌سازی در هر عمل
+ward_units_per_occupied_bed ;; واحد بخش‌ها برای هر تخت پر
+other_units_per_day ;; واحد زایمان، درمانگاه و دندان‌پزشکی
+sterilization_unit_volume ;; حجم یک واحد
+workload_growth_rate ;; رشد سالانه بار
+workload_growth_years ;; سال‌های رشد در طرح
+peak_day_factor ;; ضریب روز اوج
+emergency_reserve_fraction ;; ذخیره اضطراری
+arrival_profile ;; الگوی ورود روزانه
+working_days_per_year ;; روز کاری استریل‌کننده در سال
+@@ دیالیز
+dialysis_stations ;; ایستگاه دیالیز
+dialysis_shifts_design ;; نوبت در روز طراحی
+dialysis_shifts_today ;; نوبت هنگام گشایش
+dialysis_treatment_time ;; زمان یک جلسه در موازنه آب
+dialysate_flow ;; دبی دیالیزات یک دستگاه
+dialysis_rinse_per_treatment ;; آب شست‌وشوی دستگاه پس از هر جلسه
+dialysis_shift_starts ;; ساعت آغاز نوبت‌ها
+@@ محفظه و درها
+chamber_units ;; واحد در محموله کامل
+chamber_inside_diameter ;; قطر درونی محفظه
+chamber_inside_length ;; طول درونی محفظه
+chamber_design_pressure ;; فشار طراحی محفظه و ژاکت
+chamber_design_temperature ;; دمای طراحی فلز
+chamber_material ;; جنس محفظه، ژاکت و درها
+chamber_allowable_stress ;; تنش مجاز 316L در 150 درجه
+chamber_joint_efficiency ;; ضریب اتصال جوش
+chamber_corrosion_allowance ;; اضافه ضخامت خوردگی
+chamber_elastic_modulus ;; مدول یانگ در 150 درجه
+chamber_buckling_safety_factor ;; ضریب ایمنی کمانش
+jacket_gap ;; فاصله محفظه و ژاکت
+door_gasket_diameter ;; قطر دایره واشرِ درِ محفظه ;; vessel
+door_plate_factor ;; ضریب لبه برای درِ تخت
+door_locking_bars ;; تعداد زبانه‌های قفل در هر درِ محفظه
+sterilizer_doors ;; تعداد درهای هر استریل‌کننده
+steel_density ;; چگالی 316L در طرح
+sterilizer_design_life ;; عمر طراحی
+@@ چرخه و محموله
+exposure_temperature ;; دمای مرحله تماس ;; steam
+exposure_time ;; زمان نگه‌داری ;; steam
+vacuum_pulses ;; تپ خلأ پیش از گرم کردن ;; steam
+pulse_low_pressure ;; فشار پایان تخلیه
+pulse_high_pressure ;; فشار پایان تپ بخار
+evacuation_time ;; زمان یک تخلیه
+pulse_time ;; زمان یک تپ بخار
+heating_time ;; زمان گرم کردن
+exhaust_time ;; زمان تخلیه بخار
+drying_time ;; زمان خشک کردن
+air_time ;; زمان ورود هوا
+loading_time ;; زمان تخلیه و پر کردن دستگاه
+load_steel_per_unit ;; فولاد در هر واحد
+load_textile_per_unit ;; پارچه و بسته‌بندی در هر واحد
+load_carriage_mass ;; جرم گاری
+steel_heat_capacity ;; ظرفیت گرمایی ویژه فولاد
+textile_heat_capacity ;; ظرفیت گرمایی ویژه پارچه
+door_start_temperature ;; دمای درِ دستگاه هنگام آغاز چرخه ;; steam
+pulse_approach_fraction ;; سهم نزدیک شدن دمای محموله در هر تپ
+retained_condensate_fraction ;; سهم آب چگالیده مانده روی محموله
+sterilizer_supply_pressure ;; فشار بخار پس از شیر کاهنده
+supply_dryness ;; کسر خشکی بخار در دستگاه
+outside_film_coefficient ;; ضریب انتقال گرمای بیرون عایق
+insulation_conductivity ;; رسانندگی گرمایی عایق
+jacket_insulation_thickness ;; ضخامت عایق ژاکت
+door_loss_coefficient ;; ضریب کلی هدررفت گرما از درها
+vacuum_pump_fresh_water ;; آب تازه پمپ خلأ
+vacuum_pump_power ;; توان پمپ خلأ
+drain_temperature_limit ;; حد دمای آب تخلیه
+@@ برنامه ناوگان
+load_fill_fraction ;; ضریب پر شدن
+sterilizer_day_start ;; ساعت آغاز کار
+sterilizer_day_end ;; ساعت پایان کار
+daily_test_time ;; زمان آزمون روزانه
+sterilizer_time_efficiency ;; سهم قابل استفاده از زمان کار
+start_interval ;; فاصله آغاز
+sterilizers_standby ;; استریل‌کننده ذخیره ;; steam
+@@ بخار
+generator_pressure ;; فشار مولد
+generator_type ;; نوع مولد
+generator_margin ;; حاشیه ظرفیت مولد
+generators_duty ;; مولد در حال کار ;; steam
+generators_standby ;; مولد ذخیره ;; steam
+steam_velocity_limit ;; حد سرعت بخار
+steam_main_length ;; طول معادل خط اصلی
+steam_branch_length ;; طول معادل هر انشعاب
+steam_pipe_insulation ;; ضخامت عایق لوله بخار
+generator_water_tds_limit ;; حد مواد حل‌شده آب مولد
+feed_tank_temperature ;; دمای مخزن آب تغذیه
+generator_electric_efficiency ;; بازده برقی مولد
+fuel_boiler_efficiency ;; بازده گزینه سوختی
+generator_water_content ;; آب درون هر مولد
+@@ پیش‌تصفیه
+softener_leakage ;; نشت سختی
+resin_working_capacity ;; ظرفیت کاری رزین
+salt_per_litre_resin ;; نمک هر احیا برای یک لیتر رزین
+process_water_peak_factor ;; ضریب اوج آب فرایند
+washer_soft_water_per_unit ;; آب نرم شوینده برای هر واحد
+filter_velocity ;; سرعت در فیلتر چندلایه
+carbon_contact_time ;; زمان تماس بستر خالی کربن
+@@ اسمز معکوس، مخزن و حلقه
+membrane_element_area ;; سطح یک المان 4040
+membrane_test_flow ;; تراوه المان در آزمون سازنده
+membrane_test_rejection ;; پس‌زنی نمک در آزمون سازنده
+membrane_water_ageing ;; تراوایی آب غشای پیر به نو
+membrane_salt_ageing ;; تراوایی نمک غشای پیر به نو
+design_polarisation_factor ;; ضریب قطبش غلظت در وارسی سیلیس ;; water
+first_pass_run_hours ;; ساعت کار گذر نخست در روز طراحی
+first_pass_trains ;; رشته‌های گذر نخست
+first_pass_design_flux ;; شار طراحی گذر نخست
+second_pass_recovery ;; بازیابی گذر دوم
+second_pass_design_flux ;; شار طراحی گذر دوم
+second_pass_units ;; واحدهای گذر دوم
+permeate_loss_fraction ;; هدررفت تراوه
+pump_suction_pressure ;; فشار پیش از پمپ فشار بالا ;; water
+high_pressure_pump_efficiency ;; بازده کل پمپ فشار بالا
+tank_reserve_hours ;; زمان پوشش مخزن
+tank_usable_fraction ;; کسر حجم قابل برداشت
+permeate_tank_temperature_winter ;; دمای تراوه مخزن در زمستان
+final_rinse_per_unit ;; تراوه آبکشی هر واحد
+manual_rinse_water ;; تراوه سینک‌ها در روز
+small_pump_efficiency ;; بازده کل پمپ‌های کوچک
+rinse_peak_draw ;; بیشترین برداشت حلقه آبکشی
+loop_minimum_velocity ;; کمترین سرعت در برگشت حلقه
+rinse_loop_length ;; طول معادل حلقه آبکشی
+loop_end_pressure ;; فشار در آخرین مصرف‌کننده
+dialysis_loop_length ;; طول معادل حلقه دیالیز
+@@ خرابی، قیمت و هزینه
+common_cause_fraction ;; کسر علت مشترک
+sterilizer_mtbf ;; زمان میان دو خرابی: استریل‌کننده
+sterilizer_mttr ;; زمان تعمیر: استریل‌کننده
+generator_mtbf ;; زمان میان دو خرابی: مولد بخار
+generator_mttr ;; زمان تعمیر: مولد بخار
+first_pass_mtbf ;; زمان میان دو خرابی: گذر نخست
+first_pass_mttr ;; زمان تعمیر: گذر نخست
+second_pass_mtbf ;; زمان میان دو خرابی: گذر دوم
+second_pass_mttr ;; زمان تعمیر: گذر دوم
+pretreatment_mtbf ;; زمان میان دو خرابی: پیش‌تصفیه
+pretreatment_mttr ;; زمان تعمیر: پیش‌تصفیه
+power_mtbf ;; زمان میان دو خرابی: برق
+power_mttr ;; زمان تعمیر: برق
+electricity_price ;; قیمت برق
+water_price ;; قیمت آب خام و تخلیه
+salt_price ;; قیمت نمک
+investment_cost ;; هزینه نصب همه سامانه
+maintenance_cost_fraction ;; هزینه نگه‌داری سالانه به سرمایه
+discount_rate ;; نرخ تنزیل
+# [results] main results of the design; the revised value beside them
+@@@ نیاز روز طراحی
+units_design_day ;; واحد استریل‌سازی
+cycles_design_day ;; محموله
+dialysis_water_design_day ;; آب دیالیز
+rinse_water_design_day ;; تراوه آبکشی
+permeate_design_day ;; تراوه گذر نخست
+softened_water_design_day ;; آب نرم
+raw_water_design_day ;; آب خام
+@@@ چرخه و ناوگان
+cycle_time ;; زمان چرخه
+sterilizer_occupied_time ;; زمان اشغال
+steam_per_cycle_chamber ;; بخار محفظه در هر چرخه
+steam_per_cycle ;; بخار هر چرخه با ژاکت
+soft_water_per_cycle ;; آب نرم هر چرخه
+electric_energy_per_cycle ;; برق هر چرخه
+vacuum_pump_time_per_cycle ;; کار پمپ خلأ در هر چرخه
+sterilizers_total ;; استریل‌کننده نصب‌شده
+sterilizer_group_availability ;; دسترس‌پذیری گروه، چهار از پنج
+sterile_service_availability ;; دسترس‌پذیری خدمت استریل‌سازی ;; steam
+@@@ محفظه
+chamber_volume ;; حجم محفظه
+chamber_design_external_pressure ;; فشار طراحی از بیرون
+chamber_wall_nominal ;; ورق محفظه
+door_thickness_nominal ;; ضخامت ورق درِ محفظه
+door_load_design ;; نیروی طراحی بر یک درِ محفظه ;; vessel
+chamber_test_pressure ;; فشار آزمون با آب
+@@@ بخار
+steam_peak_minute ;; بیشترین میانگین یک‌دقیقه‌ای ;; steam
+steam_peak_quarter_hour ;; بیشترین میانگین پانزده‌دقیقه‌ای
+generator_capacity ;; ظرفیت یک مولد
+generator_flash_reserve ;; ذخیره بخار مولدها ;; steam
+steam_design_day ;; بخار روز طراحی
+makeup_water_design_day ;; آب جبرانی
+blowdown_design_day ;; زیرآب
+steam_line_condensate ;; آب چگالیده خط
+steam_electric_energy_design_day ;; برق بخار در روز طراحی
+@@@ آب
+atmospheric_pressure ;; فشار جو محل
+raw_hardness ;; سختی آب خام
+raw_conductivity ;; رسانایی آب خام
+raw_carbon_dioxide ;; دی‌اکسید کربن حل‌شده
+raw_osmotic_pressure ;; فشار اسمزی آب خام
+silica_solubility_winter ;; انحلال‌پذیری سیلیس در زمستان
+first_pass_recovery_limit ;; حد بازیابی از سیلیس ;; water
+first_pass_recovery ;; بازیابی گذر نخست ;; water
+first_pass_permeate_flow ;; تراوه یک رشته
+first_pass_feed_flow ;; خوراک یک رشته
+first_pass_concentrate_flow ;; شورابه یک رشته
+first_pass_elements ;; المان یک رشته
+first_pass_feed_pressure_winter ;; فشار خوراک در زمستان
+first_pass_permeate_tds ;; مواد حل‌شده تراوه در تابستان
+first_pass_pump_power ;; توان پمپ فشار بالا
+first_pass_run_hours_design_day ;; ساعت کار واقعی یک رشته
+second_pass_permeate_tds ;; مواد حل‌شده آب دیالیز، فقط با محاسبه
+second_pass_concentrate_design_day ;; شورابه گذر دوم در روز
+permeate_tank_volume ;; حجم نامی مخزن تراوه
+softener_resin_volume ;; رزین یک ظرف ;; water
+softener_regenerations_design_day ;; احیا در روز طراحی
+softener_salt_design_day ;; نمک روز طراحی
+filter_diameter ;; قطر فیلتر چندلایه
+filter_design_flow ;; دبی طراحی فیلتر
+carbon_volume_total ;; حجم کربن
+dialysis_water_availability ;; دسترس‌پذیری آب دیالیز
+@@@ انرژی و هزینه
+water_plant_energy_design_day ;; برق سامانه آب در روز طراحی
+electric_energy_design_day ;; برق روز طراحی
+electric_energy_per_year ;; برق سالانه ;; water
+running_cost_per_year ;; هزینه سالانه
+life_cycle_cost ;; هزینه چرخه عمر

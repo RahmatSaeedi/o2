@@ -1,0 +1,17 @@
+% Chapter 7: chloride in water that is refilled and dried
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=101, ymode=log, ymin=10, ymax=3500, xtick={0,20,40,60,80,100}, ytick={20,50,200,1000,2000}, yticklabels={20,50,200,1000,2000},
+     xlabel={تعداد دفعه‌های خیس و خشک شدن}, ylabel={کلرید پس از پر شدن (میلی‌گرم بر لیتر)}, yminorticks=false]
+    \addplot[s5] table[col sep=comma, x=k, y=f0] {data/ch07-puddle.csv};
+    \addplot[s2] table[col sep=comma, x=k, y=f1] {data/ch07-puddle.csv};
+    \addplot[s1] table[col sep=comma, x=k, y=f10] {data/ch07-puddle.csv};
+    \addplot[sLimit] coordinates {(0,50) (100,50)};
+    \node[anchor=north east, text=cInkB, font=\footnotesize] at (axis cs:100,47) {مقدار محتاطانه راهنما برای آب ورودی، رده 304};
+    \node[anchor=south east] at (axis cs:78,1720) {بدون تخلیه};
+    \node[anchor=north west] at (axis cs:70,900) {تخلیه ۱ درصد};
+    \node[anchor=north west] at (axis cs:58,175) {تخلیه ۱۰ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+chlorine 0.5 mg/L x 17.19 h/d = 8.59 mg h/(L d): 200 to 1000 in 23 to 116 days
+Herat: 2 bed(s) 10.15 min; k needed 0.5 -> 0.1: 0.00264 1/s; 2 -> 0.1: 0.00492
+Herat: 1 bed(s) 5.07 min; k needed 0.5 -> 0.1: 0.00529 1/s; 2 -> 0.1: 0.00984
+Kabul: 2 bed(s) 8.70 min; k needed 0.5 -> 0.1: 0.00308 1/s; 2 -> 0.1: 0.00574
+Kabul: 1 bed(s) 4.35 min; k needed 0.5 -> 0.1: 0.00617 1/s; 2 -> 0.1: 0.01148
+bench column: Q/V = 0.1157 1/s, contact 8.64 s
+carbon B: k30 0.166, k15 0.118 1/s, energy 16 kJ/mol, at 10 C 0.105, at 8 C
+      0.100
+carbon C: k30 0.453, k15 0.055 1/s, energy 102 kJ/mol, at 10 C 0.026, at 8 C
+      0.019
+half time: k 0.030: 23 s, k 0.019: 36 s
+one Kabul bed 4.35 min at k 0.019: remaining 7.0e-03; needed/measured 3.1
+channel share 0.05: 0.5 mg/L leaves as 0.025 (10.15 min), 0.025 (8.7 min)
+channel share 0.10: 0.5 mg/L leaves as 0.050 (10.15 min), 0.050 (8.7 min)
+channel share 0.20: 0.5 mg/L leaves as 0.100 (10.15 min), 0.100 (8.7 min)
+channel share 0.30: 0.5 mg/L leaves as 0.150 (10.15 min), 0.150 (8.7 min)
+chlorine 12.2 g/d uses 1.03 g carbon/d = 0.38 kg/a
+bed 145 L in 0.45 m: area 0.1590, depth 0.91 m, velocity 10.8 m/h, drop at 10
+      C 2.5 kPa per bed
+Kabul: volume for 10 min 333 L; 340 L gives 10.2 min there, 11.9 min in Herat
+second-pass concentrate 0.2735 m3/h entering after the carbon: Herat 12.1,
+      Kabul 10.1 min; with the second pass stopped 10.1 and 8.7

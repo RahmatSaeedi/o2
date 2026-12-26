@@ -1,0 +1,21 @@
+id,since,source,quantity,value_key,calculation,equipment,control,drawing,verification,acceptance
+R-01,1,service,permeate of one train at 10 C and aged membranes,first_pass_permeate_flow,28,RO train,29,F,test,1.2 m3/h at 22 C and new membranes with a net driving pressure of at most 0.495 MPa
+R-02,1,service,hours without any RO train,tank_reserve_hours,30,permeate tank,32,F,test,after 4 h of design-day use the level is above the lowest allowed level
+R-03,1,service,units of the design day with four machines,units_design_day,20,sterilizer,32,F,demonstration,54 loads in one working day with four machines
+R-04,1,HTM and own margin,temperature and time of every load,exposure_pressure,19,sterilizer,22,D,test,lowest reading less twice its uncertainty is at least 134 C for 4 min
+R-05,1,service,steam in the highest minute and quarter hour with starts at least 14 min apart (first value 10),steam_peak_minute,23,steam generator,23,F,test,generator pressure stays above 650 kPa absolute with four machines
+R-06,1,CDC,dryness at the inlet of the sterilizer behind the separator,supply_dryness,24,steam main,24,F,test,reading less twice its uncertainty is at least 0.97
+R-07,1,service,flow and pressure of the dialysis loop,dialysis_loop_flow,31,second pass,31,F,test,flow and pressure at the last station with all stations drawing
+R-08,1,regulation,limits of dialysis water except total chlorine,open,16,second pass,31,F,test,every limit of the chosen text
+R-09,1,site,recovery at the coldest feed water,first_pass_recovery,28,RO train,29,F,analysis,1.1 x silica / (1 - recovery) is at most the solubility at the measured temperature; at most 0.65 until the first winter balance
+R-10,1,site,hottest water to the drain,drain_temperature_limit,21,vacuum pump,21,F,test,highest reading in one working day is at most 60 C
+R-11,1,site,highest flow to the drain during backwash,filter_backwash_design_day,27,filter,27,F,test,14.1 m3/h for 10 min for each of two filters in turn (first design 19.9 for one) without water at the floor drain
+R-12,1,site,room temperature,room_temperature,17,air handling,17,open,test,22 C with every machine hot in July
+R-13,1,code,design pressure and full vacuum,chamber_design_pressure,34,sterilizer,22,D,test,no leak and no lasting change of shape at the test pressure of the chosen code
+R-14,1,service,space for a sixth and a seventh machine,cycles_design_day,17,sterilizer,none,F,inspection,space and closed branch valves are on the drawing and in the room
+R-15,2,maker,free chlorine before the membrane,raw_free_chlorine,27,carbon bed,27,F,test,reading after the first bed is below the limit of the maker
+R-16,2,guideline,gas in the steam (hot feed water),feed_tank_temperature,23,feed tank,23,F,test,feed water is at least 90 C at the highest use
+R-17,2,site,hardness after the softener,softener_leakage,27,softener,27,F,test,at most 5 mg/L as CaCO3 just before regeneration
+R-18,3,regulation,total chlorine with chloramine in dialysis water,0.1 mg/L,27,carbon bed,27,F,test,at most 0.1 mg/L after the first of two beds until the hospital names its own text
+R-19,3,service,share of working time with all four duty sterilizers ready,sterile_service_availability,33,sterilizer,32,F,analysis,at least 0.995 by calculation and by the record of the first year
+R-20,3,service,the standby RO train takes over before the tank reserve is used,tank_reserve_hours,32,RO train,32,F,test,standby train delivers 1.2 m3/h less than 4 h after the duty train stops

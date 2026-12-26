@@ -1,0 +1,21 @@
+% Chapter 13, lesson b: osmotic pressure of NaCl (ideal and real) and of sea water, 25 C.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=78mm, xmin=0, xmax=41, ymin=0, ymax=3.6, xtick={0,10,20,30,40},
+      ytick={0,1,2,3}, xlabel={نمک در هر کیلوگرم محلول (گرم)}, ylabel={فشار اسمزی (مگاپاسکال)}]
+    \addplot[s2] table[col sep=comma, x=c, y=ideal] {data/ch13-osmotic.csv};
+    \addplot[s1] table[col sep=comma, x=c, y=real] {data/ch13-osmotic.csv};
+    \addplot[only marks, mark=square*, mark size=1.9pt, color=c3] coordinates {(10,0.716) (20,1.449) (30,2.202) (40,2.981)};
+    \addplot[only marks, mark=triangle*, mark size=2.6pt, color=c4] coordinates {(0.95,0.052)};
+    \node[anchor=east] at (axis cs:28.5,2.75) {سدیم کلرید، محلول ایده‌آل};
+    \draw[cInkB, line width=0.4pt] (axis cs:28.7,2.72)--(axis cs:30.3,2.63);
+    \node[anchor=west] at (axis cs:24,1.35) {سدیم کلرید، با ضریب اسمزی};
+    \draw[cInkB, line width=0.4pt] (axis cs:25,1.5)--(axis cs:22,1.72);
+    \node[anchor=west] at (axis cs:33,2.05) {آب دریا};
+    \draw[cInkB, line width=0.4pt] (axis cs:33.4,2.12)--(axis cs:30.5,2.19);
+    \node[anchor=west] at (axis cs:4,0.13) {آب چاه};
+    \draw[cInkB, line width=0.4pt] (axis cs:4,0.12)--(axis cs:1.5,0.06);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

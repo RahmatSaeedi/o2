@@ -1,0 +1,11 @@
+required 7.381, first value 7.263; may be removed from the thinnest plate:
+    7.70 - 7.45 = 0.25 mm
+bend test, former 4 t: strain 20.0 %; former 2 t: 33.3 %
+water squeezed 1.786e-04 = 0.171 L; shell grows 2.218e-04 = 0.212 L
+door bow 3.14 mm; two doors 2.264 L; pump in 0.383 L with stiff covers, 2.648
+    L with the doors
+one litre of trapped air takes 0.794 L; hoop stress in the test 23.4 MPa
+stored energy: full of water 75 J, with the two doors 516 J; full of air 427
+    kJ
+1 K colder: 1.645e-04 x volume = 0.157 L, pressure falls by 0.160 MPa, with
+    the doors 0.023; 0.02 MPa needs 0.12 K

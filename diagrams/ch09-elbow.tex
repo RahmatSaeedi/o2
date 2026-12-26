@@ -1,0 +1,27 @@
+% Chapter 9, centre-to-end length of an elbow.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \coordinate (O) at (0,0); \coordinate (S) at (0,-42mm); \coordinate (E) at (-20:42mm); \coordinate (V) at ({42mm*tan(35)},-42mm);
+  \draw[c1!18, line width=9mm] (-24mm,-42mm)--(S) arc (-90:-20:42mm) --++(70:22mm);
+  \draw[cInkB, line width=0.6pt] (-24mm,-42mm)--(S) arc (-90:-20:42mm) --++(70:22mm);
+  \draw[cInk, line width=0.8pt] (O)--(S) (O)--(E); \draw[cInk, line width=0.7pt, densely dashed] (O)--(V); \draw[cInkB, line width=0.6pt] (S)--(V);
+  \draw[c2, line width=1.8pt] (V)--(E);
+  \draw[cInk, line width=0.6pt] ($(E)+(160:3mm)$)--($(E)+(160:3mm)+(-110:3mm)$)--($(E)+(-110:3mm)$);
+  \draw[cInk, line width=0.6pt] (-55:12mm) arc (-55:-20:12mm); \node[lab] at (-37:18mm) {$\theta/2$};
+  \foreach \p in {O,S,E,V}{\fill[cInk] (\p) circle (0.8mm);}
+  \node[lab, anchor=south] at (O) {مرکز خم \T{O}}; \node[lab, anchor=north west] at ($(V)+(1mm,-1mm)$) {مرکز زانو \T{V}}; \node[lab, anchor=west] at ($(E)+(6mm,1mm)$) {انتهای زانو \T{E}};
+  \node[lab, anchor=west] at ($(V)!0.5!(E)+(6mm,-1mm)$) {$C$}; \node[lab, anchor=south] at ($(O)!0.6!(E)+(1mm,1mm)$) {$R_b$}; \node[lab, anchor=east] at (-1mm,-20mm) {$R_b$};
+\end{tikzpicture}}
+\end{document}

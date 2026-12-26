@@ -1,0 +1,14 @@
+  0 min: mixture        1e+06   clusters        1e+06   single     1e+06
+  1 min: mixture    1.001e+05   clusters    6.513e+05   single     1e+05
+  2 min: mixture    1.003e+04   clusters    9.562e+04   single     1e+04
+  3 min: mixture         1018   clusters         9955   single     1e+03
+  4 min: mixture          110   clusters        999.6   single     1e+02
+  6 min: mixture        4.162   clusters           10   single         1
+  8 min: mixture         1.01   clusters          0.1   single      0.01
+ 12 min: mixture          0.1   clusters        1e-05   single     1e-06
+ 16 min: mixture         0.01   clusters        1e-09   single     1e-10
+ 32 min: mixture        1e-06   clusters        1e-25   single     1e-26
+D from 0 to 3 min 1.003; forecast for 1e-6: 12.0 min; true 32.0 min
+mean survivors at the forecast time: 0.098; probability 0.094
+cluster shift for large t: 1.0 D
+survivors 1e2 with D 4: 1e-6 after 32 min

@@ -1,0 +1,10 @@
+D*Csat = 3.973e-06 mol/(m s); Csat = 3.97 mol/L with D = 1.0e-09 m2/s
+chloride that balances it: 8.71 mol/L = 309 g/L
+growth constant x^2/t = 5.564e-11 m2/s
+depth 0.1 mm: 0.05 h; current there 8400 A/m2; rate 8780 mm/year
+depth 1.0 mm: 4.99 h; current there 840 A/m2; rate 878 mm/year
+depth 3.0 mm: 44.93 h; current there 280 A/m2; rate 293 mm/year
+6 mm wall: 179.7 h
+diffusion at 134 C is 6.0 times that at 25 C; same saturation: 3 mm in 7.5 h
+PREN 304L (18.1 Cr, 0 Mo, 0.05 N): 18.9; 316L (17.2, 2.1, 0.04): 24.8; 2205
+    (22.4, 3.2, 0.17): 35.7

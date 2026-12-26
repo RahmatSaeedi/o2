@@ -1,0 +1,17 @@
+P = 300.0 + 81.58 = 381.58 kPa; T_sat table 141.92, IF97 141.92
+superheat 4.08 K
+300 kPa: 140, 150 C -> [0.617, 0.634]; weight 0.6 -> 0.62720 (IF97 0.62725)
+400 kPa: sat 143.61 C 0.4624, 150 C 0.4709; weight 0.3740 -> 0.46558
+   IF97 at 400 kPa, 146 C: 0.46559
+P weight linear 0.8158 -> 0.49535; inverse 0.8552 -> 0.48898
+IF97 0.48902; errors 1.29 %, -0.007 %
+gas-law error (P-P1)(P2-P)/(P1 P2): 1.25 %; 150 kPa between 100 and 200: 12.5
+   %
+rows 380, 400 kPa: T_sat 141.77, 143.61
+wrong readings: saturated at 300 0.6058 (+23.9 %); saturated at P 0.4833 (-1.2
+   %)
+area 0.002165 m2; speed 23.84 (right), 29.54 (wrong) m/s; IF97 23.85
+limit 25 m/s at 398 kg/h, or at a pressure lower by 17.0 kPa; 24.02 m/s with
+   78.9 kPa outside; 2 K more: +0.13 m/s
+near saturation, 381.58 kPa and 142.5 C: 0.4841, IF97 0.4842
+in Herat: P 390.75, T_sat 142.77, v 0.4771

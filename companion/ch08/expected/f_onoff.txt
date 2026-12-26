@@ -1,0 +1,14 @@
+C = 52.7 kJ/K, loss 1.635 kW, steam 1.20 kW, time constant C/UA 3513 s
+rate up_open: 0.0601 C/s
+rate up_shut: 0.0828 C/s
+rate down_open: 0.0538 C/s
+rate down_shut: 0.0310 C/s
+estimate, delay 30 s: dip 1.81, rise 2.68 C
+program, valve shut: dip 0.92, rise 1.96 C, period 182 s (estimate 169 s),
+    reading swings 2.27, true 2.88 C
+program, valve open: dip 1.44, rise 1.56 C, period 158 s (estimate 134 s),
+    reading swings 2.27, true 3.00 C
+valve moves at the worst moment: dip 1.52, rise 2.28 C
+sensor lag 5 s: steady swing dip 0.70, rise 1.04; valve at the worst moment
+    dip 0.79, rise 1.27 C
+water taken in 30 min: 1.0 kg, C falls by 8 %

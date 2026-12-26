@@ -1,0 +1,26 @@
+% Chapter 36: part of the WRC-1992 diagram; lines read by eye from Kotecki and Siewert 1992
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=86mm, xmin=17, xmax=24, ymin=10.5, ymax=17, clip=true, grid=both, grid style={draw=cGridline},
+     xlabel={کروم معادل (درصد جرمی)}, ylabel={نیکل معادل (درصد جرمی)}]
+    \foreach \n in {0,2,4,6,8,10,12}{\edef\tmp{\noexpand\addplot[cInkB, line width=0.6pt] table[col sep=comma, x=x, y=y] {data/ch36-fn\n.csv};}\tmp}
+    \addplot[s5] table[col sep=comma, x=x, y=y] {data/ch36-mode.csv};
+    \addplot[only marks, mark=*, mark size=2pt, c1] coordinates {(18.90,11.80) (21.20,13.325) (20.043,12.558)};
+    \addplot[only marks, mark=square*, mark size=2pt, c2] coordinates {(18.52,13.992) (19.851,13.661)};
+    \draw[c1, line width=0.8pt] (axis cs:18.90,11.80)--(axis cs:21.20,13.325);
+    \draw[c2, line width=0.8pt] (axis cs:18.52,13.992)--(axis cs:21.20,13.325);
+    \node[note, anchor=north west, inner sep=2pt] at (axis cs:18.9,11.75) {ورق الف};
+    \node[note, anchor=south, fill=white, inner sep=1.5pt] at (axis cs:18.35,14.15) {ورق ب};
+    \node[note, anchor=west, fill=white, inner sep=1.5pt] at (axis cs:21.32,13.2) {سیم};
+    \node[note, anchor=north, fill=white, inner sep=1pt] at (axis cs:20.15,12.35) {جوش الف};
+    \node[note, anchor=north, fill=white, inner sep=1pt] at (axis cs:19.75,13.5) {جوش ب};
+    \node[note, anchor=south, fill=white, inner sep=1.5pt] at (axis cs:18.65,15.6) {آغاز انجماد با آستنیت};
+    \node[note, anchor=north, fill=white, inner sep=1.5pt] at (axis cs:22.4,11.7) {آغاز انجماد با فریت};
+    \foreach \n/\x in {0/20.55,2/21.70,4/22.66,6/23.28}{\edef\tmp{\noexpand\node[font=\noexpand\scriptsize, fill=white, inner sep=1pt] at (axis cs:\x,16.52) {$\n$};}\tmp}
+    \node[font=\scriptsize, fill=white, inner sep=1pt] at (axis cs:23.36,16.0) {$8$};
+    \node[font=\scriptsize, fill=white, inner sep=1pt] at (axis cs:23.46,15.5) {$10$};
+    \node[font=\scriptsize, fill=white, inner sep=1pt] at (axis cs:23.5,15.0) {$12$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

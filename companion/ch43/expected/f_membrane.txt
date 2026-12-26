@@ -1,0 +1,37 @@
+check: pressure 1.1837 MPa, TDS 16.012, drop 0.0517
+case                     MPa    TDS   A/A0   B/B0  dp1/dp1o dp2/dp2o NDP
+summer, healthy         0.741   28.1   1.00   1.01   0.99   0.98  0.586
+winter, healthy         1.184   16.0   1.00   1.00   1.00   1.00  1.028
+first stage fouled      1.594   14.9   0.73   0.93   2.86   1.15  1.416
+last stage scaled       1.323   20.8   0.89   1.31   0.94   1.57  1.160
+oxidised by chlorine    0.944   53.8   1.30   3.45   1.00   0.99  0.791
+O-ring leaks 0.04 m3/h  1.148   49.7   1.03   3.18   1.00   0.99  0.995
+feed at the leak 1018.3 mg/L; leak by balance 0.0403 m3/h
+housing 1 0.4356 m3/h 105.6; housing 2 0.3956 13.3; housing 3 0.3687 22.7 mg/L
+probe 0.2 10.6
+probe 0.4 10.6
+probe 0.6 10.6
+probe 0.8 10.6
+probe 1.0 10.6
+probe 1.2 211.4
+probe 1.4 188.3
+probe 1.6 170.1
+probe 1.8 155.3
+probe 2.0 143.0
+probe 2.2 133.2
+probe 2.4 124.8
+probe 2.6 117.6
+probe 2.8 111.2
+probe 3.0 105.6
+generator water at permeate 28.0: feed 21.9, water 500 mg/L
+generator water at permeate 16.0: feed 12.5, water 286 mg/L
+generator water at permeate 49.7: feed 38.9, water 887 mg/L
+time constant 8.29 d; limit 500 after 3.65 d
+blowdown share that holds 500: 0.0843, 1.84 times
+salt passage, first NDP: summer, healthy         1.01
+salt passage, first NDP: winter, healthy         1.00
+salt passage, first NDP: first stage fouled      1.28
+salt passage, first NDP: last stage scaled       1.47
+salt passage, first NDP: oxidised by chlorine    2.66
+salt passage, first NDP: O-ring leaks 0.04 m3/h  3.08
+viscosity ratio 10 to 26 C 1.493, power 0.3: 1.128

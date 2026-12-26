@@ -1,0 +1,31 @@
+% Chapter 35: which question each lesson answers
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{blk/.append style={minimum width=31mm, minimum height=13mm}}
+  \node[blk]  (a) at (144mm,0) {ضخامت سفارش};
+  \node[blk]  (b) at (108mm,0) {چیدمان و\\مرزهای اتصال};
+  \node[blkA] (c) at (72mm,0)  {نقشه گسترده};
+  \node[blkA] (d) at (36mm,0)  {ناگردی بدنه};
+  \node[blkD] (e) at (0,0)     {در و\\حلقه راهنما};
+  \node[blkD] (f) at (0,-22mm) {۱۲ زبانه قفل};
+  \node[blkA] (g) at (36mm,-22mm) {نوع و\\نماد جوش};
+  \node[blkA] (h) at (72mm,-22mm) {ترتیب مونتاژ};
+  \node[blkC] (i) at (108mm,-22mm){سوراخ نازل};
+  \node[blkB] (j) at (144mm,-22mm){شکاف واشر:\\چند میلی‌متر؟};
+  \node[blkC] (k) at (144mm,-44mm){حد پذیرش\\در بازرسی};
+  \node[blkC] (l) at (108mm,-44mm){مجموعه کامل\\نقشه‌ها};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j); \draw[flow] (j)--(k); \draw[flow] (k)--(l);
+\end{tikzpicture}}
+\end{document}

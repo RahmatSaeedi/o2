@@ -1,0 +1,26 @@
+% Chapter 37, figure map.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  hot/.style={draw=c2, line width=1.4pt, dash pattern=on 5pt off 2pt, line join=round}}
+\newcommand{\Anchor}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1pt, fill=cInk!25] (-2mm,-3mm) rectangle (2mm,3mm);\draw[cInk] (-2mm,-3mm)--(2mm,3mm) (-2mm,3mm)--(2mm,-3mm);\end{scope}}
+\newcommand{\GuideH}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (-2.2mm,1.9mm)--(2.2mm,1.9mm) (-2.2mm,-1.9mm)--(2.2mm,-1.9mm);\end{scope}}
+\newcommand{\GuideV}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (1.9mm,-2.2mm)--(1.9mm,2.2mm) (-1.9mm,-2.2mm)--(-1.9mm,2.2mm);\end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, s/.style={minimum width=37mm, minimum height=13mm}]
+  \node[blkA,s] (a) at (126mm,0) {دیواره لوله\\چه چیزی آن را تعیین می‌کند؟};
+  \node[blkA,s] (b) at (84mm,0) {انبساط گرمایی\\چرا جلوی آن را نمی‌گیریم؟};
+  \node[blkA,s] (c) at (42mm,0) {بازوی انبساط\\گیره کجا باشد؟};
+  \node[blkA,s] (d) at (0,0) {تکیه‌گاه و شیب\\آب کجا می‌ماند؟};
+  \node[blkB,s] (e) at (0,-22mm) {قطعه پیش‌ساخته\\چه چیزی در کارگاه؟};
+  \node[blkB,s] (f) at (42mm,-22mm) {پشت جوش\\درون لوله چه رخ داده؟};
+  \node[blkB,s] (g) at (84mm,-22mm) {شست‌وشوی پرسرعت\\آب چقدر تند باشد؟};
+  \node[blkB,s] (h) at (126mm,-22mm) {آزمون فشار و پرونده\\آب یا هوا؟};
+  \node[blkC,s] (i) at (126mm,-44mm) {چیدمان واحد\\و جا برای کار};
+  \node[blkC,s] (j) at (84mm,-44mm) {بلند کردن\\و مرکز ثقل};
+  \node[blkC,s] (k) at (42mm,-44mm) {جنس، اتصال\\و لوله فشار};
+  \node[blkC,s] (l) at (0,-44mm) {وارسی کارخانه\\و ارسال};
+  \foreach \p/\q in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i,i/j,j/k,k/l}{\draw[flow] (\p)--(\q);}
+  \node[note, anchor=south] at (63mm,9mm) {لوله بخار: طراحی برای ساخت (آبی) و ساخت و آزمون (نارنجی)؛ واحد اسمز معکوس (سبز)};
+\end{tikzpicture}}
+
+\end{document}

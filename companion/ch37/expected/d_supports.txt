@@ -1,0 +1,29 @@
+weights N/m: steel 12.75, insulation 11.47, water 3.92; sum 28.15
+span mm | slope single / long run, mm per m | sag single / long, mm | stress
+      w L2/8Z MPa
+  1500 | 1.59 / 0.31 | 0.75 / 0.15 | 8.5
+  2100 | 4.38 / 0.84 | 2.87 / 0.57 | 16.7
+  2400 | 6.53 / 1.26 | 4.90 / 0.98 | 21.8
+  3000 | 12.76 / 2.45 | 11.96 / 2.39 | 34.1
+  4200 | 35.00 / 6.74 | 45.94 / 9.19 | 66.8
+span at which 1:100 no longer drains: single 2766 mm, long run 4791 mm
+sag 2.5 mm: span 2029 mm; stress 10.3 MPa: 1650 mm
+at 2.1 m: sag slope 0.00438; height error allowed +-5.9 mm; with +-3 mm the
+      least slope is 0.0028
+four or more spans: moment 0.1071 w L2, stress 14.3 MPa; sag 1.4 mm
+  in service 24.2 N/m: 12.3 MPa; test, no insulation 16.7 N/m: 8.5 MPa
+rule of the manual 4 y / L = 0.00547, ratio to the exact slope 1.25
+fall over 29.5 m 295 mm
+heat: insulated 28.6 W/m; bare h pi D dT = 124 W/m; extra condensate per bare
+      metre 0.169 kg/h
+DN25, 39.5 N/m: four spans 9.9 MPa, simple span 11.5 MPa
+with the metal cover, 0.6 mm aluminium (assumed), wool 140 kg/m3 as in
+      chapter 25; four spans of 2.1 m:
+  DN20 in service: 29.6 N/m (cover 5.3), 15.0 MPa, span for 10.3 MPa 1738 mm
+  DN20 full of water: 33.5 N/m (cover 5.3), 17.0 MPa, span for 10.3 MPa 1634
+      mm
+  DN25 in service: 39.2 N/m (cover 5.7), 9.8 MPa, span for 10.3 MPa 2152 mm
+  DN25 full of water: 45.1 N/m (cover 5.7), 11.3 MPa, span for 10.3 MPa 2005
+      mm
+height error of each support, continuous pipe (revised_vessel): DN20 +-4.5,
+      DN25 +-5.2 mm

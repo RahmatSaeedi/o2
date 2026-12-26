@@ -1,0 +1,18 @@
+% Chapter 22: map of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=31mm, minimum height=13mm}}
+  \node[blkA,b] (a) at (108mm,0) {کدام نقطه را\\اندازه بگیریم؟};
+  \node[blkB,b] (b) at (72mm,0) {حالت‌ها و\\گذارهای چرخه};
+  \node[blkB,b] (c) at (36mm,0) {مرحله تماس و\\شمارش زمان};
+  \node[blkWarn,b] (d) at (0,0) {قفل در و\\فشار باقی‌مانده};
+  \node[blkWarn,b] (e) at (0,-22mm) {حفاظت\\مستقل};
+  \node[blk,b] (f) at (36mm,-22mm) {علت و معلول،\\آزمون برنامه};
+  \node[blk,b] (g) at (72mm,-22mm) {رکورد، ساعت و\\دسترسی مجاز};
+  \node[blkC,b] (h) at (108mm,-22mm) {آیا چرخه\\پذیرفته است؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+\end{tikzpicture}}
+\end{document}

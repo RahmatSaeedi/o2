@@ -1,0 +1,7 @@
+## فهرست فارسی به انگلیسی {#sec-app-j-persian}
+
+{{< include /appendices/J/_J-t-persian.qmd >}}
+
+## فهرست انگلیسی به فارسی {#sec-app-j-english}
+
+{{< include /appendices/J/_J-t-english.qmd >}}

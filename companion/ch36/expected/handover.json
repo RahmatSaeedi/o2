@@ -1,0 +1,74 @@
+{
+  "weld_travel_speed": {
+    "value": 90.0,
+    "unit": "mm/min",
+    "note": "fill passes of W1, 8 mm 316L, TIG 150 A 12 V",
+    "tag": "assumed",
+    "source": "decision of the weld procedure draft, chapter 36; the test coupon decides",
+    "retrieved": "2026-12-25"
+  },
+  "weld_travel_speed_slowest": {
+    "value": 72.0,
+    "unit": "mm/min",
+    "note": "arc energy 1.5 kJ/mm",
+    "tag": "computed",
+    "source": "companion/ch36/ch36_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "weld_travel_speed_fastest": {
+    "value": 139.26,
+    "unit": "mm/min",
+    "note": "melted area just enough for 30 % plate share",
+    "tag": "computed",
+    "source": "companion/ch36/ch36_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "weld_arc_energy": {
+    "value": 1.2,
+    "unit": "kJ/mm",
+    "note": "V I / u, without arc efficiency",
+    "tag": "computed",
+    "source": "companion/ch36/ch36_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "weld_interpass_temperature": {
+    "value": 150.0,
+    "unit": "C",
+    "note": "highest seam temperature before the next pass",
+    "tag": "assumed",
+    "source": "decision of the weld procedure draft, chapter 36; the test coupon decides",
+    "retrieved": "2026-12-25"
+  },
+  "weld_passes_8mm": {
+    "value": 6.0,
+    "unit": "passes",
+    "note": "root and five fill passes of W1 to W3; one back pass from inside comes on top",
+    "tag": "assumed",
+    "source": "decision of the weld procedure draft, chapter 36; the test coupon decides",
+    "retrieved": "2026-12-25"
+  },
+  "weld_shrinkage_estimate": {
+    "value": 2.855,
+    "unit": "mm",
+    "note": "estimated shortening across W1, root, five fills and back pass",
+    "tag": "computed",
+    "source": "companion/ch36/ch36_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "water_test_pumped_volume": {
+    "value": 0.3832,
+    "unit": "L",
+    "note": "water pumped into the full chamber up to the test pressure, stiff temporary covers, no air left",
+    "tag": "computed",
+    "source": "companion/ch36/ch36_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "water_test_pumped_volume_with_doors": {
+    "value": 2.6477,
+    "unit": "L",
+    "note": "as before, with the two real doors in place of the covers",
+    "tag": "computed",
+    "source": "companion/ch36/ch36_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

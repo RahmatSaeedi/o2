@@ -1,0 +1,24 @@
+k. final sizing: DN50 line, leak at the limit, fresh water 5 L/min, total
+      water scaled
+  line loss 0.67 %; columns: entering water, end pressure, time to 10, the
+      same at -10 %, time to 7
+  60 m3/h Herat summer  29.2 C  5.34 kPa  2.80  3.12  3.80 min
+  60 m3/h Herat winter  13.2 C  2.78 kPa  2.41  2.68  2.93 min
+  60 m3/h Kabul summer  25.2 C  4.49 kPa  2.54  2.83  3.30 min
+  60 m3/h strict, Herat summer: 3.03 3.38 4.74 min
+  70 m3/h Herat summer  30.0 C  5.51 kPa  2.43  2.70  3.34 min
+  70 m3/h Herat winter  14.0 C  2.84 kPa  2.07  2.30  2.52 min
+  70 m3/h Kabul summer  26.0 C  4.62 kPa  2.20  2.44  2.87 min
+  70 m3/h strict, Herat summer: 2.60 2.89 4.04 min
+  80 m3/h Herat summer  30.6 C  5.64 kPa  2.15  2.39  2.99 min
+  80 m3/h Herat winter  14.6 C  2.89 kPa  1.82  2.02  2.21 min
+  80 m3/h Kabul summer  26.6 C  4.72 kPa  1.94  2.15  2.54 min
+  80 m3/h strict, Herat summer: 2.27 2.52 3.52 min
+  summer: needed S0 67.9 m3/h, with 10 % tolerance 75.4
+  with 1.9 kW 66.3, tolerance 73.7; strict 72.7, tolerance 80.8
+  chamber gas 90 C, 35 C at the pump: time x 0.85, S0 57.6, with tolerance
+      64.0
+  heat into the water 0.0 kW, 5 L/min, 26 C, pump 60: S0 63.2 m3/h
+  heat into the water 1.9 kW, 5 L/min, 26 C, pump 60: S0 64.9 m3/h
+  heat into the water 3.0 kW, 5 L/min, 26 C, pump 60: S0 66.1 m3/h
+  80 m3/h with water of 15 C at 10 kPa: 57 m3/h

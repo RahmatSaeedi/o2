@@ -1,0 +1,22 @@
+% Chapter 16: a solute at the limit of the dialysate builds up in the patient.
+% Data: diagrams/data/ch16-uptake.csv (companion/ch16/ch16_exposure.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, width=108mm, height=62mm,
+             xmin=0, xmax=12.6, ymin=0, ymax=62,
+             xlabel={شماره جلسه دیالیز}, ylabel={غلظت در بدن، \mbox{$\mathrm{\mu g/L}$}},
+             legend style={at={(0.5,-0.26)}, anchor=north}]
+  \addplot[sLimit] coordinates {(0,50) (12.6,50)};
+  \addlegendentry{سقف مدل: \mbox{$c_d/f_u$}}
+  \addplot[s5] coordinates {(0,60) (12.6,60)};
+  \addlegendentry{مسمومیت گزارش‌شده بالاتر از \mbox{$60\ \mathrm{\mu g/L}$}}
+  \addplot[s1, mark=*, mark size=1.2pt]
+      table[col sep=comma, x=session, y=exact] {data/ch16-uptake.csv};
+  \addlegendentry{حل دقیق درون جلسه}
+  \addplot[s2, mark=square, mark size=1.2pt]
+      table[col sep=comma, x=session, y=lumped] {data/ch16-uptake.csv};
+  \addlegendentry{راه دوم: غلظت ثابت در جلسه}
+\end{axis}
+\end{tikzpicture}}
+\end{document}

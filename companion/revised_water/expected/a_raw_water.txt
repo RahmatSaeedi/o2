@@ -1,0 +1,9 @@
+Herat: osmotic pressure 0.0412 MPa (first 0.0420)
+  conductivity 1086 uS/cm (first 987)
+  calcite index +0.29 (short formula +0.18)
+  dissolved CO2 10.7 mg/L (first 12.4)
+Kabul: osmotic pressure 0.0478 MPa (first 0.0488)
+  conductivity 1248 uS/cm (first 1134)
+  calcite index +0.54 (short formula +0.45)
+  dissolved CO2 20.2 mg/L (first 24.0)
+effect of 0.93 on the winter feed pressure: -1.9 kPa of 1184

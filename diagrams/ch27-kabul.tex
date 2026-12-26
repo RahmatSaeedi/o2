@@ -1,0 +1,14 @@
+% Chapter 27, lesson m: Kabul relative to Herat (Herat = 1), from companion/ch27/expected/whole.txt and softener.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=105mm, height=66mm, xbar, bar width=5.5mm, xmin=0, xmax=2.2, ymin=0.4, ymax=5.6,
+      xtick={0,0.5,1,1.5,2}, ytick={1,2,3,4,5}, yticklabels={زمان تماس کربن, آب نرم در روز, سختی آب خام, بار سختی در روز, نمک در روز},
+      y tick label style={font=\small, text=cInk}, ymajorgrids=false, xmajorgrids=true, xlabel={نسبت کابل به هرات}]
+    \addplot[draw=c2, fill=c2!55] coordinates {(0.857,1) (1.092,2) (1.789,3) (1.953,4) (1.953,5)};
+    \draw[sLimit] (axis cs:1,0.4)--(axis cs:1,5.6);
+    \node[anchor=west] at (axis cs:1.01,1) {۰٫۸۶}; \node[anchor=west] at (axis cs:1.1,2) {۱٫۰۹};
+    \node[anchor=west] at (axis cs:1.8,3) {۱٫۷۹}; \node[anchor=west] at (axis cs:1.97,4) {۱٫۹۵}; \node[anchor=west] at (axis cs:1.97,5) {۱٫۹۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 4, lesson i: compressibility factor of saturated steam.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=62mm, xmin=20, xmax=205, ymin=0.9, ymax=1.005,
+      xtick={20,60,100,134,180}, ytick={0.9,0.92,0.94,0.96,0.98,1},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={دمای بخار اشباع (درجه سلسیوس)}, ylabel={ضریب تراکم‌پذیری}]
+    \addplot[sLimit] coordinates {(20,1) (200,1)};
+    \addplot[s1] table[col sep=comma, x=t, y=z] {data/ch04-z.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(20,0.9987) (100,0.9846) (134,0.9680) (180,0.9294)};
+    \node[anchor=south east] at (axis cs:200,0.9995) {گاز کامل};
+    \node[anchor=north east] at (axis cs:99,0.984) {$0.985$};
+    \node[anchor=north east] at (axis cs:133,0.967) {$0.968$};
+    \node[anchor=north east] at (axis cs:179,0.929) {$0.929$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

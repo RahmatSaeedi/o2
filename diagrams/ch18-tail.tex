@@ -1,0 +1,17 @@
+% Chapter 18: tail
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\begin{axis}[bookplot, width=112mm, height=66mm, xmin=0, xmax=24, ymin=0, ymax=1,
+  xlabel={زمان پوشش مخزن $t_c$ ($\mathrm{h}$)}, ylabel={کسر باقی‌مانده نبود خدمت}]
+\addplot[s1] table[col sep=comma, x=t, y=r8] {data/ch18-tail.csv};
+\addplot[s2] table[col sep=comma, x=t, y=r24] {data/ch18-tail.csv};
+\node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:12.6,0.68) {میانگین تعمیر $24\ \mathrm{h}$};
+\node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:9.6,0.34) {میانگین تعمیر $8\ \mathrm{h}$};
+\draw[sLimit] (axis cs:4,0)--(axis cs:4,0.846);
+\fill[cInk] (axis cs:4,0.6065) circle (1.6pt); \fill[cInk] (axis cs:4,0.8465) circle (1.6pt);
+\node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:4.2,0.08) {زمان پوشش طرح: $4\ \mathrm{h}$};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

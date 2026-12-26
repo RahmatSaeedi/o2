@@ -1,0 +1,24 @@
+% Chapter 45: contact time of 290 L of carbon against the silica of the raw water, 8 C. Data: ch45_figures.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[hide axis, width=125mm, height=74mm, xmin=15, xmax=40, ymin=6, ymax=13, scale only axis=false]
+  \fill[c3!14] (axis cs:18.1,6) rectangle (axis cs:32.4,12.2);
+\end{axis}
+\begin{axis}[bookplot, width=125mm, height=74mm, xmin=15, xmax=40, ymin=6, ymax=13,
+  xlabel={سیلیس آب خام، \mbox{$\mathrm{mg/L}$}}, ylabel={زمان تماس با ۲۹۰ لیتر کربن، دقیقه}, xtick={15,20,...,40}]
+  \addplot[s1] table[col sep=comma, x=si, y=min] {data/ch45-silica.csv};
+  \addplot[sLimit] coordinates {(15,10) (40,10)};
+  \node[anchor=south east, text=cInkB] at (axis cs:40,10) {کمترین زمان مبنای طرح};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(28,8.70)};
+  \node[anchor=south west, text=cInk] at (axis cs:28,8.7) {فرض طرح برای کابل};
+  \draw[sLimit] (axis cs:25.4,6)--(axis cs:25.4,12.2);
+  \node[anchor=south, text=cInk] at (axis cs:25.3,12.15) {۱۸۶ چاه کابل: نوار از دهک پایین تا دهک بالا؛ خط‌چین میانه};
+  \node[anchor=south west, text=cInkB] at (axis cs:15.3,10.95) {\mbox{$Y=0.75$}};
+  \node[anchor=south west, text=cInkB] at (axis cs:19.1,10.2) {\mbox{$0.70$}};
+  \node[anchor=north east, text=cInkB] at (axis cs:25.3,9.4) {\mbox{$0.65$}};
+  \node[anchor=north, text=cInkB] at (axis cs:28,8.65) {\mbox{$0.60$}};
+  \node[anchor=north, text=cInkB] at (axis cs:32.2,7.9) {\mbox{$0.55$}};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

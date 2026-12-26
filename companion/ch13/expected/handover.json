@@ -1,0 +1,26 @@
+{
+  "brackish_membrane_water_permeability_25c": {
+    "value": 32.7429,
+    "unit": "L/(m2 h MPa)",
+    "note": "apparent A_w of a brackish-water element, NaCl, 25 C",
+    "tag": "computed",
+    "source": "computed from the BW30-400 data sheet (bw30400_2020); polarisation not separated",
+    "retrieved": "2026-12-25"
+  },
+  "brackish_membrane_salt_permeability_25c": {
+    "value": 0.208,
+    "unit": "L/(m2 h)",
+    "note": "apparent B_s of the same element, NaCl, 25 C",
+    "tag": "computed",
+    "source": "computed from the BW30-400 data sheet (bw30400_2020); polarisation not separated",
+    "retrieved": "2026-12-25"
+  },
+  "salt_permeability_temperature_constant": {
+    "value": 4725.9756,
+    "unit": "K",
+    "note": "k in B(T)/B(25 C) = exp[k(1/298.15 - 1/T)]; another membrane, 88 to 92 % rejection, 12 bar",
+    "tag": "computed",
+    "source": "computed from the ratio 4.06 between 5 and 30 C of An et al. 2023 (an2023)",
+    "retrieved": "2026-12-25"
+  }
+}

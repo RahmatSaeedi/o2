@@ -1,0 +1,21 @@
+% Chapter 31, lesson f: a closed side tube of 100 mm on a hot loop; temperature against distance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \fill[c2!30] (0,29mm) rectangle (44mm,36mm); \draw[cInkB, line width=0.8pt] (0,36mm)--(44mm,36mm) (0,29mm)--(19mm,29mm)--(19mm,0)--(25mm,0)--(25mm,29mm)--(44mm,29mm);
+    \shade[top color=c2!35, bottom color=c1!25] (19.3mm,0.3mm) rectangle (24.7mm,29mm);
+    \draw[flow] (4mm,32.5mm)--(15mm,32.5mm); \draw[flow] (28mm,32.5mm)--(40mm,32.5mm);
+    \draw[dimline] (29mm,0)--(29mm,29mm); \node[anchor=west] at (30mm,14.5mm) {$100\ \mathrm{mm}$};
+    \node[anchor=north, align=center] at (22mm,-1mm) {انتهای بسته};
+    \node[anchor=south] at (22mm,37mm) {حلقه، ۸۲ درجه};
+  \end{scope}
+  \begin{axis}[bookplot, at={(66mm,2mm)}, width=78mm, height=56mm, xmin=0, xmax=100, ymin=20, ymax=90, xtick={0,50,100}, ytick={20,40,60,80},
+      xlabel={عمق در آب ساکن ($\mathrm{mm}$)}, ylabel={دما (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=x, y=ins] {data/ch31-fin.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=bare] {data/ch31-fin.csv};
+    \node[anchor=south west] at (axis cs:52,65) {با عایق};
+    \node[anchor=north east] at (axis cs:42,48) {بدون عایق};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

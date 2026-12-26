@@ -1,0 +1,25 @@
+% Chapter 5, lesson e: condensate film on a vertical cold wall. Thickness ~ x^(1/4), not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[cMuted!45] (0,0) rectangle (9mm,62mm);
+  \draw[cInkB, line width=0.7pt] (9mm,0)--(9mm,62mm);
+  \node at (4.5mm,31mm) {\rotatebox{90}{جسم سرد}};
+  % film: width 22 mm at the bottom, y from 62 (x=0) to 0
+  \fill[c1!22] (9mm,62mm) -- plot[domain=0:1, samples=60] ({9mm+22mm*\x},{62mm-62mm*(\x)^4}) -- (9mm,0) -- cycle;
+  \draw[c1, line width=1pt] plot[domain=0:1, samples=60] ({9mm+22mm*\x},{62mm-62mm*(\x)^4});
+  \draw[flow] (-7mm,62mm)--(-7mm,46mm) node[midway, left] {$x$};
+  % velocity profile at x = 0.62 (width 19.5mm)
+  \foreach \i in {0.2,0.4,0.6,0.8,1.0}{\draw[flow, draw=c4, line width=0.6pt] ({9mm+19.5mm*\i},24mm)--({9mm+19.5mm*\i},{24mm-13mm*(2*\i-\i*\i)});}
+  \draw[c4, line width=0.6pt] plot[domain=0:1, samples=30] ({9mm+19.5mm*\x},{24mm-13mm*(2*\x-\x*\x)});
+  \draw[c4, line width=0.4pt] (9mm,24mm)--(28.5mm,24mm);
+  \node[note, anchor=west] at (34mm,14mm) {سرعت آب: صفر در دیواره، بیشینه در سطح لایه};
+  \draw[dimline] (9mm,40mm)--(26mm,40mm); \node[fill=c1!22, inner sep=1pt] at (17.5mm,40mm) {$\delta$};
+  \foreach \y in {30,37,44,51}{\draw[flow, draw=c2] (52mm,\y mm)--(33mm,\y mm);}
+  \node[anchor=west, align=right] at (53mm,41mm) {بخار اشباع با دمای $T_{\mathrm{sat}}$\\روی سطح لایه چگالیده می‌شود};
+  \draw[flow, draw=c5, line width=1.2pt] (22.4mm,53mm)--(9.6mm,53mm);
+  \draw[cInkB, line width=0.4pt] (18mm,53.6mm)--(34mm,60mm) node[anchor=west, text=cInk] {گرما از لایه آب می‌گذرد};
+  \node[anchor=north] at (9mm,-1mm) {$T_w$};
+  \node[anchor=north] at (31mm,-1mm) {$T_{\mathrm{sat}}$};
+\end{tikzpicture}}
+\end{document}

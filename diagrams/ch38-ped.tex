@@ -1,0 +1,18 @@
+% Chapter 38, categories of Directive 2014/68/EU, Annex II table 2, redrawn.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=125mm, height=78mm, xmode=log, ymode=log, xmin=10, xmax=10000, ymin=0.03, ymax=2, clip=true,
+    xlabel={حجم (\T{L})}, ylabel={فشار مجاز (\T{MPa} نسبی)}, xtick={10,100,1000,10000}, xticklabels={$10$,$100$,$1000$,$10000$}, ytick={0.05,0.1,0.2,0.4,1}, yticklabels={$0.05$,$0.1$,$0.2$,$0.4$,$1$}]
+  \addplot[sInk, domain=10:100] {5/x}; \addplot[sInk, domain=10:400] {20/x}; \addplot[sInk, domain=50:2000] {100/x};
+  \addplot[sInk, domain=150:750] {300/x}; \addplot[sInk] coordinates {(750,0.4)(10000,0.4)}; \addplot[sLimit] coordinates {(10,0.05)(10000,0.05)};
+  \node[lab] at (axis cs:18,0.11) {بیرون از\\رده‌ها}; \node[lab] at (axis cs:85,0.11) {\T{I}}; \node[lab] at (axis cs:230,0.16) {\T{II}}; \node[lab] at (axis cs:3500,0.14) {\T{III}}; \node[lab] at (axis cs:3500,0.9) {\T{IV}};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(957,0.3)}; \addplot[only marks, mark=square*, mark size=2pt, color=c1] coordinates {(171,0.3)};
+  \node[lab, anchor=north west] at (axis cs:1000,0.3) {محفظه}; \node[lab, anchor=north] at (axis cs:171,0.285) {ژاکت};
+  \end{axis}
+
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+reducing valve, peak flow, dryness 0.9986 before it
+  800 -> 400 kPa: ratio 2.00, superheat right behind the valve 12.0 K; in the 
+    chamber 18.2 K
+  800 -> 360 kPa: ratio 2.22, superheat right behind the valve 14.4 K; in the 
+    chamber 18.2 K
+gauge pressure behind the valve, design pressure of chamber and jacket 300 kPa
+     gauge
+  Herat: 400 - 90.75 = 309.2; 360 - 90.75 = 269.2 kPa gauge
+  Kabul: 400 - 81.58 = 318.4; 360 - 81.58 = 278.4 kPa gauge
+blowdown with the steam of the first design day: 36.2 -> 62.2 kg/d at 300 mg/L
+reserve of two generators, 800 -> 650 kPa: 5.36 kg with the feed stopped, 4.63
+     kg with the feed water running

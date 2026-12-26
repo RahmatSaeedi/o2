@@ -1,0 +1,18 @@
+% Chapter 2: interpolation: curve and chord
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[->, cInkB, line width=0.6pt] (0,0)--(104mm,0); \node[anchor=north] at (95mm,-7mm) {فشار مطلق ($\mathrm{kPa}$)};
+  \draw[->, cInkB, line width=0.6pt] (0,0)--(0,60mm) node[above] {دمای اشباع};
+  \draw[s1, domain=5:98, samples=60, variable=\x] plot ({\x mm},{(8+0.95*\x-0.0045*\x*\x)*1mm});
+  \pgfmathsetmacro{\ya}{8+0.95*20-0.0045*400} \pgfmathsetmacro{\yb}{8+0.95*80-0.0045*6400}
+  \pgfmathsetmacro{\ym}{8+0.95*50-0.0045*2500} \pgfmathsetmacro{\yc}{(\ya+\yb)/2}
+  \draw[s2] (20mm,\ya mm)--(80mm,\yb mm);
+  \fill[cInk] (20mm,\ya mm) circle (1.1mm) (80mm,\yb mm) circle (1.1mm);
+  \foreach \x/\y/\t in {20/\ya/250,80/\yb/300}{\draw[cRule] (\x mm,0)--(\x mm,\y mm); \node[anchor=north] at (\x mm,-1mm) {$\t$};}
+  \draw[dimline, draw=c5, line width=0.8pt] (50mm,\yc mm)--(50mm,\ym mm);
+  \node[anchor=south east, align=right] at (46mm,\ym mm) {بیشترین خطا، وسط بازه};
+  \node[anchor=west, align=right] at (70mm,33mm) {پاره‌خط درون‌یابی};
+  \node[anchor=south, align=right] at (92mm,58mm) {منحنی واقعی};
+\end{tikzpicture}}
+\end{document}

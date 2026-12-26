@@ -1,0 +1,16 @@
+% Chapter 5, lesson f: a slow sensor in a gas that warms at a constant rate for five minutes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=15.5, ymin=0, ymax=150,
+      xtick={0,5,10,15}, ytick={20,60,100,134},
+      xlabel={زمان (دقیقه)}, ylabel={دما (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=min, y=gas] {data/ch05-sensor.csv};
+    \addplot[s2] table[col sep=comma, x=min, y=slow] {data/ch05-sensor.csv};
+    \draw[dimline, draw=c5, line width=0.8pt] (axis cs:5,94.1)--(axis cs:5,134);
+    \node[anchor=west] at (axis cs:5.6,99) {$40$ درجه عقب‌ماندگی};
+    \node[anchor=south] at (axis cs:9.5,135) {دمای واقعی گاز};
+    \node[anchor=north west] at (axis cs:3.7,66) {عدد حسگر با ثابت زمانی $113$ ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

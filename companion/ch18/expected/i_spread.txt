@@ -1,0 +1,9 @@
+SPREADING OF A FAULT
+  tank 10 m3: tau 9.89 h, limit reached after 1.353 h; washing out from 200 to
+       50: 20.3 h
+    while a train runs: tau 7.08 h, limit after 0.97 h
+  tank 16 m3: tau 15.82 h, limit reached after 2.164 h; washing out from 200 
+      to 50: 32.6 h
+    while a train runs: tau 11.33 h, limit after 1.55 h
+  process water without buffer: one line 11.66 h/a, two lines 0.60 h/a, saved 
+      11.07

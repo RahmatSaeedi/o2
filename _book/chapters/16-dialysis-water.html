@@ -1,0 +1,2639 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>16&nbsp; آب دیالیز: چرا خلوص بیشتر لازم است؟ – سامانه بخار و آب خالص بیمارستان</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/17-design-basis.html" rel="next">
+<link href="../chapters/15-workload.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-912e3443d4438a6cb831e304b969e28b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "نتیجه‌ای یافت نشد",
+    "search-matching-documents-text": "سندِ منطبق",
+    "search-copy-link-title": "کپیِ پیوندِ جست‌وجو",
+    "search-hide-matches-text": "پنهان‌کردنِ نتیجه‌های دیگر",
+    "search-more-match-text": "نتیجهٔ دیگر در این سند",
+    "search-more-matches-text": "نتیجهٔ دیگر در این سند",
+    "search-clear-button-title": "پاک‌کردن",
+    "search-text-placeholder": "جست‌وجو",
+    "search-detached-cancel-button-title": "انصراف",
+    "search-submit-button-title": "جست‌وجو",
+    "search-label": "جست‌وجو"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.) -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true },
+  svg: { mtextInheritFont: true }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="نمایش/پنهان‌کردنِ نوارِ کناری" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/15-workload.html">بخش ۳: نیاز بیمارستان و مبنای طراحی</a></li><li class="breadcrumb-item"><a href="../chapters/16-dialysis-water.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">آب دیالیز: چرا خلوص بیشتر لازم است؟</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="جست‌وجو" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">سامانه بخار و آب خالص بیمارستان</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="جست‌وجو"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">بخش ۱: مسئله و ابزارهای نخست</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-system.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از ابزار آلوده تا بسته استریل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-quantities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">یکا، محاسبه و عدم قطعیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-balances.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">موازنه جرم و انرژی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-water-and-steam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آب، بخار و فشار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-heat-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">انتقال گرما و پاسخ گرمایی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-flow-and-pumps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">جریان در لوله و پمپ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">مواد، خوردگی و شکست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-measurement-and-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">اندازه‌گیری و کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-drawings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">نقشه و مدرک مهندسی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">بخش ۲: دانش استریل‌سازی و غشا</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-lethality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">مرگ میکروب و کشندگی چرخه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-air-removal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">تخلیه هوا و نفوذ بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-water-chemistry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">شیمی آب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-membrane-transport.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">اسمز معکوس: عبور آب و نمک از غشا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-membrane-arrays.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">آرایش غشاها، رسوب و گرفتگی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">بخش ۳: نیاز بیمارستان و مبنای طراحی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-workload.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">بار کاری بخش استریل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-dialysis-water.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">آب دیالیز: چرا خلوص بیشتر لازم است؟</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-design-basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">داده محل، استانداردها و مبنای طراحی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">انتخاب آرایش سامانه و مرز اجزا</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">بخش ۴: استریل‌کننده و بخار</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-cycles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">چرخه استریل‌سازی و مصرف لحظه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-fleet.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">برنامه چرخه‌ها و تعداد استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-vacuum-and-piping.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">لوله‌کشی، خلأ و تخلیه استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-sterilizer-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">ابزار دقیق و کنترل استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-steam-generation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">تولید بخار و اندازه مولد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-steam-quality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">کیفیت بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-steam-distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">شبکه توزیع بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-condensate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آب چگالیده، تله بخار و ضربه قوچ</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">بخش ۵: تولید و توزیع آب خالص</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-pretreatment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">پیش‌تصفیه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-ro-sizing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">محاسبه واحد اسمز معکوس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-ro-skid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">پمپ، لوله فشار و کنترل واحد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-storage-and-loops.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ذخیره و حلقه توزیع آب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-dialysis-system.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">سامانه آب دیالیز</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">بخش ۶: سامانه یکپارچه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-integrated-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">کنترل یکپارچه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-reliability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">قابلیت اطمینان و گسترش خرابی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">بخش ۷: ساخت تجهیزات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-chamber-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">طراحی محفظه و در استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-chamber-drawings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">نقشه‌های ساخت محفظه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-welding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">جوشکاری و دستورالعمل جوشکاری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-piping-and-skid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ساخت لوله‌کشی بخار و واحد اسمز معکوس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-procurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">خرید، بازرسی و آزمون کارخانه</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">بخش ۸: نصب، آزمون و بهره‌برداری</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-installation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">آماده‌سازی محل و نصب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-commissioning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">راه‌اندازی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">صلاحیت‌سنجی و اعتبارسنجی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-operation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">بهره‌برداری و نگه‌داری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-troubleshooting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">عیب‌یابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-safety-and-life-cycle.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">ایمنی، تداوم خدمت و هزینه چرخه عمر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-herat-and-kabul.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">طراحی کامل: هرات و کابل</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">پیوست‌ها</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-mathematics-and-units.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">ریاضی و تبدیل یکاها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-steam-tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">جدول‌های آب و بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-programs-guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">راهنمای برنامه‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-chamber-drawing-set.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">مجموعه نقشه‌های محفظه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-weld-documents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">مدارک جوش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-process-documents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">مدارک فرایند و کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-forms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌ها و فهرست‌های وارسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/H-standards-register.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">دفتر استانداردها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/I-data-and-equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">داده‌ها، منابع و دفتر معادله‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/J-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">واژه‌نامه فارسی، انگلیسی و دری</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-ch16-map" id="toc-sec-ch16-map" class="nav-link active" data-scroll-target="#sec-ch16-map"><span class="header-section-number">16.1</span> نقشه فصل</a></li>
+  <li><a href="#sec-ch16-a-volume" id="toc-sec-ch16-a-volume" class="nav-link" data-scroll-target="#sec-ch16-a-volume"><span class="header-section-number">16.2</span> آب یک هفته: چند لیتر با خون روبه‌رو می‌شود؟</a></li>
+  <li><a href="#sec-ch16-b-limits" id="toc-sec-ch16-b-limits" class="nav-link" data-scroll-target="#sec-ch16-b-limits"><span class="header-section-number">16.3</span> حد مجاز، به راه ورود بستگی دارد</a></li>
+  <li><a href="#sec-ch16-c-transfer" id="toc-sec-ch16-c-transfer" class="nav-link" data-scroll-target="#sec-ch16-c-transfer"><span class="header-section-number">16.4</span> ماده از دیالیزات به بیمار می‌رود، تا کجا؟</a></li>
+  <li><a href="#sec-ch16-d-chlorine" id="toc-sec-ch16-d-chlorine" class="nav-link" data-scroll-target="#sec-ch16-d-chlorine"><span class="header-section-number">16.5</span> کلر و کلرامین: ماده‌ای که شهر عمداً می‌افزاید</a></li>
+  <li><a href="#sec-ch16-e-endotoxin" id="toc-sec-ch16-e-endotoxin" class="nav-link" data-scroll-target="#sec-ch16-e-endotoxin"><span class="header-section-number">16.6</span> آنچه از باکتری مرده می‌ماند</a></li>
+  <li><a href="#sec-ch16-f-demand" id="toc-sec-ch16-f-demand" class="nav-link" data-scroll-target="#sec-ch16-f-demand"><span class="header-section-number">16.7</span> تقاضای آب واحد دیالیز در شبانه‌روز</a></li>
+  <li><a href="#sec-ch16-g-sources" id="toc-sec-ch16-g-sources" class="nav-link" data-scroll-target="#sec-ch16-g-sources"><span class="header-section-number">16.8</span> کدام عدد را خودمان خوانده‌ایم؟</a></li>
+  <li><a href="#sec-ch16-examples" id="toc-sec-ch16-examples" class="nav-link" data-scroll-target="#sec-ch16-examples"><span class="header-section-number">16.9</span> مثال‌های حل‌شده</a></li>
+  <li><a href="#sec-ch16-summary" id="toc-sec-ch16-summary" class="nav-link" data-scroll-target="#sec-ch16-summary"><span class="header-section-number">16.10</span> جمع‌بندی</a></li>
+  <li><a href="#sec-ch16-exercises" id="toc-sec-ch16-exercises" class="nav-link" data-scroll-target="#sec-ch16-exercises"><span class="header-section-number">16.11</span> تمرین‌ها</a></li>
+  <li><a href="#sec-ch16-solutions" id="toc-sec-ch16-solutions" class="nav-link" data-scroll-target="#sec-ch16-solutions"><span class="header-section-number">16.12</span> پاسخ‌ها</a></li>
+  <li><a href="#sec-ch16-data" id="toc-sec-ch16-data" class="nav-link" data-scroll-target="#sec-ch16-data"><span class="header-section-number">16.13</span> داده‌ها و منشأ عددها</a></li>
+  <li><a href="#sec-ch16-tools" id="toc-sec-ch16-tools" class="nav-link" data-scroll-target="#sec-ch16-tools"><span class="header-section-number">16.14</span> ابزارهای محاسباتی و وارسی</a></li>
+  <li><a href="#sec-ch16-scope" id="toc-sec-ch16-scope" class="nav-link" data-scroll-target="#sec-ch16-scope"><span class="header-section-number">16.15</span> دامنه کاربرد</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/15-workload.html">بخش ۳: نیاز بیمارستان و مبنای طراحی</a></li><li class="breadcrumb-item"><a href="../chapters/16-dialysis-water.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">آب دیالیز: چرا خلوص بیشتر لازم است؟</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch16" class="quarto-section-identifier"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">آب دیالیز: چرا خلوص بیشتر لازم است؟</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Plan: outline/plans/ch16-plan.md. Programs: companion/ch16/. -->
+<p>نیلوفر برگه آزمایش آب شهری بیمارستان را روی میز می‌گذارد. آب از شبکه شهر می‌آید، گندزدایی شده است و مقدار هر سطر برگه کمتر از حد آب آشامیدنی است: آلومینیم ۰٫۲، فلوئورید ۰٫۹ و کلر باقی‌مانده ۰٫۵ میلی‌گرم در لیتر. نیلوفر می‌گوید واحد دیالیز پس از نوسازی، سال دیگر باز می‌شود و می‌پرسد آیا همین آب، با یک فیلتر و یک پمپ، برای دستگاه‌های دیالیز بس است.</p>
+<p>مهتاب برگه را می‌خواند و می‌گوید: «این آب را می‌شود نوشید. ولی بیمار دیالیزی آب را نمی‌نوشد.»</p>
+<p><strong>در یک هفته چند لیتر آب فقط با یک دیواره از خون یک بیمار جدا می‌ماند، و این عدد حد مجاز آلاینده‌ها را چقدر سخت‌تر می‌کند؟</strong></p>
+<p>در این فصل یاد می‌گیرید:</p>
+<ul>
+<li>حجم آبی را که در هر جلسه و در هر هفته با خون بیمار روبه‌رو می‌شود، از دبی و زمان حساب کنید؛</li>
+<li>بگویید چرا حد مجاز یک ماده در آب دیالیز از حد همان ماده در آب آشامیدنی کمتر است، و چرا این نسبت برای هر ماده یکی نیست؛</li>
+<li>جهت و سقف انتقال یک ماده از دیالیزات به بدن بیمار را با یک مدل تک‌مخزنی پیش‌بینی کنید؛</li>
+<li>بار اندوتوکسین یک جلسه را در برابر آستانه تب‌زایی بگذارید و بگویید غشا دست‌کم چه کسری را باید نگه دارد؛</li>
+<li>تقاضای آب واحد دیالیز بیمارستان را در شبانه‌روز حساب کنید و بگویید کدام عدد از سندی خوانده‌شده می‌آید و کدام نه.</li>
+</ul>
+<p><strong>پیش‌نیاز:</strong> خواندن یک برگه آزمایش آب، سختی و کلر (<a href="12-water-chemistry.html" class="quarto-xref"><span>فصل 12</span></a>)، و عبور آب و نمک از غشا با پس‌زنی <span class="math inline">\(R_s=1-c_p/c_f\)</span> (<a href="13-membrane-transport.html" class="quarto-xref"><span>فصل 13</span></a>). دیالیز را در همین فصل می‌سازیم.</p>
+<section id="sec-ch16-map" class="level2" data-number="16.1">
+<h2 data-number="16.1" class="anchored" data-anchor-id="sec-ch16-map"><span class="header-section-number">16.1</span> نقشه فصل</h2>
+<p>درس نخست حجم آب هفته را می‌شمارد، چون همه بحث خلوص از همین عدد شروع می‌شود. درس دوم می‌پرسد حد مجاز یعنی چه و چرا با عوض شدن راه ورود عوض می‌شود. درس سوم نشان می‌دهد یک ماده تا کجا در بدن بالا می‌رود. دو درس بعد سراغ دو خطری می‌روند که در آب آشامیدنی سالم هم ممکن است باشند: کلری که شهر عمداً می‌افزاید، و آنچه از باکتری‌های مرده می‌ماند. درس ششم تقاضای آب واحد دیالیز بیمارستان را در ساعت‌های روز می‌سازد و درس هفتم می‌گوید کدام عدد این فصل از کجا آمده است. <a href="#fig-ch16-map" class="quarto-xref">شکل&nbsp;<span>16.1</span></a> این راه را نشان می‌دهد.</p>
+<div id="fig-ch16-map" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-map.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.1: هر درس یک پرسش می‌پرسد و تکه‌ای از پاسخ نهایی را می‌سازد. پاسخ به برگه نیلوفر در صفحه آخر فصل، با همان کمیت صفحه نخست، داده می‌شود.
+</figcaption>
+</figure>
+</div>
+<p>هیچ جای این فصل نمی‌گوید که آبی، دستگاهی یا واحدی برای درمان بیمار آماده است. دستور درمان هم در کار نیست: زمان جلسه و دبی دیالیزات در این فصل فقط ورودی یک موازنه آب‌اند.</p>
+</section>
+<section id="sec-ch16-a-volume" class="level2" data-number="16.2">
+<h2 data-number="16.2" class="anchored" data-anchor-id="sec-ch16-a-volume"><span class="header-section-number">16.2</span> آب یک هفته: چند لیتر با خون روبه‌رو می‌شود؟</h2>
+<p>کلیه سالم خون را پیوسته پالایش می‌کند. وقتی کلیه کار نکند، باید همان کار را بیرون از بدن انجام داد. در <strong>دیالیز خونی</strong> (<span class="ltr" dir="ltr">hemodialysis</span>) خون بیمار از لوله‌ای باریک می‌گذرد که دیواره آن غشای نیمه‌تراواست، و در سوی دیگر غشا مایعی با ترکیب ساخته‌شده جریان دارد. این مایع را <strong>دیالیزات</strong> (<span class="ltr" dir="ltr">dialysate</span>) و آن مبدل را <strong>دیالیزور</strong> (<span class="ltr" dir="ltr">dialyser</span>) می‌نامند.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">نکته</span>پیش از ادامه، حدس بزنید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>یک بیمار در یک هفته با چند لیتر دیالیزات از آن سوی غشا روبه‌رو می‌شود: نزدیک ۵ لیتر، نزدیک ۵۰ لیتر، یا بیش از ۳۰۰ لیتر؟</p>
+</div>
+</div>
+<section id="چرا-دیالیزات-باید-زیاد-باشد" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-دیالیزات-باید-زیاد-باشد">چرا دیالیزات باید زیاد باشد</h5>
+<p><a href="#fig-ch16-dialyser" class="quarto-xref">شکل&nbsp;<span>16.2</span></a> را ببینید. اوره و نمک اضافی به سوی دیالیزات می‌روند، چون غلظت آن‌ها در خون بیشتر است و مولکول‌های کوچک از منفذهای غشا می‌گذرند. آهنگ این عبور با <strong>اختلاف غلظت</strong> دو سو متناسب است: هر چه غلظت دو سو به هم نزدیک‌تر شود، عبور کندتر می‌شود. پس اگر دیالیزات ساکن بماند، به‌زودی به غلظت خون نزدیک می‌شود و انتقال متوقف می‌شود. برای همین دیالیزات پیوسته تازه می‌شود و یک بار که از دیالیزور گذشت، دور ریخته می‌شود.</p>
+<div id="fig-ch16-dialyser" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-dialyser-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-dialyser.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-dialyser-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.2: غشای دیالیزور تنها دیواره میان خون و دیالیزات است. مولکول‌های کوچک در هر دو جهت از آن می‌گذرند: اوره به بیرون و هر آلاینده آب به درون.
+</figcaption>
+</figure>
+</div>
+<p>در <a href="#fig-ch16-dialyser" class="quarto-xref">شکل&nbsp;<span>16.2</span></a> یک عدد دیگر هم هست: خون با دبی حدود <span class="math inline">\(0.25\ \mathrm{L/min}\)</span> می‌گذرد، یعنی نیمِ دبی دیالیزات. چون دیالیزات دو برابر تندتر می‌گذرد، هر لیتر آن تنها کسری از آنچه می‌توانست بگیرد می‌گیرد و پیش از رسیدن به تعادل با خون از دیالیزور بیرون می‌رود؛ بهای این کار حجم است.</p>
+<p>همین بند، پرسش فصل را می‌سازد. دیالیزات را از آب شهر می‌سازند. اگر مولکول کوچک در هر دو جهت از غشا بگذرد، هر ماده کوچکی که در آب باشد نیز راه ورود به خون دارد.</p>
+</section>
+<section id="حجم-را-بشماریم" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="حجم-را-بشماریم">حجم را بشماریم</h5>
+<p>حجمی که در یک جلسه از دیالیزور می‌گذرد، حاصل‌ضرب دبی در زمان است. این رابطه تعریف دبی حجمی است (<a href="02-quantities.html" class="quarto-xref"><span>فصل 2</span></a>): دبی یعنی حجم بر زمان، پس حجم یعنی دبی ضرب در زمان. اگر دبی ثابت باشد:</p>
+<p><span id="eq-ch16-volume"><span class="math display">\[
+V_d=\dot V_d\,t_{tr}
+\tag{16.1}\]</span></span></p>
+<p>در این رابطه <span class="math inline">\(V_d\)</span> حجم دیالیزات یک جلسه بر حسب لیتر، <span class="math inline">\(\dot V_d\)</span> دبی دیالیزات بر حسب لیتر بر دقیقه و <span class="math inline">\(t_{tr}\)</span> زمان جلسه بر حسب دقیقه است. دبی دیالیزات در یک دستگاه معمول <span class="math inline">\(0.5\ \mathrm{L/min}\)</span> است (یعنی <span class="math inline">\(0.03\ \mathrm{m^3/h}\)</span>؛ در این فصل یکای بالینی <span class="math inline">\(\mathrm{L/min}\)</span> را نگه می‌داریم) و جلسه‌ای که در این کتاب برای موازنه آب به کار می‌بریم چهار ساعت طول می‌کشد:</p>
+<p><span class="math display">\[
+V_d=0.5\ \mathrm{\frac{L}{min}}\times(4\times60)\ \mathrm{min}=120\ \mathrm L
+\]</span></p>
+<p>بیمار در هفته سه جلسه دیالیز می‌شود، پس در یک هفته</p>
+<p><span id="eq-ch16-week"><span class="math display">\[
+V_w=3\,V_d=360\ \mathrm L
+\tag{16.2}\]</span></span></p>
+<p>از آن سوی غشا با خون او روبه‌رو می‌شود. دستگاه میان دو جلسه شسته و گندزدایی می‌شود و برای این کار هم آب می‌خواهد؛ در این کتاب ۲۰ لیتر بر جلسه. آن آب به خون نمی‌رسد، ولی واحد دیالیز باید آن را هم بسازد. پس دو عدد داریم و هر کدام جای خود را دارد:</p>
+<div id="tbl-ch16-two-volumes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-two-volumes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.1: دو حجم که نباید با هم اشتباه شوند
+</figcaption>
+<div aria-describedby="tbl-ch16-two-volumes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 43%">
+<col style="width: 19%">
+<col style="width: 37%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کمیت</th>
+<th style="text-align: center;">مقدار</th>
+<th>به چه کار می‌آید</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>دیالیزات یک جلسه</td>
+<td style="text-align: center;"><span class="math inline">\(120\ \mathrm L\)</span></td>
+<td>با خون روبه‌رو می‌شود؛ حد خلوص را تعیین می‌کند</td>
+</tr>
+<tr class="even">
+<td>آب یک جلسه با شست‌وشو</td>
+<td style="text-align: center;"><span class="math inline">\(140\ \mathrm L\)</span></td>
+<td>واحد باید آن را بسازد؛ اندازه تصفیه‌خانه را تعیین می‌کند</td>
+</tr>
+<tr class="odd">
+<td>دیالیزات یک هفته یک بیمار</td>
+<td style="text-align: center;"><span class="math inline">\(360\ \mathrm L\)</span></td>
+<td>با آب نوشیدنی مقایسه می‌شود</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="در-برابر-آبی-که-مینوشیم" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="در-برابر-آبی-که-مینوشیم">در برابر آبی که می‌نوشیم</h5>
+<p>سازمان جهانی بهداشت در حساب‌های خود فرض می‌کند یک بزرگسال ۶۰ کیلوگرمی روزی ۲ لیتر آب می‌نوشد <span class="citation" data-cites="who_aluminium">(<a href="#ref-who_aluminium" role="doc-biblioref">World Health Organization 2011</a>)</span>، یعنی در هفته <span class="math inline">\(V_{dr}=14\ \mathrm L\)</span> (زیرنویس <span class="math inline">\(dr\)</span> یعنی نوشیدنی). نسبت دو حجم را حساب کنیم؛ <span class="math inline">\(V_w\)</span> همان حجم دیالیزات یک هفته <a href="#eq-ch16-week" class="quarto-xref">معادله&nbsp;<span>16.2</span></a> است:</p>
+<p><span id="eq-ch16-ratio"><span class="math display">\[
+\frac{V_w}{V_{dr}}=\frac{360}{14}=26
+\tag{16.3}\]</span></span></p>
+<div id="fig-ch16-exposure" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-exposure-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-exposure.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-exposure-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.3: آب هفته یک بیمار دیالیزی ۲۶ برابر آبی است که یک بزرگسال در همان هفته می‌نوشد. نوار بالایی آب شست‌وشوی دستگاه را هم می‌شمارد؛ آن آب به خون نمی‌رسد.
+</figcaption>
+</figure>
+</div>
+<p>این عدد ساختگی نیست. مروری در سال ۲۰۲۵ همین مقایسه را می‌آورد: بیمار دیالیزی در هفته با بیش از ۳۶۰ لیتر از آن سوی غشا روبه‌روست، در حالی که فرد سالم در همان هفته ۱۴ لیتر می‌نوشد <span class="citation" data-cites="abraham2025water">(<a href="#ref-abraham2025water" role="doc-biblioref">Abraham و Goldfarb 2025</a>)</span>. مرور دیگری همان سال می‌گوید بیماران دیالیز سه‌بار در هفته، بسته به دوز درمان، در هفته بیش از ۳۰۰ لیتر مایع دیالیز دریافت می‌کنند <span class="citation" data-cites="catapano2025">(<a href="#ref-catapano2025" role="doc-biblioref">Catapano و همکاران 2025</a>)</span>.</p>
+<p>دو تفاوت دیگر هم هست و در درس‌های بعد به کارمان می‌آید. آبی که می‌نوشیم از دیواره روده می‌گذرد و این دیواره برای بسیاری از فلزها سد سختی است. و کلیه سالم آنچه را از این سد گذشته است بیرون می‌ریزد؛ بیمار دیالیزی این راه خروج را ندارد.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>حجم دیالیزات یک جلسه برابر است با حاصل‌ضرب دبی دیالیزات در زمان جلسه. حجم سه جلسه یک هفته حدود ۲۶ برابر آبی است که یک بزرگسال در همان هفته می‌نوشد.</p>
+</div>
+</div>
+</section>
+<section id="این-عدد-چه-چیزی-را-نمیگوید" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="این-عدد-چه-چیزی-را-نمیگوید">این عدد چه چیزی را نمی‌گوید</h5>
+<p>این ۳۶۰ لیتر، آبی است که با خون روبه‌رو می‌شود، نه آبی که واحد دیالیز از شهر می‌گیرد. اندازه‌گیری در دو واحد دیالیز استرالیا در سال ۲۰۲۴ نشان داد که به ازای هر جلسه حدود ۳۵۷ لیتر آب شهر وارد تصفیه‌خانه می‌شود و نزدیک ۵۴ درصد آن به فاضلاب می‌رود <span class="citation" data-cites="barraclough2024">(<a href="#ref-barraclough2024" role="doc-biblioref">Barraclough و همکاران 2024</a>)</span>. سهم شورابه اسمز معکوس را در <a href="28-ro-sizing.html" class="quarto-xref"><span>فصل 28</span></a> حساب می‌کنیم؛ تقاضای خود واحد را در <a href="#sec-ch16-f-demand" class="quarto-xref"><span>بخش 16.7</span></a>.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس حجم
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. حجم دیالیزات یک جلسه از کدام دو عدد به دست می‌آید؟</p>
+<p>۲. اگر دیالیزات را به جای دور ریختن بازگردانیم، چه چیزی در دیالیزور کند می‌شود؟</p>
+<p>۳. در واحدی که دبی دیالیزات را به <span class="math inline">\(0.4\ \mathrm{L/min}\)</span> کم کرده است، آب هفته چند لیتر است و نسبت آن به آب نوشیدنی چقدر می‌شود؟</p>
+</div>
+</div>
+<p>۳۶۰ لیتر عدد بزرگی است. اگر سد روده و کلیه در کار نبودند، از هر آلاینده آب ۲۶ برابر آنچه از راه نوشیدن می‌رسد به بیمار می‌رسید. ولی هنوز نمی‌دانیم این عدد چه چیزی را درباره خلوص آب تعیین می‌کند. درس بعد همین را می‌پرسد.</p>
+</section>
+</section>
+<section id="sec-ch16-b-limits" class="level2" data-number="16.3">
+<h2 data-number="16.3" class="anchored" data-anchor-id="sec-ch16-b-limits"><span class="header-section-number">16.3</span> حد مجاز، به راه ورود بستگی دارد</h2>
+<p>برگه نیلوفر می‌گوید آلومینیم آب ۰٫۲ میلی‌گرم در لیتر است. حد آب آشامیدنی هم همین است. پس برگه «قبول» است. حالا همین آب را به دستگاه دیالیز بدهیم. چه چیزی عوض شد؟ غلظت که عوض نشد؛ راه ورود عوض شد.</p>
+<section id="مقایسه-درست-جرمی-که-به-بدن-میرسد" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="مقایسه-درست-جرمی-که-به-بدن-میرسد">مقایسه درست: جرمی که به بدن می‌رسد</h5>
+<p>غلظت به تنهایی چیزی درباره خطر نمی‌گوید. آنچه در بدن می‌ماند یک جرم است، و جرم حاصل‌ضرب غلظت در حجم است. دو راه ورود را با همین کمیت مقایسه می‌کنیم.</p>
+<p><strong>نقشه راه:</strong> جرم جذب‌شده در هفته را برای هر دو راه می‌نویسیم، آن‌ها را برابر می‌گذاریم و غلظت مجاز راه دوم را بیرون می‌کشیم.</p>
+<ol type="1">
+<li><p>از راه نوشیدن، جرم ماده‌ای که وارد دستگاه گوارش می‌شود <span class="math inline">\(V_{dr}\,c_{dr}\)</span> است: حجم آب نوشیده در هفته ضرب در غلظت. ولی همه آن از دیواره روده نمی‌گذرد. کسری از آن را که به خون می‌رسد <span class="math inline">\(f_g\)</span> می‌نامیم؛ این کسر برای هر ماده فرق دارد و از ۱ کمتر است.</p></li>
+<li><p>از راه دیالیز، جرمی که از آن سوی غشا عرضه می‌شود <span class="math inline">\(V_w\,c_d\)</span> است. کسری از آن که به خون می‌رسد <span class="math inline">\(f_m\)</span> است. این کسر از یک سقف بالاتر نمی‌رود: دیالیزور در هر دقیقه تنها <span class="math inline">\(K_D\)</span> لیتر از دیالیزات را به‌طور کامل خالی می‌کند (<a href="#sec-ch16-c-transfer" class="quarto-xref"><span>بخش 16.4</span></a>)، پس در یک جلسه حداکثر <span class="math inline">\(K_D t_{tr}\)</span> لیتر از <span class="math inline">\(V_d\)</span> لیتر عرضه‌شده کارساز است:</p>
+<p><span class="math display">\[
+f_m\le\frac{K_D\,t_{tr}}{V_d}=\frac{0.15\times240}{120}=0.30
+\]</span></p>
+<p>با این حال <span class="math inline">\(f_m\)</span> هنوز صدها برابر <span class="math inline">\(f_g\)</span> فلزهاست؛ در این برآورد مرتبه‌ای آن را میان <span class="math inline">\(0.3\)</span> و <span class="math inline">\(1\)</span> می‌گیریم.</p></li>
+<li><p>اگر بخواهیم جرم جذب‌شده در دو راه برابر باشد:</p>
+<p><span class="math display">\[
+V_{dr}\,c_{dr}\,f_g=V_w\,c_d\,f_m
+\]</span></p></li>
+<li><p>دو طرف را بر <span class="math inline">\(V_w f_m\)</span> تقسیم می‌کنیم:</p></li>
+</ol>
+<p><span id="eq-ch16-equaldose"><span class="math display">\[
+c_d=c_{dr}\,\frac{V_{dr}}{V_w}\cdot\frac{f_g}{f_m}
+\tag{16.4}\]</span></span></p>
+<p>رابطه را بخوانید. عامل نخست، <span class="math inline">\(V_{dr}/V_w\)</span>، همان نسبت دو حجم درس پیش است و مقدار آن <span class="math inline">\(14/360=1/26\)</span> است. عامل دوم می‌گوید هر چه سد روده برای این ماده سخت‌تر باشد (<span class="math inline">\(f_g\)</span> کوچک‌تر)، غلظت مجاز در دیالیزات باید کمتر باشد.</p>
+</section>
+<section id="همین-دو-عامل-سه-نتیجه-میدهند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="همین-دو-عامل-سه-نتیجه-میدهند">همین دو عامل سه نتیجه می‌دهند</h5>
+<p>اگر ماده‌ای از روده به همان آسانی بگذرد که از غشا، یعنی <span class="math inline">\(f_g=f_m\)</span>، حد مجاز آن در آب دیالیز باید یک بیست‌وششم حد آب آشامیدنی باشد.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>یک رابطه، نه یک حد
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a> نشان می‌دهد حد مجاز <strong>چرا</strong> باید کمتر باشد. خود حدها از این رابطه بیرون نیامده‌اند. آن‌ها را کمیته‌های استاندارد از آسیب‌های دیده‌شده در بیماران و از آزمون‌های انتقال به دست آورده‌اند. اگر عددی از این رابطه بسازید، یک برآورد مرتبه‌بزرگی دارید، نه یک حد. عدد بعدی را با همین چشم بخوانید.</p>
+</div>
+</div>
+<p>برای فلزها <span class="math inline">\(f_g=f_m\)</span> برقرار نیست. سازمان جهانی بهداشت می‌گوید سهم آب آشامیدنی از کل آلومینیمی که انسان می‌گیرد معمولاً کمتر از ۵ درصد است و خود جذب روده‌ای آلومینیم بسیار کم است <span class="citation" data-cites="who_aluminium">(<a href="#ref-who_aluminium" role="doc-biblioref">World Health Organization 2011</a>)</span>. اندازه این کسر را این کتاب از سندی نخوانده است؛ نوشته‌ها آن را از مرتبه <span class="math inline">\(10^{-3}\)</span> تا <span class="math inline">\(10^{-2}\)</span> می‌آورند و ما همین را، به عنوان یک فرض آموزشی، می‌گذاریم (<a href="#sec-ch16-data" class="quarto-xref"><span>بخش 16.13</span></a>). با این دو بازه، <a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a> دو سر زیر را می‌دهد:</p>
+<p><span class="math display">\[
+\frac{c_d}{c_{dr}}=\frac{1}{26}\cdot\frac{f_g}{f_m}:\qquad
+\frac{1}{26}\cdot\frac{10^{-3}}{1}=3.8\times10^{-5},\qquad
+\frac{1}{26}\cdot\frac{10^{-2}}{0.3}=1.3\times10^{-3}
+\]</span></p>
+<p>یعنی نسبتی از مرتبه یک ده‌هزارم، نه یک بیست‌وششم. این یک برآورد مرتبه‌ای است و نه یک حد؛ ولی می‌گوید چرا کمیته‌ها برای فلزها عدد ویژه گذاشته‌اند و به نسبت حجم‌ها بسنده نکرده‌اند.</p>
+<p>در این فصل هیچ <span class="math inline">\(f_g\)</span> یا <span class="math inline">\(f_m\)</span> اندازه‌گیری‌شده‌ای برای هیچ ماده‌ای نداریم. پس <a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a> اینجا یک <strong>جهت</strong> است — می‌گوید حد باید به کدام سو برود و چرا — نه ابزاری که با آن حد ماده تازه‌ای را بسازید.</p>
+<p>و یک چیز در این رابطه اصلاً نیامده است: خروج. فرد سالم آنچه را جذب کرده است با ادرار بیرون می‌ریزد، پس غلظت بدن او به حالت پایا می‌رسد. بیمار دیالیزی این راه را ندارد. برای او جرم هفته‌به‌هفته جمع می‌شود. درس بعد نشان می‌دهد این جمع شدن تا کجا می‌رود.</p>
+</section>
+<section id="حدهایی-که-امروز-به-کار-میروند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="حدهایی-که-امروز-به-کار-میروند">حدهایی که امروز به کار می‌روند</h5>
+<p><a href="#tbl-ch16-limits" class="quarto-xref">جدول&nbsp;<span>16.2</span></a> حد هر ماده را در آب آشامیدنی و در <strong>آب دیالیز</strong> (<span class="ltr" dir="ltr">dialysis water</span>) کنار هم می‌گذارد؛ آب دیالیز یعنی آبی که حدهای ساخت دیالیزات را برآورده می‌کند. <a href="#fig-ch16-limits" class="quarto-xref">شکل&nbsp;<span>16.4</span></a> نسبت این دو حد را برای هر ماده نشان می‌دهد، چون پرسش درس همین نسبت است.</p>
+<div id="fig-ch16-limits" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-limits.svg" class="img-fluid figure-img" style="width:88.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.4: برای هر ماده، نسبت حد آب آشامیدنی به حد آب دیالیز. این نسبت از ۲ برابر (سرب) تا ۵۰ برابر (کلر کل) فرق می‌کند: یک نسبت واحد در کار نیست.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-ch16-limits" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.2: حد آب آشامیدنی در برابر حد آب دیالیز. نیترات در هر دو ستون برحسب نیتروژن است. منشأ هر ستون در <a href="#tbl-ch16-data" class="quarto-xref">جدول&nbsp;<span>16.9</span></a> آمده است.
+</figcaption>
+<div aria-describedby="tbl-ch16-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 35%">
+<col style="width: 27%">
+<col style="width: 25%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>ماده</th>
+<th style="text-align: center;">آب آشامیدنی (<span class="math inline">\(\mathrm{mg/L}\)</span>)</th>
+<th style="text-align: center;">آب دیالیز (<span class="math inline">\(\mathrm{mg/L}\)</span>)</th>
+<th style="text-align: center;">نسبت</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>آلومینیم</td>
+<td style="text-align: center;">۰٫۲</td>
+<td style="text-align: center;">۰٫۰۱</td>
+<td style="text-align: center;">۲۰</td>
+</tr>
+<tr class="even">
+<td>کلر کل</td>
+<td style="text-align: center;">۵</td>
+<td style="text-align: center;">۰٫۱</td>
+<td style="text-align: center;">۵۰</td>
+</tr>
+<tr class="odd">
+<td>مس</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: center;">۰٫۱</td>
+<td style="text-align: center;">۲۰</td>
+</tr>
+<tr class="even">
+<td>فلوئورید</td>
+<td style="text-align: center;">۱٫۵</td>
+<td style="text-align: center;">۰٫۲</td>
+<td style="text-align: center;">۷٫۵</td>
+</tr>
+<tr class="odd">
+<td>سدیم</td>
+<td style="text-align: center;">۲۰۰</td>
+<td style="text-align: center;">۷۰</td>
+<td style="text-align: center;">۲٫۹</td>
+</tr>
+<tr class="even">
+<td>نیترات (برحسب <span class="math inline">\(\mathrm N\)</span>)</td>
+<td style="text-align: center;">۱۱٫۳</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: center;">۵٫۷</td>
+</tr>
+<tr class="odd">
+<td>سولفات</td>
+<td style="text-align: center;">۲۵۰</td>
+<td style="text-align: center;">۱۰۰</td>
+<td style="text-align: center;">۲٫۵</td>
+</tr>
+<tr class="even">
+<td>سرب</td>
+<td style="text-align: center;">۰٫۰۱</td>
+<td style="text-align: center;">۰٫۰۰۵</td>
+<td style="text-align: center;">۲</td>
+</tr>
+<tr class="odd">
+<td>کلسیم</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr class="even">
+<td>منیزیم</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">۴</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr class="odd">
+<td>پتاسیم</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">۸</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>چرا نسبت‌ها این‌قدر فرق دارند؟ چون سه گروه ماده در کارند و هر گروه منطق خود را دارد. <strong>دفترچه بازرسی مراکز دیالیز در آمریکا</strong> <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>، که متن استاندارد ملی ۲۰۰۴ را بازچاپ می‌کند، این سه گروه را چنین توضیح می‌دهد:</p>
+<ul>
+<li><strong>گروه نخست، موادی که سمیت آن‌ها در بیماران دیالیزی ثبت شده است:</strong> آلومینیم، مس، کلرامین، فلوئورید، نیترات، سولفات و روی. برای این‌ها عدد ویژه‌ای انتخاب شده است. درباره آلومینیم همان سند می‌گوید جذب آلومینیم از دیالیزات با بیماری استخوان، کم‌خونی و نشانگان مغزی دیالیز همراه است و حد پیشنهادی را برای جلوگیری از انباشت همین فلز گذاشته‌اند.</li>
+<li><strong>گروه دوم، موادی که از فهرست آب آشامیدنی آمده‌اند:</strong> حد آن‌ها یک دهم حد آب آشامیدنی آن کشور گرفته شده است. این گروه فهرست دیگری است — ارسنیک، کادمیم، جیوه، باریم، نقره و مانند آن‌ها — و جز سرب هیچ‌کدام در <a href="#tbl-ch16-limits" class="quarto-xref">جدول&nbsp;<span>16.2</span></a> نیست؛ برای نمونه ارسنیک با حد آشامیدنی <span class="math inline">\(0.05\)</span> به <span class="math inline">\(0.005\ \mathrm{mg/L}\)</span> می‌رسد. همان سند سه دلیل می‌آورد: حجم آب دیالیز بسیار بیشتر از آب نوشیدنی است، این مواد ممکن است در خون به پروتئین بچسبند، و دفع کلیوی آن‌ها کم شده است. دوتای نخست را ما در <a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a> ساختیم؛ سومی همان چیزی است که گفتیم در این رابطه نیامده است.</li>
+<li><strong>گروه سوم، موادی که خود بدن دارد:</strong> کلسیم، پتاسیم و سدیم. این‌ها سم نیستند؛ ولی مقدارشان در دیالیزات را پزشک تعیین می‌کند و اگر آب خودش آن‌ها را بیاورد، نسخه به هم می‌خورد. برای همین حد کلسیم آب دیالیز ۲ میلی‌گرم در لیتر است، در حالی که آب آشامیدنی اصلاً حدی برای کلسیم ندارد.</li>
+</ul>
+<p>گروه سوم نکته‌ای را روشن می‌کند که در هیچ جدول آب آشامیدنی نیست: در آب دیالیز، «بی‌ضرر بودن» بس نیست. آب باید از این یون‌ها <strong>عاری</strong> باشد تا آنچه باید در دیالیزات باشد، دقیقاً به اندازه نسخه باشد.</p>
+</section>
+<section id="پاسخ-به-برگه-نیلوفر-تا-اینجا" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="پاسخ-به-برگه-نیلوفر-تا-اینجا">پاسخ به برگه نیلوفر، تا اینجا</h5>
+<p>آلومینیم برگه ۰٫۲ میلی‌گرم در لیتر است و حد آب دیالیز ۰٫۰۱؛ یعنی باید دست‌کم</p>
+<p><span id="eq-ch16-needed"><span class="math display">\[
+R_{\text{لازم}}=1-\frac{c_{\text{حد}}}{c_{\text{خوراک}}}=1-\frac{0.01}{0.2}=0.95
+\tag{16.5}\]</span></span></p>
+<p>یعنی ۹۵ درصد آلومینیم برداشته شود. همین رابطه، که وارون تعریف پس‌زنی در <a href="13-membrane-transport.html" class="quarto-xref"><span>فصل 13</span></a> است، در <a href="#sec-ch16-summary" class="quarto-xref"><span>بخش 16.10</span></a> روی همه یون‌های آب چاه پروژه به کار می‌رود. پس پاسخ به پرسش نیلوفر «نه» است، و اندازه «نه» را همین عدد می‌گوید: یک فیلتر کافی نیست.</p>
+<p>این ۹۵ درصد برای همان برگه آب <strong>شهری</strong> است که روی میز بود. واحد دیالیز این پروژه از آب چاه تغذیه می‌شود و تحلیل آن چاه آلومینیم ندارد؛ در <a href="#sec-ch16-summary" class="quarto-xref"><span>بخش 16.10</span></a> همین حساب را برای یون‌های آن آب تکرار می‌کنیم.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>حد مجاز یک ماده به راه ورود آن بستگی دارد: همان غلظتی که در آب نوشیدنی بی‌خطر است، از راه دیالیز حجمی ده‌ها برابر بزرگ‌تر را با خون روبه‌رو می‌کند، بدون سد روده و بدون دفع کلیوی.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس حد مجاز
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. در <a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a>، اگر <span class="math inline">\(f_g\)</span> کوچک‌تر شود، غلظت مجاز در دیالیزات بیشتر می‌شود یا کمتر؟ چرا؟</p>
+<p>۲. چرا برای کلسیم حد آب دیالیز وجود دارد ولی حد آب آشامیدنی نه؟</p>
+<p>۳. آبی ۰٫۰۸ میلی‌گرم در لیتر مس دارد. آیا برای نوشیدن مجاز است؟ برای دیالیز چطور؟ اگر غشا ۹۸ درصد مس را پس بزند، تراوه چه غلظتی دارد؟</p>
+</div>
+</div>
+<p>حد را دیدیم. ولی اگر غلظتی کمی زیر حد بماند، چه می‌شود؟ درس بعد نشان می‌دهد که پاسخ به یک کلمه بستگی دارد: انباشت.</p>
+</section>
+</section>
+<section id="sec-ch16-c-transfer" class="level2" data-number="16.4">
+<h2 data-number="16.4" class="anchored" data-anchor-id="sec-ch16-c-transfer"><span class="header-section-number">16.4</span> ماده از دیالیزات به بیمار می‌رود، تا کجا؟</h2>
+<p>در گزارشی که مرکز کنترل بیماری‌های آمریکا در سال ۲۰۰۸ میلادی منتشر کرد، در یک واحد دیالیز در ایالت وایومینگ آزمایش معمول خون سه بیمار آلومینیم کمی بالا نشان داد. شش ماه بعد، میانه آلومینیم سرم ده بیمار به ۹۲ میکروگرم در لیتر رسیده بود و در یکی از آن‌ها به ۲۳۷. منبع نه آب بود و نه غشا: دو پمپ برقی که مایع غلیظ دیالیز را از بشکه بیرون می‌کشیدند، دچار خوردگی شده بودند و آلومینیم به مایع می‌دادند. پس از برداشتن پمپ‌ها، آلومینیم سرم هر ده بیمار پایین آمد و میانه به ۲۰ رسید <span class="citation" data-cites="mmwr2008aluminium">(<a href="#ref-mmwr2008aluminium" role="doc-biblioref">Centers for Disease Control and Prevention 2008</a>)</span>.</p>
+<p>این گزارش دو چیز را نشان می‌دهد. نخست اینکه علت را آزموده‌اند: پمپ را برداشتند و عدد پایین آمد. دوم اینکه عددها آهسته بالا رفتند و آهسته پایین آمدند. چرا آهسته؟ و اگر غلظت دیالیزات درست روی حد مجاز بماند، سرانجام به کجا می‌رسد؟</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">نکته</span>پیش از ادامه، حدس بزنید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>دیالیزات آلومینیم <span class="math inline">\(10\ \mathrm{\mu g/L}\)</span> دارد، یعنی درست روی حد مجاز. غلظت آلومینیم خون بیمار پس از ماه‌ها دیالیز به کجا می‌رسد: کمتر از <span class="math inline">\(10\)</span>، نزدیک <span class="math inline">\(10\)</span>، یا چند برابر آن؟</p>
+</div>
+</div>
+<section id="جهت-حرکت-را-چه-چیزی-تعیین-میکند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="جهت-حرکت-را-چه-چیزی-تعیین-میکند">جهت حرکت را چه چیزی تعیین می‌کند</h5>
+<p>بخشی از فلزهای خون به پروتئین‌های پلاسما چسبیده‌اند. مولکول پروتئین بزرگ است و از غشای دیالیزور نمی‌گذرد؛ آنچه از غشا می‌گذرد فقط بخش آزاد است. کسر ماده در پلاسما را که به پروتئین نچسبیده و با آب از غشا می‌گذرد <strong>کسر صافش‌پذیر</strong> (<span class="ltr" dir="ltr">ultrafiltrable fraction</span>) می‌نامیم و با <span class="math inline">\(f_u\)</span> نشان می‌دهیم؛ هم‌خانواده <span class="math inline">\(f_g\)</span> و <span class="math inline">\(f_m\)</span> درس پیش، که آن‌ها هم کسرند. غلظت کل ماده در پلاسما را <span class="math inline">\(c_b\)</span> می‌نویسیم (<span class="math inline">\(b\)</span> از خون)، چون <span class="math inline">\(c_p\)</span> در این کتاب غلظت تراوه است (<a href="13-membrane-transport.html" class="quarto-xref"><span>فصل 13</span></a>).</p>
+<p>پس اگر غلظت کل ماده در پلاسما <span class="math inline">\(c_b\)</span> باشد، غلظتی که غشا با آن روبه‌روست <span class="math inline">\(f_u c_b\)</span> است. ماده به سوی دیالیزات می‌رود اگر <span class="math inline">\(f_u c_b&gt;c_d\)</span>، و به سوی بیمار می‌رود اگر <span class="math inline">\(f_u c_b&lt;c_d\)</span>. حرکت وقتی می‌ایستد که دو طرف برابر شوند:</p>
+<p><span id="eq-ch16-ceiling"><span class="math display">\[
+c_{b,\infty}=\frac{c_d}{f_u}
+\tag{16.6}\]</span></span></p>
+<p>این رابطه ساده نتیجه‌ای سخت دارد. ماده‌ای که نیمی از آن به پروتئین بچسبد (<span class="math inline">\(f_u=0.5\)</span>) در پلاسما تا دو برابر غلظت دیالیزات بالا می‌رود. ماده‌ای که ۸۰ درصد آن بچسبد (<span class="math inline">\(f_u=0.2\)</span>) تا پنج برابر. غلظت دیالیزات سقف غلظت بدن را تعیین می‌کند؛ غلظت بدن هیچ اثری بر غلظت دیالیزات ندارد، چون دیالیزات یک بار مصرف است.</p>
+</section>
+<section id="با-چه-سرعتی-به-این-سقف-میرسد" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="با-چه-سرعتی-به-این-سقف-میرسد">با چه سرعتی به این سقف می‌رسد</h5>
+<p><strong>نقشه راه:</strong> بدن را یک مخزن با حجم ثابت می‌گیریم، سرعت ورود ماده را در یک جلسه می‌نویسیم و معادله را حل می‌کنیم.</p>
+<ol type="1">
+<li><p>توانایی دیالیزور در پاک کردن یک ماده را با <strong>کلیرانس</strong> (<span class="ltr" dir="ltr">clearance</span>) <span class="math inline">\(K_D\)</span> می‌سنجند: حجمی از خون که در واحد زمان به‌طور کامل از آن ماده پاک می‌شود، بر حسب لیتر بر دقیقه. همین عدد، وقتی ماده در دیالیزات بیشتر از خون باشد، آهنگ ورود را هم می‌دهد: دستگاه در هر دقیقه <span class="math inline">\(K_D\)</span> لیتر را با دیالیزات هم‌غلظت می‌کند. <span class="math inline">\(K_D\)</span> در این مدل کلیرانس <strong>بخش آزاد</strong> است؛ اگر کلیرانس اندازه‌گیری‌شده روی غلظت کل را بگذاریم، چسبیدن به پروتئین دو بار شمرده می‌شود.</p></li>
+<li><p>پس آهنگ خالص ورود جرم به بدن برابر است با <span class="math inline">\(K_D\,(c_d-f_u c_b)\)</span>: اختلاف همان دو غلظتی که جهت را تعیین کردند.</p></li>
+<li><p>این جرم در مخزنی به حجم <span class="math inline">\(V_b\)</span> پخش می‌شود، پس</p>
+<p><span id="eq-ch16-pool"><span class="math display">\[
+V_b\,\frac{\mathrm dc_b}{\mathrm dt}=K_D\,(c_d-f_u\,c_b)
+\tag{16.7}\]</span></span></p></li>
+<li><p>میان دو جلسه چیزی خارج نمی‌شود، چون کلیه کار نمی‌کند. پس در فاصله جلسه‌ها <span class="math inline">\(c_b\)</span> ثابت می‌ماند.</p></li>
+<li><p><a href="#eq-ch16-pool" class="quarto-xref">معادله&nbsp;<span>16.7</span></a> یک معادله خطی مرتبه اول است (<a href="02-quantities.html" class="quarto-xref"><span>فصل 2</span></a>). فاصله تا سقف را <span class="math inline">\(u=c_b-c_{b,\infty}\)</span> بنامیم. چون <span class="math inline">\(c_{b,\infty}\)</span> ثابت است، <span class="math inline">\(\mathrm du=\mathrm dc_b\)</span>، و سمت راست <span class="math inline">\(K_D(c_d-f_u c_b)=-K_D f_u\,u\)</span> می‌شود. پس</p>
+<p><span class="math display">\[
+\frac{\mathrm du}{u}=-\frac{K_D f_u}{V_b}\,\mathrm dt
+\]</span></p></li>
+<li><p>از آغاز تا پایان یک جلسه به طول <span class="math inline">\(t_{tr}\)</span> انتگرال می‌گیریم، یعنی <span class="math inline">\(u\)</span> از <span class="math inline">\(u^{(n)}\)</span> تا <span class="math inline">\(u^{(n+1)}\)</span> و <span class="math inline">\(t\)</span> از صفر تا <span class="math inline">\(t_{tr}\)</span>: <span class="math inline">\(\ln\bigl(u^{(n+1)}/u^{(n)}\bigr)=-K_D f_u t_{tr}/V_b\)</span>. دو طرف را نما می‌گیریم و <span class="math inline">\(u\)</span> را باز می‌نویسیم:</p></li>
+</ol>
+<p><span id="eq-ch16-session"><span class="math display">\[
+c_b^{(n+1)}=c_{b,\infty}+\bigl(c_b^{(n)}-c_{b,\infty}\bigr)\,e^{-K_D f_u t_{tr}/V_b}
+\tag{16.8}\]</span></span></p>
+<p>رابطه را بخوانید. هر جلسه فاصله تا سقف را در یک عدد ثابت ضرب می‌کند، پس نزدیک شدن به سقف نمایی است. اگر <span class="math inline">\(K_D\)</span> بزرگ‌تر باشد یا جلسه بلندتر، این ضریب کوچک‌تر است و بیمار زودتر به سقف می‌رسد؛ ولی <strong>سقف عوض نمی‌شود</strong>. دستگاه بهتر، بیمار را زودتر به همان جا می‌برد.</p>
+</section>
+<section id="عددها" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="عددها">عددها</h5>
+<p>با <span class="math inline">\(K_D=0.15\ \mathrm{L/min}\)</span>، <span class="math inline">\(V_b=35\ \mathrm L\)</span>، <span class="math inline">\(f_u=0.2\)</span> و جلسه ۲۴۰ دقیقه‌ای، نمای رابطه چنین است:</p>
+<p><span class="math display">\[
+\frac{K_D\,f_u\,t_{tr}}{V_b}=\frac{0.15\times0.2\times240}{35}=0.2057
+\]</span></p>
+<p>پس هر جلسه فاصله تا سقف را در <span class="math inline">\(e^{-0.2057}=0.814\)</span> ضرب می‌کند. سقف <span class="math inline">\(10/0.2=50\ \mathrm{\mu g/L}\)</span> است و جلسه نخست، از صفر، به</p>
+<p><span class="math display">\[
+c_b^{(1)}=50\times(1-0.814)=9.3\ \mathrm{\mu g/L}
+\]</span></p>
+<p>می‌رسد. <a href="#fig-ch16-uptake" class="quarto-xref">شکل&nbsp;<span>16.5</span></a> همین را تا دوازده جلسه نشان می‌دهد.</p>
+<div id="fig-ch16-uptake" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-uptake-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-uptake.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-uptake-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.5: با دیالیزاتی که درست روی حد مجاز آلومینیم است، مدل تک‌مخزنی پس از چهار هفته (دوازده جلسه) به ۴۶ میکروگرم در لیتر می‌رسد و در درازمدت به سقف ۵۰ نزدیک می‌شود: پنج برابر غلظت دیالیزات، و نزدیک به مقداری که گزارش‌ها مسمومیت را بالاتر از آن می‌بینند.
+</figcaption>
+</figure>
+</div>
+<p><strong>وارسی با راهی دیگر.</strong> همین حساب را با قلم هم می‌شود کرد، اگر غلظت را <strong>در طول یک جلسه</strong> ثابت بگیریم. آنگاه جرم یک جلسه <span class="math inline">\(K_D t_{tr}(c_d-f_u c_b)\)</span> است و برای جلسه نخست <span class="math inline">\(0.15\times240\times10=360\ \mathrm{\mu g}\)</span> می‌شود، که در ۳۵ لیتر غلظت <span class="math inline">\(10.3\ \mathrm{\mu g/L}\)</span> می‌دهد. راه دقیق ۹٫۳ داد. تفاوت از اینجاست که در راه دستی، غلظت پلاسما در تمام جلسه صفر فرض شده و اثر بازگشتی <span class="math inline">\(f_u c_b\)</span> شمرده نشده است؛ پس راه دستی همیشه کمی بیش از اندازه برآورد می‌کند. اگر جلسه را به گام‌های کوچک‌تر بشکنیم، دو راه به هم می‌رسند. این وارسی <strong>فرض تک‌مخزنی را نمی‌آزماید</strong>: هر دو راه روی همان فرض ایستاده‌اند.</p>
+</section>
+<section id="مدل-کجا-نادرست-است" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="مدل-کجا-نادرست-است">مدل کجا نادرست است</h5>
+<p>بدن یک مخزن نیست. آلومینیم در استخوان می‌نشیند و دیرتر برمی‌گردد، پس زمان واقعی بسیار کندتر از چند هفته این مدل است و غلظت سرم، مقدار نشسته در بافت را کم نشان می‌دهد — همان نکته‌ای که گزارش وایومینگ هم می‌آورد. <span class="math inline">\(K_D\)</span>، <span class="math inline">\(V_b\)</span> و <span class="math inline">\(f_u\)</span> هر سه مقدارهای رایج‌اند و در این کتاب با منبع وارسی نشده‌اند (<a href="#tbl-ch16-data" class="quarto-xref">جدول&nbsp;<span>16.9</span></a>). پس از این مدل دو چیز بردارید و بیشتر نه: <strong>جهت</strong> حرکت، و <strong>سقف</strong> <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a> که به هیچ‌کدام از این سه عدد بستگی ندارد.</p>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">احتیاط</span>مرز دانش: حد ۱۰ میکروگرم بیشترین مقدار مجاز است، نه مقدار مطلوب
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>همین سقف توضیح می‌دهد که چرا حد مجاز با «بی‌خطر» یکی نیست. گزارش وایومینگ مقدار پایه کمتر از ۲۰ و خطر سمیت بالای ۶۰ میکروگرم در لیتر سرم را می‌آورد <span class="citation" data-cites="mmwr2008aluminium">(<a href="#ref-mmwr2008aluminium" role="doc-biblioref">Centers for Disease Control and Prevention 2008</a>)</span>. سقف مدل ما برای آب درست روی حد، ۵۰ است. مرور بالینی سال ۲۰۲۱ در برزیل پیشنهاد می‌کند آلومینیم آب تصفیه‌شده دیالیز کمتر از ۳ میکروگرم در لیتر باشد، در حالی که حد پذیرفته‌شده در آن کشور ۱۰ بوده است <span class="citation" data-cites="oliveira2021">(<a href="#ref-oliveira2021" role="doc-biblioref">Oliveira و همکاران 2021</a>)</span>. این یک اختلاف عددی نیست؛ اختلاف بر سر این است که حد را روی «جایی که آسیب دیده شده» بگذاریم یا روی «جایی که انباشت دیده نمی‌شود».</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس انتقال
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. سقف غلظت در بدن، <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a>، به کلیرانس دیالیزور بستگی دارد یا نه؟</p>
+<p>۲. چرا راه دستی همیشه عددی بزرگ‌تر از راه دقیق می‌دهد؟</p>
+<p>۳. ماده‌ای که اصلاً به پروتئین نمی‌چسبد (<span class="math inline">\(f_u=1\)</span>) چه سقفی دارد، و آیا برای چنین ماده‌ای حد مجاز آسان‌تر می‌شود؟</p>
+</div>
+</div>
+<p>تا اینجا درباره ماده‌هایی حرف زدیم که در آب حل‌اند و می‌مانند. درس بعد سراغ ماده‌ای می‌رود که خود شهر، از روی وظیفه، به آب می‌افزاید.</p>
+</section>
+</section>
+<section id="sec-ch16-d-chlorine" class="level2" data-number="16.5">
+<h2 data-number="16.5" class="anchored" data-anchor-id="sec-ch16-d-chlorine"><span class="header-section-number">16.5</span> کلر و کلرامین: ماده‌ای که شهر عمداً می‌افزاید</h2>
+<p>شیر آب را باز کنید و بو بکشید. بوی کلر یعنی شبکه آب کار خود را درست انجام داده است: ماده‌ای اکسنده در آب مانده تا باکتری در لوله‌ها رشد نکند. همان ماده، برای یاخته سرخ خون بد است.</p>
+<section id="چرا-یاخته-سرخ" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-یاخته-سرخ">چرا یاخته سرخ</h5>
+<p>کلر آزاد و کلرامین هر دو اکسنده‌اند (<a href="12-water-chemistry.html" class="quarto-xref"><span>فصل 12</span></a>). هموگلوبین درون یاخته سرخ، آهن دوظرفیتی دارد که اکسیژن را می‌گیرد و رها می‌کند. اکسنده این آهن را به حالت سه‌ظرفیتی می‌برد و مولکول را به <strong>مت‌هموگلوبین</strong> تبدیل می‌کند که دیگر اکسیژن نمی‌برد؛ در کنار آن، سامانه‌های پاداکسنده یاخته از کار می‌افتند و غشای یاخته پاره می‌شود.</p>
+<p>دفترچه بازرسی می‌گوید سمیت <strong>کلرامین</strong> در بیماران دیالیزی مورد تردید نیست، ولی <strong>نقش کلر آزاد در این آسیب روشن نیست</strong> <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>. با این حال همان سند آب پرکلر را برای ساختن دیالیزات ناپسند می‌داند، چون کلر آزاد پتانسیل اکسایش بالایی دارد و خودش می‌تواند کلرامین بسازد. برای همین حد را روی <strong>کلر کل</strong> می‌نویسند، نه روی یکی از آن دو.</p>
+<p>تفاوت با روده را ببینید: آبی که می‌نوشید، پیش از رسیدن به خون از معده و روده می‌گذرد و اکسنده در راه مصرف می‌شود. در دیالیز چنین راهی نیست.</p>
+</section>
+<section id="چقدر-اکسنده-در-یک-جلسه-عرضه-میشود" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چقدر-اکسنده-در-یک-جلسه-عرضه-میشود">چقدر اکسنده در یک جلسه عرضه می‌شود</h5>
+<p>جرم اکسنده‌ای که در یک جلسه از آن سوی غشا می‌گذرد، باز هم حاصل‌ضرب غلظت در حجم است:</p>
+<p><span id="eq-ch16-oxidant"><span class="math display">\[
+m=c\,V_d
+\tag{16.9}\]</span></span></p>
+<p>که در آن <span class="math inline">\(m\)</span> جرم بر حسب میلی‌گرم، <span class="math inline">\(c\)</span> غلظت کلر کل بر حسب میلی‌گرم در لیتر و <span class="math inline">\(V_d\)</span> همان <span class="math inline">\(120\ \mathrm L\)</span> دیالیزات یک جلسه است. با کلر کل برگه آب شهری نیلوفر، <span class="math inline">\(0.5\ \mathrm{mg/L}\)</span> (<a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a> برای آب خام پروژه همین مقدار را فرض می‌کند؛ چاه کلر ندارد و کلر پیش از رسیدن به بیمارستان افزوده می‌شود):</p>
+<p><span class="math display">\[
+m=0.5\times120=60\ \mathrm{mg}
+\]</span></p>
+<p>و با حد آب دیالیز، <span class="math inline">\(0.1\ \mathrm{mg/L}\)</span>، این جرم <span class="math inline">\(12\ \mathrm{mg}\)</span> می‌شود.</p>
+<p>عدد را بسنجید. خون یک بزرگسال حدود ۵ لیتر است و در هر لیتر آن نزدیک ۱۵۰ گرم هموگلوبین هست؛ در بیمار دیالیزی، که معمولاً کم‌خون است، نزدیک ۱۰۰ گرم در لیتر. ۶۰ میلی‌گرم اکسنده در برابر ۵۰۰ تا ۷۵۰ گرم هموگلوبین کم به نظر می‌رسد. با این حال شکستن یاخته‌های سرخ از آب پرکلر، در واحدهای دیالیز رخ داده است.</p>
+<p>پس چرا؟ چون آنچه آسیب می‌زند نسبت جرم‌ها نیست. اکسنده در چهار ساعت بارها با همان یاخته‌ها تماس می‌یابد و زنجیره‌ای از واکنش‌ها را آغاز می‌کند. این بند <strong>نشان نمی‌دهد</strong> که ۶۰ میلی‌گرم چقدر یاخته می‌شکند؛ فقط می‌گوید عددی که در آب کوچک است، در یک جلسه جرم قابل توجهی می‌شود.</p>
+</section>
+<section id="چرا-اسمز-معکوس-این-یکی-را-حل-نمیکند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-اسمز-معکوس-این-یکی-را-حل-نمیکند">چرا اسمز معکوس این یکی را حل نمی‌کند</h5>
+<p>کلر آزاد و کلرامین مولکول‌های کوچک و بی‌بارند. غشای اسمز معکوس یون‌ها را خوب پس می‌زند، ولی مولکول کوچک بی‌بار را نه (<a href="13-membrane-transport.html" class="quarto-xref"><span>فصل 13</span></a>). بدتر اینکه کلر آزاد پلی‌آمید غشا را اکسید می‌کند و زنجیره‌های آن را می‌شکند (<a href="12-water-chemistry.html" class="quarto-xref"><span>فصل 12</span></a>). پس کلر باید <strong>پیش از</strong> غشا برداشته شود، و روش آن جذب سطحی روی کربن فعال است (<a href="27-pretreatment.html" class="quarto-xref"><span>فصل 27</span></a> اندازه بستر را می‌سازد؛ زمان تماس برابر است با حجم بستر بر دبی).</p>
+<p>دفترچه بازرسی چند شرط می‌گذارد که هر کدام دلیل روشنی دارد <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>:</p>
+<div id="tbl-ch16-carbon" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-carbon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.3: شرط‌های بستر کربن در سند بازرسی، و دلیل هر کدام <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>
+</figcaption>
+<div aria-describedby="tbl-ch16-carbon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>شرط</th>
+<th>دلیل آن</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>دو بستر کربن پشت سر هم</td>
+<td>در فاصله میان پایان عمر بستر اول و جایگزینی آن، بستر دوم از بیمار محافظت می‌کند</td>
+</tr>
+<tr class="even">
+<td>شیر نمونه‌برداری <strong>میان</strong> دو بستر</td>
+<td>تنها راه دیدن پایان عمر بستر اول، نمونه گرفتن از خروجی خود آن است؛ حد کلر کل هم در همین نقطه سنجیده می‌شود</td>
+</tr>
+<tr class="odd">
+<td>زمان تماس بستر خالی دست‌کم ۵ دقیقه برای <strong>هر</strong> بستر در بیشترین دبی، یعنی دست‌کم ۱۰ دقیقه برای دو بستر پشت سر هم</td>
+<td>جذب سطحی آنی نیست؛ مولکول باید فرصت رسیدن به سطح درونی دانه را داشته باشد</td>
+</tr>
+<tr class="even">
+<td>عدد ید (<span class="ltr" dir="ltr">iodine number</span>) دست‌کم ۹۰۰ و ممنوعیت کربن بازیافتی</td>
+<td>عدد ید، یعنی میلی‌گرم ید جذب‌شده بر گرم کربن، معیار سطح درونی است؛ کربن بازیافتی ناخالصی ناشناخته می‌آورد</td>
+</tr>
+<tr class="odd">
+<td>جابه‌جا کردن بسترها هنگام تعویض</td>
+<td>بستری که بیشتر کار کرده است هرگز نباید آخرین سد پیش از بیمار باشد</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>راهنمای بریتانیایی می‌افزاید که غلظت کلر شبکه در روز و در فصل بسیار تغییر می‌کند. پس آزمون هفتگی را <strong>کمترین کار</strong> می‌داند، و اگر شبکه کلرامین به کار ببرد یا کلر کل خوراک از <span class="math inline">\(1.0\ \mathrm{mg/L}\)</span> بگذرد، آزمون روزانه یا هر نوبت می‌خواهد <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span>. دفترچه بازرسی سخت‌گیرتر است و در هر حال آزمون را پیش از شروع هر روز درمان و پیش از هر نوبت لازم می‌داند، و پس از ترکیدن لوله شهر هر ۳۰ تا ۶۰ دقیقه <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>. طرح این کتاب، مثل جاهای دیگر، عدد سخت‌گیرتر را می‌گیرد. همان راهنما یادآوری می‌کند که آزمون باید بی‌درنگ پس از نمونه‌گیری انجام شود، چون کلر فرّار است.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>کلر و کلرامین با اکسایش به یاخته‌های سرخ آسیب می‌زنند، از غشای اسمز معکوس می‌گذرند و در این طرح با جذب سطحی روی کربن برداشته می‌شوند؛ پس بستر کربن، نه غشا، سد این خطر است.</p>
+</div>
+</div>
+</section>
+<section id="یک-حد-که-دو-نام-دارد" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="یک-حد-که-دو-نام-دارد">یک حد که دو نام دارد</h5>
+<p>در برگه آزمایش معمولاً «کلر کل» نوشته می‌شود: مجموع کلر آزاد و کلرامین. در آزمون معمول واحد دیالیز، کلرامین مستقیم اندازه گرفته نمی‌شود؛ آن را از تفاوت کلر کل و کلر آزاد به دست می‌آورند. اگر فقط یک آزمون انجام شود، باید کلر کل اندازه گرفته شود و با حد <span class="math inline">\(0.1\ \mathrm{mg/L}\)</span> سنجیده شود؛ این یعنی همه کلر موجود را کلرامین فرض کرده‌ایم، که فرض محتاطانه‌ای است <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span>.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس کلر
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. چرا شیر نمونه‌برداری میان دو بستر کربن گذاشته می‌شود و نه فقط پس از بستر دوم؟</p>
+<p>۲. اگر آزمون کلر را یک ساعت پس از نمونه‌گیری انجام دهند، نتیجه بیش از اندازه بزرگ در می‌آید یا کوچک؟</p>
+<p>۳. شهر غلظت کلر را پس از ترکیدن لوله به <span class="math inline">\(1.5\ \mathrm{mg/L}\)</span> می‌رساند. جرم اکسنده یک جلسه، اگر کربن اصلاً کار نکند، چند میلی‌گرم است؟</p>
+</div>
+</div>
+<p>کلر را می‌شود بو کرد و اندازه گرفت. درس بعد سراغ چیزی می‌رود که نه بو دارد، نه در رسانایی دیده می‌شود، و حتی کشتن باکتری هم آن را از میان نمی‌برد.</p>
+</section>
+</section>
+<section id="sec-ch16-e-endotoxin" class="level2" data-number="16.6">
+<h2 data-number="16.6" class="anchored" data-anchor-id="sec-ch16-e-endotoxin"><span class="header-section-number">16.6</span> آنچه از باکتری مرده می‌ماند</h2>
+<p>فیلتری بگذارید که هیچ باکتری از آن نگذرد. آب خروجی را کشت دهید؛ هیچ پرگنه‌ای رشد نمی‌کند. با همین آب دیالیزات بسازید. نیم‌ساعت پس از شروع جلسه، بیمار می‌لرزد و تب می‌کند. کشت آب هیچ نگفته بود. چه چیزی از فیلتر گذشته است؟</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">نکته</span>پیش از ادامه، حدس بزنید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>آیا آبی که هیچ باکتری زنده ندارد، برای ساختن دیالیزات بی‌خطر است؟</p>
+</div>
+</div>
+<section id="لیپوپلیساکارید-و-چرا-کشتن-کافی-نیست" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="لیپوپلیساکارید-و-چرا-کشتن-کافی-نیست">لیپوپلی‌ساکارید، و چرا کشتن کافی نیست</h5>
+<p>دیواره بیرونی باکتری‌های گرم‌منفی از مولکول‌های بزرگی به نام لیپوپلی‌ساکارید ساخته شده است. وقتی باکتری می‌میرد و پاره می‌شود، این مولکول‌ها آزاد می‌شوند. آن‌ها را <strong>اندوتوکسین</strong> (<span class="ltr" dir="ltr">endotoxin</span>) می‌نامند. سامانه ایمنی بدن اندوتوکسین را نشانه حمله می‌گیرد و پاسخ التهابی می‌دهد: لرز و تب. به این پاسخ <strong>واکنش تب‌زا</strong> (<span class="ltr" dir="ltr">pyrogenic reaction</span>) می‌گویند.</p>
+<p>دو ویژگی اندوتوکسین کار ما را سخت می‌کند:</p>
+<ul>
+<li><strong>کشتن، برداشتن نیست.</strong> باکتری مرده اندوتوکسین خود را پشت سر می‌گذارد. گندزدایی حلقه توزیع، شمار باکتری را صفر می‌کند و اندوتوکسین را سر جای خود می‌گذارد.</li>
+<li><strong>گرما آن را به‌آسانی از میان نمی‌برد.</strong> راهنمای بازرسی سازمان غذا و داروی آمریکا می‌گوید برای تب‌زدایی شیشه‌آلات ۲۵۰ درجه سلسیوس به مدت ۴۵ دقیقه به کار می‌رود <span class="citation" data-cites="fda_endotoxin">(<a href="#ref-fda_endotoxin" role="doc-biblioref">U.S. Food and Drug Administration 1985</a>)</span>. دمای ۱۲۱ درجه سلسیوس در استریل‌کننده (<a href="10-lethality.html" class="quarto-xref"><span>فصل 10</span></a>) هاگ را می‌کشد و اندوتوکسین را تقریباً دست‌نخورده می‌گذارد.</li>
+</ul>
+<p>و یک نکته که از <a href="12-water-chemistry.html" class="quarto-xref"><span>فصل 12</span></a> می‌آید: آب خالص برای همین باکتری‌ها محیط مناسبی است. در آبی که تقریباً هیچ نمکی ندارد، باکتری‌های آب با مقدار ناچیز مواد آلی هم زندگی می‌کنند و روی دیواره لوله زیست‌لایه می‌سازند (<a href="30-storage-and-loops.html" class="quarto-xref"><span>فصل 30</span></a>).</p>
+</section>
+<section id="یکای-اندوتوکسین" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="یکای-اندوتوکسین">یکای اندوتوکسین</h5>
+<p>اندوتوکسین را با جرم نمی‌سنجند، چون آنچه اهمیت دارد اثر زیستی آن است و این اثر به ساختار مولکول بستگی دارد. آزمون معمول، آزمون لیزات آمبوسیت لیمولوس (<span class="ltr" dir="ltr">Limulus amebocyte lysate, LAL</span>) است و نتیجه را بر حسب <strong>واحد اندوتوکسین</strong> (<span class="ltr" dir="ltr">endotoxin unit</span>، نماد <span class="math inline">\(\mathrm{EU}\)</span>) می‌دهند: یکایی که با یک نمونه مرجع تعریف شده است <span class="citation" data-cites="fda_endotoxin">(<a href="#ref-fda_endotoxin" role="doc-biblioref">U.S. Food and Drug Administration 1985</a>)</span>. پس <span class="math inline">\(\mathrm{EU/mL}\)</span> یکای غلظت فعالیت است، نه غلظت جرمی.</p>
+</section>
+<section id="بودجه-یک-جلسه" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="بودجه-یک-جلسه">بودجه یک جلسه</h5>
+<p><strong>نقشه راه:</strong> مقدار اندوتوکسینی را که در یک جلسه از آن سوی غشا عرضه می‌شود با مقداری که آستانه تب‌زایی می‌گوید مقایسه می‌کنیم و از آن، کمترین نگه‌داشت غشا را بیرون می‌کشیم.</p>
+<ol type="1">
+<li><p>عرضه: غلظت ضرب در حجم. اگر <span class="math inline">\(c_E\)</span> غلظت بر حسب <span class="math inline">\(\mathrm{EU/mL}\)</span> باشد و <span class="math inline">\(V_d\)</span> حجم دیالیزات بر حسب لیتر:</p>
+<p><span id="eq-ch16-offered"><span class="math display">\[
+E_{\text{عرضه}}=1000\,c_E\,V_d
+\tag{16.10}\]</span></span></p>
+<p>ضریب ۱۰۰۰ فقط یکای حجم را از لیتر به میلی‌لیتر تبدیل می‌کند، چون <span class="math inline">\(c_E\)</span> بر حسب <span class="math inline">\(\mathrm{EU/mL}\)</span> است؛ یکاها خودشان می‌گویند: <span class="math inline">\(\mathrm{EU/mL}\times1000\ \mathrm{mL/L}\times\mathrm L=\mathrm{EU}\)</span>. با <span class="math inline">\(c_E=0.25\)</span> و <span class="math inline">\(V_d=120\)</span>، عرضه <span class="math inline">\(30\,000\ \mathrm{EU}\)</span> است.</p></li>
+<li><p>آستانه: در داروسازی، حد اندوتوکسین یک فراورده تزریقی را از رابطه <span class="math inline">\(K/M\)</span> می‌گیرند. در آن رابطه <span class="math inline">\(M\)</span> بیشترین دوز انسانی در <strong>یک ساعت</strong> بر حسب کیلوگرم وزن است و <span class="math inline">\(K=5\ \mathrm{EU/kg}\)</span> آستانه تقریبی دوز تب‌زا در همان یک ساعت <span class="citation" data-cites="fda_endotoxin">(<a href="#ref-fda_endotoxin" role="doc-biblioref">U.S. Food and Drug Administration 1985</a>)</span>. پس آنچه در عمل به کار می‌رود یک آهنگ است: به ازای هر کیلوگرم وزن بیمار، در هر ساعت، ۵ واحد. آن را <span class="math inline">\(k_E=5\ \mathrm{EU/(kg\,h)}\)</span> می‌نامیم و در جرم بیمار و زمان جلسه ضرب می‌کنیم:</p>
+<p><span id="eq-ch16-allowed"><span class="math display">\[
+E_{\text{مجاز}}=k_E\,m_b\,t_{tr}
+\tag{16.11}\]</span></span></p>
+<p>با بیمار <span class="math inline">\(m_b=70\ \mathrm{kg}\)</span> — همان بزرگسالی که در <a href="#sec-ch16-a-volume" class="quarto-xref"><span>بخش 16.2</span></a> ۶۰ کیلوگرم بود، اینجا ۷۰، چون قاعده تزریقی با وزن بیمار نوشته می‌شود — و <span class="math inline">\(t_{tr}=4\ \mathrm h\)</span>: <span class="math inline">\(E_{\text{مجاز}}=5\times70\times4=1400\ \mathrm{EU}\)</span>.</p>
+<p><strong>این تعمیم از خود سند نیست.</strong> سند، <span class="math inline">\(5\ \mathrm{EU/kg}\)</span> را دوز یک ساعت می‌گوید و ما آن را آهنگ خوانده‌ایم، چنان‌که نوشته‌های دیالیز می‌خوانند. با خواندن سخت‌گیرانه سند، دوز مجاز <strong>تمام</strong> جلسه <span class="math inline">\(5\times70=350\ \mathrm{EU}\)</span> و نگه‌داشت لازم ۹۸٫۸ درصد می‌شود، نه ۹۵٫۳ درصد.</p></li>
+<li><p>اگر کسر <span class="math inline">\(\eta\)</span> از اندوتوکسین عرضه‌شده از غشا بگذرد، شرط ایمنی <span class="math inline">\(\eta\,E_{\text{عرضه}}\le E_{\text{مجاز}}\)</span> است. پس غشا باید دست‌کم این کسر را نگه دارد:</p></li>
+</ol>
+<p><span id="eq-ch16-retain"><span class="math display">\[
+1-\eta\ \ge\ 1-\frac{E_{\text{مجاز}}}{E_{\text{عرضه}}}
+\tag{16.12}\]</span></span></p>
+<p>عددها را در <a href="#fig-ch16-endotoxin" class="quarto-xref">شکل&nbsp;<span>16.6</span></a> می‌بینید.</p>
+<div id="fig-ch16-endotoxin" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-endotoxin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-endotoxin.svg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-endotoxin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.6: سه کیفیت مایع <a href="#tbl-ch16-endotoxin" class="quarto-xref">جدول&nbsp;<span>16.4</span></a> در یک جلسه چهارساعته، در برابر آستانه <span class="math inline">\(1400\)</span> واحد. با آبی که درست روی حد <span class="math inline">\(0.25\ \mathrm{EU/mL}\)</span> باشد، عرضه <span class="math inline">\(30\,000\)</span> واحد است، پس غشا باید دست‌کم ۹۵ درصد آن را نگه دارد.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-ch16-endotoxin" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-endotoxin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.4: بودجه اندوتوکسین یک جلسه چهارساعته برای بیمار ۷۰ کیلوگرمی، از <a href="#eq-ch16-offered" class="quarto-xref">معادله&nbsp;<span>16.10</span></a> و <a href="#eq-ch16-allowed" class="quarto-xref">معادله&nbsp;<span>16.11</span></a>
+</figcaption>
+<div aria-describedby="tbl-ch16-endotoxin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 53%">
+<col style="width: 14%">
+<col style="width: 17%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کیفیت مایع</th>
+<th style="text-align: center;"><span class="math inline">\(c_E\)</span> (<span class="math inline">\(\mathrm{EU/mL}\)</span>)</th>
+<th style="text-align: center;">عرضه یک جلسه (<span class="math inline">\(\mathrm{EU}\)</span>)</th>
+<th style="text-align: center;">کمترین نگه‌داشت</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>آب استاندارد قدیمی‌تر آمریکا</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: center;">۲۴۰٬۰۰۰</td>
+<td style="text-align: center;">۹۹٫۴٪</td>
+</tr>
+<tr class="even">
+<td>آب دیالیز، استاندارد بین‌المللی</td>
+<td style="text-align: center;">۰٫۲۵</td>
+<td style="text-align: center;">۳۰٬۰۰۰</td>
+<td style="text-align: center;">۹۵٫۳٪</td>
+</tr>
+<tr class="odd">
+<td>مایع دیالیز فوق‌خالص</td>
+<td style="text-align: center;">۰٫۰۳</td>
+<td style="text-align: center;">۳٬۶۰۰</td>
+<td style="text-align: center;">۶۱٫۱٪</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>این حساب چه چیزی را نشان نمی‌دهد.</strong> نه اینکه بیمار واقعاً این مقدار را می‌گیرد: بخش بزرگی از اندوتوکسین در خود غشا می‌ماند یا اصلاً عبور نمی‌کند. نه اینکه زیر آستانه هیچ اتفاقی نمی‌افتد: آستانه <span class="math inline">\(5\ \mathrm{EU/kg}\)</span> از دنیای تزریق آمده است و برای دیالیز قاعده قانونی نیست. آنچه نشان می‌دهد این است که فاصله میان آب استاندارد و آستانه تب‌زایی کمی بیش از یک مرتبه بزرگی است (۲۱ برابر)، و این فاصله را غشای دیالیزور پر می‌کند، نه تصفیه‌خانه.</p>
+<p>پس این ۹۵ درصد برای ما <strong>مشخصه خریدنی نیست</strong>؛ معنی آن این است که حد <span class="math inline">\(0.25\ \mathrm{EU/mL}\)</span> در آبی که تصفیه‌خانه ما می‌سازد، نگه‌داشت غشا را از پیش فرض گرفته است. کار ما نگه داشتن آب زیر آن حد است.</p>
+</section>
+<section id="پس-غشا-را-دستکم-نگیریم-ولی-تنها-سد-نگذاریم" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="پس-غشا-را-دستکم-نگیریم-ولی-تنها-سد-نگذاریم">پس غشا را دست‌کم نگیریم، ولی تنها سد نگذاریم</h5>
+<p>تا دهه‌ها غشای دیالیزور را سدی کامل در برابر باکتری و اندوتوکسین می‌دانستند. راهنمای بریتانیایی می‌نویسد که این آسودگی با مطالعه‌های آزمایشگاهی پایان یافت: غشاهای سالم هم به فراورده‌های باکتریایی نفوذپذیرند. همان راهنما می‌افزاید که ضخامت غشا و توان جذب آن از اندازه منفذ مهم‌تر است؛ پس غشای نازک سلولزی کم‌شار لزوماً ایمن‌تر از غشای ضخیم مصنوعی پرشار نیست <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span>. سند آمریکایی هم می‌گوید روشن است که اندوتوکسین و تکه‌های آن از غشاهای کم‌شار و پرشار می‌گذرند <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>.</p>
+</section>
+<section id="حدها-و-اختلافی-که-میانشان-هست" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="حدها-و-اختلافی-که-میانشان-هست">حدها، و اختلافی که میانشان هست</h5>
+<div id="tbl-ch16-micro" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-micro-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.5: حدهای میکروبی. در سند بین‌المللی سطح اقدام نصف حد است؛ در دفترچه بازرسی <span class="math inline">\(50\ \mathrm{CFU/mL}\)</span> و <span class="math inline">\(1\ \mathrm{EU/mL}\)</span> است.
+</figcaption>
+<div aria-describedby="tbl-ch16-micro-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 36%">
+<col style="width: 22%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>مایع</th>
+<th style="text-align: center;">شمار باکتری</th>
+<th style="text-align: center;">اندوتوکسین</th>
+<th>منشأ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>آب دیالیز</td>
+<td style="text-align: center;"><span class="math inline">\(&lt;100\ \mathrm{CFU/mL}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&lt;0.25\ \mathrm{EU/mL}\)</span></td>
+<td>استاندارد بین‌المللی <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span></td>
+</tr>
+<tr class="even">
+<td>آب دیالیز</td>
+<td style="text-align: center;"><span class="math inline">\(&lt;200\ \mathrm{CFU/mL}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&lt;2\ \mathrm{EU/mL}\)</span></td>
+<td>استاندارد ۲۰۰۴ آمریکا <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>مایع دیالیز استاندارد</td>
+<td style="text-align: center;"><span class="math inline">\(&lt;100\ \mathrm{CFU/mL}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&lt;0.25\ \mathrm{EU/mL}\)</span></td>
+<td>استاندارد بین‌المللی <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span></td>
+</tr>
+<tr class="even">
+<td>مایع دیالیز فوق‌خالص</td>
+<td style="text-align: center;"><span class="math inline">\(&lt;0.1\ \mathrm{CFU/mL}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(&lt;0.03\ \mathrm{EU/mL}\)</span></td>
+<td>هر دو سند</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>دو سطر نخست با هم ناسازگارند و این اختلاف را پنهان نمی‌کنیم: دفترچه بازرسی متن استانداردی از سال ۲۰۰۴ را بازچاپ می‌کند که از نظر قانونی پذیرفته شده است، و راهنمای بریتانیایی جدول استاندارد بین‌المللی ۲۰۱۵ را می‌آورد. هر دو سند عمومی‌اند و ما هر دو را خوانده‌ایم. برای طراحی، عدد سخت‌گیرتر را می‌گیریم.</p>
+<p>سطح اقدام، که <a href="31-dialysis-system.html" class="quarto-xref"><span>فصل 31</span></a> آن را می‌سازد، هم در هر دو سند هست و منطق روشنی دارد. کشت ۴۸ ساعت وقت می‌برد و باکتری در این مدت زیاد می‌شود، پس اگر تا رسیدن به حد صبر کنیم، دیر است. سطح اقدام نقطه‌ای است که در آن گندزدایی و نمونه‌گیری دوباره شروع می‌شود، نه نقطه توقف درمان <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>.</p>
+<p>زمان کشت به روش آن بستگی دارد. این ۴۸ ساعت برای روش آمریکایی در ۳۵ درجه سلسیوس است <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>. راهنمای بریتانیایی دست‌کم ۷ روز در ۱۷ تا ۲۳ درجه می‌خواهد <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span>، چون بخشی از باکتری‌های آب کند رشد می‌کنند و در کشت کوتاه دیده نمی‌شوند. پس شمارش‌های این دو روش را نباید با هم مقایسه کرد.</p>
+<p><strong>مایع دیالیز فوق‌خالص</strong> (<span class="ltr" dir="ltr">ultrapure dialysis fluid</span>) را با فیلترهای نگه‌دارنده اندوتوکسین، درون خود دستگاه دیالیز، از مایع استاندارد می‌سازند. مرور ۲۰۲۵ می‌گوید توصیه می‌شود این فیلترها دست‌کم چهار مرتبه بزرگی برای باکتری و دو مرتبه بزرگی برای اندوتوکسین کاهش بدهند تا از مایع استاندارد، مایع فوق‌خالص بسازند <span class="citation" data-cites="catapano2025">(<a href="#ref-catapano2025" role="doc-biblioref">Catapano و همکاران 2025</a>)</span>. این کار بیرون از مرز طراحی ماست: تصفیه‌خانه ما آب دیالیز می‌سازد و فیلتر پایانی در دستگاه بیمار است.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>اندوتوکسین تکه دیواره باکتری مرده است، گرما و گندزدایی آن را از میان نمی‌برند و از غشای دیالیزور می‌گذرد؛ پس حد آن را باید در خود آب پایین نگه داشت، نه با کشتن باکتری در پایان خط.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس اندوتوکسین
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. چرا کشت منفی آب، نبودن اندوتوکسین را ثابت نمی‌کند؟</p>
+<p>۲. سطح اقدام چرا زیر حد مجاز گذاشته می‌شود؟</p>
+<p>۳. برای بیمار ۵۰ کیلوگرمی و جلسه سه‌ساعته، دوز مجاز چند واحد است و با آب <span class="math inline">\(0.25\ \mathrm{EU/mL}\)</span> کمترین نگه‌داشت لازم چقدر می‌شود؟</p>
+</div>
+</div>
+<p>تا اینجا دانستیم آب چه باید باشد. درس بعد می‌پرسد چقدر از آن لازم است و در کدام ساعت‌های روز.</p>
+</section>
+</section>
+<section id="sec-ch16-f-demand" class="level2" data-number="16.7">
+<h2 data-number="16.7" class="anchored" data-anchor-id="sec-ch16-f-demand"><span class="header-section-number">16.7</span> تقاضای آب واحد دیالیز در شبانه‌روز</h2>
+<p>نیلوفر برنامه واحد دیالیز را روی کاغذ می‌کشد: ۲۴ تخت، هر کدام با یک دستگاه دیالیز، و در سال طراحی سه نوبت در شبانه‌روز. نوبت‌ها ساعت ۶، ۱۱ و ۱۶ شروع می‌شوند؛ هر جلسه چهار ساعت است و یک ساعت میان دو نوبت برای شست‌وشوی دستگاه و تعویض بیمار می‌ماند. تخت، دستگاه و شیر آب آن را روی هم یک <strong>ایستگاه دیالیز</strong> (<span class="ltr" dir="ltr">dialysis station</span>) می‌نامند. او می‌پرسد تصفیه‌خانه باید روزی چند متر مکعب بسازد.</p>
+<p>پاسخ «حاصل‌ضرب چند عدد» است، ولی باید دانست کدام عددها در کدام حاصل‌ضرب می‌آیند، چون دو پرسش جدا در کار است: <strong>چقدر در شبانه‌روز</strong> (اندازه مخزن و ظرفیت روزانه) و <strong>چقدر در پرمصرف‌ترین ساعت</strong> (اندازه پمپ و لوله).</p>
+<section id="از-یک-جلسه-تا-یک-روز" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="از-یک-جلسه-تا-یک-روز">از یک جلسه تا یک روز</h5>
+<p>آب یک جلسه را در <a href="#eq-ch16-volume" class="quarto-xref">معادله&nbsp;<span>16.1</span></a> ساختیم. با شست‌وشو:</p>
+<p><span id="eq-ch16-pertreatment"><span class="math display">\[
+V_{tr}=\dot V_d\,t_{tr}+V_r=120+20=140\ \mathrm L
+\tag{16.13}\]</span></span></p>
+<p>که در آن <span class="math inline">\(V_r\)</span> آب شست‌وشو و گندزدایی یک دستگاه میان دو بیمار است. شمار جلسه‌های یک روز، حاصل‌ضرب شمار تخت‌ها <span class="math inline">\(n_b\)</span> در شمار نوبت‌ها <span class="math inline">\(n_{sh}\)</span> است، چون در هر نوبت هر تخت یک بیمار دارد:</p>
+<p><span id="eq-ch16-treatments"><span class="math display">\[
+n_{tr}=n_b\,n_{sh}=24\times3=72
+\tag{16.14}\]</span></span></p>
+<p>پس آب شبانه‌روز:</p>
+<p><span id="eq-ch16-day"><span class="math display">\[
+V_{\text{روز}}=n_{tr}\,V_{tr}=72\times140=10\,080\ \mathrm L=10.08\ \mathrm{m^3/d}
+\tag{16.15}\]</span></span></p>
+<p><strong>وارسی با بیرون.</strong> در دو واحد دیالیز استرالیا، آبِ تصفیه‌شده‌ای که از حلقه توزیع به دستگاه‌ها می‌رسد روزی <span class="math inline">\(3.26\ \mathrm{m^3}\)</span> برای حدود ۲۰ جلسه است، یعنی نزدیک ۱۶۰ لیتر بر جلسه <span class="citation" data-cites="barraclough2024">(<a href="#ref-barraclough2024" role="doc-biblioref">Barraclough و همکاران 2024</a>)</span>. فرض ۱۴۰ لیتری ما ۱۴ درصد کمتر است؛ با ۱۶۰ لیتر، روز طراحی <span class="math inline">\(72\times0.160=11.5\ \mathrm{m^3/d}\)</span> می‌شد، که هنوز درون حالت زیاد همین درس است. آنچه این وارسی نشان نمی‌دهد: آن دو واحد برنامه، دستگاه و شیوه شست‌وشوی خود را دارند.</p>
+<p>در روز افتتاح، واحد دو نوبت کار می‌کند و همین رابطه <span class="math inline">\(6.72\ \mathrm{m^3/d}\)</span> می‌دهد. برای سنجش حساسیت، حالت کم (۱۸ تخت، دو نوبت) <span class="math inline">\(5.04\)</span> و حالت زیاد (۳۰ تخت، سه نوبت) <span class="math inline">\(12.60\ \mathrm{m^3/d}\)</span> می‌دهد. <a href="28-ro-sizing.html" class="quarto-xref"><span>فصل 28</span></a> حالت زیاد را به کار می‌برد تا ببیند اسمز معکوس تا کجا پاسخ می‌دهد.</p>
+</section>
+<section id="پرمصرفترین-ساعت" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="پرمصرفترین-ساعت">پرمصرف‌ترین ساعت</h5>
+<p>در ساعتی که یک نوبت در جریان است، دستگاه هر تخت پیوسته دیالیزات می‌سازد. پس دبی همه دستگاه‌ها با هم:</p>
+<p><span id="eq-ch16-peak"><span class="math display">\[
+\dot V_{\text{واحد}}=n_b\,\dot V_d=24\times0.5\ \mathrm{\frac{L}{min}}=12\ \mathrm{\frac{L}{min}}=0.72\ \mathrm{m^3/h}
+\tag{16.16}\]</span></span></p>
+<p>در <a href="#eq-ch16-treatments" class="quarto-xref">معادله&nbsp;<span>16.14</span></a> و <a href="#eq-ch16-peak" class="quarto-xref">معادله&nbsp;<span>16.16</span></a> یک <span class="math inline">\(n_b\)</span> دو کار جدا می‌کند: آنجا تخت‌هایی که در یک شبانه‌روز جلسه دارند، اینجا تخت‌هایی که در یک لحظه با هم کار می‌کنند. این دو فقط وقتی یک عددند که هر تخت در هر نوبت پر باشد — فرضی که چند خط پایین‌تر می‌آزماییم.</p>
+<p>در ساعت پس از هر نوبت، دستگاه‌ها دیالیزات نمی‌سازند ولی هر ۲۴ دستگاه شسته می‌شوند: <span class="math inline">\(24\times20=480\)</span> لیتر، یعنی <span class="math inline">\(0.48\ \mathrm{m^3}\)</span> در آن ساعت. <a href="#fig-ch16-profile" class="quarto-xref">شکل&nbsp;<span>16.7</span></a> شبانه‌روز را نشان می‌دهد.</p>
+<div id="fig-ch16-profile" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch16-profile-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch16-profile.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch16-profile-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;16.7: واحد دیالیز در ۱۲ ساعت از ۲۴ ساعت با دبی <span class="math inline">\(0.72\ \mathrm{m^3/h}\)</span> آب می‌گیرد و در سه ساعت شست‌وشو <span class="math inline">\(0.48\)</span>؛ شب‌ها هیچ. هر ستون، ساعتی که با آن عدد شروع می‌شود. میانگین شبانه‌روز <span class="math inline">\(0.42\ \mathrm{m^3/h}\)</span> است، یعنی لوله و پمپ باید برای ۱٫۷ برابر میانگین ساخته شوند.
+</figcaption>
+</figure>
+</div>
+<p><strong>وارسی:</strong> جمع همه ستون‌های <a href="#fig-ch16-profile" class="quarto-xref">شکل&nbsp;<span>16.7</span></a> باید همان <span class="math inline">\(10.08\ \mathrm{m^3}\)</span> باشد: سه نوبت، هر نوبت <span class="math inline">\(4\times0.72+0.48=3.36\)</span>، و <span class="math inline">\(3\times3.36=10.08\)</span>. دو راه از دو سو آمدند و به یک عدد رسیدند؛ آنچه این وارسی <strong>نمی‌آزماید</strong> ورودی‌هاست: اگر شمار تخت‌ها یا زمان جلسه عوض شود، هر دو راه با هم عوض می‌شوند.</p>
+</section>
+<section id="این-تقاضا-در-برابر-بقیه-بیمارستان" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="این-تقاضا-در-برابر-بقیه-بیمارستان">این تقاضا در برابر بقیه بیمارستان</h5>
+<p>تصفیه‌خانه اسمز معکوس این پروژه سه مشتری دارد: آب جبرانی مولدهای بخار، آبکشی ابزار در بخش استریل، و واحد دیالیز. تراوه کل بیمارستان در روز طراحی، با عددهای طرح نخست، <span class="math inline">\(20.63\ \mathrm{m^3/d}\)</span> است (<a href="28-ro-sizing.html" class="quarto-xref"><span>فصل 28</span></a>) و سهم مستقیم واحد دیالیز از آن</p>
+<p><span class="math display">\[
+\frac{10.08}{20.63}=0.489
+\]</span></p>
+<p>یعنی نزدیک نیمی از کل است. ولی سهم واقعی از این هم بزرگ‌تر است: گذر دوم، یعنی اسمز معکوسی که تراوه گذر نخست را دوباره تصفیه می‌کند، فقط برای دیالیز است و شورابه آن، <span class="math inline">\(5.13\ \mathrm{m^3/d}\)</span>، هم از همین تراوه برداشته می‌شود (<a href="31-dialysis-system.html" class="quarto-xref"><span>فصل 31</span></a>). با آن و با ۳ درصد تلفات حلقه، دیالیز <span class="math inline">\((10.08+5.13)\times1.03=15.7\ \mathrm{m^3/d}\)</span>، یعنی حدود سه‌چهارم تراوه گذر نخست را می‌برد.</p>
+<p>این سهم، تصمیم بزرگ معماری سامانه را توضیح می‌دهد: دیالیز، نه بخار، اندازه تصفیه‌خانه را تعیین می‌کند. آب جبرانی مولدهای بخار در همین روز فقط <span class="math inline">\(0.65\ \mathrm{m^3/d}\)</span> (بازنگری‌شده <span class="math inline">\(0.77\)</span>) است، یعنی حدود یک پانزدهم سهم دیالیز.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>سه عددی که با هم اشتباه می‌شوند
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(10.08\ \mathrm{m^3/d}\)</span> آبی است که <strong>واحد دیالیز می‌گیرد</strong>. آبی که <strong>تصفیه‌خانه از گذر نخست می‌سازد</strong> بیشتر است، چون گذر دوم شورابه دارد و حلقه توزیع هم تلفات دارد (<a href="31-dialysis-system.html" class="quarto-xref"><span>فصل 31</span></a>). و آب خامی که <strong>به تصفیه‌خانه وارد می‌شود</strong> باز هم بیشتر است، چون شورابه گذر نخست، شست‌وشوی فیلتر و احیای سختی‌گیر هم آب می‌برند (<a href="27-pretreatment.html" class="quarto-xref"><span>فصل 27</span></a>). در این کتاب هر سه عدد نام جدا دارند.</p>
+</div>
+</div>
+</section>
+<section id="آنچه-این-مدل-ساده-میگیرد" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="آنچه-این-مدل-ساده-میگیرد">آنچه این مدل ساده می‌گیرد</h5>
+<p>سه ساده‌سازی در کارند. دوتای نخست عدد را کمی بزرگ‌تر از واقع می‌کنند و سومی کمی کوچک‌تر، پس همه به سود احتیاط نیستند. نخست، همه ۲۴ تخت در تمام چهار ساعت پر فرض شده‌اند؛ در واحد واقعی گاهی تختی خالی است، پس عدد ما کمی بالاست. دوم، مایع غلیظ دیالیز، که چند درصد حجم دیالیزات است، در این حساب هم آب شمرده شده است؛ این هم عدد را کمی بالا می‌برد. سوم، و در جهت دیگر، بیمار اورژانسی و جلسه‌های اضافه شمرده نشده‌اند. اگر برنامه واحد چنین جلسه‌هایی دارد، آن‌ها را به شمار جلسه‌های روز بیفزایید.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس تقاضا
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. کدام عدد اندازه پمپ حلقه دیالیز را تعیین می‌کند: <span class="math inline">\(10.08\ \mathrm{m^3/d}\)</span> یا <span class="math inline">\(0.72\ \mathrm{m^3/h}\)</span>؟</p>
+<p>۲. چرا تقاضای ساعت پس از هر نوبت کمتر از ساعت‌های نوبت است، با اینکه همه دستگاه‌ها کار می‌کنند؟</p>
+<p>۳. اگر واحد به چهار نوبت سه‌ساعته برود و دبی دیالیزات همان بماند، آب شبانه‌روز بیشتر می‌شود یا کمتر؟ پرمصرف‌ترین ساعت چطور؟</p>
+</div>
+</div>
+<p>عددهای این درس از فرض‌های ماست و فرض را می‌شود عوض کرد. ولی حدهای درس‌های پیش از سند می‌آیند. درس بعد می‌پرسد کدام سند، و چه کسی آن را خوانده است.</p>
+</section>
+</section>
+<section id="sec-ch16-g-sources" class="level2" data-number="16.8">
+<h2 data-number="16.8" class="anchored" data-anchor-id="sec-ch16-g-sources"><span class="header-section-number">16.8</span> کدام عدد را خودمان خوانده‌ایم؟</h2>
+<p>جدول‌های حد در درس‌های پیش ده‌ها عدد داشتند. اگر از شما بپرسند «این ۰٫۰۱ را از کجا آورده‌اید؟»، پاسخ «از استاندارد» کافی نیست. کدام استاندارد، کدام ویرایش، و آیا خودتان آن را باز کرده‌اید؟</p>
+<section id="زنجیرهای-که-باید-نام-ببریم" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="زنجیرهای-که-باید-نام-ببریم">زنجیره‌ای که باید نام ببریم</h5>
+<p>استانداردهای بین‌المللی آب دیالیز پولی‌اند و این کتاب متن آن‌ها را باز نکرده است. ولی دو سند <strong>عمومی</strong> هست که همان جدول‌ها را بازچاپ می‌کند و ما هر دو را خوانده‌ایم:</p>
+<ul>
+<li><strong>راهنمای انجمن کلیه بریتانیا و انجمن تکنولوژیست‌های کلیه (۲۰۱۶)</strong>، که جدول‌های استاندارد بین‌المللی ۲۰۱۵ را عیناً می‌آورد و می‌گوید از کدام بند گرفته است <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span>. حدهای شیمیایی و میکروبی این فصل از اینجاست.</li>
+<li><strong>دفترچه بازرسی مراکز دیالیز در آمریکا (نسخه ۲۰۲۶)</strong>، که استاندارد ملی ۲۰۰۴ را، همان‌طور که در مقررات فدرال پذیرفته شده است، همراه با توضیح کمیته تدوین بازچاپ می‌کند <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>. دلیل‌های پشت حدها، شرط‌های بستر کربن و سطح‌های اقدام از اینجاست.</li>
+</ul>
+<div id="tbl-ch16-chain" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-chain-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.6: هر دسته عدد، با سندی که خوانده‌ایم و سندی که آن سند نقل می‌کند
+</figcaption>
+<div aria-describedby="tbl-ch16-chain-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>عددهای این فصل</th>
+<th>سندی که ما باز کرده‌ایم</th>
+<th>آنچه آن سند نقل می‌کند</th>
+<th>وضعیت</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>حدهای شیمیایی و میکروبی آب و مایع دیالیز</td>
+<td>راهنمای ۲۰۱۶ بریتانیا</td>
+<td>استاندارد بین‌المللی ۲۰۱۵</td>
+<td>نقل‌شده؛ اصل وارسی نشده</td>
+</tr>
+<tr class="even">
+<td>حدهای قدیمی‌تر، سطح‌های اقدام، دلیل‌ها و شرط‌های کربن</td>
+<td>دفترچه بازرسی ۲۰۲۶ آمریکا</td>
+<td>استاندارد ملی ۲۰۰۴</td>
+<td>نقل‌شده؛ اصل وارسی نشده</td>
+</tr>
+<tr class="odd">
+<td>آستانه دوز تب‌زا و یکای اندوتوکسین</td>
+<td>راهنمای بازرسی سازمان غذا و دارو</td>
+<td>—</td>
+<td>خوانده‌شده</td>
+</tr>
+<tr class="even">
+<td>آب نوشیدنی بزرگسال و رفتار آلومینیم</td>
+<td>برگه اطلاعات سازمان جهانی بهداشت</td>
+<td>—</td>
+<td>خوانده‌شده</td>
+</tr>
+<tr class="odd">
+<td>حجم آب هفته بیمار، رویداد وایومینگ، پیشنهاد آلومینیم</td>
+<td>مقاله‌های مرور و گزارش موردی</td>
+<td>—</td>
+<td>خوانده‌شده</td>
+</tr>
+<tr class="even">
+<td>فرض‌های واحد دیالیز و مدل انباشت</td>
+<td>—</td>
+<td>—</td>
+<td>فرض این کتاب، یا مقدار رایجی که با منبع وارسی نشده است</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>پس زنجیره چنین است: ما راهنما و دفترچه را خوانده‌ایم؛ آن‌ها استاندارد را نقل کرده‌اند؛ ما استاندارد را نخوانده‌ایم. هر جا این فصل عددی از این دو سند آورده، همین زنجیره پشت آن است. اگر فردا استاندارد تازه‌ای بیاید، این عددها باید دوباره خوانده شوند.</p>
+</section>
+<section id="جایی-که-دو-سند-عمومی-با-هم-ناسازگارند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="جایی-که-دو-سند-عمومی-با-هم-ناسازگارند">جایی که دو سند عمومی با هم ناسازگارند</h5>
+<p><a href="#tbl-ch16-micro" class="quarto-xref">جدول&nbsp;<span>16.5</span></a> را دوباره ببینید. برای شمار باکتری و اندوتوکسین در آب، دفترچه بازرسی <span class="math inline">\(200\ \mathrm{CFU/mL}\)</span> و <span class="math inline">\(2\ \mathrm{EU/mL}\)</span> می‌گوید و راهنمای بریتانیایی <span class="math inline">\(100\)</span> و <span class="math inline">\(0.25\)</span>. این تناقض نیست؛ دو سند از دو زمان‌اند. دفترچه بازرسی متنی را بازچاپ می‌کند که از سال ۲۰۰۸ در مقررات پذیرفته شده و از آن پس عوض نشده است، و خودش هم می‌افزاید که مراکز می‌توانند با سیاست داخلی الزام سخت‌گیرانه‌تری بپذیرند <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span>.</p>
+<p>تصمیم این کتاب: <strong>عدد سخت‌گیرتر</strong>. دلیل آن هم در همین فصل ساخته شد. <a href="#tbl-ch16-endotoxin" class="quarto-xref">جدول&nbsp;<span>16.4</span></a> نشان داد با <span class="math inline">\(2\ \mathrm{EU/mL}\)</span> بودجه یک جلسه <span class="math inline">\(240\,000\)</span> واحد می‌شود، یعنی ۱۷۰ برابر آستانه تب‌زایی، و با <span class="math inline">\(0.25\)</span> این نسبت به ۲۱ می‌رسد. نگه‌داشت غشا در هر دو حالت لازم است، ولی در حالت دوم حاشیه بیشتری برای خطای اندازه‌گیری می‌ماند.</p>
+</section>
+<section id="چه-چیزی-را-نخواندهایم" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چه-چیزی-را-نخواندهایم">چه چیزی را نخوانده‌ایم</h5>
+<p>سه چیز، و همه را در <a href="#sec-ch16-data" class="quarto-xref"><span>بخش 16.13</span></a> آورده‌ایم:</p>
+<ul>
+<li>متن استانداردهای بین‌المللی آب دیالیز، مایع دیالیز و مدیریت کیفیت آن‌ها؛</li>
+<li>هر مقرره رسمی افغانستان یا ایران درباره آب دیالیز. هیچ سند ملی باز نشده است، پس این فصل هیچ ادعایی درباره الزام قانونی در این دو کشور ندارد؛</li>
+<li>هیچ تحلیل آبی از یک واحد دیالیز واقعی در هرات. آب چاه پروژه (<a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a>) ساختگی است.</li>
+</ul>
+<p>و سه عدد با منبع وارسی نشده‌اند: کلیرانس دیالیزور <span class="math inline">\(0.15\ \mathrm{L/min}\)</span>، حجم مخزن بدن <span class="math inline">\(V_b=35\ \mathrm L\)</span> و کسر صافش‌پذیر <span class="math inline">\(f_u=0.2\)</span> در <a href="#sec-ch16-c-transfer" class="quarto-xref"><span>بخش 16.4</span></a>؛ منشأ هر سه در <a href="#sec-ch16-data" class="quarto-xref"><span>بخش 16.13</span></a> آمده است. نتیجه‌ای که به این سه بستگی ندارد، فقط سقف <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a> است؛ منحنی <a href="#fig-ch16-uptake" class="quarto-xref">شکل&nbsp;<span>16.5</span></a> به هر سه بستگی دارد.</p>
+</section>
+<section id="چرا-این-کار-مهم-است" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-این-کار-مهم-است">چرا این کار مهم است</h5>
+<p><a href="#sec-ch16-c-transfer" class="quarto-xref"><span>بخش 16.4</span></a> نشان داد حد مجاز با «بی‌خطر» یکی نیست و مرور بالینی برزیل برای آلومینیم عددی برابر یک‌سوم حد پیشنهاد می‌کند <span class="citation" data-cites="oliveira2021">(<a href="#ref-oliveira2021" role="doc-biblioref">Oliveira و همکاران 2021</a>)</span>. کسی که منشأ عدد خود را می‌داند، می‌تواند بپرسد «این حد از چه سالی است و بر چه داده‌ای ایستاده؟». کسی که عدد را از جدولی بی‌نام گرفته است، نمی‌تواند.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>هر حد در این فصل با نام سندی می‌آید که ما خودمان باز کرده‌ایم؛ جایی که فقط نقل‌قولی از یک استاندارد پولی در دست داریم، زنجیره نقل با نام گفته می‌شود و عدد را «وارسی نشده» می‌شماریم.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید: درس منشأ
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>۱. تفاوت «سندی که خوانده‌ایم» و «استانداردی که آن سند نقل کرده است» در عمل چه اثری دارد؟</p>
+<p>۲. چرا این کتاب از دو عدد ناسازگار، سخت‌گیرتر را برمی‌دارد؟</p>
+<p>۳. اگر فردا متن استاندارد بین‌المللی را به دست آوردید، کدام جدول‌های این فصل را باید دوباره بخوانید؟</p>
+</div>
+</div>
+<p>حالا همه تکه‌ها را داریم: حجم، حد، انتقال، کلر، اندوتوکسین، تقاضا و منشأ. مثال‌ها آن‌ها را روی موردهای تازه به کار می‌برند.</p>
+</section>
+</section>
+<section id="sec-ch16-examples" class="level2" data-number="16.9">
+<h2 data-number="16.9" class="anchored" data-anchor-id="sec-ch16-examples"><span class="header-section-number">16.9</span> مثال‌های حل‌شده</h2>
+<p>مثال نخست کامل است. در مثال دوم گام آخر با شماست. مثال سوم فقط نقشه راه و پاسخ را دارد.</p>
+<div id="exm-ch16-chloramine" class="theorem example">
+<p><span class="theorem-title"><strong>مثال 16.1 (شهر از کلر به کلرامین می‌رود)</strong></span> <strong>پرسش.</strong> شرکت آب شهر اعلام می‌کند از این هفته به جای کلر آزاد، کلرامین به کار می‌برد و کلر کل خوراک به <span class="math inline">\(1.2\ \mathrm{mg/L}\)</span> می‌رسد. تکنسین واحد دیالیز صبح روز بعد از شیر نمونه‌برداری <strong>پس از بستر کربن دوم</strong> نمونه می‌گیرد و <span class="math inline">\(0.3\ \mathrm{mg/L}\)</span> کلر کل می‌بیند. در یک جلسه چهارساعته چه جرمی اکسنده به دیالیزور می‌رسد، و این عدد چند برابر حالت مجاز است؟ چه باید کرد؟</p>
+<p><strong>پاسخ.</strong> جرم از <a href="#eq-ch16-oxidant" class="quarto-xref">معادله&nbsp;<span>16.9</span></a> می‌آید، <span class="math inline">\(m=c\,V_d\)</span>، با <span class="math inline">\(V_d=120\ \mathrm L\)</span> از <a href="#eq-ch16-volume" class="quarto-xref">معادله&nbsp;<span>16.1</span></a>:</p>
+<p><span class="math display">\[
+\begin{aligned}
+m_{\text{اندازه‌گیری‌شده}}&amp;=0.3\ \mathrm{\frac{mg}{L}}\times120\ \mathrm L=36\ \mathrm{mg}\\
+m_{\text{حد مجاز}}&amp;=0.1\ \mathrm{\frac{mg}{L}}\times120\ \mathrm L=12\ \mathrm{mg}\\
+\frac{m_{\text{اندازه‌گیری‌شده}}}{m_{\text{حد}}}&amp;=\frac{0.3}{0.1}=3
+\end{aligned}
+\]</span></p>
+<p>پس سه برابر حد. نسبت جرم‌ها همان نسبت غلظت‌هاست، چون حجم در هر دو یکی است؛ حساب جرم برای این است که اندازه مقدار را حس کنیم.</p>
+<p><strong>تفسیر.</strong> عدد پس از بستر <strong>دوم</strong> گرفته شده است، یعنی هر دو بستر از کار افتاده‌اند؛ اگر نمونه‌گیری فقط میان دو بستر انجام می‌شد، این حالت زودتر دیده می‌شد. دو کار لازم است: کربن هر دو بستر تعویض شود، چون تا آن وقت آب شرط <a href="#tbl-ch16-limits" class="quarto-xref">جدول&nbsp;<span>16.2</span></a> را ندارد؛ و آزمون کلر کل به روزانه یا هر نوبت برده شود، چون کلر کل خوراک از <span class="math inline">\(1.0\ \mathrm{mg/L}\)</span> گذشته است <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span>. تصمیم درباره ادامه یا توقف درمان، تصمیم پزشکی است و این کتاب در آن وارد نمی‌شود؛ آنچه مهندس می‌گوید این است که آب کنونی شرط را ندارد.</p>
+</div>
+<div id="exm-ch16-endotoxin-budget" class="theorem example">
+<p><span class="theorem-title"><strong>مثال 16.2 (بودجه اندوتوکسین یک جلسه بلند)</strong></span> <strong>پرسش.</strong> بیمار ۹۰ کیلوگرمی، جلسه پنج‌ساعته، دبی دیالیزات <span class="math inline">\(0.5\ \mathrm{L/min}\)</span>. دستگاه با فیلتر پایانی، مایع فوق‌خالص با <span class="math inline">\(0.03\ \mathrm{EU/mL}\)</span> می‌سازد. دوز مجاز و دوز عرضه‌شده چقدر است؟</p>
+<p><strong>پاسخ.</strong> نخست حجم، از <a href="#eq-ch16-volume" class="quarto-xref">معادله&nbsp;<span>16.1</span></a>:</p>
+<p><span class="math display">\[
+V_d=0.5\times(5\times60)=150\ \mathrm L
+\]</span></p>
+<p>دوز مجاز از <a href="#eq-ch16-allowed" class="quarto-xref">معادله&nbsp;<span>16.11</span></a> و دوز عرضه‌شده از <a href="#eq-ch16-offered" class="quarto-xref">معادله&nbsp;<span>16.10</span></a>:</p>
+<p><span class="math display">\[
+\begin{aligned}
+E_{\text{مجاز}}&amp;=k_E\,m_b\,t_{tr}=5\ \mathrm{\frac{EU}{kg\,h}}\times90\ \mathrm{kg}\times5\ \mathrm h=2250\ \mathrm{EU}\\
+E_{\text{عرضه}}&amp;=1000\times0.03\times150=4500\ \mathrm{EU}
+\end{aligned}
+\]</span></p>
+<p><strong>گام شما.</strong> کمترین کسری که غشا باید نگه دارد چقدر است، و چرا این عدد از ۹۵٫۳ درصدِ سطر آب دیالیز در <a href="#tbl-ch16-endotoxin" class="quarto-xref">جدول&nbsp;<span>16.4</span></a> کمتر است؟ (پاسخ در <a href="#sec-ch16-solutions" class="quarto-xref"><span>بخش 16.12</span></a>)</p>
+</div>
+<div id="exm-ch16-other-unit" class="theorem example">
+<p><span class="theorem-title"><strong>مثال 16.3 (واحدی با برنامه دیگر)</strong></span> <strong>پرسش.</strong> واحد دیگری ۳۰ تخت دارد، سه نوبت کار می‌کند، جلسه‌ها سه‌ونیم‌ساعته‌اند و دبی دیالیزات <span class="math inline">\(0.45\ \mathrm{L/min}\)</span> است؛ شست‌وشوی هر دستگاه همان ۲۰ لیتر. آب شبانه‌روز و پرمصرف‌ترین ساعت چقدر است؟</p>
+<p><strong>نقشه راه.</strong> <a href="#eq-ch16-pertreatment" class="quarto-xref">معادله&nbsp;<span>16.13</span></a> برای یک جلسه، <a href="#eq-ch16-treatments" class="quarto-xref">معادله&nbsp;<span>16.14</span></a> برای شمار جلسه‌ها، <a href="#eq-ch16-day" class="quarto-xref">معادله&nbsp;<span>16.15</span></a> برای شبانه‌روز و <a href="#eq-ch16-peak" class="quarto-xref">معادله&nbsp;<span>16.16</span></a> برای ساعت اوج.</p>
+<p><strong>پاسخ.</strong></p>
+<p><span class="math display">\[
+\begin{aligned}
+V_{tr}&amp;=0.45\times210+20=114.5\ \mathrm L\\
+n_{tr}&amp;=30\times3=90\\
+V_{\text{روز}}&amp;=90\times114.5=10\,305\ \mathrm L=10.31\ \mathrm{m^3/d}\\
+\dot V_{\text{واحد}}&amp;=30\times0.45\times\frac{60}{1000}=0.81\ \mathrm{m^3/h}
+\end{aligned}
+\]</span></p>
+<p><strong>تفسیر.</strong> آب شبانه‌روز تقریباً همان واحد پروژه است (<span class="math inline">\(10.08\)</span>)، ولی ساعت اوج ۱۲ درصد بزرگ‌تر. تخت بیشتر با جلسه کوتاه‌تر، همان حجم روزانه را با دبی لحظه‌ای بزرگ‌تر می‌خواهد: مخزن همان اندازه می‌ماند، پمپ و لوله بزرگ‌تر می‌شوند.</p>
+</div>
+</section>
+<section id="sec-ch16-summary" class="level2" data-number="16.10">
+<h2 data-number="16.10" class="anchored" data-anchor-id="sec-ch16-summary"><span class="header-section-number">16.10</span> جمع‌بندی</h2>
+<p>پرسش آغاز فصل این بود: در یک هفته چند لیتر آب فقط با یک دیواره از خون یک بیمار جدا می‌ماند، و این عدد حد مجاز آلاینده‌ها را چقدر سخت‌تر می‌کند؟</p>
+<p>پاسخ: <strong>۳۶۰ لیتر در هفته</strong>، در برابر ۱۴ لیتری که یک بزرگسال در همان هفته می‌نوشد، یعنی <strong>۲۶ برابر</strong>. ولی حدها ۲۶ برابر سخت‌تر نیستند؛ از ۲ برابر (سرب) و ۲٫۵ برابر (سولفات) تا ۵۰ برابر (کلر کل) فرق می‌کنند، چون سه چیز دیگر هم عوض می‌شود: سد روده برای هر ماده کسر دیگری را می‌گذراند، غشای دیالیزور کسر بزرگ‌تری از مولکول کوچک را می‌گذراند، و راه خروج کلیوی بسته است. دوتای نخست در <a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a> آمدند؛ سومی در هیچ‌کدام از این دو رابطه نیست و خود را در <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a>، به صورت سقفی که پایین نمی‌آید، نشان می‌دهد.</p>
+<p>و پاسخ به برگه نیلوفر: <strong>نه</strong>. آبی که همه حدهای آشامیدن را دارد، برای ساختن دیالیزات مجاز نیست؛ آلومینیم آن باید دست‌کم ۹۵ درصد و کلر کل آن تا زیر <span class="math inline">\(0.1\ \mathrm{mg/L}\)</span> برداشته شود. واحد دیالیز باید تصفیه خود را داشته باشد.</p>
+<section id="آب-چاه-پروژه-یون-به-یون" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="آب-چاه-پروژه-یون-به-یون">آب چاه پروژه، یون به یون</h5>
+<p>همان پرسش را به آب چاه هرات (<a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a>) ببریم. برای هر یون، کمترین پس‌زنی لازم از <a href="#eq-ch16-needed" class="quarto-xref">معادله&nbsp;<span>16.5</span></a> می‌آید، <span class="math inline">\(R_{\text{لازم}}=1-c_{\text{حد}}/c_{\text{خوراک}}\)</span>.</p>
+<p>ستون دوم جدول، آب پس از سختی‌گیر است و دو رابطه آن را می‌سازد (<a href="27-pretreatment.html" class="quarto-xref"><span>فصل 27</span></a> خود سختی‌گیر را می‌سازد). سختی‌گیر کلسیم و منیزیم را با سدیم عوض می‌کند و مقدار کمی سختی از آن می‌گذرد؛ این نشت را در این کتاب <span class="math inline">\(S=5\ \mathrm{mg/L}\)</span> بر حسب <span class="math inline">\(\mathrm{CaCO_3}\)</span> فرض می‌کنیم (<a href="#sec-ch16-data" class="quarto-xref"><span>بخش 16.13</span></a>). با سختی کل <span class="math inline">\(H\)</span>، کسری که می‌ماند <span class="math inline">\(S/H\)</span> است:</p>
+<p><span class="math display">\[
+c'_{\mathrm{Ca}}=c_{\mathrm{Ca}}\,\frac{S}{H},\qquad
+c'_{\mathrm{Mg}}=c_{\mathrm{Mg}}\,\frac{S}{H},\qquad
+H=100.09\Bigl(\frac{c_{\mathrm{Ca}}}{40.08}+\frac{c_{\mathrm{Mg}}}{24.31}\Bigr)=268\ \mathrm{\frac{mg}{L}}
+\]</span></p>
+<p>و بار الکتریکی برداشته‌شده، به جای خود، سدیم می‌آورد: یک یون سدیم به ازای هر بار، چون سدیم یک‌ظرفیتی است و کلسیم و منیزیم دوظرفیتی‌اند:</p>
+<p><span class="math display">\[
+\Delta c_{\mathrm{Na}}=22.99\Bigl(1-\frac{S}{H}\Bigr)\Bigl(\frac{2c_{\mathrm{Ca}}}{40.08}+\frac{2c_{\mathrm{Mg}}}{24.31}\Bigr)
+=22.99\times5.263=121\ \mathrm{\frac{mg}{L}}
+\]</span></p>
+<p>پس کلسیم به <span class="math inline">\(58\times5/268=1.1\)</span>، منیزیم به <span class="math inline">\(0.6\)</span> و سدیم به <span class="math inline">\(124+121=245\ \mathrm{mg/L}\)</span> می‌رسد.</p>
+<div id="tbl-ch16-rejection" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-rejection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.7: پس‌زنی لازم برای هر یون آب چاه پروژه. نیترات هر دو ستونِ خام و حد، برحسب نیترات است: حد استاندارد ۲ برحسب نیتروژن است و اینجا به <span class="math inline">\(8.9\)</span> برحسب نیترات تبدیل شده، و ۱۸ در تحلیل چاه هم برحسب نیترات است (<a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a>).
+</figcaption>
+<div aria-describedby="tbl-ch16-rejection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>یون</th>
+<th style="text-align: center;">آب خام (<span class="math inline">\(\mathrm{mg/L}\)</span>)</th>
+<th style="text-align: center;">پس از سختی‌گیر</th>
+<th style="text-align: center;">حد آب دیالیز</th>
+<th style="text-align: center;">پس‌زنی لازم، خام</th>
+<th style="text-align: center;">پس‌زنی لازم، نرم</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>کلسیم</td>
+<td style="text-align: center;">۵۸</td>
+<td style="text-align: center;">۱٫۱</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: center;">۰٫۹۶۶</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr class="even">
+<td>منیزیم</td>
+<td style="text-align: center;">۳۰</td>
+<td style="text-align: center;">۰٫۶</td>
+<td style="text-align: center;">۴</td>
+<td style="text-align: center;">۰٫۸۶۷</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr class="odd">
+<td>سدیم</td>
+<td style="text-align: center;">۱۲۴</td>
+<td style="text-align: center;">۲۴۵</td>
+<td style="text-align: center;">۷۰</td>
+<td style="text-align: center;">۰٫۴۳۵</td>
+<td style="text-align: center;">۰٫۷۱۴</td>
+</tr>
+<tr class="even">
+<td>سولفات</td>
+<td style="text-align: center;">۱۴۵</td>
+<td style="text-align: center;">۱۴۵</td>
+<td style="text-align: center;">۱۰۰</td>
+<td style="text-align: center;">۰٫۳۱۰</td>
+<td style="text-align: center;">۰٫۳۱۰</td>
+</tr>
+<tr class="odd">
+<td>نیترات</td>
+<td style="text-align: center;">۱۸</td>
+<td style="text-align: center;">۱۸</td>
+<td style="text-align: center;">۸٫۹</td>
+<td style="text-align: center;">۰٫۵۰۸</td>
+<td style="text-align: center;">۰٫۵۰۸</td>
+</tr>
+<tr class="even">
+<td>فلوئورید</td>
+<td style="text-align: center;">۰٫۵</td>
+<td style="text-align: center;">۰٫۵</td>
+<td style="text-align: center;">۰٫۲</td>
+<td style="text-align: center;">۰٫۶۰۰</td>
+<td style="text-align: center;">۰٫۶۰۰</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>جدول دو چیز می‌گوید. نخست، سختی‌گیر دو سطر اول را آسان می‌کند و سطر سوم را سخت‌تر: کلسیم و منیزیم می‌روند و به جای هر بار الکتریکی آن‌ها یک یون سدیم می‌نشیند؛ چون سدیم یک‌ظرفیتی است، به ازای هر یون کلسیم دو یون سدیم می‌آید و جرم سدیم تقریباً دو برابر می‌شود. بیشترین پس‌زنی لازم از ۰٫۹۶۶ (کلسیم خام) به ۰٫۷۱۴ (سدیم نرم‌شده) می‌رسد. دوم، هیچ سطر این جدول از توان یک گذر اسمز معکوس بیرون نیست: با پس‌زنی سامانه‌ای ۰٫۹۶۱ که <a href="28-ro-sizing.html" class="quarto-xref"><span>فصل 28</span></a> برای غشاهای کهنه در تابستان حساب می‌کند، تراوه کم‌حاشیه‌ترین یون، یعنی سدیم، حدود <span class="math inline">\(9.6\ \mathrm{mg/L}\)</span> می‌شود، یعنی حدود یک‌هفتم حد ۷۰.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>این برآورد چه چیزی نیست
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>آن <span class="math inline">\(9.6\)</span> از یک فرض ساده می‌آید: همه یون‌ها با همان پس‌زنی کل عبور کنند. غشای واقعی یون‌های یک‌ظرفیتی را بدتر از دوظرفیتی پس می‌زند، و دی‌اکسید کربن حل‌شده اصلاً پس زده نمی‌شود و در سوی تراوه دوباره یون می‌سازد (<a href="12-water-chemistry.html" class="quarto-xref"><span>فصل 12</span></a>). پس این جدول <strong>ادعای کیفیت نیست</strong>؛ می‌گوید فاصله تا حدها از مرتبه چند برابر است، نه از مرتبه درصد. حد مجاز را فقط آزمایش آب ساخته‌شده نشان می‌دهد.</p>
+</div>
+</div>
+<p>پس چرا طرح این کتاب برای حلقه دیالیز یک <strong>گذر دوم</strong> می‌گذارد (<a href="31-dialysis-system.html" class="quarto-xref"><span>فصل 31</span></a>)؟ نه به این دلیل که یک گذر برای یون‌ها کافی نیست، بلکه به سه دلیل دیگر: حاشیه در برابر کهنه شدن غشا و خطای پایش؛ سدی دیگر برای باکتری و اندوتوکسین، چون در <a href="#sec-ch16-e-endotoxin" class="quarto-xref"><span>بخش 16.6</span></a> دیدیم که حتی با آبِ درست روی حد، اندوتوکسین یک جلسه ۲۱ برابر آستانه تب‌زایی است و فقط غشای دیالیزور جلوی آن را می‌گیرد؛ و جدا بودن حلقه دیالیز از حلقه شست‌وشوی ابزار.</p>
+</section>
+<section id="تقاضا" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="تقاضا">تقاضا</h5>
+<p>واحد ۲۴ تختی با سه نوبت، در روز طراحی <span class="math inline">\(10.08\ \mathrm{m^3}\)</span> آب می‌خواهد (<span class="math inline">\(6.72\)</span> در روز افتتاح، <span class="math inline">\(5.04\)</span> تا <span class="math inline">\(12.60\)</span> در دو حالت حدی)، و در ساعت‌های نوبت <span class="math inline">\(0.72\ \mathrm{m^3/h}\)</span>. این نزدیک نیمی از تراوه روز طراحی کل بیمارستان است و با شورابه گذر دومِ ویژه دیالیز، <span class="math inline">\(15.7\ \mathrm{m^3/d}\)</span> یعنی حدود سه‌چهارم آن: در این پروژه، دیالیز اندازه تصفیه‌خانه را تعیین می‌کند، نه بخار.</p>
+<p>این <span class="math inline">\(15.7\)</span> از طرح نخست است که در آن گذر دوم شب‌ها فقط بخشی از هر ساعت روشن است. اگر شب‌ها هم پیوسته کار کند تا آب حلقه ساکن نماند (<a href="31-dialysis-system.html" class="quarto-xref"><span>فصل 31</span></a>)، شورابه آن از <span class="math inline">\(5.13\)</span> به <span class="math inline">\(6.56\ \mathrm{m^3/d}\)</span> می‌رسد. مقدار بازنگری‌شده سهم دیالیز آنگاه چنین است:</p>
+<p><span class="math display">\[
+(10.08+6.56)\times1.03=17.1\ \mathrm{m^3/d}
+\]</span></p>
+<p>تراوه کل هم از <span class="math inline">\(20.6\)</span> به <span class="math inline">\(22.2\ \mathrm{m^3/d}\)</span> می‌رسد: بیشتر این افزایش از همین شورابه است، و کمی از آن از مولدهای بخار، که در طرح بازنگری‌شده آب جبرانی بیشتری می‌خواهند. پس سهم دیالیز همان حدود سه‌چهارم می‌ماند.</p>
+<div id="tbl-ch16-summary" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.8: رابطه‌های فصل و شرط درستی هر کدام
+</figcaption>
+<div aria-describedby="tbl-ch16-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 38%">
+<col style="width: 32%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کمیت</th>
+<th>رابطه</th>
+<th>شرط درستی</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>دیالیزات یک جلسه</td>
+<td><span class="math inline">\(V_d=\dot V_d\,t_{tr}\)</span></td>
+<td>دبی ثابت در جلسه</td>
+</tr>
+<tr class="even">
+<td>آب یک جلسه</td>
+<td><span class="math inline">\(V_{tr}=\dot V_d\,t_{tr}+V_r\)</span></td>
+<td>آب شست‌وشو به خون نمی‌رسد</td>
+</tr>
+<tr class="odd">
+<td>آب شبانه‌روز واحد</td>
+<td><span class="math inline">\(V_{\text{روز}}=n_b\,n_{sh}\,V_{tr}\)</span></td>
+<td>همه تخت‌ها در همه نوبت‌ها پر</td>
+</tr>
+<tr class="even">
+<td>دبی واحد در ساعت نوبت</td>
+<td><span class="math inline">\(\dot V_{\text{واحد}}=n_b\,\dot V_d\)</span></td>
+<td>همه تخت‌ها هم‌زمان</td>
+</tr>
+<tr class="odd">
+<td>غلظت هم‌دوز دو راه ورود</td>
+<td><span class="math inline">\(c_d=c_{dr}\,(V_{dr}/V_w)(f_g/f_m)\)</span></td>
+<td>برآورد مرتبه‌ای؛ بدون دفع</td>
+</tr>
+<tr class="even">
+<td>سقف کسر رسیده به خون</td>
+<td><span class="math inline">\(f_m\le K_D\,t_{tr}/V_d\)</span></td>
+<td>یک جلسه؛ غلظت بدن ناچیز</td>
+</tr>
+<tr class="odd">
+<td>سقف غلظت در بدن</td>
+<td><span class="math inline">\(c_{b,\infty}=c_d/f_u\)</span></td>
+<td>تعادل؛ پروتئین از غشا نمی‌گذرد</td>
+</tr>
+<tr class="even">
+<td>رسیدن به سقف از صفر</td>
+<td><span class="math inline">\(c_b^{(n)}=c_{b,\infty}\bigl(1-e^{-n a}\bigr)\)</span></td>
+<td>یک مخزن؛ بدون دفع؛ <span class="math inline">\(a=K_D f_u t_{tr}/V_b\)</span></td>
+</tr>
+<tr class="odd">
+<td>آب پس از سختی‌گیر</td>
+<td><span class="math inline">\(c'=c\,S/H\)</span>، <span class="math inline">\(\Delta c_{\mathrm{Na}}=22.99\,(1-S/H)\,(2c_{\mathrm{Ca}}/40.08+2c_{\mathrm{Mg}}/24.31)\)</span></td>
+<td>نشت <span class="math inline">\(S\)</span> بر حسب <span class="math inline">\(\mathrm{CaCO_3}\)</span></td>
+</tr>
+<tr class="even">
+<td>جرم اکسنده یک جلسه</td>
+<td><span class="math inline">\(m=c\,V_d\)</span></td>
+<td>همه کلر به دیالیزور برسد</td>
+</tr>
+<tr class="odd">
+<td>اندوتوکسین عرضه‌شده</td>
+<td><span class="math inline">\(E=1000\,c_E\,V_d\)</span></td>
+<td><span class="math inline">\(c_E\)</span> بر حسب <span class="math inline">\(\mathrm{EU/mL}\)</span></td>
+</tr>
+<tr class="even">
+<td>دوز مجاز اندوتوکسین</td>
+<td><span class="math inline">\(E_{\text{مجاز}}=k_E\,m_b\,t_{tr}\)</span></td>
+<td><span class="math inline">\(k_E=5\ \mathrm{EU/(kg\,h)}\)</span>: آستانه تزریقی، خوانده‌شده به صورت آهنگ (تعمیم این کتاب)</td>
+</tr>
+<tr class="odd">
+<td>پس‌زنی لازم</td>
+<td><span class="math inline">\(R_{\text{لازم}}=1-c_{\text{حد}}/c_{\text{خوراک}}\)</span></td>
+<td>غلظت خوراک ثابت</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-ch16-exercises" class="level2" data-number="16.11">
+<h2 data-number="16.11" class="anchored" data-anchor-id="sec-ch16-exercises"><span class="header-section-number">16.11</span> تمرین‌ها</h2>
+<div id="exr-ch16-1" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.1</strong></span> دستگاهی با دبی دیالیزات <span class="math inline">\(0.8\ \mathrm{L/min}\)</span> و جلسه سه‌ساعته کار می‌کند. حجم دیالیزات یک جلسه چقدر است؟</p>
+</div>
+<div id="exr-ch16-2" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.2</strong></span> بیماری چهار جلسه سه‌ونیم‌ساعته در هفته با دبی <span class="math inline">\(0.5\ \mathrm{L/min}\)</span> دیالیز می‌شود. آب هفته او چند لیتر است و چند برابر آب نوشیدنی یک بزرگسال؟</p>
+</div>
+<div id="exr-ch16-3" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.3</strong></span> آب چاهی <span class="math inline">\(1.2\ \mathrm{mg/L}\)</span> فلوئورید دارد. برای رسیدن به آب دیالیز، کمترین پس‌زنی لازم چقدر است؟ همین آب برای نوشیدن مجاز است؟</p>
+</div>
+<div id="exr-ch16-4" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.4</strong></span> نیمی از ماده‌ای در پلاسما به پروتئین می‌چسبد. اگر غلظت آن در دیالیزات روی حد مس، <span class="math inline">\(0.1\ \mathrm{mg/L}\)</span>، بماند، غلظت کل آن در بدن به کجا می‌رسد؟</p>
+</div>
+<div id="exr-ch16-5" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.5</strong></span> <strong>اشتقاق.</strong> نشان دهید که با شروع از صفر، <a href="#eq-ch16-session" class="quarto-xref">معادله&nbsp;<span>16.8</span></a> پس از <span class="math inline">\(n\)</span> جلسه به <span class="math inline">\(c_b^{(n)}=c_{b,\infty}\bigl(1-e^{-n\,a}\bigr)\)</span> می‌رسد، که در آن <span class="math inline">\(a=K_D f_u t_{tr}/V_b\)</span>. چند جلسه لازم است تا نیمی از راه تا سقف پیموده شود؟</p>
+</div>
+<div id="exr-ch16-6" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.6</strong></span> غلظت اندوتوکسین آب باید چقدر باشد تا دوز عرضه‌شده در یک جلسه چهارساعته برای بیمار ۷۰ کیلوگرمی، حتی اگر همه آن عبور کند، از آستانه تب‌زایی نگذرد؟ این عدد چند برابر زیر حد <span class="math inline">\(0.25\ \mathrm{EU/mL}\)</span> است؟</p>
+</div>
+<div id="exr-ch16-7" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.7</strong></span> حد کلر در راهنمای آب آشامیدنی <span class="math inline">\(5\ \mathrm{mg/L}\)</span> است. اگر چنین آبی بدون کربن به دستگاه برسد، جرم اکسنده یک جلسه چهارساعته چند میلی‌گرم است و چند برابر حالت مجاز؟</p>
+</div>
+<div id="exr-ch16-8" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.8</strong></span> واحدی ۱۶ تخت دارد و دو نوبت کار می‌کند؛ باقی اعداد مانند پروژه. آب شبانه‌روز و دبی ساعت نوبت چقدر است؟</p>
+</div>
+<div id="exr-ch16-9" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.9</strong></span> <strong>تصمیم.</strong> فروشنده‌ای می‌گوید دستگاه اسمز معکوس او «۹۹ درصد نمک را پس می‌زند، پس آب دیالیز می‌دهد». با آب چاه پروژه، کدام یون‌ها پس از این دستگاه زیر حد می‌مانند؟ چه چیزی در این جمله گفته نشده است؟</p>
+</div>
+<div id="exr-ch16-10" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 16.10</strong></span> برگه آب شهری همه حدهای آشامیدن را دارد. همکاری نتیجه می‌گیرد که این آب برای دیالیز هم بی‌خطر است. دو عاملی را که در این نتیجه‌گیری جا افتاده است نام ببرید و برای هر کدام یک عدد از این فصل بیاورید.</p>
+</div>
+</section>
+<section id="sec-ch16-solutions" class="level2" data-number="16.12">
+<h2 data-number="16.12" class="anchored" data-anchor-id="sec-ch16-solutions"><span class="header-section-number">16.12</span> پاسخ‌ها</h2>
+<p><strong>خودآزمایی درس حجم.</strong> (۱) دبی دیالیزات و زمان جلسه، از <a href="#eq-ch16-volume" class="quarto-xref">معادله&nbsp;<span>16.1</span></a>. (۲) عبور اوره و نمک: غلظت دیالیزات بالا می‌رود، اختلاف غلظت کم می‌شود و انتقال کند می‌شود. (۳) <span class="math inline">\(0.4\times240=96\)</span> لیتر در جلسه، <span class="math inline">\(288\)</span> لیتر در هفته، و <span class="math inline">\(288/14=21\)</span> برابر.</p>
+<p><strong>خودآزمایی درس حد مجاز.</strong> (۱) کمتر. <span class="math inline">\(f_g\)</span> کوچک یعنی از راه نوشیدن کمتر جذب می‌شود، پس همان غلظت از راه دیالیز خطر بیشتری دارد و حد باید پایین‌تر باشد. (۲) چون کلسیم جزو ترکیب خود دیالیزات است و مقدار آن را نسخه تعیین می‌کند؛ کلسیم آب، آن مقدار را به هم می‌زند. در آب آشامیدنی کلسیم خطری ندارد. (۳) برای نوشیدن مجاز است (حد ۲)، برای دیالیز نه (حد ۰٫۱). با پس‌زنی ۹۸ درصد، تراوه <span class="math inline">\(0.08\times0.02=0.0016\ \mathrm{mg/L}\)</span> دارد، یعنی زیر حد.</p>
+<p><strong>خودآزمایی درس انتقال.</strong> (۱) نه. <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a> فقط <span class="math inline">\(c_d\)</span> و <span class="math inline">\(f_u\)</span> دارد؛ کلیرانس سرعت رسیدن را عوض می‌کند، نه سقف را. (۲) چون در راه دستی غلظت پلاسما در تمام جلسه در مقدار آغاز جلسه ثابت گرفته می‌شود و اثر بازگشتی <span class="math inline">\(f_u c_b\)</span> که با بالا رفتن غلظت زیاد می‌شود، شمرده نمی‌شود. (۳) سقف برابر خود <span class="math inline">\(c_d\)</span> است. حد مجاز آسان‌تر نمی‌شود: چنین ماده‌ای در جلسه بعد هم به همان آسانی بیرون می‌رود، ولی تا وقتی دیالیزات آلوده است، غلظت بدن از <span class="math inline">\(c_d\)</span> پایین‌تر نمی‌رود.</p>
+<p><strong>خودآزمایی درس کلر.</strong> (۱) چون پایان عمر بستر اول باید <strong>پیش از</strong> رسیدن کلر به بیمار دیده شود؛ در آن لحظه بستر دوم هنوز محافظت می‌کند. (۲) کوچک‌تر، چون کلر فرّار است و از نمونه بیرون می‌رود؛ پس آب آلوده‌تر از نتیجه آزمون است. (۳) <span class="math inline">\(1.5\times120=180\ \mathrm{mg}\)</span>، یعنی ۱۵ برابر جرم مجاز ۱۲ میلی‌گرم.</p>
+<p><strong>خودآزمایی درس اندوتوکسین.</strong> (۱) چون اندوتوکسین تکه باکتری مرده است و کشت فقط باکتری زنده را می‌شمارد. (۲) چون نتیجه کشت دست‌کم ۴۸ ساعت دیرتر می‌رسد و باکتری در این مدت زیاد می‌شود؛ سطح اقدام فرصت می‌دهد پیش از گذشتن از حد، گندزدایی شود. (۳) <span class="math inline">\(E_{\text{مجاز}}=k_E m_b t_{tr}=5\times50\times3=750\ \mathrm{EU}\)</span>؛ حجم <span class="math inline">\(0.5\times180=90\ \mathrm L\)</span> و عرضه <span class="math inline">\(0.25\times1000\times90=22\,500\ \mathrm{EU}\)</span>؛ پس نگه‌داشت لازم <span class="math inline">\(1-750/22500=0.967\)</span>، یعنی ۹۶٫۷ درصد.</p>
+<p><strong>خودآزمایی درس تقاضا.</strong> (۱) <span class="math inline">\(0.72\ \mathrm{m^3/h}\)</span>: پمپ و لوله را دبی لحظه‌ای تعیین می‌کند، مخزن را حجم روزانه. (۲) چون در آن ساعت فقط ۲۴ بار شست‌وشوی ۲۰ لیتری انجام می‌شود (<span class="math inline">\(0.48\ \mathrm{m^3}\)</span>) و دیالیزات ساخته نمی‌شود. (۳) آب شبانه‌روز: چهار نوبت سه‌ساعته یعنی <span class="math inline">\(4\times(0.5\times180+20)=440\)</span> لیتر برای هر تخت در روز، در برابر <span class="math inline">\(3\times140=420\)</span>؛ پس کمی بیشتر. پرمصرف‌ترین ساعت عوض نمی‌شود، چون دبی هر تخت همان است.</p>
+<p><strong>خودآزمایی درس منشأ.</strong> (۱) سندی که خوانده‌ایم را می‌توانیم نقل و وارسی کنیم؛ استاندارد نقل‌شده ممکن است ویرایش تازه‌تری داشته باشد یا بندی داشته باشد که در نقل نیامده است. (۲) چون دو عدد را نمی‌توان هم‌زمان درست دانست و عدد سخت‌گیرتر حاشیه بیشتری در برابر خطای اندازه‌گیری می‌گذارد؛ بهای آن هزینه تصفیه بیشتر است. (۳) <a href="#tbl-ch16-limits" class="quarto-xref">جدول&nbsp;<span>16.2</span></a> و <a href="#tbl-ch16-micro" class="quarto-xref">جدول&nbsp;<span>16.5</span></a>، و هر جای فصل که از آن‌ها عدد گرفته است: <a href="#tbl-ch16-endotoxin" class="quarto-xref">جدول&nbsp;<span>16.4</span></a> و <a href="#tbl-ch16-rejection" class="quarto-xref">جدول&nbsp;<span>16.7</span></a>.</p>
+<p><strong>گام شما در مثال بودجه اندوتوکسین.</strong> نگه‌داشت لازم <span class="math inline">\(1-2250/4500=0.50\)</span>، یعنی ۵۰ درصد، در برابر ۹۵٫۳ درصدِ سطر آب دیالیز در <a href="#tbl-ch16-endotoxin" class="quarto-xref">جدول&nbsp;<span>16.4</span></a>: ۴۵ واحد درصد کمتر. دلیلش این است که غلظت اندوتوکسین مایع فوق‌خالص یک‌هشتم حد آب دیالیز است (<span class="math inline">\(0.03\)</span> در برابر <span class="math inline">\(0.25\ \mathrm{EU/mL}\)</span>) و این بیش از آن است که بلندتر شدن جلسه و سنگین‌تر بودن بیمار جبران کنند: حجم و جرم هر دو دوز عرضه‌شده و دوز مجاز را بزرگ می‌کنند، ولی غلظت فقط عرضه را.</p>
+<p><strong>تمرین‌ها.</strong></p>
+<p>۱. <span class="math inline">\(V_d=0.8\times(3\times60)=144\ \mathrm L\)</span>.</p>
+<p>۲. در هر جلسه <span class="math inline">\(0.5\times210=105\)</span> لیتر، در هفته <span class="math inline">\(4\times105=420\)</span> لیتر؛ نسبت <span class="math inline">\(420/14=30\)</span> برابر.</p>
+<p>۳. <span class="math inline">\(R_{\text{لازم}}=1-0.2/1.2=0.833\)</span>. برای نوشیدن، <span class="math inline">\(1.2\)</span> زیر حد <span class="math inline">\(1.5\)</span> است، پس مجاز است. همین است معنی «حد به راه ورود بستگی دارد».</p>
+<p>۴. <span class="math inline">\(f_u=0.5\)</span>، پس از <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a> سقف <span class="math inline">\(0.1/0.5=0.2\ \mathrm{mg/L}\)</span> است: دو برابر غلظت دیالیزات.</p>
+<p>۵. با <span class="math inline">\(c_b^{(0)}=0\)</span> و <span class="math inline">\(u^{(n)}=c_b^{(n)}-c_{b,\infty}\)</span>، <a href="#eq-ch16-session" class="quarto-xref">معادله&nbsp;<span>16.8</span></a> می‌گوید <span class="math inline">\(u^{(n)}=u^{(0)}e^{-na}=-c_{b,\infty}e^{-na}\)</span>، پس <span class="math inline">\(c_b^{(n)}=c_{b,\infty}(1-e^{-na})\)</span>. نیمه راه وقتی است که <span class="math inline">\(e^{-na}=0.5\)</span>، یعنی <span class="math inline">\(n=\ln2/a\)</span>. با <span class="math inline">\(a=0.2057\)</span> می‌شود <span class="math inline">\(n=3.4\)</span> جلسه، کمی بیش از یک هفته.</p>
+<p>۶. <a href="#eq-ch16-allowed" class="quarto-xref">معادله&nbsp;<span>16.11</span></a> و <a href="#eq-ch16-offered" class="quarto-xref">معادله&nbsp;<span>16.10</span></a> را برابر می‌گذاریم و <span class="math inline">\(c_E\)</span> را بیرون می‌کشیم (<span class="math inline">\(E_{\text{مجاز}}=5\times70\times4=1400\ \mathrm{EU}\)</span>):</p>
+<p><span class="math display">\[
+c_E=\frac{E_{\text{مجاز}}}{1000\,V_d}=\frac{1400}{1000\times120}=0.0117\ \mathrm{\frac{EU}{mL}}
+\]</span></p>
+<p>این غلظت حدود یک‌بیست‌ویکم حد آب دیالیز است (<span class="math inline">\(0.25/0.0117=21\)</span>)؛ یعنی حد استاندارد، نگه‌داشت غشا را فرض می‌گیرد.</p>
+<p>۷. <span class="math inline">\(5\times120=600\ \mathrm{mg}\)</span>، یعنی ۵۰ برابر جرم مجاز ۱۲ میلی‌گرم. همین نسبت ۵۰ در <a href="#tbl-ch16-limits" class="quarto-xref">جدول&nbsp;<span>16.2</span></a> هم هست، چون حجم در هر دو یکی است.</p>
+<p>۸. جلسه‌ها <span class="math inline">\(16\times2=32\)</span>؛ آب روز <span class="math inline">\(32\times140=4480\ \mathrm L=4.48\ \mathrm{m^3/d}\)</span>؛ دبی ساعت نوبت <span class="math inline">\(16\times0.5\times60/1000=0.48\ \mathrm{m^3/h}\)</span>.</p>
+<p>۹. با پس‌زنی یکنواخت ۹۹ درصد روی آب نرم‌شده، سدیم به <span class="math inline">\(2.45\)</span>، سولفات به <span class="math inline">\(1.45\)</span>، نیترات به <span class="math inline">\(0.18\)</span> و فلوئورید به <span class="math inline">\(0.005\ \mathrm{mg/L}\)</span> می‌رسد: همه زیر حد. ولی جمله فروشنده سه چیز را نمی‌گوید. نخست، ۹۹ درصد عدد آزمون کارخانه با نمک طعام و غشای نو است؛ غشای کهنه کمتر پس می‌زند (<a href="28-ro-sizing.html" class="quarto-xref"><span>فصل 28</span></a>). دوم، پس‌زنی برای یون‌های گوناگون یکی نیست و دی‌اکسید کربن اصلاً پس زده نمی‌شود. سوم، هیچ‌کدام از این‌ها درباره کلر، باکتری و اندوتوکسین چیزی نمی‌گوید؛ کلر را باید کربن بگیرد و شمار باکتری را گندزدایی و پایش نگه دارد.</p>
+<p>۱۰. جا افتاده: (الف) حجم — ۳۶۰ لیتر در هفته در برابر ۱۴ لیتر، یعنی ۲۶ برابر؛ (ب) نبودن سد روده و نبودن دفع کلیوی — دیالیزاتی که درست روی حد آلومینیم باشد، در مدل <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a> بدن را به <span class="math inline">\(c_{b,\infty}=50\ \mathrm{\mu g/L}\)</span> می‌رساند، در حالی که گزارش‌ها مسمومیت را بالای <span class="math inline">\(60\)</span> می‌بینند.</p>
+</section>
+<section id="sec-ch16-data" class="level2" data-number="16.13">
+<h2 data-number="16.13" class="anchored" data-anchor-id="sec-ch16-data"><span class="header-section-number">16.13</span> داده‌ها و منشأ عددها</h2>
+<div id="tbl-ch16-data" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch16-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;16.9: ورودی‌های فصل و منشأ آن‌ها
+</figcaption>
+<div aria-describedby="tbl-ch16-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 36%">
+<col style="width: 27%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کمیت</th>
+<th>مقدار</th>
+<th>منشأ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>حدهای شیمیایی آب دیالیز (<a href="#tbl-ch16-limits" class="quarto-xref">جدول&nbsp;<span>16.2</span></a>)</td>
+<td>آلومینیم ۰٫۰۱؛ کلر کل ۰٫۱؛ مس ۰٫۱؛ فلوئورید ۰٫۲؛ سدیم ۷۰؛ کلسیم ۲؛ منیزیم ۴؛ پتاسیم ۸؛ نیترات ۲ (برحسب <span class="math inline">\(\mathrm N\)</span>)؛ سولفات ۱۰۰؛ سرب ۰٫۰۰۵ <span class="math inline">\(\mathrm{mg/L}\)</span></td>
+<td>سند خوانده‌شده <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>، جدول‌های ۱ و ۲)</span>، که جدول استاندارد بین‌المللی ۲۰۱۵ را بازچاپ می‌کند؛ خود استاندارد خوانده نشده</td>
+</tr>
+<tr class="even">
+<td>حدهای آب آشامیدنی همان جدول</td>
+<td>۰٫۲؛ ۲؛ ۱٫۵؛ ۲۰۰؛ ۱۱٫۳ (نیترات برحسب <span class="math inline">\(\mathrm N\)</span>، برابر ۵۰ برحسب نیترات)؛ ۲۵۰؛ ۰٫۰۱ <span class="math inline">\(\mathrm{mg/L}\)</span></td>
+<td>سند خوانده‌شده <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>، پیوست ۱)</span></td>
+</tr>
+<tr class="odd">
+<td>حد کلر کل آب آشامیدنی، ۵ <span class="math inline">\(\mathrm{mg/L}\)</span></td>
+<td>همین عدد نسبت ۵۰ را می‌سازد</td>
+<td>برگه ممیزی راهنمای بریتانیایی برای کلر کل خانه خالی دارد؛ ۵ مقدار راهنمای سازمان جهانی بهداشت است و اینجا از همان گرفته شده</td>
+</tr>
+<tr class="even">
+<td>شمار باکتری و اندوتوکسین آب و مایع دیالیز</td>
+<td>۱۰۰ و ۰٫۲۵؛ فوق‌خالص ۰٫۱ و ۰٫۰۳</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>همان حدها در استاندارد ۲۰۰۴ آمریکا، و سطح‌های اقدام</td>
+<td>۲۰۰ و ۲؛ اقدام ۵۰ و ۱</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>، نشانه‌های <span class="ltr" dir="ltr">V178</span> و <span class="ltr" dir="ltr">V180</span>)</span></td>
+</tr>
+<tr class="even">
+<td>دلیل گروه‌بندی حدها، سمیت آلومینیم و کلرامین، شرط‌های بستر کربن (دو بستر پشت سر هم، شیر میانی، زمان تماس ۵ دقیقه برای هر بستر و ۱۰ دقیقه برای دو بستر، عدد ید ۹۰۰)، و آزمون کلر پیش از هر روز و هر نوبت</td>
+<td>—</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>، نشانه‌های <span class="ltr" dir="ltr">V177</span> و <span class="ltr" dir="ltr">V192</span> تا <span class="ltr" dir="ltr">V196</span>)</span></td>
+</tr>
+<tr class="odd">
+<td>آستانه دوز تب‌زا و یکای <span class="math inline">\(\mathrm{EU}\)</span></td>
+<td><span class="math inline">\(5\ \mathrm{EU/kg}\)</span> در یک ساعت؛ تب‌زدایی شیشه در ۲۵۰ درجه، ۴۵ دقیقه</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="fda_endotoxin">(<a href="#ref-fda_endotoxin" role="doc-biblioref">U.S. Food and Drug Administration 1985</a>)</span></td>
+</tr>
+<tr class="even">
+<td>خواندن همان آستانه به صورت آهنگ، <span class="math inline">\(k_E=5\ \mathrm{EU/(kg\,h)}\)</span></td>
+<td>با خواندن سخت‌گیرانه سند: ۳۵۰ واحد در جلسه و نگه‌داشت ۹۸٫۸ درصد</td>
+<td>تعمیم این کتاب، نه گفته سند (<span class="ltr" dir="ltr">A-161</span>)</td>
+</tr>
+<tr class="odd">
+<td>آب نوشیدنی بزرگسال در حساب‌های بهداشتی</td>
+<td><span class="math inline">\(2\ \mathrm{L/d}\)</span> برای فرد ۶۰ کیلوگرمی؛ سهم آب از کل آلومینیم دریافتی کمتر از ۵ درصد</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="who_aluminium">(<a href="#ref-who_aluminium" role="doc-biblioref">World Health Organization 2011</a>)</span></td>
+</tr>
+<tr class="even">
+<td>آب هفته یک بیمار دیالیزی، در منابع</td>
+<td>بیش از ۳۶۰ لیتر <span class="citation" data-cites="abraham2025water">(<a href="#ref-abraham2025water" role="doc-biblioref">Abraham و Goldfarb 2025</a>)</span>؛ بیش از ۳۰۰ لیتر <span class="citation" data-cites="catapano2025">(<a href="#ref-catapano2025" role="doc-biblioref">Catapano و همکاران 2025</a>)</span></td>
+<td>اسناد خوانده‌شده</td>
+</tr>
+<tr class="odd">
+<td>آب شهری هر جلسه در دو واحد استرالیا؛ سهم دورریز؛ آب تصفیه‌شده‌ای که به دستگاه‌ها می‌رسد</td>
+<td>۳۵۷ لیتر؛ ۵۴ درصد؛ <span class="math inline">\(3.26\ \mathrm{m^3/d}\)</span> برای حدود ۲۰ جلسه، یعنی نزدیک ۱۶۰ لیتر بر جلسه</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="barraclough2024">(<a href="#ref-barraclough2024" role="doc-biblioref">Barraclough و همکاران 2024</a>)</span></td>
+</tr>
+<tr class="even">
+<td>رویداد آلومینیم وایومینگ (میانه سرم ۹۲، بیشینه ۲۳۷، پایه زیر ۲۰، سمیت بالای ۶۰ <span class="math inline">\(\mathrm{\mu g/L}\)</span>)</td>
+<td>—</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="mmwr2008aluminium">(<a href="#ref-mmwr2008aluminium" role="doc-biblioref">Centers for Disease Control and Prevention 2008</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>پیشنهاد آلومینیم کمتر از <span class="math inline">\(3\ \mathrm{\mu g/L}\)</span> در آب دیالیز</td>
+<td>—</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="oliveira2021">(<a href="#ref-oliveira2021" role="doc-biblioref">Oliveira و همکاران 2021</a>)</span></td>
+</tr>
+<tr class="even">
+<td>کاهش لازم فیلتر نگه‌دارنده اندوتوکسین (۴ مرتبه باکتری، ۲ مرتبه اندوتوکسین)</td>
+<td>—</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="catapano2025">(<a href="#ref-catapano2025" role="doc-biblioref">Catapano و همکاران 2025</a>)</span></td>
+</tr>
+<tr class="odd">
+<td>واحد دیالیز پروژه: ۲۴ تخت (۱۸ و ۳۰)، ۳ نوبت (۲ در آغاز)، جلسه ۴ ساعت، دبی <span class="math inline">\(0.5\ \mathrm{L/min}\)</span>، شست‌وشو ۲۰ لیتر، شروع نوبت‌ها ۶ و ۱۱ و ۱۶، سه جلسه در هفته</td>
+<td>—</td>
+<td>فرض آموزشی (<span class="ltr" dir="ltr">A-079</span>)</td>
+</tr>
+<tr class="even">
+<td>مدل تک‌مخزنی: <span class="math inline">\(K_D=0.15\ \mathrm{L/min}\)</span> (کلیرانس بخش آزاد)، <span class="math inline">\(V_b=35\ \mathrm L\)</span>، <span class="math inline">\(f_u=0.2\)</span>، بیمار ۷۰ کیلوگرم</td>
+<td>—</td>
+<td>مقدار رایج؛ در این کتاب با منبع وارسی نشده (<span class="ltr" dir="ltr">A-080</span>)</td>
+</tr>
+<tr class="odd">
+<td>کسرهای برآورد هم‌دوز: <span class="math inline">\(f_g\)</span> آلومینیم <span class="math inline">\(10^{-3}\)</span> تا <span class="math inline">\(10^{-2}\)</span>، <span class="math inline">\(f_m\)</span> میان <span class="math inline">\(0.3\)</span> و <span class="math inline">\(1\)</span></td>
+<td>سقف <span class="math inline">\(f_m\)</span> از <span class="math inline">\(K_D t_{tr}/V_d=0.30\)</span> می‌آید</td>
+<td>مقدار رایج؛ در این کتاب با منبع وارسی نشده (<span class="ltr" dir="ltr">A-159</span>)</td>
+</tr>
+<tr class="even">
+<td>نشت سختی‌گیر در <a href="#tbl-ch16-rejection" class="quarto-xref">جدول&nbsp;<span>16.7</span></a></td>
+<td><span class="math inline">\(5\ \mathrm{mg/L}\)</span> بر حسب <span class="math inline">\(\mathrm{CaCO_3}\)</span></td>
+<td>فرض آموزشی (<span class="ltr" dir="ltr">A-160</span>)</td>
+</tr>
+<tr class="odd">
+<td>آب چاه و پس‌زنی سامانه‌ای گذر نخست</td>
+<td>یون‌ها از <a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a>؛ پس‌زنی ۰٫۹۶۱ از <a href="28-ro-sizing.html" class="quarto-xref"><span>فصل 28</span></a></td>
+<td>محاسبه این کتاب؛ آب چاه ساختگی است. نیترات ۱۸ برحسب نیترات است (<span class="math inline">\(18/62.0=0.290\ \mathrm{meq/L}\)</span>)؛ تراز بار یون‌ها در <a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a> با همین مبنا بسته می‌شود (<span class="ltr" dir="ltr">U-069</span>)</td>
+</tr>
+<tr class="even">
+<td>تقاضای واحد: ۱۴۰ لیتر بر جلسه، ۷۲ جلسه، <span class="math inline">\(10.08\ \mathrm{m^3/d}\)</span>، <span class="math inline">\(0.72\ \mathrm{m^3/h}\)</span></td>
+<td>—</td>
+<td>محاسبه این کتاب (<code>companion/ch16/</code>)</td>
+</tr>
+<tr class="odd">
+<td>شورابه گذر دوم و تراوه روز طراحی</td>
+<td>طرح نخست: <span class="math inline">\(5.13\)</span> و <span class="math inline">\(20.63\)</span>؛ بازنگری‌شده، با کار پیوسته در شب و آب جبرانی بیشتر مولدهای بخار: <span class="math inline">\(6.56\)</span> و <span class="math inline">\(22.24\ \mathrm{m^3/d}\)</span></td>
+<td>محاسبه این کتاب، پوشه‌های <span class="ltr" dir="ltr">design</span> و <span class="ltr" dir="ltr">revised_water</span></td>
+</tr>
+<tr class="even">
+<td>زمان و دمای کشت باکتری آب</td>
+<td>۴۸ ساعت در ۳۵ درجه؛ دست‌کم ۷ روز در ۱۷ تا ۲۳ درجه</td>
+<td>سندهای خوانده‌شده <span class="citation" data-cites="cms2026esrd">(<a href="#ref-cms2026esrd" role="doc-biblioref"><em>State Operations Manual, Appendix <span>H</span></em> 2026</a>)</span> و <span class="citation" data-cites="ukkidney2016water">(<a href="#ref-ukkidney2016water" role="doc-biblioref">Hoenich و همکاران 2016</a>)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>پرسش‌های باز این فصل در دفتر ثبت شده‌اند: متن استانداردهای بین‌المللی و هر مقرره ملی افغانستان یا ایران باز نشده است و دو سند عمومی بر سر حد باکتری و اندوتوکسین آب هم‌داستان نیستند (<span class="ltr" dir="ltr">U-029</span>)؛ و تحلیل ساختگی آب چاه پروژه آلومینیم، مس، سرب، روی و شمارش میکروبی ندارد، پس این فصل فقط درباره یون‌هایی داوری کرده است که در آن تحلیل هستند (<span class="ltr" dir="ltr">U-051</span>).</p>
+</section>
+<section id="sec-ch16-tools" class="level2" data-number="16.14">
+<h2 data-number="16.14" class="anchored" data-anchor-id="sec-ch16-tools"><span class="header-section-number">16.14</span> ابزارهای محاسباتی و وارسی</h2>
+<p>دو برنامه در <code>companion/ch16/</code>:</p>
+<ul>
+<li><code>ch16_exposure.py</code> حجم‌ها و نسبت‌ها، جدول حدها، مدل تک‌مخزنی، بودجه اندوتوکسین، جرم اکسنده و پس‌زنی لازم هر یون را حساب می‌کند. معادله‌های آن <a href="#eq-ch16-volume" class="quarto-xref">معادله&nbsp;<span>16.1</span></a>، <a href="#eq-ch16-equaldose" class="quarto-xref">معادله&nbsp;<span>16.4</span></a>، <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a>، <a href="#eq-ch16-session" class="quarto-xref">معادله&nbsp;<span>16.8</span></a>، <a href="#eq-ch16-offered" class="quarto-xref">معادله&nbsp;<span>16.10</span></a>، <a href="#eq-ch16-allowed" class="quarto-xref">معادله&nbsp;<span>16.11</span></a> و <a href="#eq-ch16-needed" class="quarto-xref">معادله&nbsp;<span>16.5</span></a> هستند.</li>
+<li><code>ch16_demand.py</code> تقاضای واحد را می‌سازد: <a href="#eq-ch16-pertreatment" class="quarto-xref">معادله&nbsp;<span>16.13</span></a> تا <a href="#eq-ch16-peak" class="quarto-xref">معادله&nbsp;<span>16.16</span></a>، و سهم دیالیز از تراوه را یک بار بدون شورابه گذر دوم و یک بار با آن می‌دهد؛ دومی برای هر دو طرح، نخست و بازنگری‌شده.</li>
+<li>هر دو عدد سخت‌گیرانه هم چاپ می‌شوند: سقف <span class="math inline">\(f_m=K_D t_{tr}/V_d=0.30\)</span>، و دوز مجاز با خواندن سخت‌گیرانه سند (<span class="math inline">\(350\ \mathrm{EU}\)</span>، نگه‌داشت ۹۸٫۸ درصد). هر دو را با قلم هم می‌توان گرفت.</li>
+</ul>
+<p><strong>وارسی با راهی دیگر.</strong> مدل انباشت دو بار حل شده است: یک بار با حل دقیق معادله دیفرانسیل درون جلسه و یک بار با فرض غلظت ثابت در جلسه، که با قلم هم شدنی است. دو راه در جلسه نخست ۱۰ درصد فاصله دارند و با ریزتر کردن گام به هم می‌رسند؛ آزمون <code>test_ch16.py</code> همین هم‌گرایی را می‌سنجد. تقاضای روز هم دو بار حساب شده است: یک بار از ضرب شمار جلسه‌ها در آب یک جلسه و یک بار از جمع ۲۴ ستون ساعتی.</p>
+<p><strong>آنچه این وارسی نشان نمی‌دهد.</strong> هر دو راه مدل انباشت بر فرض تک‌مخزنی و بدون دفع ایستاده‌اند؛ اگر این فرض غلط باشد، هر دو با هم غلط‌اند. و هر دو راه تقاضا از همان ورودی‌های ساختگی می‌آیند.</p>
+<p>برنامه‌ها همه عددهایی را که این فصل مالک آن‌هاست (از <code>dialysate_per_treatment</code> تا <code>dialysis_water_design_day_high</code>) با <code>companion/design/</code> مقایسه می‌کنند؛ اختلاف در همه سطرها صفر است.</p>
+</section>
+<section id="sec-ch16-scope" class="level2" data-number="16.15">
+<h2 data-number="16.15" class="anchored" data-anchor-id="sec-ch16-scope"><span class="header-section-number">16.15</span> دامنه کاربرد</h2>
+<p>این فصل درباره <strong>آبی</strong> است که دیالیزات از آن ساخته می‌شود، نه درباره درمان. زمان جلسه، دبی دیالیزات و شمار جلسه‌های هفته در اینجا ورودی یک موازنه آب‌اند و هیچ‌کدام نسخه نیستند؛ انتخاب آن‌ها کار پزشک است.</p>
+<p>حدهای این فصل برای آب دیالیز و مایع دیالیز در جای ورود به دستگاه‌اند. ساخت مایع، فیلتر پایانی درون دستگاه، حلقه توزیع و گندزدایی آن موضوع <a href="31-dialysis-system.html" class="quarto-xref"><span>فصل 31</span></a> است و پایش و اعتبارسنجی موضوع <a href="41-validation.html" class="quarto-xref"><span>فصل 41</span></a>.</p>
+<p>مدل انباشت (<a href="#eq-ch16-pool" class="quarto-xref">معادله&nbsp;<span>16.7</span></a> تا <a href="#eq-ch16-session" class="quarto-xref">معادله&nbsp;<span>16.8</span></a>) برای آموزش جهت حرکت و سقف <a href="#eq-ch16-ceiling" class="quarto-xref">معادله&nbsp;<span>16.6</span></a> است، نه برای پیش‌بینی بالینی. هیچ جای این فصل نمی‌گوید که آبی، دستگاهی یا طرحی برای درمان بیمار آماده یا تأییدشده است.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-abraham2025water" class="csl-entry" role="listitem">
+Abraham, Rebecca, و David S. Goldfarb. 2025. <span>“Perspectives on Water Utilization in Hemodialysis: Nephrologists’ Responsibilities.”</span> <em>Blood Purification</em>, advance online publication. <a href="https://doi.org/10.1159/000546034">https://doi.org/10.1159/000546034</a>.
+</div>
+<div id="ref-barraclough2024" class="csl-entry" role="listitem">
+Barraclough, Katherine A., Steve Moller, Susan Blair, و همکاران. 2024. <span>“Updating the Data: The Resource Consumption of Modern-Day Hemodialysis Systems.”</span> <em>Kidney International Reports</em> 9: 1521–24. <a href="https://doi.org/10.1016/j.ekir.2024.02.010">https://doi.org/10.1016/j.ekir.2024.02.010</a>.
+</div>
+<div id="ref-catapano2025" class="csl-entry" role="listitem">
+Catapano, Gerardo, Giuseppe Morrone, Lilio Hu, Gionata Fragomeni, و Andrea Buscaroli. 2025. <span>“Endotoxin-Retentive Filters for the Online Preparation of Ultrapure Dialysis Fluid and Non-Pyrogenic Substitution Fluid: A Critical Review and Reference Guide.”</span> <em>Membranes</em> 15 (2): 51. <a href="https://doi.org/10.3390/membranes15020051">https://doi.org/10.3390/membranes15020051</a>.
+</div>
+<div id="ref-mmwr2008aluminium" class="csl-entry" role="listitem">
+Centers for Disease Control and Prevention. 2008. <span>“Elevated Serum Aluminum Levels in Hemodialysis Patients Associated with Use of Electric Pumps — Wyoming, 2007.”</span> <em>MMWR Morbidity and Mortality Weekly Report</em> 57 (25): 689–91. <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5725a4.htm">https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5725a4.htm</a>.
+</div>
+<div id="ref-ukkidney2016water" class="csl-entry" role="listitem">
+Hoenich, Nicholas, Robert Mactier, Ian Morgan, Gerard Boyle, David Croft, و Paul Rylance. 2016. <em>Guideline on water treatment systems, dialysis water and dialysis fluid quality for haemodialysis and related therapies</em>. The Renal Association; The Association of Renal Technologists. <a href="https://www.ukkidney.org/sites/default/files/RAandARTGuidelineVersion%2012_0.pdf">https://www.ukkidney.org/sites/default/files/RAandARTGuidelineVersion%2012_0.pdf</a>.
+</div>
+<div id="ref-oliveira2021" class="csl-entry" role="listitem">
+Oliveira, Rodrigo Bueno de, Fellype Carvalho Barreto, Lucas Acatauassu Nunes, و Melani Ribeiro Custódio. 2021. <span>“Aluminum Intoxication in Chronic Kidney Disease.”</span> <em>Jornal Brasileiro de Nefrologia</em> 43 (4 Suppl 1): 660–64. <a href="https://doi.org/10.1590/2175-8239-JBN-2021-S110">https://doi.org/10.1590/2175-8239-JBN-2021-S110</a>.
+</div>
+<div id="ref-cms2026esrd" class="csl-entry" role="listitem">
+<em>State Operations Manual, Appendix <span>H</span>: Guidance to Surveyors, End Stage Renal Disease Facilities, Transmittal 246</em>. 2026. Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/files/document/r246soma.pdf">https://www.cms.gov/files/document/r246soma.pdf</a>.
+</div>
+<div id="ref-fda_endotoxin" class="csl-entry" role="listitem">
+U.S. Food and Drug Administration. 1985. <em>Inspection Technical Guide: Bacterial Endotoxins/Pyrogens</em>. <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/bacterial-endotoxinspyrogens">https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/bacterial-endotoxinspyrogens</a>.
+</div>
+<div id="ref-who_aluminium" class="csl-entry" role="listitem">
+World Health Organization. 2011. <em>Aluminium: chemical fact sheet, Guidelines for Drinking-water Quality</em>. <a href="https://www.who.int/docs/default-source/wash-documents/wash-chemicals/aluminium-chemical-fact-sheet.pdf">https://www.who.int/docs/default-source/wash-documents/wash-chemicals/aluminium-chemical-fact-sheet.pdf</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "کپی شد");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "کپی شد");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/15-workload.html" class="pagination-link" aria-label="بار کاری بخش استریل">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">بار کاری بخش استریل</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/17-design-basis.html" class="pagination-link" aria-label="داده محل، استانداردها و مبنای طراحی">
+        <span class="nav-page-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">داده محل، استانداردها و مبنای طراحی</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

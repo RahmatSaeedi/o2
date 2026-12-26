@@ -1,0 +1,50 @@
+{
+  "chamber_collapse_pressure_elastic": {
+    "value": 1.5888,
+    "unit": "MPa",
+    "note": "elastic collapse pressure of the corroded 7 mm chamber wall, outside over inside",
+    "tag": "computed",
+    "source": "companion/ch34",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_edge_stress_range": {
+    "value": 46.667,
+    "unit": "MPa",
+    "note": "largest surface stress range at the weld of chamber and end ring in one full cycle, rigid ring, bending and axial stress",
+    "tag": "computed",
+    "source": "companion/ch34",
+    "retrieved": "2026-12-25"
+  },
+  "door_centre_stress_range": {
+    "value": 108.23,
+    "unit": "MPa",
+    "note": "bending stress range at the centre of the corroded flat door in one full cycle",
+    "tag": "computed",
+    "source": "companion/ch34",
+    "retrieved": "2026-12-25"
+  },
+  "door_bar_share_one_lost": {
+    "value": 1.6918,
+    "unit": "",
+    "note": "force of the neighbour of one lost bar over the equal share; rigid seats on one circle, plate 29 mm without a guide ring",
+    "tag": "computed",
+    "source": "companion/ch34",
+    "retrieved": "2026-12-25"
+  },
+  "door_edge_slope_design": {
+    "value": 0.0086799,
+    "unit": "rad",
+    "note": "slope of the flat door at the gasket circle at the design pressure",
+    "tag": "computed",
+    "source": "companion/ch34",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_water_test_mass": {
+    "value": 1943.7,
+    "unit": "kg",
+    "note": "shells, two doors and water in chamber and jacket; no frame and no pipes",
+    "tag": "computed",
+    "source": "companion/ch34",
+    "retrieved": "2026-12-25"
+  }
+}

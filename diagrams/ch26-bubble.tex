@@ -1,0 +1,35 @@
+% Chapter 26, lesson g: steam pocket closed by a wave, its collapse and the impact.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\pipe{\draw[cInk, line width=0.9pt] (0,0)--(80mm,0) (0,11mm)--(80mm,11mm) (0,0)--(0,11mm);}
+  % 1
+  \begin{scope}[shift={(0,0)}]
+    \fill[c1!40] (0,0)--(0,6mm)--(38mm,6mm) .. controls (42mm,6mm) and (44mm,9.6mm) .. (47mm,9.6mm) .. controls (50mm,9.6mm) and (52mm,5.5mm) .. (57mm,5.5mm)--(80mm,5mm)--(80mm,0)--cycle;
+    \pipe \draw[flow, draw=c2] (78mm,8.4mm)--(60mm,8.4mm);
+    \node[anchor=west] at (84mm,5.5mm) {۱. بخار روی آب سرد موج می‌سازد};
+  \end{scope}
+  % 2
+  \begin{scope}[shift={(0,-17mm)}]
+    \fill[c1!40] (0,0) rectangle (52mm,11mm);
+    \fill[white] (10mm,10.7mm)--(32mm,10.7mm)--(32mm,5mm)--(10mm,5mm)--cycle;
+    \pipe
+    \node at (21mm,7.8mm) {\footnotesize $P_b$}; \node at (66mm,5.5mm) {\footnotesize $P_0$};
+    \draw[dimline] (10mm,-2mm)--(32mm,-2mm); \node[anchor=north] at (21mm,-2mm) {\footnotesize $L_b$};
+    \draw[dimline] (32mm,-2mm)--(52mm,-2mm); \node[anchor=north] at (42mm,-2mm) {\footnotesize $L_s$};
+    \node[anchor=west] at (84mm,5.5mm) {۲. موج مقطع را می‌بندد؛ حباب می‌چگالد};
+  \end{scope}
+  % 3
+  \begin{scope}[shift={(0,-40mm)}]
+    \fill[c1!40] (0,0) rectangle (14mm,11mm); \fill[c1!40] (20mm,0) rectangle (42mm,11mm); \pipe
+    \draw[flow, draw=c1] (38mm,5.5mm)--(24mm,5.5mm); \node at (31mm,8mm) {\footnotesize $u$};
+    \node[anchor=west] at (84mm,5.5mm) {۳. بخار پشت آب، آن را شتاب می‌دهد};
+  \end{scope}
+  % 4
+  \begin{scope}[shift={(0,-57mm)}]
+    \fill[c1!40] (0,0) rectangle (36mm,11mm); \fill[c5!45] (10mm,0) rectangle (19mm,11mm); \pipe
+    \draw[flow, draw=c5] (10mm,5.5mm)--(3mm,5.5mm); \draw[flow, draw=c5] (19mm,5.5mm)--(26mm,5.5mm);
+    \node[anchor=west] at (84mm,5.5mm) {۴. برخورد: موج فشار به دو سو می‌رود};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

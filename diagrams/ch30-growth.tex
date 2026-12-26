@@ -1,0 +1,20 @@
+% Chapter 30: bacteria in a mixed tank against mean residence time (companion/ch30)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=138mm, height=82mm, xmin=0, xmax=30, ymin=0, ymax=9, xlabel={زمان ماند میانگین (ساعت)}, ylabel={شمار باکتری در مخزن تقسیم بر آب ورودی}]
+    \draw[sLimit] (axis cs:9.89,0) -- (axis cs:9.89,7.6);
+    \draw[sLimit] (axis cs:19.78,0) -- (axis cs:19.78,7.6);
+    \addplot[s1, unbounded coords=jump, restrict y to domain=0:9] table[col sep=comma, x=tau, y=slow] {data/ch30-growth.csv};
+    \addplot[s2, unbounded coords=jump, restrict y to domain=0:9] table[col sep=comma, x=tau, y=fast] {data/ch30-growth.csv};
+    \addplot[s3, unbounded coords=jump, restrict y to domain=0:9] table[col sep=comma, x=tau, y=back] {data/ch30-growth.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(9.89,1.40) (9.89,2.33) (19.78,2.33) (9.89,0.74) (19.78,1.29)};
+    \node[anchor=south] at (axis cs:9.6,7.6) {مخزن ۱۰ متر مکعبی};
+    \node[anchor=south west] at (axis cs:18.2,7.6) {مخزن ۲۰ متر مکعبی};
+    \node[anchor=east, align=right] at (axis cs:26.8,5.6) {دو برابر شدن\\در ۲۴ ساعت};
+    \node[anchor=east] at (axis cs:9.4,4.6) {دو برابر شدن در ۱۲ ساعت};
+    \draw[draw=cInkB, line width=0.4pt] (axis cs:9.45,4.6) -- (axis cs:13.4,4.6);
+    \node[anchor=west, align=right] at (axis cs:20.6,0.62) {۱۲ ساعت، گذر دوم\\همه را نگه می‌دارد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

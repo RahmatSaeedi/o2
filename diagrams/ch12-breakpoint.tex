@@ -1,0 +1,17 @@
+% Chapter 12, lesson i: total chlorine left against chlorine added, both per mg of ammonia nitrogen; complete reactions
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=66mm, xmin=0, xmax=11, ymin=0, ymax=6.4, xtick={0,2,4,6,8,10}, ytick={0,1,...,6},
+      xlabel={کلر افزوده به نیتروژن ($\mathrm{mg/mg}$)}, ylabel={کلر کل باقی‌مانده به نیتروژن ($\mathrm{mg/mg}$)}]
+    \addplot[s1] table[col sep=comma, x=dose, y=left] {data/ch12-breakpoint.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(5.062,5.062) (7.593,0)};
+    \draw[sLimit] (axis cs:5.062,0)--(axis cs:5.062,5.062);
+    \draw[sLimit] (axis cs:7.593,0)--(axis cs:7.593,5.3);
+    \node[anchor=south] at (axis cs:5.062,5.2) {$5.06$};
+    \node[anchor=south] at (axis cs:7.593,5.3) {نقطه شکست: $7.6$};
+    \node[anchor=west] at (axis cs:2.75,1.4) {کلرامین};
+    \node[anchor=west] at (axis cs:9.4,1.0) {کلر آزاد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

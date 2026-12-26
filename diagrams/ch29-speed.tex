@@ -1,0 +1,20 @@
+% Chapter 29: summer duty reached by the outlet valve or by a slower pump
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=134mm, height=78mm, xmin=0.6, xmax=3.0, ymin=0, ymax=1.5, xlabel={دبی پمپ (متر مکعب بر ساعت)},
+      ylabel={فشار نسبی (مگاپاسکال)}, xtick={1,1.5,2,2.5,3}, ytick={0,0.2,0.4,0.6,0.8,1.0,1.2,1.4}, yticklabel style={/pgf/number format/fixed}]
+    \addplot[s4] table[col sep=comma, x=v, y=p, restrict x to domain=0.6:2.95] {data/ch29-pump.csv};
+    \addplot[s3, restrict x to domain=0.6:2.8] table[col sep=comma, x=v, y=p] {data/ch29-pump-slow.csv};
+    \addplot[sLimit] coordinates {(0.6,0.2) (3.0,0.2)};
+    \draw[dimline, draw=c5, line width=0.9pt] (axis cs:1.9,0.755)--(axis cs:1.9,1.295);
+    \draw[dimline, draw=c1, line width=0.9pt] (axis cs:1.9,0.205)--(axis cs:1.9,0.728);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(1.9,0.741)};
+    \node[anchor=west, align=right] at (axis cs:1.93,1.04) {هدررفته در شیر: $0.565$};
+    \node[anchor=west, align=right] at (axis cs:1.93,0.44) {لازم برای غشا: $0.541$};
+    \node[anchor=south] at (axis cs:1.0,1.40) {سرعت کامل};
+    \node[anchor=south] at (axis cs:1.0,0.83) {$0.73$ سرعت کامل};
+    \node[anchor=north] at (axis cs:1.0,0.19) {فشار مکش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

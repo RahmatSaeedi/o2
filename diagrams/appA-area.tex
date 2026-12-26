@@ -1,0 +1,18 @@
+% Appendix A: energy as area under the power curve, four trapezoids
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=21, ymin=0, ymax=13, xtick={0,5,10,15,20}, ytick={0,4,8,12},
+      xlabel={زمان (دقیقه)}, ylabel={توان گرم‌کن (کیلووات)}]
+    \addplot[draw=none, fill=c1!15] table[col sep=comma, x=t, y=P] {data/appA-heater-points.csv} \closedcycle;
+    \pgfplotsinvokeforeach{5,10,15,20}{\draw[c1!60, line width=0.5pt] (axis cs:#1,0)--(axis cs:#1,{12*exp(-#1/10)});}
+    \addplot[s2] table[col sep=comma, x=t, y=P] {data/appA-heater-points.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c2] table[col sep=comma, x=t, y=P] {data/appA-heater-points.csv};
+    \addplot[sInk] table[col sep=comma, x=t, y=P] {data/appA-heater.csv};
+    \node[anchor=west] (a) at (axis cs:5.8,10.6) {خط میان دو خوانش (ذوزنقه)};
+    \draw[cInkB, line width=0.5pt] (a.west)--(axis cs:2.6,9.6);
+    \node[anchor=west] (b) at (axis cs:8.4,8.0) {توان واقعی};
+    \draw[cInkB, line width=0.5pt] (b.west)--(axis cs:5.6,6.9);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

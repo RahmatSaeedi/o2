@@ -1,0 +1,21 @@
+% Chapter 38, cost on the sheets and on one basis; data ch38-cost.csv.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=130mm, height=72mm, ybar stacked, bar width=11mm, xmin=-0.6, xmax=5.6, ymin=0, ymax=930,
+    xtick={0,1,2,3,4,5}, xticklabels={الف,ب,پ,الف,ب,پ}, ylabel={هزار دلار}, legend style={at={(0.5,-0.27)}}, reverse legend=false]
+  \addplot[fill=c1!55, draw=c1] table[x=row,y=buy,col sep=comma]{data/ch38-cost.csv};
+  \addplot[fill=c4!45, draw=c4] table[x=row,y=outside,col sep=comma]{data/ch38-cost.csv};
+  \addplot[fill=c2!45, draw=c2, postaction={pattern=north east lines, pattern color=c2}] table[x=row,y=run,col sep=comma]{data/ch38-cost.csv};
+  \legend{خرید دستگاه‌ها, کارهای بیرون از دامنه, ارزش فعلی هزینه سالانه}
+  \draw[cInkB, densely dashed] (axis cs:2.5,0)--(axis cs:2.5,800);
+  \node[lab] at (axis cs:1,870) {همان‌گونه که در برگه‌هاست}; \node[lab] at (axis cs:4.05,870) {بر مبنای یکسان};
+  \node[lab, anchor=south] at (axis cs:0,561) {$561$}; \node[lab, anchor=south] at (axis cs:1,656) {$656$}; \node[lab, anchor=south] at (axis cs:2,662) {$662$};
+  \node[lab, anchor=south] at (axis cs:3,728) {$728$}; \node[lab, anchor=south] at (axis cs:4,656) {$656$}; \node[lab, anchor=south] at (axis cs:5,673) {$673$};
+  \end{axis}
+
+\end{tikzpicture}}
+\end{document}

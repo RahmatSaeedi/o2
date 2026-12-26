@@ -1,0 +1,22 @@
+% Chapter 18: pressure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=5, ymin=300, ymax=850, x dir=reverse,
+  xtick={0.5,1.5,2.5}, xticklabels={مولد,{پایان خط\\اصلی بخار},{مرز ۵: پیش از\\شیر کاهنده}}, x tick label style={align=center},
+  ylabel={فشار مطلق ($\mathrm{kPa}$)}]
+\addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=x, y=hold] {data/ch18-pressure.csv};
+\addplot[s2, mark=square*, mark options={solid}] table[col sep=comma, x=x, y=two] {data/ch18-pressure.csv};
+\addplot[s4, mark=triangle*, mark options={solid}] table[col sep=comma, x=x, y=both] {data/ch18-pressure.csv};
+\draw[sLimit] (axis cs:0,729)--(axis cs:4.9,729);
+\draw[sLimit] (axis cs:2.6,400)--(axis cs:4.9,400);
+\node[lab, anchor=north] at (axis cs:3.9,722) {حد راهنما: $729\ \mathrm{kPa}$};
+\node[lab, anchor=north] at (axis cs:3.65,394) {خروجی شیر کاهنده، طرح نخست: $400\ \mathrm{kPa}$};
+\node[lab, anchor=south] at (axis cs:1.5,775) {مولد ثابت در ۸۰۰};
+\node[lab, anchor=east] at (axis cs:2.6,634) {دو مولد، روز طراحی};
+\node[lab, anchor=north] at (axis cs:1.5,520) {دو ورود هم‌زمان، مولد ۸۰۰};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

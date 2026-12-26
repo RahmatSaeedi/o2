@@ -1,0 +1,41 @@
+head of 0.7 m water: 6.58 kPa; 28 in = 0.711 m -> 0.97 psi
+d 1.5 mm: head only 13.5; hot, no flashing 136.2; equilibrium 20.7; steam
+      5.32 kg/h
+d 2.0 mm: head only 24.1; hot, no flashing 242.1; equilibrium 36.8; steam
+      9.46 kg/h
+d 2.5 mm: head only 37.6; hot, no flashing 378.2; equilibrium 57.5; steam
+      14.78 kg/h
+d 3.0 mm: head only 54.2; hot, no flashing 544.6; equilibrium 82.7; steam
+      21.29 kg/h
+start load 11.27 kg/h: orifice 1.37 mm; with factor 2 1.93 mm; 2 mm gives
+      factor 2.14
+2 mm: area 3.142 mm2; G no flashing 35671, equilibrium 5420 at 720 kPa,
+      steam 1162 at 461 kPa, kg/(m2 s)
+  hot capacity / running load: 18
+  throat 720 kPa: x 0.00905, h1-h 0.180 kJ/kg, u 19.0 m/s, v 0.003503
+water level above the trap that lets the start load pass: 0.153 m at 11.3
+      kg/h, 0.61 m in 5 min of warm-up
+equilibrium flow of water saturated at the line pressure, 2 mm, kg/h: 6.576
+      kPa 6.7; 50 kPa 9.1; 90 kPa 11.2; 95 kPa 11.4; 100 kPa 11.7; 150 kPa
+      14.1
+trap failed open, 2 mm: 9.46 kg/h, 161 kg/d = 20 % of the design day, 121
+      kWh/d
+  busiest quarter hour 65.2; with one 74.6, two 84.1, capacity 80 kg/h
+  running shortage on the design day, 0 to 3 open traps: 2.13, 2.45, 3.04,
+      75.27 kg; flash reserve 5.36 kg with the feed stopped, 4.63 kg with
+      the feed running
+  two open traps use 66 % of the smaller reserve
+check with the tip sheet of the DOE (steam, 0.72), kg/h:
+    15 psig 2/16 in: table    6.21  here    6.35  +2.1 %
+   100 psig 1/16 in: table    5.99  here    5.89  -1.6 %
+   100 psig 2/16 in: table   23.95  here   23.57  -1.6 %
+   150 psig 2/16 in: table   34.38  here   33.55  -2.4 %
+   150 psig 4/16 in: table  137.44  here  134.18  -2.4 %
+   300 psig 4/16 in: table  262.63  here  253.11  -3.6 %
+jacket trap 4 mm: head only 96, at 134 C equilibrium 68 kg/h, need 31.2;
+      factor 3.1; failed open 14.8 kg/h
+  jacket control fails open: 309 kPa over the trap; 3 mm seat at the start
+      54 kg/h, factor 1.7
+  revised supply 360 kPa absolute: 269 kPa over the trap in Herat, 278 in
+      Kabul; relief valve open, 10 % over its set pressure: 330 kPa
+lift of 1.5 m needs 14.1 kPa

@@ -1,0 +1,53 @@
+b. constant suction flow
+  V 0.95691 m3; Herat 90.75 kPa: ln 2.2055, flow 50.652 m3/h
+  Kabul 81.58: ln 2.0990, flow 48.205 m3/h
+  60 m3/h: time 2.110 min, V/S0 57.4 s, halving 39.8 s
+c. catalogue pump LEM 50, 3500 rpm
+  fit up to 20 kPa: S0 61.3 m3/h, Pu 2.83 kPa, Psat(15) 1.706, excess 1.12
+  P   3.3: read  10.0, law   8.8 m3/h; power 1.61, isothermal 0.031 kW, share
+      0.02
+  P   4.0: read  17.0, law  18.0 m3/h; power 1.61, isothermal 0.061 kW, share
+      0.04
+  P   5.0: read  26.0, law  26.7 m3/h; power 1.66, isothermal 0.109 kW, share
+      0.07
+  P   6.0: read  32.5, law  32.4 m3/h; power 1.71, isothermal 0.153 kW, share
+      0.09
+  P   8.0: read  39.5, law  39.7 m3/h; power 1.81, isothermal 0.223 kW, share
+      0.12
+  P  10.0: read  44.0, law  44.0 m3/h; power 1.89, isothermal 0.283 kW, share
+      0.15
+  P  15.0: read  50.0, law  49.8 m3/h; power 2.02, isothermal 0.398 kW, share
+      0.20
+  P  20.0: read  53.0, law  52.7 m3/h; power 2.11, isothermal 0.478 kW, share
+      0.23
+  P  30.0: read  56.5, law  55.5 m3/h; power 2.18, isothermal 0.573 kW, share
+      0.26
+  P  40.0: read  57.0, law  57.0 m3/h; power 2.16, isothermal 0.589 kW, share
+      0.27
+  P  60.0: read  56.0, law  58.4 m3/h; power 1.96, isothermal 0.489 kW, share
+      0.25
+  P  90.0: read  54.0, law  59.4 m3/h; power 1.71, isothermal 0.160 kW, share
+      0.09
+  90 to 10 kPa: law 2.338 min, curve 2.369 min
+  largest isothermal power at P/e: 33.4 kPa (Herat), 37.3 (sea level); 60
+      m3/h: 0.556 kW
+  part of the 3 kW motor: 0.185
+d. water of the pump, 60 m3/h, 90.75 or 81.58 to 10 kPa
+  all the water through the pump (leaflet): 8.0 L/min
+  leaving water warmer than fresh by 8.60 K at 5 L/min and 3 kW; entering
+      water by 3.23 K
+  leaflet: fresh 0.12 m3/h, 10 K warmer: power by the mixing formula 1.86 kW
+  leaflet: fresh 0.20 m3/h, 5 K warmer: power by the mixing formula 1.99 kW
+  leaflet: fresh 0.31 m3/h, 2 K warmer: power by the mixing formula 2.04 kW
+  case              fresh  in    out   Psat   Pu    S(10)  time   S0 for 2.5
+  Herat winter        10   13.2  18.6   1.52   2.64   44.2   2.38   57.0
+  SHTM limit 15       15   18.2  23.6   2.09   3.21   40.7   2.45   58.7
+  Herat summer        26   29.2  34.6   4.06   5.18   28.9   2.75   66.1
+  summer once thr.    26   26.0  31.4   3.36   4.48   33.1   2.63   63.2
+  summer 2.5 L/min    26   37.8  43.2   6.57   7.69   13.9   3.43   82.3
+  Kabul winter         8   11.2  16.6   1.33   2.45   45.3   2.25   54.0
+  Kabul summer        22   25.2  30.6   3.21   4.33   34.0   2.50   60.0
+  strict: ring as warm as the leaving water: test 15 C becomes 18.4 C, rest
+      0.71 kPa, summer Pu 6.22 kPa
+  steam that reaches the pump: 0.05 kg/min warms the leaving water by 5.8 K
+  entering water at which 10 kPa is the lowest pressure: 43.5 C

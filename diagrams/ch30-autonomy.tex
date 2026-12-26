@@ -1,0 +1,14 @@
+% Chapter 30: hours of supply after loss of all production, by start hour (companion/ch30)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=142mm, height=82mm, xmin=0, xmax=23, ymin=0, ymax=16, xtick={0,4,8,12,16,20}, ytick={0,4,8,12,16}, xlabel={ساعت آغاز خرابی}, ylabel={زمان پوشش (ساعت)}]
+    \draw[sLimit] (axis cs:0,4) -- (axis cs:23,4);
+    \addplot[s1, mark=*, mark size=1.2pt] table[col sep=comma, x=h, y=two] {data/ch30-autonomy.csv};
+    \addplot[s2, mark=square*, mark options={solid}, mark size=1.2pt] table[col sep=comma, x=h, y=one] {data/ch30-autonomy.csv};
+    \node[anchor=south] at (axis cs:9.8,6.4) {هر دو مخزن};
+    \node[anchor=north] at (axis cs:9.8,2.8) {فقط یک مخزن};
+    \node[anchor=south east, text=cInkB] at (axis cs:23,4) {هدف: ۴ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

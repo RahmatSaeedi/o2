@@ -1,0 +1,17 @@
+% Chapter 44, lesson c: independent layers, frequency falls at each one.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=15mm}]
+  \node[blkWarn] (a) at (126mm,0) {فرمان زودهنگام\\باز شدنِ در};
+  \node[blkA] (b) at (84mm,0)  {قفل ایمنی فشار\\\mbox{$q_1=0.01$}};
+  \node[blkA] (c) at (42mm,0)  {ضامن ایمنی\\\mbox{$q_2=0.05$}};
+  \node[blkWarn] (d) at (0,0)     {پرتاب در};
+  \draw[flow, line width=2.4pt, draw=c5] (a)--(b); \draw[flow, line width=1.4pt, draw=c5] (b)--(c); \draw[flow, line width=0.6pt, draw=c5] (c)--(d);
+  \node[note] at (105mm,-14mm) {\mbox{$1.4$}\\بار در سال};
+  \node[note] at (63mm,-14mm) {\mbox{$0.014$}\\بار در سال};
+  \node[note] at (21mm,-14mm) {\mbox{$0.0007$}\\بار در سال};
+  \node[blkB, minimum height=10mm] (s) at (105mm,24mm) {حسگر فشار مشترک، خراب};
+  \draw[flowinfo] (s) -- (a); \draw[flowinfo] (s) -- (b);
+  \node[note, anchor=east, align=right] at (78mm,24mm) {یک خرابی مشترک، هم فرمان نادرست می‌سازد\\و هم قفل را از کار می‌اندازد.};
+\end{tikzpicture}}
+\end{document}

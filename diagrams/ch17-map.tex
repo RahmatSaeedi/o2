@@ -1,0 +1,19 @@
+% Chapter 17, map: three sources, the basis, and what follows from it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={minimum width=34mm, minimum height=13mm}]
+  \node[blkA] (a) at (112mm,20mm) {داده محل\\هوا، آب، خدمات};
+  \node[blkB] (b) at (112mm,0) {نیاز بیمارستان\\مقدار و شرط};
+  \node[blkD] (c) at (112mm,-20mm) {متن‌های فنی و قانونی\\ویرایش معین};
+  \node[blk, minimum height=24mm] (d) at (64mm,0) {نیازمندی‌ها\\حالت طراحی\\حاشیه با علت};
+  \node[blk] (e) at (18mm,11mm) {محاسبه و تجهیز\\فصل‌های بعد};
+  \node[blkC] (f) at (18mm,-11mm) {آزمون و\\معیار پذیرش};
+  \end{scope}
+  \draw[flow] (a.west)--(d.east|-0,8mm); \draw[flow] (b)--(d); \draw[flow] (c.west)--(d.east|-0,-8mm);
+  \draw[flow] (d.west|-0,8mm)--(e.east); \draw[flow] (d.west|-0,-8mm)--(f.east);
+  \draw[flow] (e)--(f);
+  \draw[boundary] (43mm,-16mm) rectangle (85mm,22mm);
+  \node[note, anchor=south] at (64mm,14mm) {مبنای طراحی};
+\end{tikzpicture}}
+\end{document}

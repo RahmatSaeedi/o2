@@ -1,0 +1,44 @@
+A  raw water: chain
+   permeate     20.626 m3/d
+   ro           24.337 m3/d
+   process      22.821 m3/d
+   soft         47.158 m3/d
+   regen         1.772 m3/d
+   raw          52.240 m3/d
+B  water that leaves
+   RO concentrate                 8.840
+   vacuum pumps and cooling      13.644
+   washers                        9.177
+   dialysis                      10.080
+   permeate for rinsing           4.171
+   make-up for steam              0.646
+   permeate losses                0.601
+   softener waste                 1.772
+   filter backwash                3.310
+   sum 52.240   raw water 52.239
+C  salt kg/h  in 1.2271  out 1.2271  feed 715.8 mg/L
+D  chamber steam 11.286 kg, heat 16726 kJ; design 11.286
+   by hand 7.925 + 3.816 = 11.740 kg
+   the hand formula is too high by 0.24 kg (energy of the filling steam)
+   and 0.21 kg (condensate of the pulses leaves colder)
+E  steam of the day, kg
+   chambers       609.4
+   jackets        111.6
+   pipes           68.3
+   sum 789.3; one hot jacket of the standby machine 27.9
+F  energy of steam 592.1 kWh/d
+   generator shell and heaters                       17.8
+   chambers                                         437.1
+   jackets (heat to the room)                        65.4
+   pipes (heat to the room)                          38.4
+   cooling and flashing of returned condensate       12.3
+   blowdown                                           6.3
+   not explained                                     14.8
+   fall of dryness 0.99 -> 0.97 explains 14.8
+G  metal 816.1 kg, UA 8.59 W/K, tau 13.2 h, dh 2111 kJ/kg
+   test cycle 8.24 kg, free capacity 69.4 kg/h
+   ordinary  start 87.9 C  warm 4.59 kg  four machines 51.3 kg  0.74 h
+   cold      start 22.0 C  warm 17.33 kg  four machines 102.3 kg  1.47 h
+   body 200.8 and doors 207.3 kJ/K
+   water of the four test cycles, at most 1.05 m3/d raw
+H  washers 12847 L/d, 672 kWh/d for 45 K

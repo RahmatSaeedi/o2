@@ -1,0 +1,10 @@
+rows: 3:00 134.1; 3:15 133.3; 3:30 132.7; 3:45 135.0
+digests: 2d699fb2 1760164b b4732f8d 872eea93
+after the change of row 3: 2d699fb2 1760164b a5f8b21b 691f518a
+first row that does not fit: 3
+one cycle: 12 channels, 1 s, 16 bytes: 0.53 MB; a year with 32.2 cycles a day
+    6.2 GB
+records lost with a copy every night: at most 32 cycles a day; copy after
+    every cycle: 1
+clock: 40 s at 5 C/min = 3.3 C; to stay under 0.5 C: 6.0 s
+holding time 240 s, two timers agree within 1 %: 2.4 s; 180 samples: 1.33 s

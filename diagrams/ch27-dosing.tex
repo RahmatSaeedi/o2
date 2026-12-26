@@ -1,0 +1,26 @@
+% Chapter 27, lesson j: dosing station with calibration cylinder, injection point, mixer and ORP probe.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[line width=1.6pt, draw=c1] (132mm,40mm)--(0,40mm); \draw[flow, draw=c1, line width=1.6pt] (12mm,40mm)--(-2mm,40mm);
+  \fill[c4!22] (96mm,0) rectangle (118mm,12mm); \draw[cInkB, line width=0.8pt] (96mm,0) rectangle (118mm,18mm);
+  \node[align=center] at (107mm,6mm) {محلول};
+  \draw[cInkB, line width=0.8pt, fill=c4!12] (84mm,6mm) rectangle (88mm,26mm);
+  \foreach \y in {9,12,...,24}{\draw[cInkB, line width=0.4pt] (84mm,\y mm)--(85.8mm,\y mm);}
+  \draw[line width=0.8pt] (96mm,3mm)--(74mm,3mm) (86mm,3mm)--(86mm,6mm);
+  \draw[cInkB, line width=0.8pt, fill=white] (89.6mm,1.4mm)--(89.6mm,4.6mm)--(93.4mm,1.4mm)--(93.4mm,4.6mm)--cycle;
+  \node[anchor=north] at (92mm,-2mm) {شیر ظرف};
+  \draw[cInkB, line width=0.8pt, fill=white] (70mm,3mm) circle (4mm); \draw[cInkB, line width=0.8pt] (72mm,6.4mm)--(66mm,3mm)--(72mm,-0.4mm);
+  \draw[flow] (66mm,3mm)--(62mm,3mm)--(62mm,39mm);
+  \draw[cInkB, line width=0.8pt, fill=cFill] (36mm,36mm) rectangle (52mm,44mm);
+  \foreach \x in {38,42,46}{\draw[cInkB, line width=0.6pt] (\x mm,37mm)--(\x mm+4mm,43mm);}
+  \draw[cInkB, line width=0.8pt, fill=c3!18] (22mm,54mm) circle (5mm); \draw[line width=0.6pt] (22mm,49mm)--(22mm,40mm);
+  \node at (22mm,54mm) {\footnotesize ORP};
+  \draw[flowinfo] (17mm,54mm)--(4mm,54mm)--(4mm,60mm);
+  \node[anchor=south] at (4mm,60mm) {قطع پمپ فشار بالا};
+  \node[anchor=north] at (44mm,35mm) {مخلوط‌کن};
+  \node[anchor=north] at (69mm,-2mm) {پمپ تزریق};
+  \node[anchor=south, align=center] at (86mm,26mm) {استوانه مدرج};
+  \node[anchor=south] at (118mm,41mm) {آب خوراک، ۱٫۷۱ متر مکعب بر ساعت};
+\end{tikzpicture}}
+\end{document}

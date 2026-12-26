@@ -1,0 +1,32 @@
+one machine, 56 min a load, random arrivals: mean wait in min
+  use   formula fixed  simulated   formula exponential  simulated
+  0.40       18.7      18.7            37.3            37.2
+  0.60       42.0      41.9            84.0            84.1
+  0.80      112.0     111.0           224.0           225.3
+  0.90      252.0     248.2           504.0           499.1
+
+2000 random design days (sets arrive one by one; delay = mean extra 
+      turnaround)
+machines  delay  repeated  mean wait  longest wait (90 %)  last out: median  
+      90 %
+  4       0.0      0 %      38.7       152.7            23:49       24:04
+  4       9.9      0 %      94.7       287.9            25:11       26:47
+  4       9.9      3 %     103.3       310.1            25:35       27:15
+  5       0.0      0 %       9.8        59.8            23:47       24:00
+  5       9.9      0 %      36.8       151.7            23:57       24:23
+  5       9.9      3 %      41.8       165.3            24:00       24:39
+
+the same days with delays, by start interval; right: no start after 22:04
+machines interval  repeated  mean wait  last out: median 90 % | left, units: 
+      median 90 %; out 90 %
+  4      10.0     0 %     94.7   25:11  26:47  |   47.2   84.7   23:18
+  4      14.0     0 %    107.8   25:39  27:18  |   56.5   93.3   23:19
+  4      14.5     0 %    110.1   25:44  27:24  |   57.9   96.5   23:17
+  5      10.0     0 %     36.8   23:57  24:23  |    7.5   22.8   23:22
+  5      14.0     0 %     55.9   24:05  24:52  |   12.5   45.7   23:20
+  5      14.5     0 %     60.8   24:08  25:06  |   16.8   52.5   23:19
+  4      14.0     3 %    116.3   26:01  27:47  |   61.2  101.5   23:26
+  5      14.0     3 %     60.9   24:11  25:16  |   16.8   53.9   23:28
+without delays, 4 machines, no start after 22:04: left 8.5, 27.4
+loading starts 14 min apart, delay before the door closes: cycle starts < 8 
+      min apart 0.27, 8 to 14.5 min apart 0.25

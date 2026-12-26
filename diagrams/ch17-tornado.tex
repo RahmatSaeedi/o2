@@ -1,0 +1,19 @@
+% Chapter 17, lesson i: design-day units with one input at its low and its high value (expected/ch17_margins.txt).
+\input{_preamble}
+\begin{document}
+\def\Bar#1/#2/#3;{\fill[c1!38] (axis cs:#2,#1-0.3) rectangle (axis cs:367.07,#1+0.3); \fill[c2!42] (axis cs:367.07,#1-0.3) rectangle (axis cs:#3,#1+0.3);
+  \node[anchor=east, font=\footnotesize] at (axis cs:#2,#1) {$\pgfmathprintnumber[fixed,precision=0]{#2}$}; \node[anchor=west, font=\footnotesize] at (axis cs:#3,#1) {$\pgfmathprintnumber[fixed,precision=0]{#3}$};}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=72mm, xmin=290, xmax=440, ymin=0.4, ymax=5.6, ymajorgrids=false, xmajorgrids=true,
+      ytick={1,2,3,4,5}, yticklabels={{جراحی اورژانس روز، ۸ تا ۱۴},{ضریب روز اوج، $1.15$ تا $1.35$},{رشد سالانه، ۱ تا ۳ درصد},{واحد هر جراحی، ۲ تا ۳},{جراحی هر اتاق، ۳ تا ۵}},
+      y tick label style={text=cInk, font=\footnotesize}, xtick={300,330,367,400,430}, xlabel={واحد استریل‌سازی در روز طراحی}]
+    \Bar1/358.69/383.83;
+    \Bar2/337.70/396.44;
+    \Bar3/332.63/404.69;
+    \Bar4/311.76/422.38;
+    \Bar5/308.41/425.73;
+    \draw[line width=0.9pt, cInk] (axis cs:367.07,0.4)--(axis cs:367.07,5.6);
+    \node[anchor=south] at (axis cs:367.07,5.6) {مبنا: ۳۶۷};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

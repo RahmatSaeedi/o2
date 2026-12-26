@@ -1,0 +1,34 @@
+% Chapter 35: sheet 6, metal removed and metal that replaces it
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.62mm, y=0.62mm]
+  \draw[shell] (-105,0) rectangle (-40,8); \draw[shell] (40,0) rectangle (105,8);
+  \draw[ring] (-40,0) rectangle (-27,75); \draw[ring] (27,0) rectangle (40,75);
+  \draw[jack] (-105,48) rectangle (-40,52); \draw[jack] (40,48) rectangle (105,52);
+  \draw[draw=c5, line width=0.8pt, dash pattern=on 3pt off 2pt, fill=c5!15] (-27,0) rectangle (27,8);
+  \fill[c3, opacity=0.65] (-40,8) rectangle (-27,24) (27,8) rectangle (40,24);
+  \fill[cInk] (-40,8)--(-40,13)--(-45,8)--cycle (40,8)--(40,13)--(45,8)--cycle;
+  \fill[cInk] (-40,52)--(-40,56)--(-44,52)--cycle (40,52)--(40,56)--(44,52)--cycle;
+  \draw[axis] (0,-16)--(0,84);
+  \draw[dm] (-27,66)--(27,66); \node[lab, fill=white, inner sep=1pt] at (0,66) {\T{\O\ 54}};
+  \draw[ext] (-40,75)--(-40,92) (40,75)--(40,92); \draw[dm] (-40,88)--(40,88); \node[lab, fill=white, inner sep=1pt] at (0,88) {\T{\O\ 80}};
+  \draw[ext] (40,8)--(62,8) (40,24)--(62,24); \draw[dm] (56,8)--(56,24); \node[lab, anchor=west] at (57,17) {$h_n=16$};
+  \draw[dm] (90,8)--(90,48); \node[lab, anchor=west, inner sep=1.5pt] at (91,28) {\T{40}};
+  \draw[ld] (0,4)--(-52,-14); \node[lab, anchor=east] at (-52,-15) {فلز بریده‌شده};
+  \draw[ld] (-32,18)--(-60,28); \node[lab, anchor=east] at (-60,29) {فلز جایگزین در گلوی نازل};
+  \draw[ld] (33,0)--(52,-14); \node[lab, anchor=west] at (52,-15) {هم‌سطح با کف محفظه، سنگ‌خورده};
+  \node[lab, anchor=west] at (107,4) {محفظه}; \node[lab, anchor=west] at (107,50) {ژاکت بخار};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

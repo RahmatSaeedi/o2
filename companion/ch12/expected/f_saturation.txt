@@ -1,0 +1,28 @@
+pHs hand 7.061: SI field -0.261, lab +0.839
+with ion pairs: field -0.307, lab +0.777; free Ca 90 %
+in equilibrium with air: pH 8.76, SI +1.54; hand SI +1.79
+grams of CaCO3 per m3 until SI = 0: field 0.0, lab 40.0
+  at fixed CO2 of air 181.6
+heating the field water, no gas escapes: t, pH, SI, g/m3
+   10 6.91 -0.40 0.0
+   18 6.85 -0.36 0.0
+   25 6.80 -0.31 0.0
+   40 6.74 -0.18 0.0
+   60 6.73 +0.04 4.6
+   80 6.77 +0.29 36.8
+  60 C at constant pH: +0.10
+hand rule from Ca, HCO3 and CO2: 25 C -0.26, 60 C +0.12, 80 C +0.40
+if pH 6.80 were read at 18 C: pHs 7.16, hand -0.36, with ion pairs -0.40
+grams in contact with air by the hand rule: 1.83 mmol/L = 183 g/m3
+closed bottle, air 10 % of the water volume: pH 6.85
+concentrated n times, CO2 unchanged: n, pH, I, SI calcite, gypsum, barite,
+    fluorite, silica
+  1 6.80 0.0172 -0.31 -1.45 +0.04 -1.40 -0.69
+  2 7.08 0.0343 +0.46 -1.03 +0.47 -0.61 -0.39
+  3 7.23 0.0515 +0.89 -0.80 +0.72 -0.16 -0.21
+  4 7.34 0.0687 +1.19 -0.65 +0.89 +0.15 -0.08
+  5 7.43 0.0858 +1.42 -0.53 +1.02 +0.39 +0.01
+hand rule: 3 log 4 = 1.806; activity terms -0.233
+hand SI at 4 times +1.31
+n = 3: 3 log 3 = 1.431, I 0.0515, log g1 -0.0863, log g2 -0.3451, change
+    +1.25; calcite +0.99, fluorite -0.14

@@ -1,0 +1,18 @@
+% Chapter 4, lesson g: temperature against entropy; the shaded area is the latent heat at 134 C.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=0, xmax=9, ymin=0, ymax=500,
+      xtick={0,1.677,4,6.987,9}, xticklabels={0,$s_l$,4,$s_v$,9}, ytick={0,100,200,300,407,500},
+      xlabel={آنتروپی ویژه، $\mathrm{kJ/(kg\,K)}$}, ylabel={دمای مطلق (کلوین)}]
+    \fill[c2!16] (axis cs:1.6767,0) rectangle (axis cs:6.9869,407.15);
+    \addplot[s4] table[col sep=comma, x=sl, y expr=\thisrow{t}+273.15] {data/ch04-ts.csv};
+    \addplot[s1] table[col sep=comma, x=sv, y expr=\thisrow{t}+273.15] {data/ch04-ts.csv};
+    \draw[flow, draw=c2] (axis cs:1.6767,407.15)--(axis cs:6.9869,407.15);
+    \node at (axis cs:4.33,190) {مساحت: $T(s_v-s_l)=h_{fg}$};
+    \node[anchor=south] at (axis cs:4.33,412) {تبخیر در $134$ درجه سلسیوس ($407$ کلوین)};
+    \node[anchor=west] at (axis cs:7.35,400) {بخار اشباع};
+    \node[anchor=south east] at (axis cs:1.55,415) {مایع اشباع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

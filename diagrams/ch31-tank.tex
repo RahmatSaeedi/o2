@@ -1,0 +1,18 @@
+% Chapter 31, lesson h: chlorine in the permeate tank after the carbon is by-passed; repair after five hours.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0, xmax=15, ymin=0, ymax=0.6,
+      xtick={0,3,6,9,12,15}, ytick={0,0.1,0.2,0.3,0.4,0.5}, yticklabel style={/pgf/number format/fixed},
+      xlabel={زمان پس از باز ماندن شیر کنارگذر (ساعت)}, ylabel={کلر کل ($\mathrm{mg/L}$)}]
+    \addplot[s2] coordinates {(0,0.5) (5,0.5) (5,0) (15,0)};
+    \addplot[s1] table[col sep=comma, x=t, y=a] {data/ch31-tank.csv};
+    \draw[sLimit] (axis cs:0,0.1)--(axis cs:15,0.1);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1.88,0.1) (11.79,0.1)};
+    \node[anchor=west] at (axis cs:5.2,0.45) {آب پس از کربن};
+    \node[anchor=west] at (axis cs:6.4,0.25) {آب مخزن و حلقه};
+    \node[anchor=south east, note] at (axis cs:15,0.1) {حد};
+    \node[anchor=north west] at (axis cs:1.9,0.095) {$1.9$ ساعت}; \node[anchor=north east] at (axis cs:11.7,0.095) {$11.8$ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

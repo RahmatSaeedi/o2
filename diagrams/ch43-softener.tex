@@ -1,0 +1,13 @@
+% Chapter 43: hardness after the softener; fixed sample misses the bad part
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=60, ymin=0, ymax=300, xtick={0,10,20,30,40,45.6,57}, xticklabels={0,10,20,30,40,45.6,57}, ytick={0,100,200,268},
+     xlabel={آب نرم‌شده پس از احیا (متر مکعب)}, ylabel={سختی ($\mathrm{mg/L}$)}]
+    \addplot[s1, const plot] table[col sep=comma, x=v, y=h] {data/ch43-softener.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c2] coordinates {(2,5)};
+    \node[anchor=south west] at (axis cs:1.5,18) {نمونه پس از هر احیا: ۵ میلی‌گرم بر لیتر};
+    \node[anchor=east, align=center] at (axis cs:44.5,200) {ظرفیت رزین تمام شد،\\ولی کنتور هنوز احیا نمی‌خواهد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

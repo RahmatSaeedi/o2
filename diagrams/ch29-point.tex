@@ -1,0 +1,20 @@
+% Chapter 29: pump with outlet valve against the membranes in winter and in summer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=138mm, height=84mm, xmin=0.8, xmax=3.2, ymin=0.4, ymax=1.5, xlabel={دبی پمپ (متر مکعب بر ساعت)},
+      ylabel={فشار نسبی خوراک غشا (مگاپاسکال)}, xtick={1,1.5,2,2.5,3}, ytick={0.4,0.6,0.8,1.0,1.2,1.4}, yticklabel style={/pgf/number format/fixed}]
+    \addplot[s4, restrict x to domain=0.8:3.0] table[col sep=comma, x=v, y=p] {data/ch29-pump.csv};
+    \addplot[sInk, restrict x to domain=0.8:3.0] table[col sep=comma, x=v, y=pv] {data/ch29-pump.csv};
+    \addplot[s1] table[col sep=comma, x=v, y=p] {data/ch29-system-winter.csv};
+    \addplot[s2] table[col sep=comma, x=v, y=p] {data/ch29-system-summer.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(1.900,1.184) (2.411,1.040)};
+    \node[anchor=south east] at (axis cs:1.88,1.19) {دی};
+    \node[anchor=south west] at (axis cs:2.44,1.045) {تیر};
+    \node[anchor=south west] at (axis cs:2.35,1.26) {پمپ};
+    \node[anchor=north, align=center] at (axis cs:2.98,0.80) {پمپ با\\شیر خروجی};
+    \node[anchor=south east] at (axis cs:1.38,0.84) {غشا، آب $10$ درجه};
+    \node[anchor=north west] at (axis cs:1.75,0.74) {غشا، آب $26$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

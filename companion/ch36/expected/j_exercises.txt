@@ -1,0 +1,29 @@
+jacket 4 mm, 80 A 11 V, 2 passes: groove 17.24, per pass 9.48, needed melt
+    13.54 mm2
+  arc 0.704 kJ/mm, melted at 75 mm/min 13.17 mm2, slowest speed at 1.5: 35
+  900 to 480 C from 150 C: 92.1 s; shrinkage per pass 0.51 mm
+jacket 4 mm, 80 A 11 V, 3 passes: groove 17.24, per pass 6.32, needed melt
+    9.03 mm2
+  arc 0.704 kJ/mm, melted at 75 mm/min 13.17 mm2, slowest speed at 1.5: 35
+  900 to 480 C from 150 C: 92.1 s; shrinkage per pass 0.51 mm
+  weak arc 0.70 at 75 mm/min: 9.82; at 97 mm/min: 9.03 mm2; root pass from 20
+    C: 11.41, melting efficiency 0.16: 9.94
+16 mm: single V 179.8, double V 105.9 mm2, ratio 0.589; passes of 10.15 mm2:
+    19.5 and 11.5
+16 mm: arc time 1500 mm seam: 333 and 200 min
+16 mm: shrinkage per pass 0.216 mm; cooling 900-480 from 150: 16.7 s, limit
+    thickness 20.7 mm
+old plate: 24 s per pass -> arc 0.719 kJ/mm, speed 150 mm/min, melted 13.81
+    mm2 of 14.50
+ex1: 10 mm groove 77.7 mm2, 1000 mm: wire 2.4 mm 18.9 m, 0.68 kg
+ex2: 130 A 11 V 15 min 1500 mm: u 100 mm/min, arc 0.858, net 0.661 kJ/mm
+ex3: 72 mm/min, from 150: 104.5 s, five 8.7 min
+ex4: weld B at 75 mm/min: share 0.58
+  Cr_eq 19.65 Ni_eq 13.71 FN 2.6 ferrite first True
+ex5: 3 L box, 8 L/min to 50 ppm: 8.34 changes, 3.1 min; leak for 50 ppm 1.91
+    mL/min
+ex6: root 1.2 of 6 mm: 2.188
+ex7: tilt 10 deg, 0.05 mm: path 0.288 mm, 0.082
+ex8: 49 pieces, 3 bad, 5 drawn without return: 0.281; formula 0.271
+ex9: strain 10 mm former 40: 0.200
+ex10: air for 1.6 L more: 2.02 L

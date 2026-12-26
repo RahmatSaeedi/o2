@@ -1,0 +1,10 @@
+edge slope 0.00868 rad x 25 mm = 0.217 mm
+wave between 12 bars 0.0504 mm (6 bars 0.432 mm); three supports, whole:
+    0.02907 P a2/D
+opening at the gasket: clearance 1.0 + tilt 0.217 + wave 0.050 = 1.267 mm at
+    design
+door resting at 525 mm, gasket at 500 mm: lift 0.250 mm instead of 0.217
+first term of the wave: 0.0480 mm
+at 134 C: 1.190 mm
+passive gasket: squeeze 2.5, set 40 % leaves 1.50 mm; after opening 0.23 mm
+door warmer inside by 20 K: slope 0.00533, tilt 0.133 mm, bow 1.33 mm

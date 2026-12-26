@@ -1,0 +1,18 @@
+% Appendix E: thickness range of three coupons (NAVSEA 248, table VI, row "other", T < 19 mm); scale 1 mm = 6 mm
+\input{_preamble}
+\newcommand{\Tf}[1]{\babelsublr{\footnotesize #1}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=6mm, y=1mm]
+  \draw[cRule, line width=0.6pt] (0,0)--(18,0);
+  \foreach \v in {0,2,...,18} {\draw[cRule, line width=0.6pt] (\v,0)--(\v,-1.5); \node[note, anchor=north] at (\v,-2) {$\v$};}
+  \node[anchor=north] at (9,-8) {ضخامت ورق ($\mathrm{mm}$)};
+  \draw[sLimit] (4,0)--(4,46); \draw[sLimit] (8,0)--(8,46);
+  \node[note, anchor=south] at (4,46.5) {درزهای ژاکت\\\Tf{W4--W7}}; \node[note, anchor=south] at (8,46.5) {درزهای محفظه\\\Tf{W1--W3, W8--W13}};
+  \fill[c1!35] (3.175,34) rectangle (16,41); \draw[c1, line width=0.8pt] (3.175,34) rectangle (16,41);
+  \fill[c2!35] (3.175,21) rectangle (16,28); \draw[c2, line width=0.8pt] (3.175,21) rectangle (16,28);
+  \fill[c3!35] (3.175,8) rectangle (8,15); \draw[c3, line width=0.8pt] (3.175,8) rectangle (8,15);
+  \node[note, text=cInk] at (12,37.5) {از شیارها، فقط دوطرفه}; \node[note, text=cInk] at (12,24.5) {یک‌طرفه و دوطرفه، با تسمه و بدون تسمه};
+  \node[note, text=cInk, anchor=west] at (8.2,11.5) {یک‌طرفه با تسمه، و دوطرفه};
+  \node[anchor=east] at (-0.4,37.5) {\babelsublr{A}: دوطرفه، ۸}; \node[anchor=east] at (-0.4,24.5) {\babelsublr{B}: بدون تسمه، ۸}; \node[anchor=east] at (-0.4,11.5) {\babelsublr{C}: با تسمه، ۴};
+\end{tikzpicture}}
+\end{document}

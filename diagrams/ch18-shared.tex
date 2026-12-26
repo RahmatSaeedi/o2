@@ -1,0 +1,26 @@
+% Chapter 18: shared
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\tikzset{blk/.append style={minimum width=24mm, minimum height=14mm, font=\footnotesize},
+  lab/.style={font=\scriptsize, text=cInk, align=center},
+  vlv/.pic={\draw[cInk, fill=white, line width=0.6pt] (-2mm,1.3mm)--(-2mm,-1.3mm)--(2mm,1.3mm)--(2mm,-1.3mm)--cycle;}}
+\node[blkWarn] (f) at (0,0) {فیلتر\\چندلایه};
+\node[blkWarn] (s) at (-31mm,0) {سختی‌گیر\\دو مخزن نوبتی};
+\node[blkWarn] (c) at (-70mm,0) {کربن فعال\\دو بستر پیاپی};
+\node[blkA] (r1) at (-124mm,12mm) {واحد الف};
+\node[blkA] (r2) at (-124mm,-12mm) {واحد ب};
+\draw[flow] (23mm,0)--(f); \draw[flow] (f)--(s); \draw[flow] (s)--(c);
+\draw[c5, line width=1.4pt] (c.west)--(-93mm,0); \draw[c5, line width=1.4pt] (-93mm,12mm)--(-93mm,-12mm);
+\draw[flow] (-93mm,12mm)--(r1.east); \draw[flow] (-93mm,-12mm)--(r2.east);
+\pic at (-101mm,12mm) {vlv}; \pic at (-101mm,-12mm) {vlv};
+\node[lab] at (-101mm,17mm) {شیر}; \node[lab] at (-101mm,-17mm) {شیر};
+\node[lab, anchor=north] at (-88mm,-14mm) {کلکتور};
+\draw[flow] (-47mm,0)--(-47mm,-15mm) node[lab, below] {آب نرم به پمپ‌های خلأ،\\بدون مخزن};
+\draw[draw=cInkB, dashed, line width=0.8pt] (-52mm,0)--(-52mm,16mm)--(-88mm,16mm)--(-88mm,0);
+\pic at (-70mm,16mm) {vlv};
+\node[lab, anchor=south] at (-70mm,18mm) {مسیر کنارگذر کربن (در طرح نیست)};
+\draw[flow] (r1.west)-- ++(-9mm,0); \draw[flow] (r2.west)-- ++(-9mm,0);
+\end{tikzpicture}}
+\end{document}

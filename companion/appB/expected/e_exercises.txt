@@ -1,0 +1,14 @@
+1: gauge at 121.1 C: Herat 114.9, Kabul 124.1
+2: h_l(82) from 334.9, 355.9: 343.30, IF97 343.34
+3: T_sat(45.0) from 75.86, 81.32: 78.59, log 78.74, IF97 78.71
+4: v(200 kPa,136 C) from 0.9104, 0.9353: 0.9253, IF97 0.9254
+5: density at 230 kPa: v220 0.8101, v240 0.7467; lin 0.77840, inv 0.77702,
+   IF97 0.77709
+6: flash 304.2 -> Kabul 0.0747; h_l 563.5, 393.9, h_fg 2272.2
+7: step for 0.1 % error in P at 134: P''/P = 0.000692; h = 3.40 K
+8: z 1400.0: P 85.60; rows 1250 87.18, 1500 84.56; T 95.32; rows 95.82 94.98
+9: ratio P2/P1 for 1 % at the middle: 1.221
+compressed liquid 20 C: rho sat 998.16, at 1500 kPa 998.84
+   h sat 83.92, at 1500 kPa 85.33; v_l (P - P_sat) = 1.50 kJ/kg
+gas law below 50 kPa, saturated: 10 kPa +0.34 %, 30 kPa +0.70 %, 50 kPa +0.98
+   %

@@ -1,0 +1,11 @@
+permeance for steam 4.53e-06 m/(Pa s)
+empty box: condensate 0.000 kg, flow 0 + 121 mL/s
+  dp 1.33 kPa, T inside 133.85 C; quarter of the area: 5.3 kPa, 133.40 C
+box, 7.5 kg steel: condensate 0.186 kg, flow 463 + 121 mL/s
+  dp 6.44 kPa, T inside 133.27 C; quarter of the area: 25.8 kPa, 131.00 C
+box, 15 kg steel: condensate 0.372 kg, flow 926 + 121 mL/s
+  dp 11.55 kPa, T inside 132.68 C; quarter of the area: 46.2 kPa, 128.46 C
+7.5 kg steel following T_sat of a linear pressure rise, full filter:
+  at 84 kPa: dp 18.4 kPa
+  at 157 kPa: dp 7.2 kPa
+  at 304 kPa: dp 2.8 kPa

@@ -1,0 +1,30 @@
+% Chapter 37, figure corner: plan of the steam main of chapter 25, cold and hot, with the clamp of the drawing.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  hot/.style={draw=c2, line width=1.4pt, dash pattern=on 5pt off 2pt, line join=round}}
+\newcommand{\Anchor}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1pt, fill=cInk!25] (-2mm,-3mm) rectangle (2mm,3mm);\draw[cInk] (-2mm,-3mm)--(2mm,3mm) (-2mm,3mm)--(2mm,-3mm);\end{scope}}
+\newcommand{\GuideH}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (-2.2mm,1.9mm)--(2.2mm,1.9mm) (-2.2mm,-1.9mm)--(2.2mm,-1.9mm);\end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[pipeline] (0,0)--(75mm,0)--(75mm,38mm)--(130mm,38mm);
+  \draw[hot] (0,0)--(80mm,0) .. controls (80mm,14mm) and (71mm,24mm) .. (71mm,38mm)--(130mm,38mm);
+  \Anchor{0,0} \Anchor{130mm,38mm}
+  \foreach \x in {15,33,51}{\GuideH{\x mm,0}}
+  \foreach \x in {97,114}{\GuideH{\x mm,38mm}}
+  \draw[c5, line width=1.4pt] (73mm,3.6mm)--(73mm,8.4mm) (77mm,3.6mm)--(77mm,8.4mm);
+  \draw[cInkB, line width=0.4pt] (78mm,6mm)--(90mm,8mm);
+  \node[lab, anchor=west, text=c5] at (90mm,8mm) {گیره جانبی نقشه:\\{\babelsublr{$0.5\ \mathrm m$}} پس از گوشه نخست};
+  \node[lab, anchor=north] at (0,-4mm) {تکیه‌گاه ثابت};
+  \node[lab, anchor=south] at (130mm,42mm) {تکیه‌گاه ثابت};
+  \node[lab, anchor=north] at (33mm,-3mm) {تکیه‌گاه راهنما};
+  \draw[dimline] (0,-14mm)--(75mm,-14mm); \node[lab, anchor=north] at (37mm,-14.5mm) {\babelsublr{$15\ \mathrm m$}};
+  \draw[dimline] (62mm,0)--(62mm,38mm); \node[lab, anchor=east] at (61mm,21mm) {\babelsublr{$3.5\ \mathrm m$}};
+  \draw[dimline] (75mm,49mm)--(130mm,49mm); \node[lab, anchor=south] at (102mm,49.5mm) {\babelsublr{$11\ \mathrm m$}};
+  \draw[-{Stealth[length=2.4mm]}, c2, line width=1pt] (75mm,-6mm)--(84mm,-6mm);
+  \node[lab, anchor=west, text=c2] at (85mm,-6mm) {گوشه نخست};
+  \draw[-{Stealth[length=2.4mm]}, c2, line width=1pt] (75mm,43mm)--(66mm,43mm);
+  \node[lab, anchor=east, text=c2] at (65mm,43mm) {گوشه دوم};
+  \draw[flow] (8mm,8mm)--(26mm,8mm); \node[note, anchor=south] at (17mm,8.5mm) {جهت بخار};
+\end{tikzpicture}}
+
+\end{document}

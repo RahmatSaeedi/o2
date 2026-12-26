@@ -1,0 +1,4 @@
+CF(Y=0.15) 1.176; CF(.5) 1.995; CF(.75) 3.985
+sea water at 5.5 MPa: Y max 0.529; 2 g/L at 1.5 MPa: 0.893
+least work, sea: Y 0 2.591, Y 0.5 3.592 MJ/m3 = 1.00 kWh/m3
+mean at Y 0.15: plain 1.0882, logarithmic 1.0835; at 0.5: 1.500, 1.386

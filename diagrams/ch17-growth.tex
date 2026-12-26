@@ -1,0 +1,17 @@
+% Chapter 17, lesson i: design-day units against the year (data/ch17-growth.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=74mm, xmin=0, xmax=20, ymin=250, ymax=560, xtick={0,5,7,10.6,15,20}, xticklabels={0,5,7,10.6,15,20},
+      ytick={300,372,450,550}, xlabel={سال پس از آغاز بهره‌برداری}, ylabel={واحد در روز طراحی}]
+    \addplot[s5] table[col sep=comma, x=year, y=high] {data/ch17-growth.csv};
+    \addplot[s1] table[col sep=comma, x=year, y=mid] {data/ch17-growth.csv};
+    \addplot[s3] table[col sep=comma, x=year, y=low] {data/ch17-growth.csv};
+    \draw[sLimit] (axis cs:0,371.6)--(axis cs:20,371.6);
+    \addplot[only marks, mark=*, mark size=2.1pt, color=cInk] coordinates {(7.1,371.6) (10.6,371.6)};
+    \node[anchor=south west] at (axis cs:0.2,373) {ظرفیت چهار دستگاه};
+    \node[anchor=west] at (axis cs:20.2,543.9) {۳ درصد}; \node[anchor=west] at (axis cs:20.2,447.5) {۲ درصد}; \node[anchor=west] at (axis cs:20.2,362) {۱ درصد};
+    \draw[cRule] (axis cs:10.6,250)--(axis cs:10.6,371.6) (axis cs:7.1,250)--(axis cs:7.1,371.6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

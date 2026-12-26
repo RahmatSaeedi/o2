@@ -1,0 +1,22 @@
+example 1: 10 stations, 0.50 m/s, 90 m
+  d 16.0: return 0.3619 supply 0.6619 u 0.9145 Re 12854 f 0.0291 dp 68.4
+    elem 3.68
+  d 22.1: return 0.6905 supply 0.9905 u 0.7172 Re 13926 f 0.0285 dp 29.8
+    elem 5.50
+example 2: t 5.00 c1 0.2030 c2 0.0275; need 6.770 min = 135.4 L
+  both trains, 135 L: 3.375 min each, c1 0.3889 c2 0.1008
+example 3: water 970.0 kg/m3 4.197 kJ/(kg K), m cp 938.8 W/K, end 81.22,
+    rate 1.326, 600 needs 453 s; at 83: 301
+answer with 0.46 m/s: 1.355 m3/h, elements 7.53
+ex 1: return 0.8286 supply 1.7286 u 1.252 elements 9.60
+ex 2: d for return = draw 20.60 mm
+ex 3: 0.075 0.300 0.060
+ex 4: 6 mg/L 7.584e-06 2.990; 12 mg/L 1.082e-05 4.264, ratio 1.426
+ex 5: 0.850 0.9500
+ex 6: tau 6.683, 0.4 mg/L 1.922 h; after 4 h 0.180
+ex 7: 333.3 L, added 43.3; both trains 667
+ex 8: 90 min at 72: 856; with 10 min at 78 379
+ex 9: 1.0 per mL, volume for 0.1 30.0 mL
+ex 10: 2.774 m3/h; end velocity if 1.55: 0.242 m/s; elements 15.4
+ex 11: standing 45 min; volume pumped in 15 min 388 L = 6.3 loops
+viscosity 15 C 0.00114; salt 1 mg/L 2.163 uS/cm; room 22.0

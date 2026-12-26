@@ -1,0 +1,12 @@
+sterile_service_availability: 0.99467 -> 46.7 h in 8760 h, 29.8 h in 5600 h
+dialysis_water_availability: 0.99756 -> 21.4 h in 8760 h, 13.7 h in 5600 h
+at 17.19 h a day: 30 d are 516 h and prove 0.186; 90 % needs 335 d
+first_pass_mtbf 2500 h: no failure in 5756 h (240 d) proves 90 %; 30 d prove 
+  0.250
+sterilizer_mtbf 1500 h: no failure in 3454 h (144 d) proves 90 %; 30 d prove 
+  0.381
+five sterilizers together: 691 h; factors 2.303 2.996
+share of 'fewer than four sterilizers' in the lost time: 0.555
+  of the lost time: exactly three of five work 0.40; common cause, none works
+   0.15; pretreatment 0.25
+first pass alone 0.99049

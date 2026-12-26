@@ -1,0 +1,19 @@
+% Chapter 6: sudden expansion, flow from right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!16] (120mm,-6mm) rectangle (84mm,6mm);
+  \fill[c1!16] (84mm,-14mm) rectangle (6mm,14mm);
+  \draw[cInkB, line width=1pt] (120mm,6mm)--(84mm,6mm)--(84mm,14mm)--(6mm,14mm) (120mm,-6mm)--(84mm,-6mm)--(84mm,-14mm)--(6mm,-14mm);
+  \draw[c5, line width=0.9pt, dashed] (83.4mm,-13.4mm) rectangle (22mm,13.4mm);
+  \draw[c1, line width=0.7pt] (84mm,6mm) .. controls (70mm,6.4mm) and (55mm,12mm) .. (44mm,14mm) (84mm,-6mm) .. controls (70mm,-6.4mm) and (55mm,-12mm) .. (44mm,-14mm);
+  \foreach \s in {1,-1}{\draw[c2, line width=0.8pt, ->] (76mm,\s*10.5mm) arc[start angle=0, end angle=-300*\s, radius=2.3mm]; \draw[c2, line width=0.8pt, ->] (66mm,\s*11.6mm) arc[start angle=0, end angle=-300*\s, radius=1.6mm];}
+  \draw[flow, draw=c1, line width=1.4pt] (112mm,0)--(90mm,0); \node[anchor=south] at (101mm,0.6mm) {$u_1,\ A_1$};
+  \draw[flow, draw=c1, line width=1.4pt] (19mm,0)--(9mm,0); \node[anchor=south] at (14mm,0.6mm) {$u_2,\ A_2$};
+  \node[anchor=north, align=center] at (101mm,-7mm) {فشار $P_1$};
+  \draw[cInkB, line width=0.4pt] (84.5mm,11mm)--(94mm,17mm) node[anchor=west, align=right] {فشار $P_1$ روی دیواره پله};
+  \node[fill=c1!16, inner sep=1pt] at (52mm,0) {حجم کنترل};
+  \node[anchor=north] at (30mm,-15mm) {فشار $P_2$};
+  \draw[cInkB, line width=0.4pt] (66mm,-12mm)--(66mm,-17mm) node[anchor=north] {گردابه‌ها};
+\end{tikzpicture}}
+\end{document}

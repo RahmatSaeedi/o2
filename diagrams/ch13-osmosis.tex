@@ -1,0 +1,34 @@
+% Chapter 13, lesson a: osmosis, equilibrium, reverse osmosis in one vessel.
+\input{_preamble}
+\begin{document}
+\newcommand{\cell}[5]{% x, level left (pure), level right (salt), title, bottom text
+  \begin{scope}[shift={(#1,0)}]
+    \fill[c1!14] (0,0) rectangle (18mm,#2);
+    \fill[c1!14] (20mm,0) rectangle (38mm,#3);
+    \foreach \x/\y in {23/3,27/9,32/4,35/11,24/14,30/15,35/18,26/20}{\ifdim\y mm<#3 \fill[c2] (\x mm,\y mm) circle (0.75mm);\fi}
+    \draw[cInk, line width=0.9pt] (0,42mm)--(0,0)--(38mm,0)--(38mm,42mm);
+    \draw[c3!70!black, line width=2mm, dash pattern=on 1.6mm off 0.7mm] (19mm,0.4mm)--(19mm,24mm);
+    \draw[cInk, line width=0.9pt] (18mm,24mm)--(18mm,42mm) (20mm,24mm)--(20mm,42mm) (18mm,24mm)--(20mm,24mm);
+    \draw[c1, line width=0.8pt] (0,#2)--(18mm,#2) (20mm,#3)--(38mm,#3);
+    \node[text=cInk, font=\small\bfseries] at (19mm,49mm) {#4};
+    \node[note, align=center] at (19mm,-9mm) {#5};
+  \end{scope}}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \cell{104mm}{26mm}{26mm}{اسمز}{اختلاف فشار کمتر از $\Delta\pi$:\\آب به سوی محلول نمک}
+  \cell{52mm}{26mm}{26mm}{تعادل}{اختلاف فشار برابر $\Delta\pi$:\\شار آب صفر}
+  \cell{0mm}{26mm}{26mm}{اسمز معکوس}{اختلاف فشار بیشتر از $\Delta\pi$:\\آب به سوی آب خالص}
+  \draw[flow, draw=c1, line width=1.6pt] (113mm,12mm)--(133mm,12mm);
+  \draw[flow, draw=c1, line width=1.6pt] (29mm,12mm)--(9mm,12mm);
+  % pistons on the salt side
+  \foreach \x/\l in {52/7,0/13}{
+    \fill[cRule] (\x mm+20.4mm,26mm) rectangle (\x mm+37.6mm,29mm);
+    \draw[cInk, line width=0.6pt] (\x mm+20.4mm,26mm) rectangle (\x mm+37.6mm,29mm);
+    \draw[flow, draw=c4, line width=1.5pt] (\x mm+29mm,29mm+\l mm)--(\x mm+29mm,29.4mm);}
+  \node[anchor=west, text=cInk] at (82mm,35mm) {$\Delta\pi$};
+  \node[anchor=west, text=cInk] at (30mm,38mm) {$\Delta P$};
+  \node[text=cInk] at (113mm,32mm) {آب خالص};
+  \node[text=cInk] at (133mm,32mm) {محلول نمک};
+  \node[text=c3!50!black, fill=white, inner sep=1pt] (g) at (95mm,3mm) {غشا};
+  \draw[cInkB, line width=0.4pt] (g.east) .. controls (100mm,-2.5mm) and (118mm,-3mm) .. (123mm,-0.6mm);
+\end{tikzpicture}}
+\end{document}

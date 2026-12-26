@@ -1,0 +1,29 @@
+signal,tag,rep
+generator pressure (one each),PT-22{n}1,gen
+main pressure behind the generators,PT-2251,
+generator ready,YS-22{n}0,gen
+generator heat permit,YC-22{n}0,gen
+feed tank level,LT-2201,
+level of each tank,LT-410{n},tank
+low-level and high-level switches,LSLL-4101 LSH-4101,
+flow into the tank,FT-3{n}06,train
+flow out to the second pass and rinse loop,FT-4102 FT-4201,
+hardness and feed pressure good,AS-3103 PSL-3105,
+total chlorine test confirmed,HS-3104,
+permeate conductivity|trains,CT-3{n}06,train
+train running,YS-3{n}01,train
+train in production mode (cleaning valves closed),YS-3{n}02,train
+train run permit,YC-3{n}01,train
+permeate conductivity|second pass,CT-5{n}06,pass2
+unit run permit,YC-5{n}01,pass2
+loop pressure and return flow,PT-5301 FT-5302,
+disinfection valve closed (limit switch),ZS-5302,
+release key,HS-5301,
+station valve,YC-5301,
+washer permit,YC-421{n},washer
+rinse pump running,YS-4201,
+power good (grid; diesel set),YS-900{n},power
+room alarm lamp and horn,YA-900{n},power
+operator reset,HS-9001,
+request; phase; fault; hold order,YI-1{n}00,stz
+start permit (wired),YC-1{n}00,stz

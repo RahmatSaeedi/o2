@@ -1,0 +1,18 @@
+heat of the load 5622 kJ; drying capacity 1.85 kg
+dryness  steam kg  water on load kg (retained share)
+ 1.00      2.601      0.520
+ 0.97      2.681      0.536
+ 0.95      2.737      0.547
+ 0.90      2.889      0.578
+one unit: 4.40 kJ/K, can evaporate 0.162 kg, keeps 0.046 kg of its own
+room left for outside water 0.117 kg
+branch condenses 0.4017 kg/h; pause 37.5 min -> slug 0.251 kg
+length of pipe full of it 0.70 m
+slug / first pulse (3.5357 kg) = 0.0710
+mean dryness of slug + 0.99 steam 0.9244
+share of the slug that fills the room left 0.46
+8 h of standing hot: 3.21 kg; the branch full of water holds 2.85 kg
+whole slug on one pack, 2 later evacuations: 0.251 + own 0.078 - boiled 0.071 
+    - 0.084 = 0.174 kg before drying
+whole slug on one pack, 3 later evacuations: 0.251 + own 0.097 - boiled 0.071 
+    - 0.084 - 0.084 = 0.108 kg before drying

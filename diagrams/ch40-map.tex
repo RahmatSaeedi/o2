@@ -1,0 +1,20 @@
+% Chapter 40: the question of each lesson, right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\tikzset{b/.style={minimum width=29mm, minimum height=14mm}}
+  \node[blk,b]  (a) at (111mm,0) {معنای یک آزمون\\پذیرفته‌شده};
+  \node[blkA,b] (b) at (74mm,0)  {آمادگی پیش از\\برق و بخار};
+  \node[blkA,b] (c) at (37mm,0)  {شست‌وشوی خط};
+  \node[blkA,b] (d) at (0,0)     {آزمون‌های نشت};
+  \node[blkA,b] (e) at (0,-22mm)    {ترتیب شروع};
+  \node[blkC,b] (f) at (37mm,-22mm) {مقدار مبنای\\اسمز معکوس};
+  \node[blkC,b] (g) at (74mm,-22mm) {دورترین نقطه،\\مخزن و زهکش};
+  \node[blkB,b] (h) at (111mm,-22mm){چهار دستگاه\\با هم};
+  \node[blkB,b] (i) at (111mm,-44mm){آزمون خرابی\\و بازگشت};
+  \node[blkD,b] (j) at (74mm,-44mm) {نقص، آزمون\\دوباره، اجازه};
+  \node[blkD,b] (k) at (37mm,-44mm) {برگه‌ها و\\ماتریس};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j); \draw[flow] (j)--(k);
+\end{tikzpicture}}
+\end{document}

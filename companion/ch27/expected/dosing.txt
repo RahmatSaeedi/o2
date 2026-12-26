@@ -1,0 +1,10 @@
+SMBS needed 1.341 g per g chlorine; practice 3.0: factor 2.24
+dose 2.57 g/h = 25.7 mL/h of 100 g/L; per day 36.5 g; seven days of solution
+      3.1 L
+ten minutes in the cylinder 4.3 mL
+chlorine appears when the pump gives less than 45 % of its dose
+  dose 100 %: chlorine left 0.00 mg/L
+  dose  60 %: chlorine left 0.00 mg/L
+  dose  45 %: chlorine left 0.00 mg/L
+  dose  30 %: chlorine left 0.16 mg/L
+  dose   0 %: chlorine left 0.50 mg/L

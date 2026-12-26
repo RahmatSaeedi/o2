@@ -1,0 +1,84 @@
+flushing
+wall shear at 4.05 m3/h: 3.94 Pa; at the return flow: 1.20 Pa
+flow for twice the shear: 6.02 m3/h, factor 1.486
+one loop volume passes in 1.69 min
+tank 5 m3, 50 -> 0.1 mg/L: mixed 6.21 volumes = 31.1 m3 = 25.9 h
+fill and drain, 5 % left: 3 fills, water 14.25 m3 = 11.9 h, end 0.00625 mg/L
+
+trapped water at 20 C
+beta 2.072e-04 1/K, kappa 4.578e-04 1/MPa
+steel 3 alpha 4.800e-05 1/K, pipe 1.049e-04 1/MPa
+pressure change 0.283 MPa/K; 0.10 MPa is 0.35 K or 6.4 mL
+with 1 % air at 0.60 MPa abs: extra 0.0167 1/MPa, 0.0092 MPa/K
+
+vacuum test: three rises of 5 min, kPa
+machine A: last 10 min 1.40; leak 0.100 per 5 min, water 3.20, ratio 0.50
+machine B: last 10 min 1.40; leak 0.700 per 5 min, water 0.00, ratio 0.00
+leak 0.13 kPa/min: 1.30 g/min of air, hole 0.46 mm
+leak 0.14 kPa/min: 1.40 g/min of air, hole 0.48 mm
+leak 0.02 kPa/min: 0.20 g/min of air, hole 0.18 mm
+A, error 0.01 kPa in each reading: 10 min leak between -0.3 and 0.5 kPa
+A, error 0.005 kPa in each reading: 10 min leak between -0.0 and 0.4 kPa
+example 2, error 0.01 kPa in each reading: 10 min leak between -1.7 and 1.1
+    kPa
+example 2, error 0.005 kPa in each reading: 10 min leak between 0.1 and 1.0
+    kPa
+slow water, 200 min: 0.700 0.683 0.666
+water vapour of 3.2 kPa: 20 g
+Kabul, same hole: factor 0.899
+
+task             start  finish   slack (h)
+pretreatment      0.00    2.00    0.00
+ro_flush          2.00    2.50    0.00
+ro_first_hour     2.50    3.50    0.00
+tank_rinse        3.50   27.25    0.00
+tank             27.25   29.75    0.00
+ro_24h            3.50   27.50    3.87
+second_pass      29.75   30.75    1.62
+generator        29.75   30.74    0.00
+main             30.74   31.24    0.00
+sterilizers      31.24   32.37    0.00
+integrated       32.37   36.37    0.00
+tanks rinsed first 2, first pass 24 h: second pass 30.75, steam 32.37, test
+    from 32.37 h
+tanks rinsed first 1, first pass 24 h: second pass 28.50, steam 20.49, test
+    from 28.50 h
+tanks rinsed first 2, first pass 8 h: second pass 30.75, steam 32.37, test
+    from 32.37 h
+tanks rinsed first 1, first pass 8 h: second pass 18.88, steam 20.49, test
+    from 20.49 h
+
+RO train 1.2 m3/h: T, factors of A and B, pressure MPa, mg/L, A found
+ 26  1.00  1.0   0.640   22.0  drop 0.0504  NDP 0.463  A 38.79 ratio 1.004
+ 18  1.00  1.0   0.786   16.8  drop 0.0509  NDP 0.612  A 38.63 ratio 1.000
+ 10  1.00  1.0   0.994   12.5  drop 0.0513  NDP 0.822  A 38.54 ratio 0.998
+ 10  0.80  1.5   1.198   18.6  drop 0.0516  NDP 1.026  A 30.88 ratio 0.799
+ 18  0.80  1.5   0.938   24.8  drop 0.0513  NDP 0.763  A 30.95 ratio 0.801
+ 11  1.00  1.0   0.964   13.0  drop 0.0513  NDP 0.791  A 38.55 ratio 0.998
+ 11  0.85  1.0   1.103   12.9  drop 0.0515  NDP 0.930  A 32.80 ratio 0.849
+TCF 18 C 0.7839, 11 C 0.6071
+feed 1.900 m3/h, feed salinity 1014 mg/L; osmotic per mg/L 5.8175e-05 MPa
+
+flow balance 1.72 - 1.2 - 0.47 = 0.050; u 0.0430, 2u 0.0860
+recovery p/f 0.698, p/(p+c) 0.719, 1-c/f 0.727
+
+return velocity of the rinse loop, draw 2 and 3 m3/h: 0.60 0.31 m/s
+tank test: level 10 mm, 5 m2, 1.47 m3/h, 5 %: 0.96 h
+train on/off with 1 m3 band: demand, period h, run h
+ 0.07  15.17   0.88
+ 0.30   4.44   1.11
+ 0.60   3.33   1.67
+ 1.00   6.00   5.00
+backwash flow 19.9 m3/h = 331 L/min; vacuum pumps 20 L/min
+
+last sterilizer at 800 kPa, 148 kg/h: 730 kPa
+last sterilizer at 694 kPa, 207 kg/h: 537 kPa
+last sterilizer at 650 kPa, 207 kg/h: 479 kPa
+
+n, largest failure chance with 95 % confidence
+   1 0.950
+   3 0.632
+  10 0.259
+  30 0.095
+  59 0.050
+three tries, chance 0.3 each: 0.657; 0.5 each: 0.875

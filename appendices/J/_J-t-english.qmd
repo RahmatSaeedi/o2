@@ -1,0 +1,1044 @@
+<!-- Written by companion/appJ/appJ_glossary.py; do not edit. -->
+
+### [A]{.ltr} {#sec-app-j-en-01 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [A0 value]{.ltr} | مقدار [A0]{.ltr} | ۳۱ |
+| [absolute pressure]{.ltr} | فشار مطلق | ۴ |
+| [acceptance criterion]{.ltr} | معیار پذیرش | ۱۷ |
+| [acceptance limit]{.ltr} | حد پذیرش | ۳۵ |
+| [access permission]{.ltr} | دسترسی مجاز | ۲۲ |
+| [accumulation]{.ltr} | انباشت | ۳ |
+| [accuracy]{.ltr} | درستی اندازه‌گیری | ۸ |
+| [action level]{.ltr} | سطح اقدام | ۳۱ |
+| [activated carbon]{.ltr} | کربن فعال | ۲۷ |
+| [activation energy]{.ltr} | انرژی فعال‌سازی | ۷ |
+| [active layer]{.ltr} | لایه فعال | ۱۳ |
+| [activity]{.ltr} | فعالیت | ۱۲ |
+| [activity coefficient]{.ltr} | ضریب فعالیت | ۱۲ |
+| [actuator]{.ltr} | عملگر | ۲۱ |
+| [adjustment]{.ltr} | تنظیم | ۸ |
+| [affinity laws]{.ltr} | قانون‌های تشابه | ۶ |
+| [air detector]{.ltr} | آشکارساز هوا | ۱۱ |
+| [air gap]{.ltr} | فاصله هوایی | ۲۱ |
+| [air leakage test]{.ltr} | آزمون نشت هوا | ۱۱ |
+| [air permeance]{.ltr} | گذردهی هوا | ۱۱ |
+| [air removal]{.ltr} | تخلیه هوا | ۱۱ |
+| [alarm]{.ltr} | هشدار | ۸ |
+| [alkalinity]{.ltr} | قلیاییت | ۱۲ |
+| [allowable stress]{.ltr} | تنش مجاز | ۳۴ |
+| [amendment]{.ltr} | اصلاحیه | [H]{.ltr} |
+| [amorphous]{.ltr} | بی‌شکل | ۱۲ |
+| [anchor]{.ltr} | تکیه‌گاه ثابت | ۲۵ |
+| [anchor bolt]{.ltr} | پیچ مهار | ۳۹ |
+| [angular distortion]{.ltr} | تغییر شکل زاویه‌ای | ۳۶ |
+| [anion]{.ltr} | آنیون | ۱۲ |
+| [annular flow]{.ltr} | جریان حلقوی | ۲۶ |
+| [antiscalant]{.ltr} | بازدارنده رسوب | ۱۴ |
+| [apparent permeability]{.ltr} | تراوایی ظاهری | ۱۳ |
+| [approach temperature]{.ltr} | اختلاف دمای پایانی | ۲۱ |
+| [approved configuration]{.ltr} | پیکربندی مصوب | ۳۸ |
+| [arc efficiency]{.ltr} | بازده قوس | ۳۶ |
+| [arc energy]{.ltr} | انرژی قوس بر واحد طول | ۳۶ |
+| [array]{.ltr} | آرایش | ۱۴ |
+| [Arrhenius equation]{.ltr} | رابطه آرنیوس | ۱۳ |
+| [arrival profile]{.ltr} | الگوی ورود روزانه | ۱۵ |
+| [as-built drawing]{.ltr} | نقشه چون‌ساخت | ۹ |
+| [as found]{.ltr} | پیش از تنظیم (در کالیبراسیون) | ۴۲ |
+| [as left]{.ltr} | پس از تنظیم (در کالیبراسیون) | ۴۲ |
+| [atmospheric pressure]{.ltr} | فشار جو | ۴ |
+| [audit trail]{.ltr} | ردپای تغییر | ۲۲ |
+| [austenitic stainless steel]{.ltr} | فولاد زنگ‌نزن آستنیتی | ۷ |
+| [authorization to proceed]{.ltr} | اجازه ادامه | ۴۰ |
+| [availability]{.ltr} | دسترس‌پذیری | ۳۳ |
+| [axial stress]{.ltr} | تنش محوری | ۷ |
+
+### [B]{.ltr} {#sec-app-j-en-02 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [back pass]{.ltr} | پاس پشت | ۳۶ |
+| [back pressure]{.ltr} | فشار پشت تله | ۲۶ |
+| [back-pressure valve]{.ltr} | شیر نگه‌دارنده فشار | ۳۰ |
+| [back purging]{.ltr} | گازدهی پشت جوش | ۳۶ |
+| [backflow]{.ltr} | جریان برگشتی | ۲۱ |
+| [backing strip]{.ltr} | تسمه پشت | ۳۵ |
+| [backlog]{.ltr} | کار عقب‌افتاده | ۴۴ |
+| [backup]{.ltr} | نسخه پشتیبان | ۲۲ |
+| [backwash]{.ltr} | شست‌وشوی معکوس | ۲۷ |
+| [balancing volume]{.ltr} | حجم تعادل | ۳۰ |
+| [barometer]{.ltr} | بارومتر | ۴ |
+| [base consumption]{.ltr} | مصرف پایه | ۴۴ |
+| [base unit]{.ltr} | یکای اصلی | ۲ |
+| [baseline]{.ltr} | مقدار مبنا | ۴۰ |
+| [Bayes' theorem]{.ltr} | قانون بیز | ۴۳ |
+| [bed expansion]{.ltr} | انبساط بستر | ۲۷ |
+| [bed porosity]{.ltr} | تخلخل بستر | ۲۷ |
+| [bed volume]{.ltr} | حجم بستر | ۲۷ |
+| [bend test]{.ltr} | آزمون خمش | ۳۶ |
+| [bending moment]{.ltr} | گشتاور خمشی | ۳۴ |
+| [bending stress]{.ltr} | تنش خمشی | ۳۴ |
+| [Bernoulli equation]{.ltr} | معادله برنولی | ۶ |
+| [best efficiency point]{.ltr} | نقطه بیشترین بازده | ۶ |
+| [bicarbonate]{.ltr} | بی‌کربنات | ۱۲ |
+| [bilinear interpolation]{.ltr} | درون‌یابی دوطرفه | [B]{.ltr} |
+| [bill of materials]{.ltr} | فهرست قطعات و مواد | ۳۵ |
+| [bioburden]{.ltr} | بار میکروبی | ۱۰ |
+| [biofilm]{.ltr} | زیست‌لایه | ۳۰ |
+| [biological indicator]{.ltr} | نشانگر زیستی | ۱۰ |
+| [Biot number]{.ltr} | عدد بیو | ۵ |
+| [bisection]{.ltr} | دوبخشی | ۲ |
+| [blowdown]{.ltr} | زیرآب‌زنی | ۲۳ |
+| [bottleneck]{.ltr} | گلوگاه | ۱ |
+| [boundary diagram]{.ltr} | نمودار مرز | ۱۸ |
+| [Bowie-Dick test]{.ltr} | آزمون بووی و دیک | ۱۱ |
+| [branch line]{.ltr} | انشعاب | ۲۵ |
+| [break-even value]{.ltr} | مقدار سربه‌سر | ۴۴ |
+| [break tank]{.ltr} | مخزن واسط | ۲۱ |
+| [breakpoint]{.ltr} | نقطه شکست | ۱۲ |
+| [breakthrough]{.ltr} | گذر از بستر | ۲۷ |
+| [brine]{.ltr} | آب‌نمک | ۲۷ |
+| [brine seal]{.ltr} | آب‌بند شورابه | ۲۹ |
+| [buckling]{.ltr} | کمانش | ۳۴ |
+| [buffer]{.ltr} | ذخیره میانی | ۱۸ |
+| [buoyancy force]{.ltr} | نیروی شناوری | ۵ |
+| [butt weld]{.ltr} | جوش لب‌به‌لب | ۳۵ |
+| [bypass]{.ltr} | مسیر کنارگذر | ۲۷ |
+| [bypass (of a protection)]{.ltr} | کنارگذاری حفاظت | ۴۴ |
+
+### [C]{.ltr} {#sec-app-j-en-03 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [calcite]{.ltr} | کلسیت | ۱۲ |
+| [calculation sheet]{.ltr} | برگه محاسبه | ۲ |
+| [calibration]{.ltr} | کالیبراسیون | ۸ |
+| [capacity]{.ltr} | ظرفیت | ۱ |
+| [carbon dioxide]{.ltr} | دی‌اکسید کربن | ۱۲ |
+| [carbon steel]{.ltr} | فولاد کربنی | ۷ |
+| [carbonate hardness]{.ltr} | سختی کربناتی | ۱۲ |
+| [carry-over]{.ltr} | همراه‌بری قطره | ۲۴ |
+| [cartridge filter]{.ltr} | فیلتر کارتریج | ۲۷ |
+| [cation]{.ltr} | کاتیون | ۱۲ |
+| [cause-and-effect matrix]{.ltr} | ماتریس علت و معلول | ۸ |
+| [cavitation]{.ltr} | کاواک‌زایی | ۶ |
+| [cell constant]{.ltr} | ثابت سلول | ۸ |
+| [central controller]{.ltr} | کنترل‌کننده مرکزی | ۳۲ |
+| [central steam supply]{.ltr} | بخار مرکزی | ۱۸ |
+| [centre of gravity]{.ltr} | مرکز ثقل | ۳۷ |
+| [centre-to-end length]{.ltr} | طول مرکز تا انتها | ۹ |
+| [chamber]{.ltr} | محفظه | ۱۹ |
+| [change control]{.ltr} | کنترل تغییر | ۱ |
+| [channelling]{.ltr} | کانالی شدن جریان | ۲۷ |
+| [charge number]{.ltr} | عدد بار | ۱۲ |
+| [check valve]{.ltr} | شیر یک‌طرفه | ۲۱ |
+| [chemical indicator]{.ltr} | نشانگر شیمیایی | ۱۰ |
+| [chemical potential]{.ltr} | پتانسیل شیمیایی | ۱۳ |
+| [chi-square distribution]{.ltr} | توزیع مربع کای | ۳ |
+| [chloramine]{.ltr} | کلرامین | ۱۲ |
+| [choked flow]{.ltr} | جریان خفه | ۲۵ |
+| [chromium equivalent]{.ltr} | کروم معادل | ۳۶ |
+| [Clapeyron equation]{.ltr} | رابطه کلاپیرون | ۴ |
+| [clean-in-place]{.ltr} | شست‌وشوی شیمیایی درجا | ۲۹ |
+| [cleaning]{.ltr} | پاک‌سازی | ۱۰ |
+| [clearance]{.ltr} | کلیرانس | ۱۶ |
+| [closed system]{.ltr} | سامانه بسته | ۳ |
+| [closure spool]{.ltr} | قطعه تنظیم طول | ۳۷ |
+| [cold spot]{.ltr} | نقطه سرد | ۵ |
+| [cold spring]{.ltr} | پیش‌کشیدن سرد | ۳۷ |
+| [collapse pressure]{.ltr} | فشار فروریزش | ۳۴ |
+| [colloid]{.ltr} | کلوئید | ۱۲ |
+| [colony-forming unit]{.ltr} | واحد تشکیل کلنی | ۳۱ |
+| [combined standard uncertainty]{.ltr} | عدم قطعیت استاندارد مرکب | ۲ |
+| [commissioning]{.ltr} | راه‌اندازی | ۴۰ |
+| [commissioning matrix]{.ltr} | ماتریس راه‌اندازی | ۴۰ |
+| [committed water]{.ltr} | آب تعهدشده | ۳۲ |
+| [common-cause failure]{.ltr} | خرابی با علت مشترک | ۳۳ |
+| [common-cause fraction]{.ltr} | کسر علت مشترک | ۱۸ |
+| [compaction]{.ltr} | فشردگی غشا | ۱۴ |
+| [competency]{.ltr} | شایستگی | ۴۲ |
+| [component balance]{.ltr} | موازنه جزء | ۳ |
+| [compressibility factor]{.ltr} | ضریب تراکم‌پذیری | ۴ |
+| [compression set]{.ltr} | تغییر شکل ماندگار فشاری | ۷ |
+| [concentrate]{.ltr} | شورابه | ۱۳ |
+| [concentrate drain valve]{.ltr} | شیر دورریز | ۲۹ |
+| [concentration]{.ltr} | غلظت | ۲ |
+| [concentration factor]{.ltr} | ضریب تغلیظ | ۱۲ |
+| [concentration polarization]{.ltr} | قطبش غلظت | ۱۴ |
+| [concentration polarization factor]{.ltr} | ضریب قطبش غلظت | ۱۴ |
+| [concession]{.ltr} | پذیرش ارفاقی | ۳۸ |
+| [condensate]{.ltr} | آب چگالیده | ۲۶ |
+| [condensate receiver]{.ltr} | مخزن جمع‌آوری آب چگالیده | ۲۶ |
+| [condensation-induced water hammer]{.ltr} | ضربه قوچ چگالشی | ۲۶ |
+| [condenser]{.ltr} | چگالنده | ۲۱ |
+| [condition-based maintenance]{.ltr} | نگه‌داری بر پایه وضعیت | ۴۲ |
+| [conditioning phase]{.ltr} | آماده‌سازی محموله | ۱۹ |
+| [conductivity meter]{.ltr} | رسانایی‌سنج | ۸ |
+| [confidence level]{.ltr} | سطح اطمینان | ۴۱ |
+| [conformity assessment]{.ltr} | ارزیابی انطباق | ۳۸ |
+| [consolidated text]{.ltr} | متن تلفیقی | [H]{.ltr} |
+| [contact]{.ltr} | کنتاکت | ۹ |
+| [contact resistance]{.ltr} | مقاومت تماسی | ۵ |
+| [continuity equation]{.ltr} | معادله پیوستگی | ۶ |
+| [control chart]{.ltr} | نمودار کنترل | ۴۱ |
+| [control limit]{.ltr} | حد کنترل | ۴۲ |
+| [control narrative]{.ltr} | شرح کنترل | ۳۲ |
+| [control schematic]{.ltr} | نمودار مدار فرمان | ۹ |
+| [control volume]{.ltr} | حجم کنترل | ۳ |
+| [controlled test]{.ltr} | آزمون کنترل‌شده | ۴۳ |
+| [controller tuning]{.ltr} | تنظیم کنترل‌کننده | ۸ |
+| [convection]{.ltr} | همرفت | ۵ |
+| [convergence]{.ltr} | همگرایی | ۲ |
+| [convex]{.ltr} | محدب | ۴ |
+| [correction (quality)]{.ltr} | اصلاح | ۳۸ |
+| [corrective action]{.ltr} | اقدام اصلاحی | ۳۸ |
+| [corrective maintenance]{.ltr} | تعمیر پس از خرابی | ۴۲ |
+| [corrosion]{.ltr} | خوردگی | ۷ |
+| [corrosion allowance]{.ltr} | اضافه ضخامت خوردگی | ۳۴ |
+| [corrosion rate]{.ltr} | نرخ خوردگی | ۷ |
+| [cover time]{.ltr} | زمان پوشش | ۱۸ |
+| [coverage factor]{.ltr} | ضریب پوشش | ۲ |
+| [crack growth]{.ltr} | رشد ترک | ۷ |
+| [crevice corrosion]{.ltr} | خوردگی شکافی | ۷ |
+| [critical path]{.ltr} | مسیر بحرانی | ۳۲ |
+| [critical pressure ratio]{.ltr} | نسبت فشار بحرانی | ۲۵ |
+| [critical radius of insulation]{.ltr} | شعاع بحرانی عایق | ۵ |
+| [cut length]{.ltr} | طول برش لوله | ۹ |
+| [cycle abort]{.ltr} | توقف چرخه | ۲۲ |
+| [cycle recipe]{.ltr} | دستور چرخه | ۲۲ |
+| [cycle record]{.ltr} | رکورد چرخه | ۲۲ |
+| [cycle schedule]{.ltr} | برنامه چرخه‌ها | ۲۰ |
+
+### [D]{.ltr} {#sec-app-j-en-04 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [Dalton's law]{.ltr} | قانون دالتون | ۴ |
+| [data reconciliation]{.ltr} | سازگارسازی داده‌ها | ۳ |
+| [data sheet]{.ltr} | برگه داده | ۳۸ |
+| [datum]{.ltr} | مبنای اندازه‌گیری | ۳۵ |
+| [dead band]{.ltr} | ناحیه بی‌اثر | ۸ |
+| [dead leg]{.ltr} | شاخه راکد | ۳۰ |
+| [deaeration]{.ltr} | هوازدایی | ۲۳ |
+| [decade]{.ltr} | دهه (بازه ده‌برابری) | ۲ |
+| [decimal reduction time]{.ltr} | زمان کاهش ده‌دهی | ۱۰ |
+| [decision matrix]{.ltr} | ماتریس تصمیم | ۱۸ |
+| [decommissioning]{.ltr} | برچیدن | ۴۴ |
+| [dedicated steam generator]{.ltr} | مولد بخار اختصاصی | ۱۸ |
+| [deficiency]{.ltr} | نقص | ۴۰ |
+| [degree of superheat]{.ltr} | درجه فوق‌گرمی | ۴ |
+| [delta ferrite]{.ltr} | فریت دلتا | ۳۶ |
+| [demand profile]{.ltr} | نمودار مصرف لحظه‌ای | ۱۹ |
+| [density]{.ltr} | چگالی | ۴ |
+| [derivative]{.ltr} | مشتق | [A]{.ltr} |
+| [derivative action]{.ltr} | عمل مشتقی | ۸ |
+| [derived unit]{.ltr} | یکای فرعی | ۲ |
+| [design basis]{.ltr} | مبنای طراحی | ۱۷ |
+| [design case]{.ltr} | حالت طراحی | ۱۷ |
+| [design day]{.ltr} | روز طراحی | ۱۵ |
+| [design flux]{.ltr} | شار طراحی | ۲۸ |
+| [design life]{.ltr} | عمر طراحی | ۱۷ |
+| [design margin]{.ltr} | حاشیه طراحی | ۱۷ |
+| [design pressure]{.ltr} | فشار طراحی | ۳۴ |
+| [design temperature]{.ltr} | دمای طراحی | ۳۴ |
+| [design verification]{.ltr} | راستی‌آزمایی طراحی | ۴۵ |
+| [detail class]{.ltr} | رده جزئیات جوش | ۷ |
+| [detailed design]{.ltr} | طراحی تفصیلی | ۱ |
+| [deviation (from a protocol)]{.ltr} | انحراف از پروتکل | ۴۱ |
+| [deviation (in an offer)]{.ltr} | انحراف از مشخصات | ۳۸ |
+| [dialysate]{.ltr} | دیالیزات | ۱۶ |
+| [dialyser]{.ltr} | دیالیزور | ۱۶ |
+| [dialysis]{.ltr} | دیالیز | ۱ |
+| [dialysis fluid]{.ltr} | مایع دیالیز | ۱۶ |
+| [dialysis station]{.ltr} | ایستگاه دیالیز | ۱۶ |
+| [dialysis water]{.ltr} | آب دیالیز | ۱۶ |
+| [differential equation]{.ltr} | معادله دیفرانسیل | ۲ |
+| [differential pressure]{.ltr} | اختلاف فشار | ۴ |
+| [diffusion]{.ltr} | پخش | ۱۱ |
+| [diffusion coefficient]{.ltr} | ضریب پخش | ۱۱ |
+| [digital filter]{.ltr} | فیلتر عددی | ۸ |
+| [dilution]{.ltr} | سهم فلز پایه در جوش | ۳۶ |
+| [dimension]{.ltr} | بُعد | ۲ |
+| [dimension (of a quantity)]{.ltr} | بُعد | ۲ |
+| [dimensional homogeneity]{.ltr} | همگنی ابعادی | ۲ |
+| [dimensionless quantity]{.ltr} | کمیت بی‌بعد | ۲ |
+| [direct feed]{.ltr} | تغذیه مستقیم | ۳۱ |
+| [discharge coefficient]{.ltr} | ضریب تخلیه | ۲۵ |
+| [discount rate]{.ltr} | نرخ تنزیل | ۴۴ |
+| [disinfection]{.ltr} | گندزدایی | ۱۰ |
+| [distribution loop]{.ltr} | حلقه توزیع | ۳۰ |
+| [divert valve]{.ltr} | شیر انحراف | ۳۱ |
+| [document register]{.ltr} | فهرست مدارک | ۹ |
+| [dominated option]{.ltr} | گزینه مغلوب | ۱۸ |
+| [double block and bleed]{.ltr} | دو شیر بسته با تخلیه میانی | ۲۱ |
+| [drag force]{.ltr} | نیروی پسا | ۲۴ |
+| [drawing scale]{.ltr} | مقیاس نقشه | ۹ |
+| [drift]{.ltr} | رانش | ۸ |
+| [drip leg]{.ltr} | جیب آب چگالیده | ۹ |
+| [dropwise condensation]{.ltr} | چگالش قطره‌ای | ۵ |
+| [dry saturated steam]{.ltr} | بخار اشباع خشک | ۴ |
+| [drying capacity]{.ltr} | ظرفیت خشک شدن | ۲۴ |
+| [drying phase]{.ltr} | خشک کردن | ۱۹ |
+| [dryness fraction]{.ltr} | کسر خشکی | ۴ |
+| [dryness value]{.ltr} | عدد خشکی | ۲۴ |
+| [duplex stainless steel]{.ltr} | فولاد زنگ‌نزن دوفازی | ۷ |
+| [duty]{.ltr} | کاری (نقش دستگاه) | ۱ |
+
+### [E]{.ltr} {#sec-app-j-en-05 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [earth fault]{.ltr} | اتصال زمین | ۳۹ |
+| [earth fault loop impedance]{.ltr} | امپدانس حلقه اتصال زمین | ۳۹ |
+| [economic life]{.ltr} | عمر اقتصادی | ۴۴ |
+| [edge misalignment]{.ltr} | ناهم‌ترازی لبه‌ها | ۳۵ |
+| [edition]{.ltr} | ویرایش | [H]{.ltr} |
+| [effective delay]{.ltr} | تأخیر مؤثر | ۸ |
+| [efficiency]{.ltr} | بازده | [A]{.ltr} |
+| [elastomer]{.ltr} | الاستومر | ۷ |
+| [electric arc]{.ltr} | قوس الکتریکی | ۳۶ |
+| [electrical conductivity]{.ltr} | رسانایی الکتریکی | ۱۲ |
+| [element spacer ring]{.ltr} | فاصله‌گذار | ۲۹ |
+| [elevation]{.ltr} | تراز ارتفاعی | ۹ |
+| [elevation head]{.ltr} | هد ارتفاع | ۶ |
+| [emergency reserve]{.ltr} | ذخیره اضطراری | ۱۵ |
+| [emittance]{.ltr} | گسیلندگی | ۵ |
+| [empty-bed contact time]{.ltr} | زمان تماس بستر خالی | ۲۷ |
+| [end closure]{.ltr} | درپوش انتهایی | ۲۹ |
+| [end ring]{.ltr} | حلقه انتهایی | ۳۵ |
+| [endotoxin]{.ltr} | اندوتوکسین | ۱۶ |
+| [endotoxin unit]{.ltr} | واحد اندوتوکسین | ۱۶ |
+| [engineering drawing]{.ltr} | نقشه مهندسی | ۹ |
+| [enthalpy]{.ltr} | آنتالپی | ۳ |
+| [entropy]{.ltr} | آنتروپی | ۴ |
+| [equilibration time]{.ltr} | زمان تعادل | ۱۰ |
+| [equivalent length]{.ltr} | طول معادل | ۶ |
+| [erosion corrosion]{.ltr} | خوردگی سایشی | ۷ |
+| [error]{.ltr} | خطا | ۲ |
+| [escalation path]{.ltr} | مسیر ارجاع | ۴۲ |
+| [essential variable]{.ltr} | متغیر اساسی | ۳۶ |
+| [Euler method]{.ltr} | روش اویلر | ۲ |
+| [evaporation-to-condensation ratio]{.ltr} | نسبت تبخیر به چگالش | ۱۹ |
+| [exhaust phase]{.ltr} | تخلیه بخار | ۱۹ |
+| [expanded uncertainty]{.ltr} | عدم قطعیت گسترده | ۲ |
+| [expansion leg]{.ltr} | بازوی انبساط | ۲۵ |
+| [expansion loop]{.ltr} | حلقه انبساط | ۳۷ |
+| [expansion tube]{.ltr} | لوله انبساط | ۲۴ |
+| [exponential function]{.ltr} | تابع نمایی | ۲ |
+| [exponential integral]{.ltr} | انتگرال نمایی | ۱۰ |
+| [exposure holding time]{.ltr} | زمان نگه‌داری | ۲۲ |
+| [exposure phase]{.ltr} | مرحله تماس | ۱۹ |
+| [extrapolation]{.ltr} | برون‌یابی | ۲ |
+
+### [F]{.ltr} {#sec-app-j-en-06 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [F0 value]{.ltr} | زمان معادل | ۱۰ |
+| [fabrication drawing]{.ltr} | نقشه ساخت | ۳۵ |
+| [factory acceptance test]{.ltr} | آزمون پذیرش کارخانه | ۳۸ |
+| [fail-safe]{.ltr} | ایمن در خرابی | ۸ |
+| [failure mode]{.ltr} | حالت خرابی | ۷ |
+| [failure mode and effects analysis]{.ltr} | تحلیل حالت‌های خرابی و اثرها | ۳۳ |
+| [failure rate]{.ltr} | آهنگ خرابی | ۳۳ |
+| [Faraday's law]{.ltr} | قانون فاراده | ۷ |
+| [fatigue]{.ltr} | خستگی | ۷ |
+| [fatigue damage sum]{.ltr} | جمع آسیب خستگی | ۳۴ |
+| [fault tree]{.ltr} | درخت خطا | ۴۳ |
+| [feed spacer]{.ltr} | توری خوراک | ۱۴ |
+| [feed water]{.ltr} | آب تغذیه | ۲۳ |
+| [feedback control]{.ltr} | کنترل بازخوردی | ۸ |
+| [feedforward]{.ltr} | پیش‌خور | ۸ |
+| [feeler gauge]{.ltr} | تیغه فاصله‌سنج | ۳۵ |
+| [ferrite number]{.ltr} | عدد فریت | ۳۶ |
+| [field allowance]{.ltr} | اضافه طول کارگاهی | ۹ |
+| [field markup]{.ltr} | نشانه‌گذاری کارگاهی | ۹ |
+| [fill pass]{.ltr} | پاس پرکننده | ۳۶ |
+| [fill steam]{.ltr} | بخار پرکننده | ۱۹ |
+| [filler metal]{.ltr} | فلز پرکننده | ۳۶ |
+| [fillet weld]{.ltr} | جوش گوشه | ۳۵ |
+| [film condensation]{.ltr} | چگالش لایه‌ای | ۵ |
+| [filter]{.ltr} | فیلتر | ۲۷ |
+| [filter cake]{.ltr} | کیک فیلتر | ۱۲ |
+| [final rinse]{.ltr} | آبکشی | ۱ |
+| [finite element method]{.ltr} | روش اجزای محدود | ۷ |
+| [first law of thermodynamics]{.ltr} | قانون اول ترمودینامیک | ۳ |
+| [first pass]{.ltr} | گذر نخست | ۲۸ |
+| [fixed-point iteration]{.ltr} | تکرار ساده | ۲ |
+| [flash steam]{.ltr} | بخار ناگهانی | ۲۶ |
+| [flat pattern]{.ltr} | نقشه گسترده | ۳۵ |
+| [flexural rigidity]{.ltr} | سختی خمشی | ۳۴ |
+| [float]{.ltr} | زمان شناور | ۳۹ |
+| [float trap]{.ltr} | تله شناوری | ۲۶ |
+| [flow work]{.ltr} | کار جریان | ۳ |
+| [fluidization]{.ltr} | سیال شدن بستر | ۲۷ |
+| [flush valve]{.ltr} | شیر آب‌شویی | ۲۹ |
+| [flushing]{.ltr} | آب‌شویی | ۲۹ |
+| [forced convection]{.ltr} | همرفت اجباری | ۵ |
+| [fouling]{.ltr} | گرفتگی | ۱۴ |
+| [Fourier number]{.ltr} | عدد فوریه | ۵ |
+| [free chlorine]{.ltr} | کلر آزاد | ۱۲ |
+| [free convection]{.ltr} | همرفت طبیعی | ۵ |
+| [friction factor]{.ltr} | ضریب اصطکاک | ۶ |
+| [friction velocity]{.ltr} | سرعت اصطکاکی | ۶ |
+| [functional specification]{.ltr} | مشخصات کارکردی | ۳۸ |
+| [functional test]{.ltr} | آزمون عملکردی | ۴۰ |
+
+### [G]{.ltr} {#sec-app-j-en-07 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [galvanic corrosion]{.ltr} | خوردگی گالوانیک | ۷ |
+| [gas tungsten arc welding]{.ltr} | جوشکاری تیگ ([tungsten inert gas]{.ltr}) | ۳۶ |
+| [gasket]{.ltr} | واشر آب‌بندی | ۷ |
+| [gate valve]{.ltr} | شیر کشویی | ۶ |
+| [gauge pressure]{.ltr} | فشار نسبی | ۴ |
+| [general arrangement drawing]{.ltr} | نقشه چیدمان کلی | ۹ |
+| [Gibbs function]{.ltr} | تابع گیبس | ۴ |
+| [girth weld]{.ltr} | جوش محیطی | ۳۴ |
+| [globe valve]{.ltr} | شیر بشقابی | ۶ |
+| [governing route]{.ltr} | مسیر تعیین‌کننده | ۲۵ |
+| [gravity displacement]{.ltr} | جابه‌جایی گرانشی | ۱۱ |
+| [groove]{.ltr} | شیار جوش | ۳۶ |
+| [gross error]{.ltr} | خطای فاحش | ۳ |
+| [grout]{.ltr} | ملات زیر پایه | ۳۹ |
+| [guard band]{.ltr} | نوار اطمینان | ۳۵ |
+| [guide]{.ltr} | تکیه‌گاه راهنما | ۲۵ |
+| [guide ring]{.ltr} | حلقه راهنما | ۳۵ |
+| [guide slot]{.ltr} | شیار راهنما | ۳۵ |
+
+### [H]{.ltr} {#sec-app-j-en-08 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [hardness]{.ltr} | سختی | ۱۲ |
+| [hardness leakage]{.ltr} | نشت سختی | ۲۷ |
+| [hazard]{.ltr} | خطر | ۴۴ |
+| [head]{.ltr} | هد | ۶ |
+| [head loss]{.ltr} | افت هد | ۶ |
+| [header]{.ltr} | کلکتور | ۱۸ |
+| [heat]{.ltr} | گرما | ۳ |
+| [heat-affected zone]{.ltr} | ناحیه متأثر از گرما | ۷ |
+| [heat conduction]{.ltr} | رسانش گرما | ۵ |
+| [heat flux]{.ltr} | شار گرما | ۵ |
+| [heat input]{.ltr} | گرمای ورودی جوش | ۳۶ |
+| [heat loss]{.ltr} | هدررفت گرما | ۳ |
+| [heat number]{.ltr} | شماره ذوب | ۷ |
+| [heat tint]{.ltr} | رنگ گرمایی جوش | ۷ |
+| [heat-transfer coefficient]{.ltr} | ضریب انتقال گرما | ۵ |
+| [heater]{.ltr} | گرم‌کن | ۲ |
+| [hemodialysis]{.ltr} | دیالیز خونی | ۱۶ |
+| [Henry's law]{.ltr} | قانون هنری | ۲۳ |
+| [hidden failure]{.ltr} | خرابی پنهان | ۳۳ |
+| [hierarchy of controls]{.ltr} | سلسله‌مراتب کنترل خطر | ۴۴ |
+| [high-pressure limit switch]{.ltr} | کلید حد فشار | ۲۳ |
+| [high-pressure pump]{.ltr} | پمپ فشار بالا | ۲۹ |
+| [hold point]{.ltr} | نقطه توقف | ۳۸ |
+| [holding time]{.ltr} | زمان مجاز نگه‌داری نمونه | ۱۲ |
+| [hoop stress]{.ltr} | تنش محیطی | ۷ |
+| [hot cracking]{.ltr} | ترک گرم | ۳۶ |
+| [hot well]{.ltr} | مخزن آب تغذیه | ۲۳ |
+| [hydraulic power]{.ltr} | توان هیدرولیکی | ۶ |
+| [hydrostatic test]{.ltr} | آزمون فشار با آب | ۳۴ |
+| [hygienic design]{.ltr} | طراحی بهداشتی | ۷ |
+
+### [I]{.ltr} {#sec-app-j-en-09 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [ill-conditioned]{.ltr} | بدوضع | ۲ |
+| [impeller]{.ltr} | پروانه | ۶ |
+| [impulse line]{.ltr} | لوله رابط ابزار | ۲۱ |
+| [in question]{.ltr} | مورد تردید | ۴۲ |
+| [independent monitoring system]{.ltr} | سامانه پایش مستقل | ۲۲ |
+| [input/output list]{.ltr} | فهرست ورودی و خروجی | ۳۲ |
+| [inspection and test plan]{.ltr} | برنامه بازرسی و آزمون | ۳۸ |
+| [installation qualification]{.ltr} | صلاحیت‌سنجی نصب | ۴۱ |
+| [instrument schedule]{.ltr} | فهرست ابزار دقیق | ۲۲ |
+| [insulation]{.ltr} | عایق | ۵ |
+| [insulation resistance test]{.ltr} | آزمون مقاومت عایقی | ۴۰ |
+| [integral]{.ltr} | انتگرال | [A]{.ltr} |
+| [integral action]{.ltr} | عمل انتگرالی | ۸ |
+| [integral windup]{.ltr} | انباشت انتگرال | ۸ |
+| [integrated systems test]{.ltr} | آزمون یکپارچه | ۴۰ |
+| [interconnector]{.ltr} | رابط تراوه | ۲۹ |
+| [interface]{.ltr} | مرز اتصال | ۹ |
+| [interface drawing]{.ltr} | نقشه مرزهای اتصال | ۳۵ |
+| [interface register]{.ltr} | فهرست مرزهای اتصال | ۱۸ |
+| [interface sheet]{.ltr} | برگه مرز اتصال | ۱۸ |
+| [interlock]{.ltr} | قفل ایمنی | ۸ |
+| [internal energy]{.ltr} | انرژی درونی | ۳ |
+| [interpass temperature]{.ltr} | دمای بین پاس‌ها | ۳۶ |
+| [interpolation]{.ltr} | درون‌یابی | ۲ |
+| [inverted bucket trap]{.ltr} | تله سطلی وارونه | ۲۶ |
+| [ion]{.ltr} | یون | ۱۲ |
+| [ion balance]{.ltr} | موازنه بار یون‌ها | ۱۲ |
+| [ion exchange]{.ltr} | تبادل یون | ۲۷ |
+| [ion-exchange resin]{.ltr} | رزین تبادل یون | ۲۷ |
+| [ion pair]{.ltr} | جفت‌یون | ۱۲ |
+| [ionic strength]{.ltr} | قدرت یونی | ۱۲ |
+| [isolation valve]{.ltr} | شیر جداکننده | ۹ |
+| [isometric drawing]{.ltr} | نقشه ایزومتریک | ۹ |
+| [issues log]{.ltr} | فهرست نقص‌ها | ۴۰ |
+| [iteration]{.ltr} | حل تکراری | ۲ |
+
+### [J]{.ltr} {#sec-app-j-en-10 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [joint efficiency]{.ltr} | ضریب اتصال جوش | ۳۴ |
+
+### [L]{.ltr} {#sec-app-j-en-11 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [lack of fusion]{.ltr} | ذوب ناقص | ۳۶ |
+| [lack of penetration]{.ltr} | نفوذ ناقص | ۳۶ |
+| [laminar flow]{.ltr} | جریان آرام | ۶ |
+| [Langelier index]{.ltr} | اندیس لانژلیه | ۱۲ |
+| [lashing strap]{.ltr} | تسمه مهار | ۳۹ |
+| [last-time buy]{.ltr} | آخرین خرید | ۴۴ |
+| [latent heat of vaporization]{.ltr} | گرمای نهان تبخیر | ۴ |
+| [layer of protection]{.ltr} | لایه حفاظت | ۴۴ |
+| [lead time]{.ltr} | زمان تحویل | ۴۲ |
+| [leak rate]{.ltr} | آهنگ نشت | ۲۱ |
+| [least squares]{.ltr} | کمترین مربعات | [A]{.ltr} |
+| [legend]{.ltr} | راهنمای نشانه‌ها | ۹ |
+| [lethal rate]{.ltr} | نرخ کشندگی | ۱۰ |
+| [lethality]{.ltr} | کشندگی | ۱۰ |
+| [life cycle]{.ltr} | چرخه عمر | ۱ |
+| [life-cycle cost]{.ltr} | هزینه چرخه عمر | ۴۴ |
+| [lifting lug]{.ltr} | گوشواره بالابر | ۳۷ |
+| [likelihood ratio]{.ltr} | نسبت درست‌نمایی | ۴۳ |
+| [line blind]{.ltr} | صفحه مسدودکننده | ۳۹ |
+| [line flushing]{.ltr} | شست‌وشوی خط | ۳۹ |
+| [line list]{.ltr} | فهرست خط‌ها | ۹ |
+| [line number]{.ltr} | شماره خط | ۹ |
+| [linear interpolation]{.ltr} | درون‌یابی خطی | [A]{.ltr} |
+| [liquid penetrant examination]{.ltr} | آزمون مایع نافذ | ۳۶ |
+| [liquid-ring vacuum pump]{.ltr} | پمپ خلأ حلقه‌مایع | ۲۱ |
+| [liquidated damages]{.ltr} | جبران تعیین‌شده | ۳۸ |
+| [Little's law]{.ltr} | قانون لیتل | ۱۵ |
+| [live steam]{.ltr} | بخار زنده | ۲۶ |
+| [live zero]{.ltr} | صفر زنده | ۸ |
+| [load release]{.ltr} | آزادسازی محموله | ۲۲ |
+| [loading condition]{.ltr} | آرایش محموله | ۴۱ |
+| [loading factor]{.ltr} | ضریب پر شدن | ۱۵ |
+| [local controller]{.ltr} | کنترل‌کننده محلی | ۳۲ |
+| [local loss]{.ltr} | افت موضعی | ۶ |
+| [locking bar]{.ltr} | زبانه قفل | ۳۴ |
+| [lockout and tagout]{.ltr} | قفل‌گذاری و برچسب‌زنی | ۴۴ |
+| [log reduction]{.ltr} | کاهش لگاریتمی | ۱۰ |
+| [logarithm]{.ltr} | لگاریتم | ۲ |
+| [loop check]{.ltr} | آزمون حلقه سیگنال | ۳۹ |
+| [loop number]{.ltr} | شماره حلقه | ۹ |
+| [loss coefficient]{.ltr} | ضریب افت موضعی | ۶ |
+| [low-water cut-off]{.ltr} | قطع در سطح کم آب | ۲۳ |
+| [lower deviation]{.ltr} | انحراف پایینی | ۳۵ |
+| [lumen]{.ltr} | مجرای باریک | ۱۱ |
+| [lumped-capacitance model]{.ltr} | مدل دمای یکنواخت | ۵ |
+
+### [M]{.ltr} {#sec-app-j-en-12 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [machining allowance]{.ltr} | اضافه ماشین‌کاری | ۳۵ |
+| [maintenance]{.ltr} | نگه‌داری | ۴۲ |
+| [maintenance window]{.ltr} | بازه نگه‌داری | ۴۲ |
+| [make-up water]{.ltr} | آب جبرانی | ۲۳ |
+| [management of change]{.ltr} | مدیریت تغییر | ۴۴ |
+| [mandatory requirement]{.ltr} | نیازمندی الزامی | ۳۸ |
+| [manual reset]{.ltr} | بازنشانی دستی | ۳۲ |
+| [manufacturing data book]{.ltr} | پرونده ساخت | ۳۸ |
+| [mass flow rate]{.ltr} | دبی جرمی | ۶ |
+| [mass flux]{.ltr} | شار جرمی | ۲۵ |
+| [mass-transfer coefficient]{.ltr} | ضریب انتقال جرم | ۱۴ |
+| [material certificate]{.ltr} | گواهی مواد | ۷ |
+| [material traceability]{.ltr} | ردیابی مواد | ۳۸ |
+| [mean]{.ltr} | میانگین | [A]{.ltr} |
+| [mean moving range]{.ltr} | میانگین دامنه متحرک | ۴۲ |
+| [mean residence time]{.ltr} | زمان ماند میانگین | ۳ |
+| [mean time between failures]{.ltr} | میانگین زمان میان دو خرابی | ۱۸ |
+| [mean time to repair]{.ltr} | میانگین زمان تعمیر | ۱۸ |
+| [melting efficiency]{.ltr} | بازده ذوب | ۳۶ |
+| [membrane]{.ltr} | غشا | ۱۳ |
+| [membrane element]{.ltr} | المان غشایی | ۱۴ |
+| [metastable state]{.ltr} | حالت شبه‌پایدار | [B]{.ltr} |
+| [metering pump]{.ltr} | پمپ تزریق | ۲۷ |
+| [metrological traceability]{.ltr} | ردیابی‌پذیری | ۸ |
+| [milliequivalent]{.ltr} | میلی‌اکی‌والان | ۱۲ |
+| [minimal cut set]{.ltr} | مجموعه برش کمینه | ۴۳ |
+| [mitigations register]{.ltr} | فهرست اقدام‌ها | ۳۳ |
+| [modified fouling index]{.ltr} | اندیس گرفتگی اصلاح‌شده | ۱۲ |
+| [modulating valve]{.ltr} | شیر تنظیم‌پذیر | ۲۱ |
+| [moist heat]{.ltr} | گرمای مرطوب | ۱۰ |
+| [molality]{.ltr} | مولالیته | ۱۳ |
+| [mole fraction]{.ltr} | کسر مولی | ۴ |
+| [Monte Carlo sampling]{.ltr} | نمونه‌گیری مونت‌کارلو | ۲ |
+| [Moody diagram]{.ltr} | نمودار مودی | ۶ |
+| [motor derating]{.ltr} | کاهش توان مجاز موتور | ۴۵ |
+| [moving mean]{.ltr} | میانگین متحرک | ۲۳ |
+| [multimedia filter]{.ltr} | فیلتر چندلایه | ۲۷ |
+| [multistage pump]{.ltr} | پمپ چندطبقه | ۲۹ |
+| [mutation testing]{.ltr} | آزمون با خطای عمدی | ۳۲ |
+
+### [N]{.ltr} {#sec-app-j-en-13 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [N+1 arrangement]{.ltr} | آرایش یک ذخیره | ۲۰ |
+| [national adoption]{.ltr} | پذیرش ملی | [H]{.ltr} |
+| [net driving pressure]{.ltr} | فشار محرک خالص | ۱۳ |
+| [net positive suction head]{.ltr} | هد مثبت خالص مکش | ۶ |
+| [neutral surface]{.ltr} | سطح خنثی | ۳۵ |
+| [Newton's method]{.ltr} | روش نیوتن | ۲ |
+| [nickel equivalent]{.ltr} | نیکل معادل | ۳۶ |
+| [nominal size]{.ltr} | اندازه نامی | ۲۵ |
+| [nominal suction flow]{.ltr} | دبی اسمی | ۲۱ |
+| [non-condensable gas]{.ltr} | گاز چگالش‌ناپذیر | ۱۱ |
+| [nonconformity]{.ltr} | عدم انطباق | ۳۸ |
+| [nondestructive examination]{.ltr} | آزمون غیرمخرب | ۷ |
+| [normal distribution]{.ltr} | توزیع نرمال | [A]{.ltr} |
+| [normalization]{.ltr} | هم‌شرط‌سازی | ۱۴ |
+| [notified body]{.ltr} | نهاد اعلام‌شده | ۳۸ |
+| [nozzle]{.ltr} | نازل | ۹ |
+| [nozzle schedule]{.ltr} | جدول نازل‌ها | ۳۵ |
+| [Nusselt number]{.ltr} | عدد ناسلت | ۵ |
+
+### [O]{.ltr} {#sec-app-j-en-14 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [O-ring]{.ltr} | حلقه آب‌بند | ۲۹ |
+| [obsolescence]{.ltr} | منسوخ شدن | ۴۴ |
+| [occupied time]{.ltr} | زمان اشغال | ۲۰ |
+| [on-off control]{.ltr} | کنترل روشن و خاموش | ۸ |
+| [one-at-a-time variation]{.ltr} | تغییر یک‌به‌یک | ۴۵ |
+| [open item]{.ltr} | مورد باز | ۱۷ |
+| [open system]{.ltr} | سامانه باز | ۳ |
+| [opening reinforcement]{.ltr} | تقویت پیرامون سوراخ | ۳۵ |
+| [operating mode]{.ltr} | حالت کاری | ۳۲ |
+| [operating point]{.ltr} | نقطه کار | ۶ |
+| [operational qualification]{.ltr} | صلاحیت‌سنجی عملیاتی | ۴۱ |
+| [orifice plate]{.ltr} | صفحه روزنه‌دار | ۸ |
+| [osmosis]{.ltr} | اسمز | ۱۳ |
+| [osmotic coefficient]{.ltr} | ضریب اسمزی | ۱۳ |
+| [osmotic pressure]{.ltr} | فشار اسمزی | ۱۳ |
+| [out-of-roundness]{.ltr} | ناگردی | ۳۵ |
+| [overall heat-transfer coefficient]{.ltr} | ضریب کلی انتقال گرما | ۵ |
+| [overkill]{.ltr} | روش افزون‌کشی | ۱۰ |
+| [oxidation-reduction potential]{.ltr} | پتانسیل اکسایش و کاهش | ۲۷ |
+
+### [P]{.ltr} {#sec-app-j-en-15 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [pack]{.ltr} | بسته | ۱ |
+| [partial derivative]{.ltr} | مشتق جزئی | ۲ |
+| [partial pressure]{.ltr} | فشار جزئی | ۴ |
+| [pass]{.ltr} | گذر (از یک واحد غشایی) | ۲۸ |
+| [pass-through sterilizer]{.ltr} | استریل‌کننده دودر | ۲۰ |
+| [passivation treatment]{.ltr} | غیرفعال‌سازی | ۳۶ |
+| [passive film]{.ltr} | لایه غیرفعال | ۷ |
+| [passivity]{.ltr} | غیرفعال بودن | ۷ |
+| [peak-day factor]{.ltr} | ضریب روز اوج | ۱۵ |
+| [percentile]{.ltr} | صدک | ۱۷ |
+| [performance dashboard]{.ltr} | داشبورد عملکرد | ۴۴ |
+| [performance envelope]{.ltr} | گستره عملکرد | ۲۸ |
+| [performance guarantee]{.ltr} | تضمین عملکرد | ۳۸ |
+| [performance qualification]{.ltr} | صلاحیت‌سنجی عملکردی | ۴۱ |
+| [performance specification]{.ltr} | مشخصات عملکردی | ۳۸ |
+| [permeate]{.ltr} | تراوه | ۱۳ |
+| [permeate back pressure]{.ltr} | فشار سوی تراوه | ۳۱ |
+| [permeate-tube probing]{.ltr} | نمونه‌گیری درون لوله تراوه | ۲۹ |
+| [permissive]{.ltr} | شرط اجازه | ۸ |
+| [permit to work]{.ltr} | پروانه کار | ۳۹ |
+| [phase]{.ltr} | فاز | ۴ |
+| [physical monitoring]{.ltr} | پایش فیزیکی | ۱۰ |
+| [pickling]{.ltr} | اسیدشویی | ۳۶ |
+| [pipe class]{.ltr} | رده لوله | ۳۷ |
+| [pipe sleeve]{.ltr} | غلاف لوله | ۳۹ |
+| [pipe support]{.ltr} | تکیه‌گاه لوله | ۳۷ |
+| [piping and instrumentation diagram]{.ltr} | نقشه لوله‌کشی و ابزار دقیق | ۹ |
+| [pit stability product]{.ltr} | حاصل‌ضرب پایداری حفره | ۷ |
+| [pitot tube]{.ltr} | لوله پیتو | ۲۴ |
+| [pitting]{.ltr} | خوردگی حفره‌ای | ۷ |
+| [pitting resistance equivalent number]{.ltr} | عدد مقاومت به خوردگی حفره‌ای | ۷ |
+| [plan view]{.ltr} | نمای افقی | ۹ |
+| [planning allowance]{.ltr} | حاشیه برنامه‌ریزی | ۱۵ |
+| [platinum resistance thermometer]{.ltr} | دماسنج مقاومتی پلاتینی | ۸ |
+| [pneumatic test]{.ltr} | آزمون فشار با هوا | ۳۷ |
+| [point of use]{.ltr} | نقطه مصرف | ۳۰ |
+| [Poisson distribution]{.ltr} | توزیع پواسون | ۳۳ |
+| [Poisson's ratio]{.ltr} | ضریب پواسون | ۳۴ |
+| [porosity]{.ltr} | تخلخل | ۱۱ |
+| [power function]{.ltr} | تابع توانی | ۲ |
+| [practical capacity]{.ltr} | ظرفیت عملی | ۲۰ |
+| [Prandtl number]{.ltr} | عدد پرانتل | ۵ |
+| [pre-commissioning]{.ltr} | پیش‌راه‌اندازی | ۴۰ |
+| [prediction band]{.ltr} | نوار پیش‌بینی | ۴۲ |
+| [prefix]{.ltr} | پیشوند | ۲ |
+| [preliminary weld procedure specification]{.ltr} | پیش‌نویس دستورالعمل جوشکاری | ۳۶ |
+| [prescriptive specification]{.ltr} | مشخصات تجویزی | ۳۸ |
+| [present value]{.ltr} | ارزش فعلی | ۴۴ |
+| [present worth factor]{.ltr} | ضریب ارزش فعلی | ۱۸ |
+| [pressure]{.ltr} | فشار | ۴ |
+| [pressure-activated gasket]{.ltr} | واشر فشارفعال | ۳۴ |
+| [pressure head]{.ltr} | هد فشار | ۶ |
+| [pressure recorder]{.ltr} | ثبات فشار | ۹ |
+| [pressure reducing valve]{.ltr} | شیر کاهنده فشار | ۲۵ |
+| [pressure vessel]{.ltr} | لوله فشار | ۱۴ |
+| [pressure wave speed]{.ltr} | سرعت موج فشار | ۲۶ |
+| [prevacuum]{.ltr} | پیش‌خلأ | ۱۱ |
+| [preventive maintenance]{.ltr} | نگه‌داری پیشگیرانه | ۴۲ |
+| [priming]{.ltr} | پرتاب آب مولد | ۲۴ |
+| [probability density]{.ltr} | چگالی احتمال | [A]{.ltr} |
+| [procedure qualification record]{.ltr} | گزارش صلاحیت دستورالعمل جوشکاری | ۳۶ |
+| [process flow diagram]{.ltr} | نمودار جریان فرایند | ۹ |
+| [process validation]{.ltr} | اعتبارسنجی فرایند | ۴۱ |
+| [product data sheet]{.ltr} | برگه مشخصات | ۲ |
+| [projection]{.ltr} | پیش‌بینی عملکرد | ۱۴ |
+| [proof strength]{.ltr} | تنش تسلیم قراردادی | ۷ |
+| [proof test]{.ltr} | آزمون کارکرد حفاظت | ۸ |
+| [proportional control]{.ltr} | کنترل تناسبی | ۸ |
+| [protection system]{.ltr} | سامانه حفاظت | ۸ |
+| [protective conductor]{.ltr} | رسانای حفاظتی | ۳۹ |
+| [pump curve]{.ltr} | منحنی پمپ | ۶ |
+| [pump efficiency]{.ltr} | بازده پمپ | ۶ |
+| [punch list]{.ltr} | فهرست کارهای باقی‌مانده | ۳۹ |
+| [pyrogenic reaction]{.ltr} | واکنش تب‌زا | ۱۶ |
+
+### [Q]{.ltr} {#sec-app-j-en-16 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [qualification]{.ltr} | صلاحیت‌سنجی | ۴۱ |
+| [qualification range]{.ltr} | گستره صلاحیت | [E]{.ltr} |
+| [queue]{.ltr} | صف | ۱۵ |
+| [quick-actuating closure]{.ltr} | بست بازشوی سریع | ۳۴ |
+
+### [R]{.ltr} {#sec-app-j-en-17 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [radiographic examination]{.ltr} | پرتونگاری | ۳۶ |
+| [random seed]{.ltr} | دانه عدد تصادفی | [C]{.ltr} |
+| [range]{.ltr} | گستره | ۸ |
+| [Raoult's law]{.ltr} | قانون رائول | ۱۳ |
+| [Rayleigh number]{.ltr} | عدد ریلی | ۵ |
+| [recovery]{.ltr} | بازیابی | ۱۴ |
+| [recycle flow]{.ltr} | جریان بازگشتی | ۳ |
+| [redundancy]{.ltr} | افزونگی | ۳۳ |
+| [reference design]{.ltr} | طراحی مرجع | ۱ |
+| [reference document of a value]{.ltr} | مدرک مرجع | ۹ |
+| [reference measurement point]{.ltr} | نقطه اندازه‌گیری مرجع | ۲۲ |
+| [regeneration]{.ltr} | احیا | ۲۷ |
+| [register]{.ltr} | دفتر ثبت | ۴۴ |
+| [reinforcement pad]{.ltr} | ورق تقویت | ۳۴ |
+| [reinstatement]{.ltr} | بازگرداندن خط به حالت کار | ۳۷ |
+| [relative sensitivity]{.ltr} | حساسیت نسبی | ۴۵ |
+| [relay]{.ltr} | رله | ۹ |
+| [relay contact]{.ltr} | کنتاکت رله | ۹ |
+| [reliability]{.ltr} | قابلیت اطمینان | ۳۳ |
+| [reliability block diagram]{.ltr} | نمودار بلوکی قابلیت اطمینان | ۳۳ |
+| [reorder point]{.ltr} | نقطه سفارش | ۴۲ |
+| [repeatability]{.ltr} | تکرارپذیری | ۸ |
+| [replacement in kind]{.ltr} | جایگزینی هم‌ارز | ۴۴ |
+| [requalification]{.ltr} | صلاحیت‌سنجی دوباره | ۴۱ |
+| [requirement]{.ltr} | نیازمندی | ۱ |
+| [reserve volume]{.ltr} | حجم ذخیره | ۳۰ |
+| [residual]{.ltr} | باقی‌مانده موازنه | ۳ |
+| [residual air]{.ltr} | هوای باقی‌مانده | ۱۱ |
+| [residual (of a fit)]{.ltr} | باقی‌مانده | [A]{.ltr} |
+| [residual pressure]{.ltr} | فشار باقی‌مانده | ۴۴ |
+| [residual stress]{.ltr} | تنش پسماند | ۷ |
+| [resolution]{.ltr} | تفکیک‌پذیری | ۸ |
+| [response time]{.ltr} | زمان پاسخ | ۸ |
+| [restart condition]{.ltr} | شرط راه‌اندازی مجدد | ۴۴ |
+| [retaining ring]{.ltr} | حلقه نگه‌دارنده | ۲۹ |
+| [reverse osmosis]{.ltr} | اسمز معکوس | ۱ |
+| [reversible]{.ltr} | برگشت‌پذیر | ۴ |
+| [revision]{.ltr} | بازنگری | ۹ |
+| [revision cloud]{.ltr} | ابر بازنگری | ۹ |
+| [Reynolds number]{.ltr} | عدد رینولدز | ۶ |
+| [ring water]{.ltr} | آب حلقه | ۲۱ |
+| [risk]{.ltr} | ریسک | ۴۴ |
+| [risk register]{.ltr} | دفتر ریسک | ۴۵ |
+| [root cause]{.ltr} | علت ریشه‌ای | ۴۳ |
+| [root gap]{.ltr} | درز ریشه | ۹ |
+| [root pass]{.ltr} | پاس ریشه | ۳۶ |
+| [roughness]{.ltr} | زبری | ۶ |
+| [routine monitoring]{.ltr} | پایش روزمره | ۴۰ |
+| [rule of three]{.ltr} | قاعده سه | ۴۱ |
+| [running load]{.ltr} | بار کار | ۲۶ |
+
+### [S]{.ltr} {#sec-app-j-en-18 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [safe state]{.ltr} | حالت امن | ۴۴ |
+| [safety catch]{.ltr} | ضامن ایمنی | ۳۴ |
+| [safety factor]{.ltr} | ضریب ایمنی | ۳۴ |
+| [safety valve]{.ltr} | شیر اطمینان | ۲۵ |
+| [salt flux]{.ltr} | شار نمک | ۱۳ |
+| [salt passage]{.ltr} | نسبت عبور نمک | ۳۱ |
+| [salt permeability]{.ltr} | تراوایی نمک | ۱۳ |
+| [salt rejection]{.ltr} | پس‌زنی نمک | ۱۳ |
+| [sampling point]{.ltr} | نقطه نمونه‌برداری | ۲۴ |
+| [saturated liquid]{.ltr} | مایع اشباع | ۴ |
+| [saturated steam]{.ltr} | بخار اشباع | ۴ |
+| [saturation index]{.ltr} | اندیس اشباع | ۱۲ |
+| [saturation pressure]{.ltr} | فشار اشباع | ۴ |
+| [saturation temperature]{.ltr} | دمای اشباع | ۴ |
+| [scale bar]{.ltr} | نوار مقیاس | [D]{.ltr} |
+| [scaling]{.ltr} | رسوب‌گذاری | ۱۴ |
+| [second moment of area]{.ltr} | گشتاور دوم سطح | ۲۵ |
+| [second pass]{.ltr} | گذر دوم | ۳۱ |
+| [section modulus]{.ltr} | اساس مقطع | ۳۴ |
+| [section view]{.ltr} | نمای برش | ۹ |
+| [selectivity coefficient]{.ltr} | ضریب گزینش‌پذیری | ۲۷ |
+| [semipermeable membrane]{.ltr} | غشای نیمه‌تراوا | ۱۳ |
+| [sensible heat]{.ltr} | گرمای محسوس | ۵ |
+| [sensitivity analysis]{.ltr} | تحلیل حساسیت | ۲۰ |
+| [sensitivity coefficient]{.ltr} | ضریب حساسیت | ۲ |
+| [sensitization]{.ltr} | حساس‌شدگی | ۷ |
+| [sensor]{.ltr} | حسگر | ۸ |
+| [separator efficiency]{.ltr} | بازده جداکننده | ۲۴ |
+| [sequence diagram]{.ltr} | نمودار ترتیب پیام‌ها | ۳۲ |
+| [sequence state]{.ltr} | حالت ترتیب | ۸ |
+| [set-point]{.ltr} | مقدار مطلوب | ۸ |
+| [shear stress]{.ltr} | تنش برشی | ۶ |
+| [shim]{.ltr} | لایی تنظیم | ۳۹ |
+| [shoulder]{.ltr} | شانه (منحنی بقا) | ۱۰ |
+| [significant figure]{.ltr} | رقم بامعنا | ۲ |
+| [silica]{.ltr} | سیلیس | ۱۲ |
+| [silt density index]{.ltr} | اندیس چگالی سیلت | ۱۲ |
+| [single point of failure]{.ltr} | نقطه خرابی منفرد | ۱۸ |
+| [site readiness]{.ltr} | آمادگی محل | ۳۹ |
+| [skid]{.ltr} | واحد سوارشده روی چارچوب | ۳۷ |
+| [sling]{.ltr} | تسمه بالابر | ۳۹ |
+| [slip ratio]{.ltr} | نسبت لغزش | ۲۶ |
+| [slug flow]{.ltr} | جریان توده‌ای | ۲۶ |
+| [sodium metabisulfite]{.ltr} | متابی‌سولفیت سدیم | ۲۷ |
+| [softener]{.ltr} | سختی‌گیر | ۲۷ |
+| [solubility product]{.ltr} | حاصل‌ضرب انحلال‌پذیری | ۱۲ |
+| [solution-diffusion model]{.ltr} | مدل انحلال و نفوذ | ۱۳ |
+| [spare part]{.ltr} | قطعه یدکی | ۳۳ |
+| [specific energy consumption]{.ltr} | مصرف ویژه انرژی | ۴۴ |
+| [specific enthalpy]{.ltr} | آنتالپی ویژه | ۴ |
+| [specific heat capacity]{.ltr} | ظرفیت گرمایی ویژه | ۲ |
+| [specific volume]{.ltr} | حجم ویژه | ۴ |
+| [speed of sound]{.ltr} | سرعت صوت | ۲۵ |
+| [spool]{.ltr} | قطعه پیش‌ساخته | ۳۷ |
+| [spool piece]{.ltr} | قطعه لوله برداشتنی | ۲۹ |
+| [spore]{.ltr} | هاگ | ۱۰ |
+| [spot radiography]{.ltr} | پرتونگاری نقطه‌ای | ۳۶ |
+| [springback]{.ltr} | برگشت فنری | ۳۶ |
+| [stage]{.ltr} | طبقه (در آرایش غشاها) | ۱۴ |
+| [stage time limit]{.ltr} | مهلت مرحله | ۲۲ |
+| [staging ratio]{.ltr} | نسبت طبقه‌ها | ۱۴ |
+| [stainless steel]{.ltr} | فولاد زنگ‌نزن | ۷ |
+| [standard]{.ltr} | استاندارد | ۱۷ |
+| [standard atmosphere]{.ltr} | جو استاندارد | ۴ |
+| [standard deviation]{.ltr} | انحراف معیار | [A]{.ltr} |
+| [standard uncertainty]{.ltr} | عدم قطعیت استاندارد | ۲ |
+| [standards register]{.ltr} | دفتر استانداردها | [H]{.ltr} |
+| [standby]{.ltr} | ذخیره (نقش دستگاه) | ۱ |
+| [standby mode]{.ltr} | آماده‌به‌کار | ۳۲ |
+| [start interval]{.ltr} | فاصله آغاز | ۳۲ |
+| [start permit]{.ltr} | اجازه آغاز | ۳۲ |
+| [static head]{.ltr} | هد ایستایی | ۶ |
+| [statistical tolerance limit]{.ltr} | حد رواداری آماری | ۴۱ |
+| [statistical tolerance of a chain]{.ltr} | حد آماری رواداری | ۹ |
+| [steady-flow energy equation]{.ltr} | معادله انرژی جریان پایا | ۳ |
+| [steady state]{.ltr} | حالت پایا | ۳ |
+| [steam demand curve]{.ltr} | منحنی مصرف بخار | ۲۳ |
+| [steam-flush pressure-pulse]{.ltr} | تپ بخار بالاتر از فشار جو | ۱۱ |
+| [steam generator]{.ltr} | مولد بخار | ۲۳ |
+| [steam jacket]{.ltr} | ژاکت بخار | ۱۹ |
+| [steam main]{.ltr} | خط اصلی بخار | ۲۵ |
+| [steam manifold]{.ltr} | کلکتور بخار | ۲۵ |
+| [steam penetration]{.ltr} | نفوذ بخار | ۱۱ |
+| [steam reserve]{.ltr} | ذخیره بخار | ۲۳ |
+| [steam separator]{.ltr} | جداکننده قطره | ۲۴ |
+| [steam-to-steam generator]{.ltr} | بخار با گرمای بخار | ۱۸ |
+| [steam trap]{.ltr} | تله بخار | ۲۶ |
+| [sterile air filter]{.ltr} | فیلتر هوای استریل | ۲۱ |
+| [sterile-service department]{.ltr} | بخش استریل مرکزی ([central sterile services department]{.ltr}) | ۱ |
+| [sterility assurance level]{.ltr} | سطح اطمینان استریل بودن | ۱۰ |
+| [sterilization]{.ltr} | استریل‌سازی | ۱ |
+| [sterilization temperature band]{.ltr} | بازه دمای استریل‌سازی | ۲۲ |
+| [sterilization unit]{.ltr} | واحد استریل‌سازی | ۱ |
+| [sterilizer]{.ltr} | استریل‌کننده | ۱ |
+| [sterilizer carriage]{.ltr} | گاری | ۱۹ |
+| [sterilizer fleet]{.ltr} | ناوگان استریل‌کننده | ۲۰ |
+| [sterilizer load]{.ltr} | محموله | ۱ |
+| [stiffening ring]{.ltr} | حلقه تقویت | ۳۴ |
+| [storage tank]{.ltr} | مخزن ذخیره | ۳۰ |
+| [strain]{.ltr} | کرنش | ۷ |
+| [strainer]{.ltr} | صافی توری | ۲۱ |
+| [stratified flow]{.ltr} | جریان لایه‌ای | ۲۶ |
+| [stress]{.ltr} | تنش | ۷ |
+| [stress concentration factor]{.ltr} | ضریب تمرکز تنش | ۷ |
+| [stress corrosion cracking]{.ltr} | ترک‌خوردگی تنشی | ۷ |
+| [stress range]{.ltr} | دامنه تغییر تنش | ۷ |
+| [subcooled water]{.ltr} | آب مادون سرد | ۴ |
+| [submittal]{.ltr} | مدرک ارسالی | ۹ |
+| [suction flow]{.ltr} | دبی مکش | ۲۱ |
+| [superheat test]{.ltr} | آزمون فوق‌گرمی | ۲۴ |
+| [superheated steam]{.ltr} | بخار فوق‌گرم | ۴ |
+| [superposition]{.ltr} | برهم‌نهی | ۱۹ |
+| [supersaturated]{.ltr} | فوق اشباع | ۱۲ |
+| [surface roughness]{.ltr} | زبری سطح | ۷ |
+| [survivor curve]{.ltr} | منحنی بقا | ۱۰ |
+| [symptom]{.ltr} | نشانه | ۴۳ |
+| [system]{.ltr} | سامانه | ۱ |
+| [system architecture]{.ltr} | آرایش سامانه | ۱۸ |
+| [system boundary]{.ltr} | مرز سامانه | ۱ |
+| [system curve]{.ltr} | منحنی سامانه | ۶ |
+
+### [T]{.ltr} {#sec-app-j-en-19 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [tack weld]{.ltr} | خال‌جوش | ۳۶ |
+| [tag]{.ltr} | شناسه | ۹ |
+| [tailing]{.ltr} | دنباله (منحنی بقا) | ۱۰ |
+| [Taylor expansion]{.ltr} | بسط تیلور | [A]{.ltr} |
+| [technical query]{.ltr} | پرسش فنی | ۳۸ |
+| [technical regulation]{.ltr} | مقررات فنی | ۱۷ |
+| [technical specification]{.ltr} | مشخصات فنی | ۳۸ |
+| [temperature correction factor]{.ltr} | ضریب تصحیح دما | ۱۳ |
+| [terminal]{.ltr} | ترمینال | ۹ |
+| [terminal point]{.ltr} | نقطه تحویل | ۳۸ |
+| [test coupon]{.ltr} | قطعه آزمون جوش | ۳۶ |
+| [test pack]{.ltr} | پرونده آزمون خط | ۳۹ |
+| [test stop limit]{.ltr} | حد توقف آزمون | ۴۰ |
+| [thermal conductivity]{.ltr} | رسانندگی گرمایی | ۵ |
+| [thermal diffusivity]{.ltr} | پخشندگی گرمایی | ۵ |
+| [thermal expansion coefficient]{.ltr} | ضریب انبساط گرمایی | ۷ |
+| [thermal penetration depth]{.ltr} | عمق نفوذ گرما | ۳۰ |
+| [thermal radiation]{.ltr} | تابش گرمایی | ۵ |
+| [thermal resistance]{.ltr} | مقاومت گرمایی | ۵ |
+| [thermal stress]{.ltr} | تنش گرمایی | ۷ |
+| [thermodynamic trap]{.ltr} | تله ترمودینامیکی | ۲۶ |
+| [thermostatic trap]{.ltr} | تله ترموستاتی | ۲۶ |
+| [thermowell]{.ltr} | غلاف نصب | ۸ |
+| [three-moment equation]{.ltr} | معادله سه‌گشتاور | ۳۹ |
+| [throttling]{.ltr} | اختناق | ۴ |
+| [thrust ring]{.ltr} | حلقه رانش | ۲۹ |
+| [time constant]{.ltr} | ثابت زمانی | ۲ |
+| [timestamp]{.ltr} | مهر زمانی | ۸ |
+| [title block]{.ltr} | کادر عنوان | [D]{.ltr} |
+| [tolerance]{.ltr} | رواداری | ۹ |
+| [tolerance chain]{.ltr} | زنجیره رواداری | ۳۵ |
+| [tortuosity]{.ltr} | پیچاپیچی | ۱۱ |
+| [total chlorine]{.ltr} | کلر کل | ۳۱ |
+| [total dissolved solids]{.ltr} | کل مواد حل‌شده | ۱۲ |
+| [total organic carbon]{.ltr} | کل کربن آلی | ۱۲ |
+| [total viable count]{.ltr} | شمار باکتری زنده | ۳۰ |
+| [touch voltage]{.ltr} | ولتاژ تماس | ۳۹ |
+| [traceability matrix]{.ltr} | ماتریس ردیابی | ۱۷ |
+| [tracer]{.ltr} | ردیاب | ۳ |
+| [train]{.ltr} | رشته (واحد کامل اسمز معکوس) | ۲۸ |
+| [transient state]{.ltr} | حالت گذرا | ۳ |
+| [transition region]{.ltr} | ناحیه گذار | ۶ |
+| [transmitter]{.ltr} | فرستنده | ۸ |
+| [trapezoidal rule]{.ltr} | قاعده ذوزنقه | ۲ |
+| [triangular distribution]{.ltr} | توزیع مثلثی | ۴۵ |
+| [trip]{.ltr} | قطع ایمنی | ۸ |
+| [tundish]{.ltr} | قیف تخلیه | ۲۱ |
+| [turbidity]{.ltr} | کدورت | ۱۲ |
+| [turbulent flow]{.ltr} | جریان آشفته | ۶ |
+| [turnaround time]{.ltr} | زمان گردش | ۱۵ |
+| [turndown ratio]{.ltr} | نسبت کاهش تولید | ۲۳ |
+| [turnover dossier]{.ltr} | پرونده تحویل | ۳۹ |
+| [two-phase flow]{.ltr} | جریان دوفازی | ۲۶ |
+
+### [U]{.ltr} {#sec-app-j-en-20 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [ultimate pressure]{.ltr} | فشار نهایی پمپ | ۲۱ |
+| [ultrafiltrable fraction]{.ltr} | کسر صافش‌پذیر | ۱۶ |
+| [ultrapure dialysis fluid]{.ltr} | مایع دیالیز فوق‌خالص | ۱۶ |
+| [ultrasonic examination]{.ltr} | آزمون فراصوت | ۳۶ |
+| [unavailability]{.ltr} | دسترس‌ناپذیری | ۳۳ |
+| [uncertainty]{.ltr} | عدم قطعیت | ۲ |
+| [undersaturated]{.ltr} | زیر اشباع | ۱۲ |
+| [unit]{.ltr} | یکا | ۲ |
+| [usable volume]{.ltr} | حجم قابل برداشت | ۳۰ |
+| [utility]{.ltr} | تأسیسات جانبی | ۲۲ |
+| [utilization]{.ltr} | ضریب بهره‌برداری | ۲۰ |
+
+### [V]{.ltr} {#sec-app-j-en-21 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [vacuum]{.ltr} | خلأ | ۴ |
+| [vacuum breaker]{.ltr} | شیر خلأشکن | ۲۱ |
+| [vacuum pulse]{.ltr} | تپ خلأ | ۱۱ |
+| [vacuum pump]{.ltr} | پمپ خلأ | ۲۱ |
+| [validated state]{.ltr} | وضعیت اعتبارسنجی‌شده | ۴۴ |
+| [validation]{.ltr} | اعتبارسنجی | ۱۰ |
+| [validation protocol]{.ltr} | پروتکل اعتبارسنجی | ۴۱ |
+| [valve flow coefficient]{.ltr} | ضریب دبی شیر | ۶ |
+| [valve line-up]{.ltr} | فهرست وضع آغازین شیرها | ۴۰ |
+| [van 't Hoff's law]{.ltr} | قانون وانت‌هوف | ۱۳ |
+| [variable-speed drive]{.ltr} | مبدل سرعت | ۲۹ |
+| [vegetative cell]{.ltr} | یاخته رویشی | ۱۰ |
+| [velocity head]{.ltr} | هد سرعت | ۶ |
+| [vent filter]{.ltr} | فیلتر هواکش | ۳۰ |
+| [virtual environment]{.ltr} | محیط مجازی | [C]{.ltr} |
+| [viscosity]{.ltr} | گرانروی | ۶ |
+| [void fraction]{.ltr} | کسر حجمی بخار | ۲۶ |
+| [volumetric flow rate]{.ltr} | دبی حجمی | ۶ |
+
+### [W]{.ltr} {#sec-app-j-en-22 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [warm-up cycle]{.ltr} | چرخه گرم‌کننده | ۴۳ |
+| [warm-up load]{.ltr} | بار گرم کردن | ۲۶ |
+| [warm-up valve]{.ltr} | شیر گرم کردن | ۲۵ |
+| [washer-disinfector]{.ltr} | دستگاه شوینده | ۳۰ |
+| [watchdog timer]{.ltr} | زمان‌سنج نگهبان | ۳۲ |
+| [water flux]{.ltr} | شار آب | ۱۳ |
+| [water hammer]{.ltr} | ضربه قوچ | ۲۶ |
+| [water permeability]{.ltr} | تراوایی آب | ۱۳ |
+| [water pocket]{.ltr} | جیب آب | ۲۱ |
+| [water slug]{.ltr} | توده آب | ۲۴ |
+| [wavy flow]{.ltr} | جریان موجی | ۲۶ |
+| [Weibull distribution]{.ltr} | توزیع وایبول | ۴۲ |
+| [weld map]{.ltr} | نقشه شماره جوش‌ها | ۳۵ |
+| [weld pass]{.ltr} | پاس جوش | ۳۶ |
+| [weld pool]{.ltr} | حوضچه جوش | ۳۶ |
+| [weld procedure specification]{.ltr} | دستورالعمل جوشکاری | ۳۶ |
+| [weld reinforcement]{.ltr} | گرده جوش | ۳۶ |
+| [weld shrinkage]{.ltr} | جمع‌شدگی جوش | ۳۵ |
+| [weld throat]{.ltr} | گلوی جوش | ۳۵ |
+| [welder qualification]{.ltr} | صلاحیت جوشکار | ۳۶ |
+| [welding-neck flange]{.ltr} | فلنج گلودار | ۹ |
+| [welding position]{.ltr} | وضعیت جوشکاری | ۳۶ |
+| [welding symbol]{.ltr} | نماد جوش | ۳۵ |
+| [wet steam]{.ltr} | بخار مرطوب | ۴ |
+| [wiring diagram]{.ltr} | نقشه سیم‌بندی | ۹ |
+| [withdrawn edition]{.ltr} | ویرایش منسوخ | [H]{.ltr} |
+| [witness point]{.ltr} | نقطه حضور | ۳۸ |
+| [work]{.ltr} | کار | ۳ |
+| [work instruction]{.ltr} | دستور کار | ۲۵ |
+| [working capacity]{.ltr} | ظرفیت کاری | ۲۷ |
+| [workload]{.ltr} | بار کاری | ۱۵ |
+
+### [Y]{.ltr} {#sec-app-j-en-23 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [Young's modulus]{.ltr} | مدول یانگ | ۷ |
+
+### [Z]{.ltr} {#sec-app-j-en-24 .unnumbered .unlisted}
+
+| انگلیسی | فارسی | فصل |
+|--------------------------------------:|:----------------------------------|:------:|
+| [z-value]{.ltr} | مقدار [z]{.ltr} | ۱۰ |

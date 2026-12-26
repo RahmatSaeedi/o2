@@ -1,0 +1,14 @@
+nominal gap needed 0.896, thermal 0.096, smallest 0.404
+end ring: couple 2.444e+06 N mm per radian, r 517.5, I 1.53e+06 mm4
+end ring: turn 0.00444, stress 52 MPa
+nominal          1.000
+tolerances       0.500
+wear             0.200
+door slope       0.239
+ring roll        0.200
+between bars     0.003
+bar tilt         0.367
+thermal          0.096
+largest gap     2.604
+with root sum of squares 2.328 (rss 0.224)
+face not machined after welding 4.104; gasket travel 3.0

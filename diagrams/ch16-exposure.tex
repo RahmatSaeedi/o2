@@ -1,0 +1,16 @@
+% Chapter 16: water of one week, drinking against dialysis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, xbar, width=108mm, height=48mm,
+             xmin=0, xmax=460, xlabel={لیتر در یک هفته},
+             ytick={0,1,2}, yticklabels={آب نوشیدنی یک بزرگسال, دیالیزات سه جلسه, با آب شست‌وشوی دستگاه},
+             y tick label style={font=\footnotesize, text=cInk},
+             ymajorgrids=false, xmajorgrids=true, enlarge y limits=0.3,
+             bar width=6mm, nodes near coords, nodes near coords style={font=\footnotesize, text=cInk}]
+  \addplot[fill=c1!35, draw=c1, bar shift=0pt] coordinates {(14,0)};
+  \addplot[fill=c2!35, draw=c2, bar shift=0pt] coordinates {(360,1)};
+  \addplot[fill=c5!30, draw=c5, bar shift=0pt] coordinates {(420,2)};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

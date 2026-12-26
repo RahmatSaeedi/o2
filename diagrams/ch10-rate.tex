@@ -1,0 +1,20 @@
+% Chapter 10, lesson d: lethal rate against temperature for two z-values.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=80mm, xmin=100, xmax=140, ymode=log, ymin=0.001, ymax=300,
+      xtick={100,105,111.1,121.1,131.1,134}, xticklabels={100,105,111.1,121.1,131.1,134\hphantom{00}}, ytick={0.001,0.01,0.1,1,10,100},
+      x tick label style={/pgf/number format/fixed},
+      xlabel={دما (درجه سلسیوس)}, ylabel={نرخ کشندگی $L$}]
+    \addplot[s1] table[col sep=comma, x=T, y=ten] {data/ch10-rate.csv};
+    \addplot[s2] table[col sep=comma, x=T, y=seven] {data/ch10-rate.csv};
+    \draw[cInkB, line width=0.6pt, densely dashed] (axis cs:121.1,1)--(axis cs:131.1,1)--(axis cs:131.1,10);
+    \node[anchor=north] at (axis cs:126.1,0.9) {$10$ درجه};
+    \node[anchor=west] at (axis cs:131.3,3) {$10$ برابر};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(121.1,1)(131.1,10)(134,19.498)(111.1,0.1)};
+    \node[anchor=north west] at (axis cs:134.2,20) {$19.5$};
+    \node[anchor=south east] at (axis cs:109,0.07) {$z=10$};
+    \node[anchor=north west] at (axis cs:108.3,0.018) {$z=7.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

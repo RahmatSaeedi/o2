@@ -1,0 +1,19 @@
+THE PROJECT CYCLE
+C_load 50.20 kJ/K  C_door 207.30 kJ/K  h_in 2674.06 kJ/kg
+p   10.00 kPa: t 45.808 vg 14.6706 hg 2583.89 hf 191.81 ug 2437.18
+p  150.00 kPa: t 111.350 vg 1.1594 hg 2693.11 hf 467.08 ug 2519.21
+p  304.20 kPa: t 134.000 vg 0.5979 hg 2725.53 hf 563.49 ug 2543.64
+   10->150.0: fill 0.7602 cond 2.7755 steam 3.5357 kg  T 84.55 104.95
+      heat load 3140, doors 3098 kJ, cooling after 4.80 K
+   10->150.0: fill 0.7602 cond 1.1889 steam 1.9491 kg  T 101.87 107.99
+      heat load 1111, doors 1626 kJ, cooling after 2.06 K
+   10->150.0: fill 0.7602 cond 0.4889 steam 1.2491 kg  T 107.89 109.73
+      heat load 405, doors 786 kJ, cooling after 0.85 K
+   10->304.2: fill 1.5351 cond 3.0169 steam 4.5520 kg  T 134.00 134.00
+      heat load 1353, doors 5207 kJ, cooling after 0.00 K
+chamber steam 11.2859  fill 3.8156  condensed 7.4703 kg
+heat to load 6009 kJ, to doors 10717 kJ
+jacket: r1 0.5270 r2 0.5770 m, R 0.2375 + 0.0204 K/W
+  side 434.3 W, doors 527.8 W, flow 1.6410 kg/h
+  in 56 min 1.532 kg, in 4 min 0.1094 kg
+all steam 12.8175 kg

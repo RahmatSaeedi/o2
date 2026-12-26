@@ -1,0 +1,193 @@
+# Data of appendix H. Every row was seen on 2026-12-25 in the page named by `url`
+# (or by an entry of references.bib that another chapter already owns: `have: true`).
+#   d  designation with edition     t  title, as short as the page allows
+#   s  subject (Persian)            by whose catalogue or page
+#   date  date shown for the edition (year, year-month or full date)
+#   more  dates of further editions seen on the same page or a second page
+#   prev  what the page says it replaces
+#   rx    how chapters write it (regular expression); keys: bib keys that count as use
+#   also  [catalogue, bib key] of a second page that shows the amendment; nc: true  seen only outside a publisher or national body
+#   nodate: true  the page gives no date; such a row is not counted in the ageing estimate
+opened: 2026-12-25
+standards:
+# ---------------------------------------------------------------- sterilization
+- {g: steril, d: "ISO 17665:2024", t: "Sterilization of health care products, Moist heat", s: "تدوین، اعتبارسنجی و کنترل روزانه فرایند بخار",
+   by: AFNOR, date: "2024-03", prev: "ISO 17665-1:2006; ISO/TS 17665-2:2009; ISO/TS 17665-3:2013", rx: 'ISO 17665', keys: [bsi17665], key: afnor17665,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-176652024/sterilization-of-health-care-products-moist-heat-requirements-for-the-devel/xs141966/415301"}
+- {g: steril, d: "EN 285:2015 +A1:2021", t: "Sterilization, Steam sterilizers, Large sterilizers", s: "دستگاه: ساخت، کارایی و آزمون استریل‌کننده بزرگ",
+   by: BSI, date: "2021-11-30", prev: "BS EN 285:2006+A2:2009", rx: 'EN 285', keys: [bsi285], key: bsi285, have: true}
+- {g: steril, d: "ISO 11138-3:2017", t: "Biological indicators for moist heat sterilization processes", s: "نشانگر زیستی بخار",
+   by: BSI, date: "2017-04-30", prev: "", rx: 'ISO 11138', key: bsi11138,
+   url: "https://knowledge.bsigroup.com/products/sterilization-of-health-care-products-biological-indicators-biological-indicators-for-moist-heat-sterilization-processes"}
+- {g: steril, d: "ISO 11140-1:2014", t: "Chemical indicators, Part 1: General requirements", s: "نشانگر شیمیایی",
+   by: DIN, date: "2014-11", prev: "ISO 11140-1:2005-07", rx: 'ISO 11140', key: din11140,
+   url: "https://www.dinmedia.de/en/standard/iso-11140-1/226062978"}
+- {g: steril, d: "ISO 11607-1:2019 +Amd 1:2023", also: [SIS, sis11607], t: "Packaging for terminally sterilized medical devices, Part 1", s: "بسته‌بندی وسیله‌ای که در بسته استریل می‌شود",
+   by: AFNOR, date: "2019-01", prev: "ISO 11607-1:2006", rx: 'ISO 11607', key: afnor11607,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-1160712019/packaging-for-terminally-sterilized-medical-devices-part-1-requirements-for/xs131109/129061"}
+- {g: steril, d: "ISO 15883-1:2024", t: "Washer-disinfectors, Part 1: General requirements, terms and definitions and tests", s: "دستگاه شوینده (شست‌وشو و ضدعفونی ابزار)",
+   by: AFNOR, date: "2024-10", prev: "ISO 15883-1:2006; A1:2014", rx: 'ISO 15883', key: afnor15883,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-1588312024/washerdisinfectors-part-1-general-requirements-terms-and-definitions-and-te/xs138360/425763"}
+# ---------------------------------------------------------------- water
+- {g: water, d: "ISO 23500-1:2024", t: "Fluids for haemodialysis and related therapies, Part 1: General requirements", s: "سامانه آب و مایع دیالیز: نیازمندی‌های کلی",
+   by: DIN, date: "2024-08", prev: "ISO 23500-1:2019-02", rx: 'ISO 23500', key: din23500_1,
+   url: "https://www.dinmedia.de/en/standard/iso-23500-1/383564676"}
+- {g: water, d: "ISO 23500-2:2024", t: "Part 2: Water treatment equipment for haemodialysis applications", s: "تجهیزات تصفیه آب دیالیز",
+   by: DIN, date: "2024-07", prev: "ISO 23500-2:2019-02", rx: 'ISO 23500', key: din23500_2,
+   url: "https://www.dinmedia.de/en/standard/iso-23500-2/383041505"}
+- {g: water, d: "ISO 23500-3:2024", t: "Part 3: Water for haemodialysis and related therapies", s: "کیفیت آب دیالیز",
+   by: DIN, date: "2024-04", prev: "ISO 23500-3:2019-02", rx: 'ISO 23500|ISO 13959', keys: [ukkidney2016water], key: din23500_3,
+   url: "https://www.dinmedia.de/en/standard/iso-23500-3/380008802"}
+- {g: water, d: "ISO 23500-4:2024", t: "Part 4: Concentrates for haemodialysis and related therapies", s: "کنسانتره دیالیز",
+   by: DIN, date: "2024-04", prev: "ISO 23500-4:2019-02", rx: 'ISO 23500', key: din23500_4,
+   url: "https://www.dinmedia.de/en/standard/iso-23500-4/380008817"}
+- {g: water, d: "ISO 23500-5:2024", t: "Part 5: Quality of dialysis fluid for haemodialysis and related therapies", s: "کیفیت مایع دیالیز",
+   by: DIN, date: "2024-04", prev: "ISO 23500-5:2019-02", rx: 'ISO 23500', key: din23500_5,
+   url: "https://www.dinmedia.de/en/standard/iso-23500-5/380008832"}
+- {g: water, d: "ANSI/AAMI ST108:2023", t: "Water for the processing of medical devices", s: "آب شست‌وشو و استریل‌سازی",
+   by: BSI, date: "2023-08-04", prev: "", rx: 'ST108', key: bsi_st108,
+   url: "https://knowledge.bsigroup.com/products/water-for-the-processing-of-medical-devices"}
+- {g: water, d: "ASTM D4189-23", t: "Silt Density Index (SDI) of Water", s: "آزمون اندیس چگالی سیلت",
+   by: ASTM, date: "2023-11-21", prev: "", rx: 'D4189', key: astm_d4189,
+   url: "https://store.astm.org/d4189-23.html"}
+# ---------------------------------------------------------------- pressure vessel, piping
+- {g: vessel, d: "ASME BPVC VIII-1:2025", t: "Rules for Construction of Pressure Vessels, Division 1", s: "طراحی و ساخت مخزن تحت فشار",
+   by: AFNOR, date: "2025-07", more: ["2023-07"], prev: "ASME BPVC 2023 VIII-1", rx: 'BPVC(?! IX)|VIII-1|ASME VIII', keys: [afnor_asme8], key: afnor_asme8, have: true}
+- {g: vessel, d: "EN 13445-3:2026", t: "Unfired pressure vessels, Part 3: Design", s: "مخزن تحت فشاری که با شعله گرم نمی‌شود: طراحی",
+   by: SN, date: "2026-07-08", prev: "EN 13445-3:2021; A1:2026", rx: 'EN 13445', key: sn13445,
+   url: "https://online.standard.no/en/ns-en-13445-3-2026"}
+- {g: vessel, d: "ASME B31.1-2026", t: "Power Piping", s: "لوله‌کشی بخار نیروگاه و مولد بخار", more: ["2022", "2024"],
+   by: ASME, date: "2026", prev: "ASME B31.1-2024", rx: 'B31\.1(?!\d)', key: asme_b311,
+   url: "https://www.asme.org/codes-standards/find-codes-standards/b31-1-power-piping"}
+- {g: vessel, d: "ASME B31.3-2024", t: "Process Piping", s: "لوله‌کشی فرایندی",
+   by: ASME, date: "2024", more: ["2023-01-31"], prev: "ASME B31.3-2022", rx: 'B31\.3', key: asme_b313,
+   url: "https://www.asme.org/codes-standards/find-codes-standards/b31-3-process-piping"}
+- {g: vessel, d: "EN 13480-1:2024", t: "Metallic industrial piping, Part 1: General", s: "لوله‌کشی صنعتی فلزی",
+   by: DIN, date: "2024-12", prev: "DIN EN 13480-1:2017-12; A1:2019-07", rx: 'EN 13480', key: din13480,
+   url: "https://www.dinmedia.de/en/standard/din-en-13480-1/385407619"}
+# ---------------------------------------------------------------- welding, material, drawing
+- {g: weld, d: "ASME BPVC IX:2025", t: "Welding, Brazing, and Fusing Qualifications", s: "صلاحیت‌سنجی دستورالعمل جوشکاری و جوشکار",
+   by: AFNOR, date: "2025-07", more: ["2023-07"], prev: "ASME BPVC 2023 IX", rx: 'Section IX|BPVC IX|ASME IX', key: afnor_asme9,
+   url: "https://www.boutique.afnor.org/en-gb/standard/asme-bpvc-2025-section-ix/section-ix-welding-brazing-and-fusing-qualifications-qualification-standard/as792/447337"}
+- {g: weld, d: "ISO 15614-1:2017 +Amd 1:2019", t: "Welding procedure test, Part 1: Arc and gas welding of steels", s: "آزمون دستورالعمل جوشکاری",
+   by: DIN, date: "2020-05", prev: "DIN EN ISO 15614-1:2017-12", rx: 'ISO 15614', key: din15614,
+   url: "https://www.dinmedia.de/en/standard/din-en-iso-15614-1/313017053"}
+- {g: weld, d: "ISO 9606-1:2012", t: "Qualification testing of welders, Fusion welding, Part 1: Steels", s: "آزمون صلاحیت جوشکار",
+   by: DIN, date: "2017-12", prev: "", rx: 'ISO 9606', key: din9606,
+   url: "https://www.dinmedia.de/en/standard/din-en-iso-9606-1/278345652"}
+- {g: weld, d: "ISO 5817:2023", t: "Fusion-welded joints, Quality levels for imperfections", s: "حد عیب‌های جوش",
+   by: AFNOR, date: "2023-02", prev: "ISO 5817:2014", rx: 'ISO 5817', key: afnor5817,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-58172023/welding-fusionwelded-joints-in-steel-nickel-titanium-and-their-alloys-beam-/xs139397/343125"}
+- {g: weld, d: "ISO 2553:2019", t: "Symbolic representation on drawings, Welded joints", s: "نماد جوش در نقشه",
+   by: AFNOR, date: "2019-03", prev: "", rx: 'ISO 2553', key: afnor2553,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-25532019/welding-and-allied-processes-symbolic-representation-on-drawings-welded-joi/xs129706/128133"}
+- {g: weld, d: "EN 10204:2004", t: "Metallic products, Types of inspection documents", s: "نوع گواهی مواد",
+   by: BSI, date: "2004-10-25", prev: "EN 10204:1991", rx: 'EN 10204', key: bsi10204,
+   url: "https://knowledge.bsigroup.com/products/metallic-products-types-of-inspection-documents"}
+- {g: weld, d: "EN 10029:2010", t: "Hot-rolled steel plates 3 mm thick or above, Tolerances", s: "رواداری ورق فولادی؛ دامنه: به فولاد زنگ‌نزن مربوط نیست",
+   by: BSI, date: "2010-12-31", prev: "", rx: 'EN 10029', key: bsi10029,
+   url: "https://knowledge.bsigroup.com/products/hot-rolled-steel-plates-3-mm-thick-or-above-tolerances-on-dimensions-and-shape"}
+- {g: weld, d: "EN ISO 18286:2010", t: "Hot-rolled stainless steel plates, Tolerances on dimensions and shape", s: "رواداری ورق زنگ‌نزن گرم‌نوردیده؛ دامنه: ضخامت ۴ تا ۲۵۰ میلی‌متر",
+   by: AFNOR, date: "2010-08", prev: "", rx: 'ISO 18286', key: afnor18286,
+   url: "https://www.boutique.afnor.org/en-gb/standard/nf-en-iso-18286/hotrolled-stainless-steel-plates-tolerances-on-dimensions-and-shape/fa165611/35926"}
+# ---------------------------------------------------------------- instruments, electricity, structure
+- {g: control, d: "IEC 61010-2-040:2020", t: "Sterilizers and washer-disinfectors used to treat medical materials", s: "ایمنی برقی و مکانیکی استریل‌کننده",
+   by: IEC, date: "2020-05-14", prev: "IEC 61010-2-040:2015", rx: 'IEC 61010', key: iec61010,
+   url: "https://webstore.iec.ch/en/publication/65166"}
+- {g: control, d: "IEC 60751:2022", t: "Industrial platinum resistance thermometers and platinum temperature sensors", s: "دماسنج مقاومتی پلاتینی",
+   by: IEC, date: "2022-01-27", prev: "", rx: 'IEC 60751', key: iec60751,
+   url: "https://webstore.iec.ch/en/publication/63753"}
+- {g: control, d: "IEC 61508-1:2010", t: "Functional safety, Part 1: General requirements", s: "ایمنی کارکردی: نیازمندی‌های کلی",
+   by: IEC, date: "2010-04-30", prev: "IEC 61508-1:1998", rx: 'IEC 61508|IEC\]?.{0,12}61508', key: iec61508,
+   url: "https://webstore.iec.ch/en/publication/5515"}
+- {g: control, d: "IEC 61511-1:2016 +AMD1:2017", t: "Safety instrumented systems for the process industry, Part 1", s: "سامانه ابزاردقیق ایمنی در صنعت فرایند",
+   by: IEC, date: "2017-08-16", prev: "", rx: 'IEC 61511|61511', key: iec61511,
+   url: "https://webstore.iec.ch/en/publication/61289"}
+- {g: control, d: "IEC 60034-1:2026", t: "Rotating electrical machines, Part 1: Rating and performance", s: "مقدار نامی موتور برقی", more: ["2022-02-14"],
+   by: IEC, date: "2026-03-13", prev: "IEC 60034-1:2022", rx: 'IEC 60034', key: iec60034,
+   url: "https://webstore.iec.ch/en/publication/89961"}
+- {g: control, d: "IEC 60364-1:2025", t: "Low-voltage electrical installations, Part 1", s: "تأسیسات برقی فشار ضعیف",
+   by: IEC, date: "2025-09-05", prev: "IEC 60364-1:2005", rx: 'IEC 60364', key: iec60364,
+   url: "https://webstore.iec.ch/en/publication/63699"}
+- {g: control, d: "ANSI/ISA-5.1-2024", t: "Instrumentation and Control: Symbols and Identification", s: "نماد و نشانه ابزار دقیق در نقشه",
+   by: ISA, date: "2024", prev: "", rx: 'ISA-5\.1', key: isa51,
+   url: "https://www.isa.org/products/ansi-isa-5-1-2024-instrumentation-and-control-symb"}
+- {g: control, d: "NAMUR NE 43:2021", t: "Signal Level for the Failure Information of Digital Transmitters", s: "جریان نشان‌دهنده خرابی در سیگنال ۴ تا ۲۰ میلی‌آمپر",
+   by: NAMUR, date: "2021-07-26", prev: "NE 43:2003-02-03", rx: 'NE ?43', key: namur43,
+   url: "https://www.namur.net/en/publications/news-archive/ne-43-has-been-revised.html"}
+- {g: control, d: "EEMUA 191:2024", t: "Alarm systems: a guide to design, management and procurement, 4th edition", s: "سامانه هشدار: طراحی و مدیریت؛ راهنما", nc: true,
+   by: IHS, date: "2024-11", prev: "3rd edition, 2013", rx: 'EEMUA', key: ihs_eemua191,
+   url: "https://cis.ihs.com//CIS/document/344266"}
+- {g: control, d: "ASCE/SEI 7-22", t: "Minimum Design Loads and Associated Criteria for Buildings and Other Structures", s: "بار باد، برف و زلزله بر سازه و تجهیزات", nodate: true,
+   by: ASCE, date: "", prev: "", rx: 'ASCE', key: asce7,
+   url: "https://www.asce.org/publications-and-news/codes-and-standards/asce-sei-7-22"}
+- {g: control, d: "NF EN 12195-1:2011", t: "Load restraining on road vehicles, Part 1: Calculation of securing forces", s: "مهار بار در حمل جاده‌ای",
+   by: AFNOR, date: "2011-01", prev: "NF EN 12195-1:2004", rx: 'EN 12195', key: afnor12195,
+   url: "https://www.boutique.afnor.org/en-gb/standard/nf-en-121951/load-restraining-on-road-vehicles-safety-part-1-calculation-of-securing-for/fa163857/36717"}
+# ---------------------------------------------------------------- management
+- {g: quality, d: "ISO 13485:2016", t: "Medical devices, Quality management systems", s: "سامانه کیفیت سازنده وسیله پزشکی",
+   by: AFNOR, date: "2016-02", prev: "ISO 13485:2003", rx: 'ISO 13485', key: afnor13485,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-134852016/medical-devices-quality-management-systems-requirements-for-regulatory-purp/xs127521/2195"}
+- {g: quality, d: "ISO 14971:2019", t: "Medical devices, Application of risk management to medical devices", s: "مدیریت ریسک وسیله پزشکی",
+   by: AFNOR, date: "2019-12", prev: "ISO 14971:2007", rx: 'ISO 14971', key: afnor14971,
+   url: "https://www.boutique.afnor.org/en-gb/standard/iso-149712019/medical-devices-application-of-risk-management-to-medical-devices/xs132956/130458"}
+
+# free texts that the chapters opened: subject, and all bib keys of the same text
+guides:
+- {s: "استریل‌سازی با بخار: طراحی، آزمون و کار روزانه", d: "HTM 01-01 Part C", keys: [htm0101c]}
+- {s: "دستگاه شوینده (شست‌وشو و ضدعفونی ابزار)", d: "HTM 01-01 Part D", keys: [htm0101d]}
+- {s: "استریل‌سازی با بخار، راهنمای اسکاتلند", d: "SHTM 01-01 Part C", keys: [shtm0101c]}
+- {s: "طراحی، صحت‌سنجی و بهره‌برداری از استریل‌کننده؛ متن قدیمی‌تر", d: "SHTM 2010 Parts 2, 3, 5", keys: [shtm2010part2, shtm2010part3v2, shtm2010part5]}
+- {s: "استریل‌سازی و ضدعفونی در مراکز درمانی", d: "CDC Guideline for Disinfection and Sterilization", keys: [cdc2008steam, cdc2008practices]}
+- {s: "آب دیالیز: مقررات فدرال آمریکا", d: "42 CFR 494.40", keys: [cfr494_40]}
+- {s: "آب دیالیز: راهنمای بازرسان همان مقررات؛ متن RD52 را نقل می‌کند", d: "CMS State Operations Manual, Appendix H", keys: [cms2026esrd]}
+- {s: "آب و مایع دیالیز، راهنمای انجمن کلیه بریتانیا", d: "UK Kidney Association Guideline", keys: [ukkidney2016water]}
+- {s: "آب برای مصرف دارویی", d: "WHO, Water for pharmaceutical use", keys: [who2021water]}
+- {s: "اعتبارسنجی فرایند", d: "GHTF/SG3/N99-10:2004", keys: [ghtf2004validation]}
+- {s: "صلاحیت‌سنجی و اعتبارسنجی دارویی", d: "EU GMP Annex 15", keys: [euannex15]}
+- {s: "یکپارچگی داده و ثبت الکترونیکی", d: "MHRA GXP Guidance", keys: [mhra_gxp2018]}
+- {s: "بهره‌برداری ایمن از سامانه تحت فشار", d: "HSE L122", keys: [hse_l122]}
+- {s: "ایمنی استریل‌کننده (اتوکلاو) و قفل درِ محفظه", d: "HSE PM73", keys: [hse_pm73]}
+- {s: "ایمنی آزمون فشار", d: "HSE GS4", keys: [hse_gs4]}
+- {s: "پروانه کار", d: "HSE HSG250", keys: [hsg250]}
+- {s: "جداسازی انرژی خطرناک: قفل‌گذاری و برچسب‌زنی", d: "29 CFR 1910.147", keys: [osha1910147]}
+- {s: "ورود به فضای بسته", d: "29 CFR 1910.146", keys: [osha1910146]}
+- {s: "جوشکاری مخزن تحت فشار: مقررات فدرال آمریکا برای کشتی‌ها", d: "46 CFR Part 57", keys: [cfr46_57]}
+- {s: "ویژگی‌های آب و بخار", d: "IAPWS R7-97(2012)", keys: [iapws_if97]}
+- {s: "عدم قطعیت و تصمیم انطباق", d: "JCGM 100:2008, JCGM 106:2012", keys: [gum2008, jcgm106]}
+- {s: "راه‌اندازی", d: "GSA Commissioning Guide", keys: [gsa2020cx]}
+
+groups:
+  steril: ["استریل‌سازی، نشانگر، بسته‌بندی و شست‌وشو"]
+  water: ["آب دیالیز، آب شست‌وشو و آزمون آب"]
+  vessel: ["مخزن تحت فشار و لوله‌کشی"]
+  weld: ["جوش، مواد و نقشه"]
+  control: ["ابزار دقیق، برق، سازه و حمل"]
+  quality: ["مدیریت کیفیت و ریسک وسیله پزشکی"]
+
+# further sources of the appendix: only for references.bib
+bib:
+- {key: din23500_3_2019, by: DIN, date: "2019-02", t: "ISO 23500-3:2019-02: catalogue page (withdrawn)", note: "Replaces ISO 13959:2014-04; replaced by ISO 23500-3:2024-04", url: "https://www.dinmedia.de/en/standard/iso-23500-3/303118419"}
+- {key: sis11607, by: SIS, date: "2023-09-13", t: "ISO 11607-1:2019/Amd 1:2023, Application of risk management: catalogue page", url: "https://www.sis.se/en/produkter/health-care-technology/sterilization-and-disinfection/sterilized-packaging/iso-11607-12019amd-12023"}
+- {key: afnor_asme8_2023, by: AFNOR, date: "2023-07", t: "ASME BPVC 2023, Section VIII, Division 1: catalogue page (cancelled)", url: "https://www.boutique.afnor.org/en-gb/standard/asme-bpvc-2023-section-viii-division-1/section-viii-rules-for-construction-of-pressure-vessels-division-1/as729/353306"}
+- {key: afnor_asme9_2023, by: AFNOR, date: "2023-07", t: "ASME BPVC 2023, Section IX: catalogue page (cancelled)", url: "https://www.boutique.afnor.org/en-gb/standard/asme-bpvc-2023-section-ix/section-ix-welding-brazing-and-fusing-qualifications/as732/353304"}
+- {key: bsi_b313_2022, by: BSI, date: "2023-01-31", t: "ASME B31.3-2022, Process Piping: catalogue page (withdrawn 15 January 2025)", url: "https://knowledge.bsigroup.com/products/process-piping-asme-code-for-pressure-piping-b31-1"}
+- {key: din_en23500_3, by: DIN, date: "2024-09", t: "DIN EN ISO 23500-3:2024-09: catalogue page", url: "https://www.dinmedia.de/en/standard/din-en-iso-23500-3/380239909"}
+- {key: din9606draft, by: DIN, date: "2026-08", t: "DIN EN ISO 9606:2026-08, Draft (ISO/DIS 9606:2026): catalogue page", url: "https://www.dinmedia.de/en/draft-standard/din-en-iso-9606/403541991"}
+- {key: genorma285rev, by: genorma, date: "2026", t: "prEN 285 rev, Sterilization, Steam sterilizers, Large sterilizers: project page", note: "Stage 00.60, 2 March 2026", url: "https://genorma.com/en/standards/pren-285-rev"}
+- {key: asme_b31list, by: ASME, date: "2026", t: "B31 Standards: list of editions", url: "https://www.asme.org/codes-standards/b31-standards"}
+- {key: iec60034old, by: IEC, date: "2022-02-14", t: "IEC 60034-1:2022: catalogue page (withdrawn 13 March 2026)", url: "https://webstore.iec.ch/en/publication/65446"}
+- {key: eurlex_ped, by: EUR-Lex, date: "2026", t: "Directive 2014/68/EU: document information and consolidated versions", note: "Current consolidated version 30 May 2026", url: "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32014L0068"}
+- {key: eu_mdr2026, by: European Union, date: "2026", t: "Regulation (EU) 2017/745 on medical devices, consolidated text of 19 July 2026", url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02017R0745-20260719"}
+- {key: iran_std_law, by: "Islamic Consultative Assembly of Iran", date: "2017", t: "Law on Strengthening and Developing the Standards System, approved 1396/07/11 (in Persian)", note: "Text read at ekhtebar.ir", url: "https://www.ekhtebar.ir/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF/"}
+- {key: iran_md1394, by: "Ministry of Health and Medical Education of Iran", date: "2015", t: "Regulation on medical equipment and supplies, approved 1394/07/01 (in Persian)", note: "Text read at ekhtebar.ir", url: "https://www.ekhtebar.ir/%D8%A2%D9%8A%D9%8A%D9%86-%D9%86%D8%A7%D9%85%D9%87-%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%D8%A7%D8%AA-%D9%88-%D9%85%D9%84%D8%B2%D9%88%D9%85%D8%A7%D8%AA-%D9%BE%D8%B2%D8%B4%D9%83%D9%8A/"}
+- {key: iran_md1397ruling, by: "Administrative Justice Court of Iran", date: "2024", t: "Ruling 1953552 of 1403/08/15 on article 104 of the regulation on activity in medical equipment of 1397/10/01 (in Persian)", note: "Text read at ekhtebar.ir", url: "https://www.ekhtebar.ir/%D8%A7%D8%A8%D8%B7%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D9%87-104-%D8%A2%DB%8C%DB%8C%D9%86%D9%86%D8%A7%D9%85%D9%87-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%D8%AA/"}
+- {key: inso1053, by: "Iran National Standards Organization", date: "2024", t: "INSO 1053, 6th revision, 1403: Drinking water, Physical and chemical specifications (in Persian)", url: "https://health.fums.ac.ir//uploads/12/2025/Apr/20/1053-1403.pdf"}
+- {key: mui_isiri7912, by: "Isfahan University of Medical Sciences", date: "2025", t: "Training slides on medical equipment (in Persian)", note: "Slides 270 and 271 show the web page of ISIRI 7912:1383", url: "https://fdo.mui.ac.ir/sites/fdo/files/drug-food/%D9%85%D8%B1%D9%88%D8%B1%DB%8C%20%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF%D8%8C%20%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%D9%87%D8%A7%20%D9%88%20%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%20%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA%20%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%20%D8%A8%D8%A7%20%D9%81%D8%B1%D8%A2%DB%8C%D9%86%D8%AF%D9%87%D8%A7%DB%8C%20%D8%A8%D8%AE%D8%B4%20%D8%A7%D8%B3%D8%AA%D8%B1%DB%8C%D9%84%20%D9%85%D8%B1%DA%A9%D8%B2%DB%8C.pdf"}
+- {key: iran_hse_consult, by: "Ministry of Cooperatives, Labour and Social Welfare of Iran", date: "2016", t: "Regulation on consultants in technical protection and safety services, approved 1394/11/06 (in Persian)", note: "Article 2 names the safety of steam boilers and pressure vessels; text read at ekhtebar.ir", url: "https://www.ekhtebar.ir/%D8%A2%DB%8C%DB%8C%D9%86%E2%80%8C%D9%86%D8%A7%D9%85%D9%87-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D9%81%D9%86%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7/amp/"}
+- {key: mehr_m17, by: "Mehr News Agency", date: "2024", t: "Fifth edition of part 17 of the national building regulations (in Persian), 1403/03/04", url: "https://www.mehrnews.com/news/6117334/"}
+- {key: smiic_afg, by: SMIIC, date: "2026", t: "Member page: Afghanistan Standard and Quality Authority", note: "Undated page", url: "https://smiic.org/en/member/1"}
+- {key: pajhwok2026std, by: "Pajhwok Afghan News", date: "2026", t: "Economic Commission approves draft standards, 25 February 2026", url: "https://pajhwok.com/?p=715783"}
+- {key: pajhwok2025std, by: "Pajhwok Afghan News", date: "2025", t: "Standards and test methods finalized, 10 March 2025", url: "https://pajhwok.com/?p=669101"}
+- {key: wto_afg_laws, by: "World Trade Organization", date: "2026", t: "Import licensing, Afghanistan: legislation", note: "Undated page", url: "https://www.importlicensing.wto.org/members/1/legislations/90635"}
+- {key: icc_afg, by: "International Code Council", date: "2026", t: "Afghanistan: Afghanistan Building Code", note: "Undated page", url: "https://www.iccsafe.org/products-and-services/global-services/countries/afghanistan"}

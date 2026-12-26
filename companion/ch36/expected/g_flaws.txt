@@ -1,0 +1,23 @@
+pressure swings 0.2942 and 0.1400 MPa; hoop range 20.15 MPa in 7 mm
+cycles in 20 years 54962 = 2748 a year
+first cycle: 1 large and 2 small swings; revised cycle: 1 large (0.3078 MPa)
+    and 3 small
+root 0.0 mm open: factor 1.000, range 20.2 MPa, life 2.93e+07 cycles =
+    1.065e+04 years (/3 3.55e+03); revised cycle 8419 years (/3 2.81e+03), 21
+    % less
+root 0.5 mm open: factor 1.325, range 26.7 MPa, life 7.96e+06 cycles = 2897
+    years (/3 966); revised cycle 2490 years (/3 830), 14 % less
+root 1.0 mm open: factor 1.750, range 35.3 MPa, life 3.33e+06 cycles = 1212
+    years (/3 404); revised cycle 1031 years (/3 344), 15 % less
+root 1.5 mm open: factor 2.314, range 46.6 MPa, life 1.35e+06 cycles = 492.1
+    years (/3 164); revised cycle 411.6 years (/3 137), 16 % less
+root 2.0 mm open: factor 3.080, range 62.1 MPa, life 5.5e+05 cycles = 200.3
+    years (/3 66.8); revised cycle 165.8 years (/3 55.3), 17 % less
+root 2.5 mm open: factor 4.148, range 83.6 MPa, life 2.25e+05 cycles = 81.99
+    years (/3 27.3); revised cycle 67.88 years (/3 22.6), 17 % less
+root 3.0 mm open: factor 5.688, range 114.6 MPa, life 8.74e+04 cycles = 31.81
+    years (/3 10.6); revised cycle 26.33 years (/3 8.78), 17 % less
+root 3.5 mm open: factor 8.000, range 161.2 MPa, life 3.14e+04 cycles = 11.43
+    years (/3 3.81); revised cycle 9.463 years (/3 3.15), 17 % less
+root 4.0 mm open: factor 11.667, range 235.1 MPa, life 1.01e+04 cycles = 3.685
+    years (/3 1.23); revised cycle 3.051 years (/3 1.02), 17 % less

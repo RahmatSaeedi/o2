@@ -1,0 +1,20 @@
+D = 1.5 min, k = 1.5351 1/min, killed in the first minute 78.5 %
+  0.0 min:         1000
+  1.5 min:          100
+  3.0 min:           10
+  4.5 min:            1
+  6.0 min:          0.1
+  7.5 min:         0.01
+  9.0 min:        0.001
+ 12.0 min:        1e-05
+ 13.5 min:        1e-06
+time to 1e-6 from 1e3: 13.5 min; from 10: 10.5; from 1e6: 18.0
+average survivors and probability of at least one
+  3: 0.950213
+  1: 0.632121
+  0.1: 0.0951626
+  0.01: 0.00995017
+  0.001: 0.0009995
+negatives in 20 at mean 0.1: 18.1
+units for 95 %% no growth at 1e-6: 3e+06
+packs non-sterile at mean 0.1 among 1000: 95

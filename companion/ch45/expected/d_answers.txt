@@ -1,0 +1,21 @@
+example 1  slope 8.90 kPa/K, dv 0.5969, product 2162, table 2162 kJ/kg
+example 2  hardness 348.9, raw 52.77, load 16.45 kg/d, margin 0.91, resin 329
+      L
+example 3  soft 46.6, raw 53.0, resin 447 L
+self-test  half UA after 7 h: 108 C;  backwash elasticity 0.063
+           triangle 4, 6, 12: 1.70;  silica 22 at 8 C: limit 0.709
+           cold threshold 4.4 C;  silica for recovery 0.70 at 8 C 22.7 mg/L
+           hardness for 300 L in Kabul 291 mg/L
+exercise 1  permeate 17.16, feed 19.39, soft 42.21, raw 47.11
+exercise 2  51.3 kg / 109.4 kg/h = 0.47 h
+exercise 3  slope 6.46 kPa/K, fall 1.42 K, ratio 0.72
+exercise 4  Herat -0.59, Kabul -0.63
+exercise 5  0.005, 3.1e-12
+exercise 6  0.138, 51 units;  all together 0.214
+exercise 7  sum of single changes 5.90, all 6.02, product 0.13
+exercise 8  6.6 machines
+exercise 10  contact 11.9 min, regenerations 0.51 1/d
+studio  head margin 0.97, impellers 19.6, shaft 1.16 kW, allowed 1.97 kW
+                vacuum pump 57.2 m3/h, margin 1.40;  door margin 1.30;
+      suction lost 1.75 m
+        silica limits 18.1 and 21.7 mg/L

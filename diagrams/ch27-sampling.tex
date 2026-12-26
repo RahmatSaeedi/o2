@@ -1,0 +1,17 @@
+% Chapter 27, lesson k: block line with the six sampling points.
+\input{_preamble}
+\begin{document}
+\newcommand{\Pt}[3]{\draw[c5, line width=0.9pt, fill=white] (#1mm,#2mm) circle (3.4mm); \node at (#1mm,#2mm) {\footnotesize\bfseries #3};}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=19mm, minimum height=14mm}]
+  \node[blkB] (f) at (118mm,0) {فیلتر\\چندلایه};
+  \node[blkA] (s) at (86mm,0) {سختی‌گیر};
+  \node[blk]  (c) at (46mm,0) {کربن\\اول};
+  \node[blk]  (d) at (12mm,0) {کربن\\دوم};
+  \node[blkC] (k) at (-22mm,0) {فیلتر\\کارتریج};
+  \draw[flow] (146mm,0)--(f); \draw[flow] (f)--(s); \draw[flow] (s)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(k); \draw[flow] (k)--(-54mm,0);
+  \draw[flow, draw=c3] (-9.6mm,-16mm)--(-9.6mm,-0.6mm); \node[anchor=north] at (-9.6mm,-16mm) {شورابه گذر دوم};
+  \draw[flow] (62mm,0)--(62mm,-16mm); \node[anchor=north] at (62mm,-16mm) {آب نرم فرایند};
+  \Pt{136}{0}{۱} \Pt{102}{0}{۲} \Pt{70}{0}{۳} \Pt{30}{0}{۴} \Pt{-4}{0}{۵} \Pt{-39}{0}{۶}
+  \node[anchor=south] at (146mm,5mm) {آب خام}; \node[anchor=south] at (-50mm,5mm) {به غشا};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+S 789.3 kg/d, c_f 21.91, c_b 500 mg/L
+x = 0.04583   B = 36.17 kg/d   sheet 36.17   design 36.17
+salt in 18086 mg/d, out 18086 mg/d, checks 1 1
+second road: tau = 8.29 d; after 1, 3, 40 tau: 324.1, 476.2, 500.0
+with 1 percent droplets: 410 mg/L instead of 500
+  if the condensate brings its droplet salt back: 428 mg/L
+salt in the steam then: 4.1 mg/kg
+limit 300 mg/L instead: B 62.2 kg/d, 1.72 times
+winter permeate 16.0 mg/L, same blowdown, no droplets: 286 mg/L
+steam in kg/h by mistake: B/S = 0.0027

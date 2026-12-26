@@ -1,0 +1,19 @@
+% Chapter 36: temperature at three distances from the axis of the weld; data companion/ch36
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=74mm, xmin=-15, xmax=120, ymin=0, ymax=1750,
+     xlabel={زمان پس از عبور قوس ($\mathrm{s}$)}, ylabel={دما ($^\circ\mathrm{C}$)}]
+    \addplot[draw=none, fill=c5!10, forget plot] coordinates {(-15,480) (120,480) (120,900) (-15,900)} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=t, y=y4] {data/ch36-cycle.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=y6] {data/ch36-cycle.csv};
+    \addplot[s4] table[col sep=comma, x=t, y=y10] {data/ch36-cycle.csv};
+    \addplot[sLimit] coordinates {(-15,1427) (120,1427)};
+    \node[note, anchor=south east] at (axis cs:119,1430) {آغاز ذوب، $1427$};
+    \node[note, anchor=east] at (axis cs:119,840) {بازه حساس‌شدگی، $480$ تا $900$};
+    \draw[c1, line width=1pt] (axis cs:66,1310)--(axis cs:76,1310); \node[note, anchor=west] at (axis cs:78,1310) {$4\ \mathrm{mm}$ از محور};
+    \draw[c2, line width=1pt, dashed] (axis cs:66,1180)--(axis cs:76,1180); \node[note, anchor=west] at (axis cs:78,1180) {$6\ \mathrm{mm}$ از محور};
+    \draw[c4, line width=1pt, densely dotted] (axis cs:66,1050)--(axis cs:76,1050); \node[note, anchor=west] at (axis cs:78,1050) {$10\ \mathrm{mm}$ از محور};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

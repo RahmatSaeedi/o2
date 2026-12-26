@@ -1,0 +1,23 @@
+ex1 700 kPa t 164.95 hf 697.1 hfg 2065.6; steel 325.5 kg; 11.34 kg; in 15
+      min 45.4 kg/h; factor 2 90.7
+  head 0.5 m 4.70 kPa; orifice 4.22 mm; flash to 100 kPa 0.1239 (hf 417.4
+      hfg 2257.5)
+  that orifice blowing steam 37.0 kg/h; running loss 45 W/m 4.71 kg/h
+  2 mm seats needed for that area: 4.46
+ex2 pipe 100 mm, wall 4: c 1311; u 1.5: 1963 kPa; 2L/c of 200 m 0.305 s;
+      closing in 3 s 100 kPa mean
+ex3 500 kg/h, 1000 -> 150 kPa: hf 762.7 467.1 hfg 2226.0 vg 1.1594 x 0.1328;
+      66.4 kg/h, 77.0 m3/h; tank at 3 m/s 95 mm
+x1 25 m 27.9/33.4, 600 kPa, from 15 C: 52.83 kg, 1.822 kg (t 158.83, hfg
+      2085.6)
+x2 400 kPa: Kabul 0.0928, Herat 0.0877, hf 604.7
+x3 back pressure 200 kPa: 0.847
+x4 float 50 mm 25 g arm 5 seat 3 mm: volume 65.45 cm3; 234 kPa
+x5 3 mm depth, 400 kPa: 6.22 m/s; rho 922.9 2.163
+x6 slug 1 m, bubble 0.25 m, 400 kPa: 14.14 m/s; 0.5 x 700: 4.95 MPa
+x7 trap 1.59 mm failed at 800: 5.96 kg/h; 3 traps 17 h 365 d 111 t, 83.2 MWh
+x8 5 kg from 200 kPa (hf 504.7) to 60 C with 20 C: 7.58 kg (h60 251.2, h20
+      84.0)
+x9 void at x 0.0695, 90.75 kPa: 0.9925
+x10 speed in water with 1 percent of gas bubbles at 100 kPa: 101 m/s; at 800
+      284

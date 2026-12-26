@@ -1,0 +1,16 @@
+ex 1: load 3.15 kg/d; three days 236 L; 250 L: run 28.6 m3 = 3.17 d; salt 20
+      kg, 6.3 kg/d; sodium +161 mg/L
+      salt/minimum 1.71
+ex 2: k 0.00832 1/s; after two beds 0.0030; limit 0.1 between beds when k =
+      0.00690 (83 %)
+      flow +30 %: between beds 0.120, after both 0.0120
+ex 3: bypass 1.44 %, of 4 m3/h: 58 L/h
+q1: resin 120 L, salt 14.4 kg
+q2: 4 m3/h at 10 m/h: d 0.714 m; 0.75 m: 9.1 m/h; backwash at 45 m/h 19.9
+      m3/h, 3.31 m3
+q3: mixing for 40 mg/L: share 13.3 %
+q4: chlorine 0.8, 2.5 m3/h: 6.0 g/h, 60 mL/h; least 2.68 g/h
+q5: k 0.004, 0.5 -> 0.148 after one bed, 0.044 after two; Kabul 0.176, 0.062
+q6: seawater-like 0.6 eq/L: K q/c 5.6, y at x .2 0.48; at 0.01 0.91
+q8: Kabul one regeneration a day: 500 L, salt 59.3 kg/d
+q9: Herat hardness 340: regenerations 1.07, salt 38.5, meter 44.1 m3

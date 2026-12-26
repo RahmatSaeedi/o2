@@ -1,0 +1,23 @@
+% Chapter 8: states of the test vessel
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=25mm, minimum height=12mm}}
+  \node[blk,b] (r) at (120mm,0) {آماده};
+  \node[blkB,b] (h) at (82mm,0) {گرم کردن};
+  \node[blkB,b] (d) at (44mm,0) {نگه داشتن دما};
+  \node[blkA,b] (c) at (6mm,0) {سرد کردن};
+  \node[blkC,b] (f) at (6mm,-26mm) {پایان};
+  \node[blkWarn,b] (x) at (63mm,-26mm) {خطا};
+  \draw[flow] (r)--(h) node[midway, above, note] {آغاز؛\\شرط‌ها};
+  \draw[flow] ([yshift=2mm]h.west)--([yshift=2mm]d.east) node[midway, above, note] {دما کافی};
+  \draw[flow] ([yshift=-2mm]d.east)--([yshift=-2mm]h.west) node[midway, below, note] {دما کم};
+  \draw[flow] (d)--(c) node[midway, above, note] {پایان\\زمان};
+  \draw[flow] (c)--(f) node[midway, right, note] {سرد شد};
+  \draw[flow, draw=c5] (h.south)--(x.north east); \draw[flow, draw=c5] (d.south)--(x.north west);
+  \node[note, anchor=west] at (82mm,-15mm) {نبود یکی از شرط‌ها};
+  \draw[flow] (x.east)-|(r.south) node[pos=0.22, below, note] {سرد شد و کلید آغاز آزاد است};
+  \draw[flow] (f.south)--(6mm,-38mm)--(126mm,-38mm)--(126mm,-6mm);
+\end{tikzpicture}}
+\end{document}

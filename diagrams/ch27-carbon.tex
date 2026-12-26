@@ -1,0 +1,21 @@
+% Chapter 27, lesson h: remaining chlorine against empty-bed contact time for three rate constants.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=76mm, ymode=log, xmin=0, xmax=12, ymin=0.05, ymax=100,
+      restrict y to domain=-3.2:5, xtick={0,2,4.35,6,8.7,10.15,12}, xticklabels={0,2,4.35,6,8.7,10.15,12},
+      ytick={0.1,1,10,20,100}, yticklabels={0.1,1,10,20,100},
+      xlabel={زمان تماس بستر خالی (دقیقه)}, ylabel={کلر باقی‌مانده (درصد کلر ورودی)}]
+    \addplot[s2] table[col sep=comma, x=t, y=k003] {data/ch27-carbon.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=k010] {data/ch27-carbon.csv};
+    \addplot[s3] table[col sep=comma, x=t, y=k019] {data/ch27-carbon.csv};
+    \draw[sLimit] (axis cs:0,20)--(axis cs:12,20);
+    \draw[cRule, line width=0.6pt] (axis cs:8.7,0.05)--(axis cs:8.7,100) (axis cs:10.15,0.05)--(axis cs:10.15,100);
+    \node[anchor=south west, text=cInkB] at (axis cs:12.1,17) {هدف: ۲۰ درصد};
+    \node[anchor=west] at (axis cs:12.1,10.5) {$k_c=0.003$};
+    \node[anchor=north east] at (axis cs:7.0,1.2) {$k_c=0.010$};
+    \node[anchor=north west] at (axis cs:0.05,0.6) {$k_c=0.019\ \mathrm{s^{-1}}$};
+    \node[anchor=south] at (axis cs:8.4,100) {کابل}; \node[anchor=south] at (axis cs:10.4,100) {هرات};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 5, lesson b: resistances in series between steam and room air.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small,
+    res/.style={draw=cInkB, line width=0.7pt, fill=cFill, minimum width=17mm, minimum height=7mm, inner sep=1pt}]
+  \node[res] (r1) at (17mm,0) {$0.00013$};
+  \node[res] (r2) at (41mm,0) {$0.00040$};
+  \node[res] (r3) at (65mm,0) {$0.00033$};
+  \node[res, draw=c2, fill=c2!18, line width=1.1pt] (r4) at (89mm,0) {$1.131$};
+  \node[res, draw=c1, fill=c1!12] (r5) at (113mm,0) {$0.125$};
+  \coordinate (L) at (0,0); \coordinate (E) at (130mm,0);
+  \draw[cInk, line width=0.8pt] (L)--(r1)--(r2)--(r3)--(r4)--(r5)--(E);
+  \fill[cInk] (L) circle (0.9mm) (E) circle (0.9mm);
+  \node[anchor=south] at (0,2mm) {$134$};
+  \node[anchor=south] at (130mm,2mm) {$20$};
+  \draw[cRule, line width=0.5pt] (77mm,0)--(77mm,9mm) (101mm,0)--(101mm,9mm);
+  \node[anchor=south] at (77mm,8.5mm) {$133.9$};
+  \node[anchor=south] at (101mm,8.5mm) {$31.3$};
+  \foreach \x/\t in {17/{لایه آب\\چگالیده}, 41/{فولاد\\$6\ \mathrm{mm}$}, 65/{تماس فولاد\\و عایق}, 89/{پشم سنگ\\$50\ \mathrm{mm}$}, 113/{هوا و تابش\\بیرون}}
+     {\node[note, anchor=north, text=cInk] at (\x mm,-5mm) {\t};}
+  \draw[flow, draw=c5] (30mm,17mm)--(62mm,17mm) node[midway, above, text=cInk] {$q=114/1.257=90.7\ \mathrm{W/m^2}$};
+\end{tikzpicture}}
+\end{document}

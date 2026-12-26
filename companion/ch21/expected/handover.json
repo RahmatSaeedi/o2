@@ -1,0 +1,10 @@
+{
+  "vacuum_pump_nominal_flow_summer": {
+    "value": 67.9,
+    "unit": "m3/h",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "nominal suction flow (water 15 C) for 90.75 to 10 kPa in 2.5 min; fresh water 5 L/min at 26 C, 3 kW, DN50 line, leak at the test limit, no tolerance",
+    "source": "companion/ch21/ch21_results.py"
+  }
+}

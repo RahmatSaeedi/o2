@@ -1,0 +1,12 @@
+a. one unit: failures a year = 8760/t_u; survival r(t) = exp(-t/t_u)
+five sterilizers: 29.2 failures a year, one every 12.5 days
+r(1500) 0.3679  r(750) 0.6065  r(168) 0.8940  half 1040 h
+r(46 min) one load 0.999489
+
+b. unit              t_u   t_r   A_v       q         hours a year down
+sterilizer        1500 24.00 0.984252 0.015748   137.95
+generator         4000 24.00 0.994036 0.005964    52.25
+first_pass        2500 24.00 0.990491 0.009509    83.30
+second_pass       3000 24.00 0.992063 0.007937    69.52
+pretreatment      6000  8.00 0.998668 0.001332    11.66
+power              500  0.05 0.999900 0.000100     0.88

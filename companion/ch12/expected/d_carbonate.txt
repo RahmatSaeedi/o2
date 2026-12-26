@@ -1,0 +1,10 @@
+pH    CO2   HCO3    CO3  total (mmol/L)  CO2 mg/L
+6.8 1.5989 5.1090 0.0022 6.7101 70.37
+7.9 0.1257 5.0568 0.0278 5.2103 5.53
+8.3 0.0492 4.9736 0.0687 5.0916 2.17
+9.0 0.0088 4.4813 0.3102 4.8004 0.39
+air sea level: CO2 0.01429 mmol/L = 0.629 mg/L; hand pH = 8.849
+air half: CO2 0.00705 mmol/L = 0.310 mg/L; hand pH = 9.156
+partial pressure of CO2 over the field water 4.76 kPa, 112 times that of air
+pH of pure water in contact with air 5.60
+1 meq/L acid added to the field water: pH 6.49, CO2 2.597

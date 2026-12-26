@@ -1,0 +1,42 @@
+1 psi            =      6.89476 kPa
+1 kgf/cm2        =      98.0665 kPa
+1 atm            =      101.325 kPa
+1 bar            =          100 kPa
+1 mbar           =          0.1 kPa
+1 mmHg           =      133.322 Pa
+1 inHg           =      3.38639 kPa
+1 mH2O           =      9.80665 kPa
+1 inH2O          =      249.089 Pa
+1 gpm(US)        =     0.227125 m3/h
+1 gpm(UK)        =     0.272765 m3/h
+1 L/min          =         0.06 m3/h
+1 cfm            =      1.69901 m3/h
+1 lb/h           =     0.453592 kg/h
+1 gfd            =      1.69774 L/(m2 h)
+1 kWh            =          3.6 MJ
+1 Btu            =      1.05506 kJ
+1 kcal           =       4.1868 kJ
+1 Btu/h          =     0.293071 W
+1 hp             =       0.7457 kW
+1 hp(metric)     =     0.735499 kW
+1 hp(boiler)     =       9.8095 kW
+1 ton_refrig     =      3.51685 kW
+1 Btu/lb         =        2.326 kJ/kg
+1 Btu/(h ft2 F)  =      5.67826 W/(m2 K)
+1 Btu/(h ft F)   =      1.73073 W/(m K)
+1 lb/ft3         =      16.0185 kg/m3
+1 uS/cm          =          0.1 mS/m
+US gallon 3.785412 L, UK gallon 4.54609 L, ratio 1.2009
+1 mmol/L         =  100.0870 mg/L as CaCO3
+1 meq/L          =   50.0435 mg/L as CaCO3
+1 German degree  =   17.8481 mg/L as CaCO3
+1 French degree  =   10.0000 mg/L as CaCO3
+1 grain/US gal   =   17.1181 mg/L as CaCO3
+Kv = 0.8650 Cv, Cv = 1.1561 Kv
+pump label: 150 psi, 10 gpm, 140 F
+  1034.2 kPa; 2.2712 m3/h; 6.3090e-04 m3/s; 60.0 C
+  power US 652.5 W, UK 783.6 W; share of 750 W: 0.870, 1.045
+  shaft power at efficiency 0.5: 1305 W
+  UK flow 2.7277 m3/h
+30 psi gauge = 206.8 kPa gauge; absolute at 101.3: 308.1, at 82.0: 288.8
+difference of 18 F = 10.0 K; reading 18 F = -7.78 C

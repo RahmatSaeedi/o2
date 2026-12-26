@@ -1,0 +1,24 @@
+% Chapter 7: life of the same wall by each mechanism
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % x = 20 mm per decade; origin at 1e-3 year
+  \draw[cRule, line width=0.6pt] (0,0)--(152mm,0);
+  \foreach \k/\l in {0/{۹ ساعت}, 20/{۴ روز}, 40/{۵ هفته}, 60/{۱ سال}, 80/{۱۰ سال}, 100/{۱۰۰ سال}, 120/{۱۰۰۰ سال}, 140/{۱۰۰۰۰ سال}}{
+     \draw[cGridline] (\k mm,0)--(\k mm,58mm); \node[anchor=north, font=\footnotesize, text=cInkB] at (\k mm,-1mm) {\l}; }
+  \foreach \y/\a/\b/\c/\t in {
+     50/0/139.8/c1/{نازک شدن یکنواخت: ۹۷۰۰ سال},
+     40/0/104.4/c3/{خستگی، جوش با نفوذ کامل: ۱۶۷ سال},
+     30/0/66.8/c2/{خستگی، جوش با نفوذ نیمه: ۲٫۲ سال},
+     20/0/40/c4/{ترک‌خوردگی تنشی پس از آغاز: حدود ۵ هفته},
+     10/0/14.2/c5/{حفره فعال پس از آغاز: دست‌کم ۴۵ ساعت}}{
+     \fill[\c!65] (\a mm,\y mm-2.6mm) rectangle (\b mm,\y mm+2.6mm);
+  }
+  \draw[dashed, cInk, line width=0.9pt] (61.3mm,0)--(61.3mm,60mm); \node[anchor=south] at (61.3mm,60mm) {نشت مخزن: ۱۴ ماه};
+  \node[anchor=east] at (138mm,50mm) {نازک شدن یکنواخت: ۹۷۰۰ سال};
+  \node[anchor=west] at (106mm,40mm) {خستگی، جوش با نفوذ کامل: ۱۶۷ سال};
+  \node[anchor=west] at (68.5mm,30mm) {خستگی، جوش با نفوذ نیمه: ۲٫۲ سال};
+  \node[anchor=west] at (63mm,20mm) {ترک‌خوردگی تنشی، پس از آغاز: ۵ هفته یا کمتر};
+  \node[anchor=west] at (63mm,10mm) {حفره فعال، پس از آغاز: ۴۵ ساعت در ۲۵ درجه};
+\end{tikzpicture}}
+\end{document}

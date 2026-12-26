@@ -1,0 +1,21 @@
+% Chapter 31, lesson c: supply flow against the inside diameter; 0.72 used, 0.6 m/s after the last station.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=10, xmax=40, ymin=0, ymax=3.6,
+      xtick={10,15,20,25,30,35,40}, xlabel={قطر داخلی لوله حلقه ($\mathrm{mm}$)}, ylabel={دبی رفت حلقه ($\mathrm{m^3/h}$)}]
+    \addplot[draw=none, name path=zero, forget plot] coordinates {(10,0) (40,0)};
+    \addplot[draw=none, name path=use, forget plot] coordinates {(10,0.72) (40,0.72)};
+    \addplot[s1, name path=sup] table[col sep=comma, x=d, y=sup] {data/ch31-tube.csv};
+    \addplot[c2!18] fill between[of=zero and use];
+    \addplot[c1!12] fill between[of=use and sup];
+    \draw[s2] (axis cs:10,0.72)--(axis cs:40,0.72);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(16,1.154) (22.1,1.549) (34.8,2.774)};
+    \node[anchor=south east] at (axis cs:15.8,1.2) {$1.15$};
+    \node[anchor=south east] at (axis cs:21.9,1.6) {$1.55$};
+    \node[anchor=south east] at (axis cs:34.6,2.83) {$2.77$};
+    \node at (axis cs:25,0.36) {مصرف ۲۴ ایستگاه};
+    \node at (axis cs:33,1.35) {برگشت لازم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

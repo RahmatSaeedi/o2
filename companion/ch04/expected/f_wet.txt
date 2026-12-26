@@ -1,0 +1,6 @@
+chi 0.97 at 134 C: v 0.5800, h 2660.67, s 6.8276
+heat to saturated liquid chi*hfg = 2097.18 kJ/kg
+volume share of water 5.553e-05; per m3 56 mL
+steam for 570 kJ: 0.2718 kg against 0.2636
+liquid carried in 0.0082 kg
+dryness at which half the volume is water: 0.00179

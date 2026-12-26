@@ -1,0 +1,15 @@
+% Chapter 30: cumulative (use - production) of the design day (companion/ch30)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=138mm, height=70mm, xmin=0, xmax=26.5, ymin=-9.5, ymax=0.8, xtick={0,4,8,12,16,20,24}, xlabel={ساعت روز}, ylabel={مصرف منهای تولید، انباشته (متر مکعب)}]
+    \draw[sLimit] (axis cs:8,-6.69) -- (axis cs:23.4,-6.69);
+    \draw[sLimit] (axis cs:20,-4.93) -- (axis cs:23.4,-4.93);
+    \addplot[s1] table[col sep=comma, x=h, y=s] {data/ch30-cumulative.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(8,-6.69) (20,-4.93)};
+    \draw[dimline] (axis cs:22.6,-6.69) -- (axis cs:22.6,-4.93) node[midway, right=1mm] {$V_b=1.76$};
+    \node[anchor=north] at (axis cs:8,-6.95) {$t_1$: مخزن پر};
+    \node[anchor=south] at (axis cs:19.4,-4.7) {$t_2$: بیشترین کمبود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,30 @@
+% Chapter 29: one train with its design flows (m3/h) and pressures (MPa gauge), winter. Flow from right to left.
+\input{_preamble}
+\tikzset{w/.style={draw=c1, line width=1.3pt}, wf/.style={w, -{Stealth[length=2.4mm]}}, br/.style={draw=c2, line width=1.3pt},
+  pe/.style={draw=c3, line width=1.3pt}, vs/.style={draw=cInk, line width=0.7pt, fill=white}}
+\newcommand{\Vh}[2]{\draw[vs] (#1-3mm,#2-1.9mm)--(#1+3mm,#2+1.9mm)--(#1+3mm,#2-1.9mm)--(#1-3mm,#2+1.9mm)--cycle;}
+\newcommand{\Hou}[2]{\draw[draw=cInkB, line width=0.8pt, fill=cFill, rounded corners=1.5pt] (#1,#2) rectangle (#1+27mm,#2+6mm);
+  \draw[pe, line width=0.9pt] (#1+2mm,#2+4.2mm)--(#1+25mm,#2+4.2mm);}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[wf] (150mm,0)--(132mm,0); \draw[w] (133mm,0)--(124mm,0);
+  \draw[cInkB, line width=0.9pt, fill=c1!12] (119mm,0) circle (5mm); \draw[cInkB, line width=0.8pt] (119mm,5mm)--(114mm,0)--(119mm,-5mm);
+  \draw[w] (114mm,0)--(98mm,0); \Vh{106mm}{0mm}
+  \draw[w] (98mm,-8mm)--(98mm,8mm) (98mm,8mm)--(94mm,8mm) (98mm,-8mm)--(94mm,-8mm);
+  \Hou{67mm}{5mm} \Hou{67mm}{-11mm}
+  \draw[w] (67mm,8mm)--(62mm,8mm)--(62mm,-8mm)--(67mm,-8mm) (62mm,0)--(57mm,0);
+  \Hou{30mm}{-3mm}
+  \draw[br] (30mm,0)--(20mm,0)--(20mm,-22mm); \draw[br, -{Stealth[length=2.4mm]}] (20mm,-22mm)--(0,-22mm); \Vh{11mm}{-22mm}
+  \draw[br] (20mm,-22mm)--(127mm,-22mm); \draw[br, -{Stealth[length=2.4mm]}] (127mm,-22mm)--(127mm,-0.8mm); \Vh{75mm}{-22mm}
+  \draw[pe] (80mm,11mm)--(80mm,18mm) (64.5mm,18mm)--(64.5mm,-5mm)--(67mm,-5mm) (43mm,3mm)--(43mm,18mm);
+  \draw[pe, -{Stealth[length=2.4mm]}] (80mm,18mm)--(0,18mm);
+  \node[anchor=south] at (141mm,1mm) {آب نرم}; \node[anchor=north] at (141mm,-1mm) {$1.714$};
+  \node[anchor=north, align=center] at (117mm,-6mm) {پمپ فشار بالا\\$1.900$};
+  \node[anchor=south] at (106mm,3mm) {$1.18\ \mathrm{MPa}$};
+  \node[anchor=north] at (80mm,-11.5mm) {طبقه یکم}; \node[anchor=north] at (43mm,-3.5mm) {طبقه دوم};
+  \node[anchor=south] at (17mm,18.5mm) {تراوه: $1.200$};
+  \node[anchor=north] at (12mm,-25mm) {شورابه به فاضلاب: $0.514$};
+  \node[anchor=north] at (75mm,-25mm) {شورابه بازگشتی: $0.186$};
+  \node[anchor=south] at (26mm,0.5mm) {$1.13$};
+\end{tikzpicture}}
+\end{document}

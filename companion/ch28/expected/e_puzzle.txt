@@ -1,0 +1,11 @@
+softener passed by: Langelier 1.70
+what each step does to the number of elements
+  data sheet, 24 h 2.27; 18 h 3.02; flux 20 instead of 52.7 7.96; train 1.2
+      8.33; ratio of fluxes 2.633
+3 in line, winter aged: recycle 0.186 pump 1.900 p 3.2539 drop 58 kPa least
+      0.700 ymax 0.3592 cf 878 cp 5.93 q*p 1.7173 kW
+3 in line, winter new: recycle 0.186 pump 1.900 p 2.6404 drop 58 kPa least
+      0.700 ymax 0.3580 cf 878 cp 3.96 q*p 1.3935 kW
+3 in line, summer new: recycle 0.186 pump 1.900 p 1.5787 drop 58 kPa least
+      0.700 ymax 0.3538 cf 877 cp 6.98 q*p 0.8332 kW
+  mean flux 55.6

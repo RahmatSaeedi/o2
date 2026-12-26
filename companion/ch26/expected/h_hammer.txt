@@ -1,0 +1,30 @@
+cup 0.25 kg: length 0.630 m in 22.5 mm; area 397.6 mm2
+wave speed: free 1485, in the pipe 1402 m/s; half 701; K d/(E t) 0.121
+pressure over the slug 797.4 kPa (steam at 22 C 2.65); u without friction
+      39.97, f L/d 0.560, with 34.98, step by step 34.98 m/s in 33 ms
+  against water, half speed: 12.24 MPa = 15.3 x; force 4.87 kN; hoop 66 MPa;
+      1.80 ms
+  against water, full speed: 24.48 MPa = 30.6 x; force 9.73 kN; hoop 131
+      MPa; 0.90 ms
+  closed valve, half speed: 24.48 MPa = 30.6 x; force 9.73 kN; hoop 131 MPa;
+      1.80 ms
+  closed valve, full speed: 48.96 MPa = 61.2 x; force 19.47 kN; hoop 262
+      MPa; 0.90 ms
+momentum of the slug 8.74 N s; energy 153 J; drop height of the cup 62 m
+  line at 150 kPa: u 15.0, 5.3 to 21.0 MPa
+  line at 200 kPa: u 17.4, 6.1 to 24.4 MPa
+  line at 400 kPa: u 24.7, 8.6 to 34.6 MPa
+  bubble 0.5 times the slug: u 26.4, 9 to 37 MPa
+  bubble 2 times the slug: u 43.8, 15 to 61 MPa
+  bubble 4 times the slug: u 50.5, 18 to 71 MPa
+  return line, open to the air (90.75 kPa): u 12, 4 to 17 MPa
+test in the report: 40 psig = 377 kPa abs; u 27.5; 0.5 x 1000 x 700 x u =
+      9.6 MPa, with 1400 19.2; measured largest 1430 psi = 9.86 MPa
+example of the report: 14.7 psia gives 14.2 m/s, report 46.7 ft/s = 14.2
+closing a valve on water at 1 m/s: 1.40 MPa
+slug carried at 24.85 m/s: force on a bend 245 N; stopped by a valve 35 MPa
+slope 1:100 = 0.57 deg; 2.4 deg = 1:24; L/D main 1369, 24 D = 0.54 m; sqrt(g
+      d) 0.470 m/s = 671 kg/h
+subcooling of water at 22 C under 800 kPa 148 K; 800 kPa = 116 psia; damage
+      threshold of the report 100 to 300 psia = 689 to 2068 kPa
+stopped by a closed valve the slug rebounds: impulse 17.5 N s

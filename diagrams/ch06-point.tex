@@ -1,0 +1,22 @@
+% Chapter 6: operating points of one and two pumps, narrow and wide pipe
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=138mm, height=88mm, xmin=0, xmax=14, ymin=0, ymax=36, xlabel={دبی حجمی (متر مکعب بر ساعت)}, ylabel={هد (متر)}]
+    \addplot[s3] table[col sep=comma, x=v, y=one, restrict expr to domain={\thisrow{v}}{0:14}] {data/ch06-curves.csv};
+    \addplot[s4] table[col sep=comma, x=v, y=two, restrict expr to domain={\thisrow{v}}{0:14}] {data/ch06-curves.csv};
+    \addplot[s1] table[col sep=comma, x=v, y=small, restrict expr to domain={\thisrow{v}}{0:8.25}] {data/ch06-curves.csv};
+    \addplot[s2] table[col sep=comma, x=v, y=large, restrict expr to domain={\thisrow{v}}{0:14}] {data/ch06-curves.csv};
+    \addplot[sLimit] coordinates {(0,12) (14,12)};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(6.671,27.55) (7.322,30.66) (11.668,18.39)};
+    \node[anchor=north east] at (axis cs:6.55,27.2) {الف};
+    \node[anchor=south east] at (axis cs:7.35,31.1) {ب};
+    \node[anchor=south] at (axis cs:11.75,19) {پ};
+    \node[anchor=west] at (axis cs:10.2,31.2) {دو پمپ موازی};
+    \node[anchor=west] at (axis cs:8.9,24.8) {یک پمپ};
+    \node[anchor=east] at (axis cs:4.2,20.5) {لوله $35\ \mathrm{mm}$};
+    \node[anchor=north west] at (axis cs:7.6,15.2) {لوله $52\ \mathrm{mm}$};
+    \node[anchor=north, text=cInkB] at (axis cs:3,11.7) {هد ایستایی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

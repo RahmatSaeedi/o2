@@ -1,0 +1,29 @@
+unit,signal,type,count,direction,on_loss
+steam,generator pressure (one each),AI,3,in,alarm; the start rule uses the main pressure
+steam,main pressure behind the generators,AI,1,in,treated as low: no start permit; no hold order
+steam,generator ready,DI,3,in,not ready
+steam,generator heat permit,DO,3,out,no heat
+steam,feed tank level,AI,1,in,alarm; local float valve works on
+tank,level of each tank,AI,2,in,shift signal off; no new washer program
+tank,low-level and high-level switches,DI,2,in,pumps stop
+tank,flow into the tank,AI,2,in,level check off; alarm
+tank,flow out to the second pass and rinse loop,AI,2,in,level check off; alarm
+pretreatment,hardness and feed pressure good,DI,2,in,train stops
+pretreatment,total chlorine test confirmed,DI,1,in,station valve closes
+trains,permeate conductivity,AI,2,in,permeate to drain
+trains,train running,DI,2,in,not running
+trains,train in production mode (cleaning valves closed),DI,2,in,permeate to drain
+trains,train run permit,DO,2,out,train stops
+second pass,permeate conductivity,AI,2,in,station valve closes
+second pass,unit run permit,DO,2,out,unit stops
+loop,loop pressure and return flow,AI,2,in,alarm
+loop,disinfection valve closed (limit switch),DI,1,in,station valve closes
+loop,release key,DI,1,in,station valve closes
+loop,station valve,DO,1,out,valve closes
+rinse,washer permit,DO,2,out,no new washer program
+rinse,rinse pump running,DI,1,in,alarm
+building,power good (grid; diesel set),DI,2,in,recovery sequence
+building,room alarm lamp and horn,DO,2,out,-
+building,operator reset,DI,1,in,no restart
+sterilizers,request; phase; fault; hold order,COM,5,both,no start permit; no hold order: running cycle goes on
+sterilizers,start permit (wired),DO,5,out,no start

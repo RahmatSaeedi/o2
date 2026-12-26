@@ -1,0 +1,16 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \draw[flow, draw=cInkB] (0,-8mm)--(128mm,-8mm) node[right, text=cInk] {زمان};
+  \node[anchor=east] at (-2mm,16mm) {واحد در کار}; \node[anchor=east] at (-2mm,3mm) {واحد ذخیره};
+  \draw[fill=c3!25, draw=c3] (0,13mm) rectangle (92mm,19mm); \draw[fill=c5!35, draw=c5] (92mm,13mm) rectangle (112mm,19mm);
+  \draw[fill=c3!10, draw=c3] (0,0) rectangle (45mm,6mm);
+  \draw[fill=c5!12, draw=c5, densely dashed] (45mm,0) rectangle (92mm,6mm); \draw[fill=c5!35, draw=c5] (92mm,0) rectangle (120mm,6mm);
+  \node at (46mm,16mm) {کار می‌کند}; \node at (102mm,16mm) {در تعمیر};
+  \node at (22mm,3mm) {سالم و خاموش}; \node at (68mm,3mm) {خراب، ولی کسی نمی‌داند}; \node at (106mm,3mm) {در تعمیر};
+  \draw[sLimit] (92mm,-8mm)--(92mm,24mm); \node at (92mm,28mm) {خرابی واحد در کار: هر دو از دست رفته‌اند};
+  \draw[sLimit] (8mm,-8mm)--(8mm,8mm); \node at (8mm,-12mm) {آخرین آزمون};
+
+\end{tikzpicture}}
+\end{document}

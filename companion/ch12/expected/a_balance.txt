@@ -1,0 +1,16 @@
+ion      mg/L   mmol/L    meq/L
+Ca       92.0    2.295    4.591
+Mg       34.0    1.398    2.797
+Na       98.0    4.263    4.263
+K         4.0    0.102    0.102
+HCO3    312.0    5.113   -5.113
+SO4     158.0    1.645   -3.289
+Cl      108.0    3.046   -3.046
+NO3      26.0    0.419   -0.419
+F         0.6    0.032   -0.032
+cations 11.753  anions 11.900 meq/L  error -0.62 %
+sulfate typed 15.8: 11.75 8.94 13.6 %
+Ca as CaCO3 read as Ca: 18.63 11.90 22.0 %
+nitrate left out: 11.75 11.48 1.2 %
+Ca 82, SO4 134 (both 10 to 15 % low): 11.25 11.40 -0.6 %
+92 mg/L Ca as CaCO3: 229.7; HCO3 as CaCO3: 255.9

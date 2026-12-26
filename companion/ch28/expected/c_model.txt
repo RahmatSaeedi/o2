@@ -1,0 +1,15 @@
+B_s with its own temperature factor, winter: 0.4318 against 0.5847; permeate
+      11.89 mg/L, p 1.1842
+B_s with its own temperature factor, summer: 1.0544 against 1.0300; permeate
+      28.65 mg/L, p 0.7405
+osmotic pressure at 10 C: p 1.1792 MPa (-4.5 kPa)
+osmotic pressure of all salt as NaCl (0.06683 for 0.04824 MPa): p 1.2184
+      (+34.7 kPa)
+loss coefficient 0.0080: drop 35 kPa, p 1.1766 MPa (-7.1 kPa)
+loss coefficient 0.0138: drop 59 kPa, p 1.1869 MPa (+3.2 kPa)
+loss coefficient 0.0180: drop 77 kPa, p 1.1944 MPa (+10.7 kPa)
+8-inch rule scaled by area (37 / 7.2 m2): 13.85 kPa at 1 m3/h
+slices, winter: permeate 1.1999 m3/h, 15.99 mg/L, concentrate 2348; elements
+      1.2000, 16.01, 2349
+slices, summer: permeate 1.1999 m3/h, 27.97 mg/L, concentrate 2321; elements
+      1.2000, 28.01, 2321

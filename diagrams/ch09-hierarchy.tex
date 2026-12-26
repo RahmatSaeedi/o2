@@ -1,0 +1,31 @@
+% Chapter 9, which document feeds which.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{blk/.append style={minimum width=31mm, minimum height=12mm}}
+  \node[blkA] (r) at (120mm,0) {نیازها و\\مبنای طراحی};
+  \node[blkA] (c) at (80mm,0) {محاسبه‌ها};
+  \node[blkA] (f) at (40mm,0) {\T{PFD}};
+  \node[blkA] (p) at (0,0) {\T{P\&ID}};
+  \node[blk] (l) at (0,-24mm) {فهرست تجهیز،\\خط و ابزار};
+  \node[blk] (g) at (40mm,-24mm) {نقشه چیدمان\\و برش};
+  \node[blk] (w) at (0,-48mm) {نقشه سیم‌بندی\\و مدار فرمان};
+  \node[blkD] (v) at (80mm,-24mm) {مدرک فروشنده};
+  \node[blk] (i) at (40mm,-48mm) {نقشه ایزومتریک\\خط};
+  \node[blkB] (n) at (80mm,-48mm) {ساخت و نصب};
+  \node[blkB] (a) at (120mm,-48mm) {نقشه چون‌ساخت};
+  \draw[flow] (r)--(c); \draw[flow] (c)--(f); \draw[flow] (f)--(p); \draw[flow] (p)--(l); \draw[flow] (l)--(g); \draw[flow] (l)--(w);
+  \draw[flow] (v)--(g); \draw[flow] (v)--(c); \draw[flow] (70mm,-18mm)--(70mm,-12mm)--(9mm,-12mm)--(9mm,-6mm); \draw[flow] (g)--(i); \draw[flow] (i)--(n); \draw[flow] (n)--(a); \draw[flow] (r)--(120mm,-24mm)--(v);
+\end{tikzpicture}}
+\end{document}

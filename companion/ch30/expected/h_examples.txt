@@ -1,0 +1,32 @@
+clinic: day 11.4, balance 3.60, reserve 3.00, /0.85 7.76, nominal 8, residence
+       14.3 h, worst (5.1, 15)
+leak: tau 7.083 h, factor 0.1317, rise 9.48; time for 2 mg/L 12.0 min
+leak with the return: k 0.0923 1/h, time constant 4.282 h, plateau 43.53, rise
+       9.07; time for 2 mg/L 12.1 min; missing at 12 h 0.415 m3, start 15.0 
+      mg/L
+small loop: 22.1 mm, return 0.829, supply 1.829, u 1.32, Re 25701, f 0.0245, 
+      drop 77.5, head 23.2 m, power 257 W
+train 1.4: balance 0.298, nominal 8
+6 h reserve: 8.506, nominal 13
+tank with each half of the flow: tau 9.89, ratio 1.400
+tank with 70 % of the flow: tau 7.06, ratio 1.256
+tank with 30 % of the flow: tau 16.48, ratio 1.909
+mixture 70/30: 1.452
+series of two halves: 1.361; one mixed: 1.400
+valve half: Kv at 2.05 m3/h and 100 kPa 2.05
+80 C: Re 57311 against 18339; drop 6.13 against 8.21 kPa
+project tank: 10.0 m3, day 20.626, residence 9.9 h
+project tank_low: 7.0 m3, day 10.828, residence 13.2 h
+project tank_high: 16.0 m3, day 30.134, residence 10.8 h
+recovery 0.75: concentrate 9.69 m3/d, use 25.32, running 21.1 h
+branch of 250 mm: stirred 146, still 104 mm, end without cap loss 38.0 C, with
+       35.6 C; 200 mm: 58.6 / 54.3 C
+still 60 mm: mL 1.09, ratio 0.605, end 57.1 C, 1949 min; still 100 mm ratio 
+      0.318
+insulated branch 1/m 123 mm; conductance 3.641e-03
+refill 5.4 m3 at night with 1 unit(s): 4.78 h; hourly balance, start 1 h: 4.96
+       h
+refill 5.4 m3 at night with 2 unit(s): 2.32 h; hourly balance, start 3 h: 2.35
+       h
+missed, 5 %, 52: 0.0694; 14 m3: 13.8 h; 13 m3: 12.9 h; water 80 C mu 
+      3.541e-04, f 0.0203

@@ -1,0 +1,40 @@
+Chapter 39, loads. Equations: eq-ch39-feet, -gap, -uniform, -fp, -pull,
+    -lash, -sling, -corner
+
+state        mass kg  weight kN  one foot  two feet  gap mm  floor kPa
+dry             1811      17.76      4.44      8.88    0.89       2.95
+service         1917      18.80      4.70      9.40    0.94       3.13
+test            2936      28.79      7.20     14.40    1.44       4.79
+water chamber 955 kg, jacket 170 kg; parts assumed 410 kg; vessel 1401 kg,
+    of it shells and door plates 816 kg
+feet, service, gap 0.3 mm: 3.20 6.20 3.20 6.20
+VA floor loads: clinical 3.83 kPa, mechanical 7.18 kPa
+tank 5 m3: height 1.76 m, pressure 17.3 kPa
+tank weight 51.39 kN, equivalent uniform load 9.5 kPa
+levelling tolerance 0.3 mm changes a foot by 1.5 kN
+Herat earthquake, service, gap 0.0 mm: foot 8.41, pull 2.68 kN
+Herat earthquake, service, gap 0.1 mm: foot 8.91, pull 3.18 kN
+Herat earthquake, service, gap 0.3 mm: foot 9.91, pull 4.18 kN
+Herat earthquake, service, gap 0.5 mm: foot 10.91, pull 5.18 kN
+Herat earthquake, service, gap 0.94 mm: foot 12.00, pull 7.38 kN
+Herat earthquake, test, gap 0.0 mm: foot 12.88, pull 4.10 kN
+Herat earthquake, test, gap 0.1 mm: foot 13.38, pull 4.60 kN
+Herat earthquake, test, gap 0.3 mm: foot 14.38, pull 5.60 kN
+Herat earthquake, test, gap 0.5 mm: foot 15.38, pull 6.60 kN
+Herat earthquake, test, gap 0.94 mm: foot 17.58, pull 8.80 kN
+herat: least foot 3.72 - C 3.20 = 0.52 kN (factor 1)
+kabul: least foot 3.49 - C 4.71 = -1.23 kN (factor 1)
+herat: SDS 0.537, Fp/W 0.242, eh 4.55, ev 2.02, foot 8.41, pull 2.68, shear
+    2.95 kN
+kabul: SDS 0.791, Fp/W 0.356, eh 6.69, ev 2.97, foot 10.16, pull 5.94, shear
+    4.35 kN
+horizontal factor before the lower limit, Herat: 0.129
+road: weight 18.64 kN, straps forward 3.94 (x1.25 4.93), sideways 1.58
+    (x1.25 1.97)
+tipping: half base needed sideways 0.525 m, braking 0.840 m; two wheels
+    carry 9.32 kN each
+sling 60 deg 12.92 kN, 45 deg 15.82, 30 deg 22.37 kN
+corner 1.50 x 1.50 m, length 1.80: greatest width 1.221 m
+corner 1.60 x 1.60 m, length 1.80: greatest width 1.363 m
+corner 1.80 x 1.45 m, length 1.80: greatest width 1.374 m
+corner 1.50 x 1.80 m, length 1.80: greatest width 1.415 m

@@ -1,0 +1,13 @@
+% Chapter 11, lesson e: a pack draws steam in and keeps its air.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (-34mm,-26mm) rectangle (34mm,26mm); \draw[cInkB, line width=0.8pt] (-34mm,-26mm) rectangle (34mm,26mm);
+  \foreach \y in {-21,-14,-7,0,7,14,21} \draw[cRule] (-34mm,\y mm)--(34mm,\y mm);
+  \shade[inner color=c2!85, outer color=c1!10] (0,0) circle (13mm);
+  \foreach \a in {25,65,115,155,205,245,295,335} \draw[flow, draw=c1] (\a:46mm)--(\a:18mm);
+  \node[anchor=west] (a) at (52mm,14mm) {بخار وارد می‌شود و می‌چگالد}; 
+  \node[anchor=west] (b) at (52mm,-4mm) {هوا در مرکز جمع می‌شود}; \draw[cInkB] (b.west)--(6mm,-2mm);
+  \draw[cInkB] (a.west)--(43mm,18mm);
+\end{tikzpicture}}
+\end{document}

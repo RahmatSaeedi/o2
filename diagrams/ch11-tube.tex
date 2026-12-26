@@ -1,0 +1,19 @@
+% Chapter 11, lesson h: model against the published record.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=p, width=125mm, height=40mm, xmin=100, xmax=1180, ymin=0, ymax=330, xtick=\empty, ytick={0,100,200,304},
+      ylabel={فشار (\mbox{kPa})}]
+    \addplot[sInk] table[col sep=comma, x=t, y=p] {data/ch11-tube.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(p.below south west)}, anchor=north west, yshift=-4mm, width=125mm, height=66mm, xmin=100, xmax=1180, ymin=0, ymax=104,
+      xtick={200,400,600,800,1000}, ytick={0,20,40,60,80,100}, xlabel={زمان (ثانیه)}, ylabel={نسبت بخار در ته لوله (درصد)}]
+    \addplot[s1] table[col sep=comma, x=t, y=w50] {data/ch11-tube.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=w70] {data/ch11-tube.csv};
+    \addplot[only marks, mark=o, mark size=2.4pt, line width=1pt, color=c1] coordinates {(392,18)(638,46)(1000,97)(1170,98)};
+    \addplot[only marks, mark=square, mark size=2.2pt, line width=1pt, color=c2] coordinates {(392,27)(638,47)(1000,90)(1170,95)};
+    \node[anchor=east] at (axis cs:850,78) {\mbox{$50$} سانتی‌متر}; \node[anchor=west] at (axis cs:905,62) {\mbox{$70$} سانتی‌متر};
+    \node[anchor=west, font=\footnotesize] at (axis cs:120,92) {خط: مدل؛ نشانه: اندازه‌گیری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

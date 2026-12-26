@@ -1,0 +1,15 @@
+% Appendix F: how a line number and an instrument tag are read.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, part/.style={draw=cInkB, line width=0.6pt, fill=cFill, minimum height=8mm, inner xsep=2.2mm, font=\normalsize}}
+\newcommand{\T}[1]{\babelsublr{#1}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\w/\t/\c/\l in {0/12/ST/c2/{سیال: بخار}, 20/8/2/c1/{بخش: بخار}, 40/12/261/c1/{شماره یکتا\\در آن بخش}, 64/14/DN25/c3/{قطر نامی}, 86/10/C1/c4/{رده لوله}, 108/12/H40/c5/{عایق\\۴۰ میلی‌متر}}
+    {\node[part, draw=\c, line width=1pt, minimum width=\w mm] at (\x mm,0) {\T{\t}}; \draw[cInkB] (\x mm,-4mm)--(\x mm,-7mm); \node[lab, anchor=north] at (\x mm,-7.5mm) {\l};}
+  \foreach \x in {10,52,76,97}{\node at (\x mm,0) {--};}
+  \foreach \x/\w/\t/\c/\l in {0/12/PT/c2/{فشار،\\فرستنده}, 20/8/1/c1/{بخش:\\استریل‌کننده}, 40/8/3/c1/{دستگاه\\سوم}, 60/10/01/c1/{شماره در\\آن دستگاه}}
+    {\node[part, draw=\c, line width=1pt, minimum width=\w mm] at (\x mm,-30mm) {\T{\t}}; \draw[cInkB] (\x mm,-34mm)--(\x mm,-37mm); \node[lab, anchor=north] at (\x mm,-37.5mm) {\l};}
+  \node at (10mm,-30mm) {--};
+  \node[lab, anchor=west] at (72mm,-30mm) {\T{PT-1301}}; \node[lab, anchor=west] at (122mm,0) {\T{ST-2261-DN25-C1-H40}};
+\end{tikzpicture}}
+\end{document}

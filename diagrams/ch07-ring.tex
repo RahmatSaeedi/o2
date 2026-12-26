@@ -1,0 +1,16 @@
+% Chapter 7: thin shell heated against a cold thick ring
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\c in {0/1, 4.3/1}{}
+  \fill[c2!35] (0,3) rectangle (7,3.28); \fill[c1!40] (7,2.4) rectangle (8.4,4.0);
+  \draw[cInkB] (0,3) rectangle (7,3.28) (7,2.4) rectangle (8.4,4.0);
+  \draw[c5, dashed, line width=1pt] (0,3.9) -- (5.2,3.9) .. controls (6.3,3.88) and (6.5,3.2) .. (7,3.14);
+  \draw[flowinfo] (2,3.3)--(2,3.85);
+  \node[anchor=south] at (3.0,3.95) {پوسته نازک، زود گرم می‌شود و می‌خواهد بزرگ شود};
+  \node[anchor=west, align=right] at (8.5,3.2) {حلقه ضخیم در،\\هنوز سردتر است};
+  \draw[cMuted, dash dot] (0,0.9)--(9,0.9); \node[anchor=west, text=cInkB] at (9,0.9) {محور مخزن};
+  \draw[dimline] (1.0,0.9)--(1.0,3.0); \node[anchor=west] at (1.05,1.9) {$d/2$};
+  \node[align=center] at (5.2,1.7) {کنار حلقه، پوسته به قطر حلقه نگه داشته می‌شود:\\\mbox{$\sigma_{\mathrm{th}}=-E_Y\,\alpha_T\,\Delta T$}};
+\end{tikzpicture}}
+\end{document}

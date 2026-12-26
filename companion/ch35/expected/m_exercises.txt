@@ -1,0 +1,33 @@
+example 1, small chamber Di 600, t 6, L 900, ring 40 + 10
+  shrinkage 1.5: cut 1903.31; raw length 907.0
+  shrinkage 3.0: cut 1904.81; raw length 904.0
+  mean 1904.06; radius 0.44; 3 e/t at 1 mm 0.50
+example 2, small door
+  worst 0.55, rss 0.250
+  nominal needed 0.930
+  turn 0.004 and 0.002 with arm 30: 0.18; tilt 0.10, thermal 0.08
+  max 2.11, likely 1.81
+example 3, vacuum vessel without jacket
+  r 400, t 5, pcr 0.60: limit 9.13 mm; 1 % diameter 2.00
+exercises
+1 jacket 3 mm: 2.70 against 2.611
+2 plate Di 700 t 6: 2218.0, outside girth 2236.8
+  girth 2240 gives 701.0
+3 no steam in the jacket, w0 = 4:
+  stress 38.5 limit 13.9 N 48.6
+  growth 1.087, wall and bending [7.6, 30.9]
+4 door 30 with lever 25: 123.7 MPa
+  thickness 31.08
+5 one bar removed
+   share 21.42 kN, stress 71.4
+  neighbours 1.5: 98.2, beam 1.746 share 114.3
+  on 1012.5 mm: drawn bar 117.2, bar 50 x 30 93.7
+6 jacket 30 K: 60.7 MPa, line 194 N/mm
+  fillet 91 MPa
+7 DN25 bore 28.6, neck 4: [182, 1, 45]
+  neck 7: [182.5, 0.5, 180.0]; least 7.03; neck 8: [182.5, 0.5, 224.0]
+  d 80 (82), least neck 17.30, neck 18: [523, 2, 544]
+  wall 10 (8.4), neck 3: [357, 113, 20], 8: [357.3, 113.1, 245.0]
+8 gap with L1 61.4: 3.00, with 60.6 smallest 0.00
+9 plate reading 7.46, limit 7.4: U 0.10 accepts from 7.50, U 0.05 from 7.45
+10 largest temperature difference at 0.85 x 115 MPa: 46.4 K

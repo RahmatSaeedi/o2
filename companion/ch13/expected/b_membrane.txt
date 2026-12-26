@@ -1,0 +1,13 @@
+data sheet: J_w 45.05, CF 1.1756, c mean 2.1756 g/L, pi mean 0.1751
+  pi permeate 0.84 kPa
+  A_w 32.74 L/(m2 h MPa), B_s 0.2080 L/(m2 h)
+  FilmTec's own A 0.125 gfd/psi = 30.8; with exp(0.7 Y) = 1.111: A 33.2
+  A_w 9.095e-12 m/(s Pa); D times water fraction (0.2 um) 2.50e-10 m2/s
+exponent V dP/RT at 1.5 MPa 0.0109; at 6 MPa 0.0437
+worst element of the sheet: A 27.81, B 0.355, pressure for 15 mg/L 1.85 MPa,
+      cell at 1.5 MPa 18.9 mg/L
+second test 150 psi = 1.034 MPa: c mean 2.110, pi 0.170, J_w 28.3 (30), R
+      99.23 % (99.4)
+XLE: dP 0.4826, c mean 2.1096, pi 0.1699, pi_p 0.0024, A 95.2, B 0.404, B/A
+      4.24 kPa (BW30 6.35)
+  15 mg/L at 0.722 MPa, J_w 53.4; BW30 J_w 27.53

@@ -1,0 +1,34 @@
+{
+  "centre_time_steel_rod_30mm": {
+    "value": 64.4,
+    "unit": "s",
+    "note": "solid 304 rod, diameter 30 mm, from 20 C into steam of 134 C until 133 C in the centre; h = 8000 W/(m2 K)",
+    "tag": "computed",
+    "source": "companion/ch05",
+    "retrieved": "2026-12-25"
+  },
+  "centre_time_peek_rod_30mm": {
+    "value": 1429.0,
+    "unit": "s",
+    "note": "solid PEEK rod, diameter 30 mm, from 20 C into steam of 134 C until 133 C in the centre; h = 8000 W/(m2 K)",
+    "tag": "computed",
+    "source": "companion/ch05",
+    "retrieved": "2026-12-25"
+  },
+  "centre_time_cotton_pack_200mm_conduction_only": {
+    "value": 32.4,
+    "unit": "h",
+    "note": "cotton pack 200 mm thick, 200 kg/m3, full of air, steam cannot enter; 20 to 133 C",
+    "tag": "computed",
+    "source": "companion/ch05",
+    "retrieved": "2026-12-25"
+  },
+  "steam_mass_per_mass_cotton_20_to_134C": {
+    "value": 0.0685,
+    "unit": "kg/kg",
+    "note": "steam that condenses to heat dry cotton",
+    "tag": "computed",
+    "source": "companion/ch05",
+    "retrieved": "2026-12-25"
+  }
+}

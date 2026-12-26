@@ -1,0 +1,5 @@
+RO: 0.605 - 0.18 = 0.425 m3/h; tank -0.725 m3/h
+steam 0.42 = 0.35 + 0.09 - 0.02 t/h
+kW: steam 309.6, blowdown 2.9, loss 2.5, returned 7.8; electricity 307.1
+left at the sterilizers 301.8 kW
+mean power of the day 108 kW over 24 h

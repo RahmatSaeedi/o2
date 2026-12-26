@@ -1,0 +1,22 @@
+% Chapter 37, figure purge.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  hot/.style={draw=c2, line width=1.4pt, dash pattern=on 5pt off 2pt, line join=round}}
+\newcommand{\Anchor}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1pt, fill=cInk!25] (-2mm,-3mm) rectangle (2mm,3mm);\draw[cInk] (-2mm,-3mm)--(2mm,3mm) (-2mm,3mm)--(2mm,-3mm);\end{scope}}
+\newcommand{\GuideH}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (-2.2mm,1.9mm)--(2.2mm,1.9mm) (-2.2mm,-1.9mm)--(2.2mm,-1.9mm);\end{scope}}
+\newcommand{\GuideV}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (1.9mm,-2.2mm)--(1.9mm,2.2mm) (-1.9mm,-2.2mm)--(-1.9mm,2.2mm);\end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=72mm, ymode=log, xmin=0, xmax=13.5, ymin=0.8, ymax=500000,
+     ytick={1,10,100,1000,10000,100000}, xlabel={تعداد تعویض گاز، $n$}, ylabel={اکسیژن در لوله ({\babelsublr{$\mathrm{ppm}$}})}]
+    \addplot[s1] table[col sep=comma, x=n, y=clean] {data/ch37-purge.csv};
+    \addplot[s2] table[col sep=comma, x=n, y=ten] {data/ch37-purge.csv};
+    \addplot[sLimit] coordinates {(0,50) (13.5,50)};
+    \addplot[only marks, mark=o, mark size=3pt, color=cInk, line width=1pt] coordinates {(8.56,50)};
+    \node[anchor=west, font=\footnotesize, align=right] at (axis cs:0.5,10) {هدف این فصل:\\{\babelsublr{$50\ \mathrm{ppm}$}}};
+    \node[anchor=south east, font=\footnotesize, text=c2] at (axis cs:13.4,110) {آرگون با {\babelsublr{$10\ \mathrm{ppm}$}} اکسیژن};
+    \node[anchor=east, font=\footnotesize, text=c1] at (axis cs:10.6,2.2) {آرگون کاملاً خالص};
+  \end{axis}
+\end{tikzpicture}}
+
+\end{document}

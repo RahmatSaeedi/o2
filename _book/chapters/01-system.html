@@ -1,0 +1,2888 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1&nbsp; از ابزار آلوده تا بسته استریل – سامانه بخار و آب خالص بیمارستان</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/02-quantities.html" rel="next">
+<link href="../index.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-912e3443d4438a6cb831e304b969e28b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "نتیجه‌ای یافت نشد",
+    "search-matching-documents-text": "سندِ منطبق",
+    "search-copy-link-title": "کپیِ پیوندِ جست‌وجو",
+    "search-hide-matches-text": "پنهان‌کردنِ نتیجه‌های دیگر",
+    "search-more-match-text": "نتیجهٔ دیگر در این سند",
+    "search-more-matches-text": "نتیجهٔ دیگر در این سند",
+    "search-clear-button-title": "پاک‌کردن",
+    "search-text-placeholder": "جست‌وجو",
+    "search-detached-cancel-button-title": "انصراف",
+    "search-submit-button-title": "جست‌وجو",
+    "search-label": "جست‌وجو"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.) -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true },
+  svg: { mtextInheritFont: true }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="نمایش/پنهان‌کردنِ نوارِ کناری" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-system.html">بخش ۱: مسئله و ابزارهای نخست</a></li><li class="breadcrumb-item"><a href="../chapters/01-system.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از ابزار آلوده تا بسته استریل</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="جست‌وجو" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">سامانه بخار و آب خالص بیمارستان</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="جست‌وجو"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">بخش ۱: مسئله و ابزارهای نخست</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-system.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از ابزار آلوده تا بسته استریل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-quantities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">یکا، محاسبه و عدم قطعیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-balances.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">موازنه جرم و انرژی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-water-and-steam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آب، بخار و فشار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-heat-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">انتقال گرما و پاسخ گرمایی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-flow-and-pumps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">جریان در لوله و پمپ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">مواد، خوردگی و شکست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-measurement-and-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">اندازه‌گیری و کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-drawings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">نقشه و مدرک مهندسی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">بخش ۲: دانش استریل‌سازی و غشا</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-lethality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">مرگ میکروب و کشندگی چرخه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-air-removal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">تخلیه هوا و نفوذ بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-water-chemistry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">شیمی آب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-membrane-transport.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">اسمز معکوس: عبور آب و نمک از غشا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-membrane-arrays.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">آرایش غشاها، رسوب و گرفتگی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">بخش ۳: نیاز بیمارستان و مبنای طراحی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-workload.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">بار کاری بخش استریل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-dialysis-water.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">آب دیالیز: چرا خلوص بیشتر لازم است؟</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-design-basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">داده محل، استانداردها و مبنای طراحی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">انتخاب آرایش سامانه و مرز اجزا</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">بخش ۴: استریل‌کننده و بخار</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-cycles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">چرخه استریل‌سازی و مصرف لحظه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-fleet.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">برنامه چرخه‌ها و تعداد استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-vacuum-and-piping.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">لوله‌کشی، خلأ و تخلیه استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-sterilizer-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">ابزار دقیق و کنترل استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-steam-generation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">تولید بخار و اندازه مولد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-steam-quality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">کیفیت بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-steam-distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">شبکه توزیع بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-condensate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آب چگالیده، تله بخار و ضربه قوچ</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">بخش ۵: تولید و توزیع آب خالص</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-pretreatment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">پیش‌تصفیه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-ro-sizing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">محاسبه واحد اسمز معکوس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-ro-skid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">پمپ، لوله فشار و کنترل واحد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-storage-and-loops.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ذخیره و حلقه توزیع آب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-dialysis-system.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">سامانه آب دیالیز</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">بخش ۶: سامانه یکپارچه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-integrated-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">کنترل یکپارچه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-reliability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">قابلیت اطمینان و گسترش خرابی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">بخش ۷: ساخت تجهیزات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-chamber-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">طراحی محفظه و در استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-chamber-drawings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">نقشه‌های ساخت محفظه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-welding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">جوشکاری و دستورالعمل جوشکاری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-piping-and-skid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ساخت لوله‌کشی بخار و واحد اسمز معکوس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-procurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">خرید، بازرسی و آزمون کارخانه</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">بخش ۸: نصب، آزمون و بهره‌برداری</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-installation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">آماده‌سازی محل و نصب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-commissioning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">راه‌اندازی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">صلاحیت‌سنجی و اعتبارسنجی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-operation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">بهره‌برداری و نگه‌داری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-troubleshooting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">عیب‌یابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-safety-and-life-cycle.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">ایمنی، تداوم خدمت و هزینه چرخه عمر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-herat-and-kabul.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">طراحی کامل: هرات و کابل</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">پیوست‌ها</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-mathematics-and-units.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">ریاضی و تبدیل یکاها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-steam-tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">جدول‌های آب و بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-programs-guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">راهنمای برنامه‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-chamber-drawing-set.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">مجموعه نقشه‌های محفظه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-weld-documents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">مدارک جوش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-process-documents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">مدارک فرایند و کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-forms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌ها و فهرست‌های وارسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/H-standards-register.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">دفتر استانداردها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/I-data-and-equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">داده‌ها، منابع و دفتر معادله‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/J-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">واژه‌نامه فارسی، انگلیسی و دری</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-ch01-map" id="toc-sec-ch01-map" class="nav-link active" data-scroll-target="#sec-ch01-map"><span class="header-section-number">1.1</span> نقشه فصل</a></li>
+  <li><a href="#sec-ch01-a-path" id="toc-sec-ch01-a-path" class="nav-link" data-scroll-target="#sec-ch01-a-path"><span class="header-section-number">1.2</span> زنجیره استریل‌سازی: از کجا می‌دانیم بسته استریل است؟</a></li>
+  <li><a href="#sec-ch01-b-water" id="toc-sec-ch01-b-water" class="nav-link" data-scroll-target="#sec-ch01-b-water"><span class="header-section-number">1.3</span> آب لازم برای یک واحد استریل‌سازی</a></li>
+  <li><a href="#sec-ch01-c-boundary" id="toc-sec-ch01-c-boundary" class="nav-link" data-scroll-target="#sec-ch01-c-boundary"><span class="header-section-number">1.4</span> مرز سامانه و مرزهای اتصال</a></li>
+  <li><a href="#sec-ch01-d-capacity" id="toc-sec-ch01-d-capacity" class="nav-link" data-scroll-target="#sec-ch01-d-capacity"><span class="header-section-number">1.5</span> ظرفیت سامانه و گلوگاه</a></li>
+  <li><a href="#sec-ch01-e-shared" id="toc-sec-ch01-e-shared" class="nav-link" data-scroll-target="#sec-ch01-e-shared"><span class="header-section-number">1.6</span> جزء مشترک: واحد اسمز معکوس برای استریل‌سازی و دیالیز</a></li>
+  <li><a href="#sec-ch01-f-failure" id="toc-sec-ch01-f-failure" class="nav-link" data-scroll-target="#sec-ch01-f-failure"><span class="header-section-number">1.7</span> وقتی یک جزء از کار می‌افتد</a></li>
+  <li><a href="#sec-ch01-g-life-cycle" id="toc-sec-ch01-g-life-cycle" class="nav-link" data-scroll-target="#sec-ch01-g-life-cycle"><span class="header-section-number">1.8</span> چرخه عمر: از نیازمندی تا برچیدن</a></li>
+  <li><a href="#sec-ch01-h-levels" id="toc-sec-ch01-h-levels" class="nav-link" data-scroll-target="#sec-ch01-h-levels"><span class="header-section-number">1.9</span> از محاسبه تا تأیید: این کتاب تا کدام سطح پیش می‌رود؟</a></li>
+  <li><a href="#sec-ch01-i-decision" id="toc-sec-ch01-i-decision" class="nav-link" data-scroll-target="#sec-ch01-i-decision"><span class="header-section-number">1.10</span> تصمیم سفارش: اوج بخار و کمبود مخزن که جمع روزانه نشان نمی‌دهد</a></li>
+  <li><a href="#sec-ch01-examples" id="toc-sec-ch01-examples" class="nav-link" data-scroll-target="#sec-ch01-examples"><span class="header-section-number">1.11</span> مثال‌های حل‌شده</a></li>
+  <li><a href="#sec-ch01-summary" id="toc-sec-ch01-summary" class="nav-link" data-scroll-target="#sec-ch01-summary"><span class="header-section-number">1.12</span> جمع‌بندی</a></li>
+  <li><a href="#sec-ch01-exercises" id="toc-sec-ch01-exercises" class="nav-link" data-scroll-target="#sec-ch01-exercises"><span class="header-section-number">1.13</span> تمرین‌ها</a></li>
+  <li><a href="#sec-ch01-answers" id="toc-sec-ch01-answers" class="nav-link" data-scroll-target="#sec-ch01-answers"><span class="header-section-number">1.14</span> پاسخ‌ها</a></li>
+  <li><a href="#sec-ch01-data" id="toc-sec-ch01-data" class="nav-link" data-scroll-target="#sec-ch01-data"><span class="header-section-number">1.15</span> داده‌ها و منشأ عددها</a></li>
+  <li><a href="#sec-ch01-tools" id="toc-sec-ch01-tools" class="nav-link" data-scroll-target="#sec-ch01-tools"><span class="header-section-number">1.16</span> ابزارهای محاسباتی و وارسی</a></li>
+  <li><a href="#sec-ch01-scope" id="toc-sec-ch01-scope" class="nav-link" data-scroll-target="#sec-ch01-scope"><span class="header-section-number">1.17</span> دامنه کاربرد</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-system.html">بخش ۱: مسئله و ابزارهای نخست</a></li><li class="breadcrumb-item"><a href="../chapters/01-system.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از ابزار آلوده تا بسته استریل</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch01" class="quarto-section-identifier"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از ابزار آلوده تا بسته استریل</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Plan: outline/plans/ch01-plan.md. Programs: companion/ch01/. -->
+<p>یک بیمارستان خیالی ۸۰۰تخته در هرات می‌خواهد بخش استریل، خدمات بخار و آب دیالیز خود را نو کند. گروه کوچکی این کار را پیش می‌برد: مهتاب، مهندس فرایند؛ ابراهیم، مهندس مکانیک؛ نیلوفر، مهندس پزشکی بیمارستان؛ و سامیار، مهندس برق و کنترل.</p>
+<p>کار بخش استریل را با «واحد استریل‌سازی» می‌شمارند: جعبه‌ای ۵۴ لیتری از کالای آماده. طرح کنونی چهار استریل‌کننده کاری و یک دستگاه ذخیره دارد که جانشین دستگاه خراب می‌شود. چهار دستگاه کاری با هم روزی حداکثر ۳۷۲ واحد را استریل می‌کنند. نیاز روز طراحی ۳۶۷ واحد است. روز طراحی شلوغ‌ترین روز ده سال بعد است، همراه با ۱۰ درصد ذخیره اضطراری.</p>
+<p>نیلوفر خبر تازه‌ای می‌آورد: بیمارستان چهار اتاق عمل دیگر می‌سازد و نیاز روز طراحی به ۴۳۴ واحد می‌رسد. فروشنده همان روز پیشنهادش را فرستاده است: دو استریل‌کننده دیگر بخرید؛ شش دستگاه کاری به جای چهار دستگاه، یعنی ۵۰ درصد کار بیشتر و ۵۵۷ واحد در روز. ضرب و تقسیم فروشنده درست است.</p>
+<p><strong>اگر دو استریل‌کننده دیگر به کار بیفتد، بیمارستان واقعاً روزی حداکثر چند واحد می‌تواند استریل کند، و کدام خرید لازم است؟</strong></p>
+<p>در این فصل یاد می‌گیرید:</p>
+<ul>
+<li>راه یک ابزار را از اتاق عمل تا بسته استریل دنبال کنید و بگویید چرا آزمودن بسته‌ها جای کنترل فرایند را نمی‌گیرد؛</li>
+<li>مرز سامانه را رسم کنید و برای هر چیزی که از آن می‌گذرد، مقدار و مسئول بنویسید؛</li>
+<li>ظرفیت اجزای گوناگون را با یک یکا بنویسید و گلوگاه را پیدا کنید؛</li>
+<li>اثر یک جزء مشترک و اثر خرابی را بر کل سامانه حساب کنید؛</li>
+<li>مرحله‌های چرخه عمر را بشناسید و بگویید محاسبه این کتاب کجا پایان می‌یابد و تأیید چه کسانی لازم است.</li>
+</ul>
+<p><strong>پیش‌نیاز:</strong> جبر، احتمال ساده و لگاریتم. بخار، غشا و استریل‌سازی را در فصل‌های بعد می‌سازیم. بیمارستان، نیازهای آن و همه عددهای پروژه فرض آموزشی‌اند.</p>
+<section id="sec-ch01-map" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-ch01-map"><span class="header-section-number">1.1</span> نقشه فصل</h2>
+<p>سه درس نخست سامانه را می‌شناسند: زنجیره کار، راه آب و مرزها. دو درس بعد پیشنهاد فروشنده را با محاسبه می‌سنجند. سپس می‌پرسیم خرابی یک جزء با کل چه می‌کند، پروژه چه مرحله‌هایی دارد و محاسبه چه چیزی را ثابت نمی‌کند. درس آخر درباره سفارش تصمیم می‌گیرد. <a href="#fig-ch01-map" class="quarto-xref">شکل&nbsp;<span>1.1</span></a> راه را نشان می‌دهد. خانه‌های آبی‌رنگ درس‌هایی هستند که عدد پاسخ را می‌سازند.</p>
+<div id="fig-ch01-map" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-map.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.1: چهار درس عدد پاسخ را می‌سازند. درس‌های دیگر می‌گویند این عدد به کدام مرز، کدام مرحله و کدام مسئول تعلق دارد.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-ch01-a-path" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-ch01-a-path"><span class="header-section-number">1.2</span> زنجیره استریل‌سازی: از کجا می‌دانیم بسته استریل است؟</h2>
+<p>دو بسته هم‌شکل روی میز اتاق عمل است. درون هر کدام یک انبرک جراحی است. نوار نشانگر روی هر دو تغییر رنگ داده است، پس هر دو از استریل‌کننده گذشته‌اند. ولی درون یکی هنوز میکروب زنده مانده است. هیچ نگاه، بو یا لمسی این دو را از هم جدا نمی‌کند، چون نوار فقط می‌گوید بسته از دستگاه گذشته است، نه اینکه درون آن استریل شده است <span class="citation" data-cites="htm0101c">(<a href="#ref-htm0101c" role="doc-biblioref">Department of Health 2016</a>)</span>. اگر برای آزمودن یکی را باز کنید، دیگر نمی‌توانید همان بسته را در عمل به کار ببرید. پس پرستار از کجا می‌داند؟</p>
+<section id="راه-ابزار" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="راه-ابزار">راه ابزار</h5>
+<p><a href="#fig-ch01-path" class="quarto-xref">شکل&nbsp;<span>1.2</span></a> را از راست به چپ دنبال کنید. ابزار آلوده از اتاق عمل به <strong>بخش استریل مرکزی</strong> (<span class="ltr" dir="ltr">sterile-service department, CSSD</span>) می‌رود. نخست آن را پاک‌سازی می‌کنند، یعنی خون، بافت و نمک را با آب و ماده شوینده از آن می‌زدایند. سپس آن را بازرسی می‌کنند و درون پوششی می‌گذارند که بخار از آن می‌گذرد ولی میکروب نه. حاصل، یک <strong>بسته</strong> (<span class="ltr" dir="ltr">pack</span>) است. بسته‌هایی که با هم در دستگاه گذاشته می‌شوند، یک <strong>محموله</strong> (<span class="ltr" dir="ltr">sterilizer load</span>) هستند.</p>
+<div id="fig-ch01-path" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-path-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-path.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-path-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.2: ابزار در یک حلقه می‌چرخد و در هر دور از سه ناحیه می‌گذرد. استریل‌کننده فقط یکی از ایستگاه‌های این حلقه است و آب، بخار و برق از بیرون به آن می‌رسد.
+</figcaption>
+</figure>
+</div>
+<p><strong>استریل‌سازی</strong> (<span class="ltr" dir="ltr">sterilization</span>) فرایند اعتبارسنجی‌شده‌ای است که محصول را عاری از هر میکروب زنده می‌کند <span class="citation" data-cites="cdc2008glossary">(<a href="#ref-cdc2008glossary" role="doc-biblioref">Centers for Disease Control and Prevention 2008a</a>)</span>. راهنمای مرکز کنترل بیماری‌های آمریکا (<span class="ltr" dir="ltr">CDC</span>) همان‌جا می‌افزاید که احتمال ماندن میکروب را می‌توان بسیار کوچک کرد، ولی هرگز به صفر نمی‌رسد. دستگاهی که این کار را می‌کند <strong>استریل‌کننده</strong> (<span class="ltr" dir="ltr">sterilizer</span>) نام دارد. استریل‌کننده‌ای را که با بخار کار می‌کند، اتوکلاو هم می‌نامند. استریل‌کننده این کتاب بسته را چند دقیقه در بخار اشباع ۱۳۴ درجه سلسیوس نگه می‌دارد. بخار اشباع بخاری است که دمای آن درست برابر دمای جوش آب در همان فشار است.</p>
+<p>هر ایستگاه چیزی را می‌سازد که ایستگاه بعد به آن تکیه می‌کند. لایه خشک‌شده خون راه بخار را می‌بندد، پس چرخه درست هم زیر آن را استریل نمی‌کند <span class="citation" data-cites="cdc2008practices">(<a href="#ref-cdc2008practices" role="doc-biblioref">Centers for Disease Control and Prevention 2008b</a>)</span>. بسته‌ای که خیس از دستگاه بیرون بیاید، ممکن است در انبار آلوده شود. به همین دلیل همان راهنما استریل ماندن محصول را به کل زنجیره وابسته می‌داند: طراحی بخش، پاک‌سازی، بسته‌بندی، چیدن محموله، کیفیت و مقدار بخار، چرخه مناسب و پایش.</p>
+</section>
+<section id="چرا-چند-بسته-را-نمیآزماییم" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-چند-بسته-را-نمیآزماییم">چرا چند بسته را نمی‌آزماییم؟</h5>
+<p>شاید بگویید از هر روز کار، بیست بسته را به آزمایشگاه بفرستیم. اگر هر بیست بسته استریل بود، بقیه را هم می‌پذیریم. ببینیم این آزمون چه چیزی را نشان می‌دهد.</p>
+<p>فرض کنید کسر <span class="math inline">\(q\)</span> از بسته‌ها نااستریل است. <span class="math inline">\(n\)</span> بسته را به تصادف برمی‌داریم و احتمال <span class="math inline">\(Q\)</span> را می‌خواهیم که هیچ بسته نااستریلی در نمونه نباشد.</p>
+<ol type="1">
+<li>احتمال آنکه یک بسته تصادفی استریل باشد <span class="math inline">\(1-q\)</span> است.</li>
+<li>تعداد بسته‌ها در برابر <span class="math inline">\(n\)</span> زیاد است، پس برداشتن یکی احتمال بعدی را تقریباً تغییر نمی‌دهد.</li>
+<li>برای دیدن نمونه پاک، بسته نخست <strong>و</strong> دوم <strong>و</strong> … باید استریل باشند. احتمال‌های مستقل در هم ضرب می‌شوند:</li>
+</ol>
+<p><span id="eq-ch01-miss"><span class="math display">\[
+Q=(1-q)^n
+\tag{1.1}\]</span></span></p>
+<p><strong>خواندن رابطه.</strong> اگر <span class="math inline">\(q=0\)</span> باشد، <span class="math inline">\(Q=1\)</span> است: نمونه همیشه پاک است. اگر <span class="math inline">\(q\)</span> کوچک باشد، <span class="math inline">\(\ln(1-q)\approx-q\)</span> و <span class="math inline">\(Q\approx e^{-qn}\)</span> است. پس نمونه وقتی آگاهی‌بخش است که حاصل‌ضرب <span class="math inline">\(qn\)</span> حدود ۳ یا بیشتر باشد، یعنی به طور میانگین دست‌کم سه بسته نااستریل در نمونه انتظار برود.</p>
+<p>یک بسته نااستریل در هر هزار بسته را در نظر بگیرید. با <span class="math inline">\(q=0.001\)</span> و <span class="math inline">\(n=20\)</span>:</p>
+<p><span class="math display">\[
+Q=0.999^{20}=0.980
+\]</span></p>
+<p>در ۹۸ درصد روزها هر بیست بسته استریل درمی‌آید و آزمون چیزی نمی‌گوید. برای آنکه این احتمال به ۵ درصد برسد، <a href="#eq-ch01-miss" class="quarto-xref">معادله&nbsp;<span>1.1</span></a> را برای <span class="math inline">\(n\)</span> حل می‌کنیم:</p>
+<p><span class="math display">\[
+n=\frac{\ln Q}{\ln(1-q)}=\frac{\ln 0.05}{\ln 0.999}=2994.2
+\]</span></p>
+<p>پس دست‌کم ۲۹۹۵ بسته لازم است. بیمارستان ما در روز چند صد بسته دارد. این نمونه کار چندین روز آن است و بسته آزموده‌شده دیگر به کار نمی‌آید. پس این راه فقط گران نیست؛ ناممکن است. هدف رایج استریل‌سازی بسیار سخت‌گیرانه‌تر است: احتمال یک در یک میلیون (<a href="10-lethality.html" class="quarto-xref"><span>فصل 10</span></a>). با <span class="math inline">\(q=10^{-6}\)</span> همان رابطه حدود سه میلیون بسته می‌خواهد. <a href="#fig-ch01-chance" class="quarto-xref">شکل&nbsp;<span>1.3</span></a> نشان می‌دهد که هر چه کسر بسته‌های نااستریل کوچک‌تر باشد، تعداد لازم بیشتر است.</p>
+<div id="fig-ch01-chance" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-chance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-chance.svg" class="img-fluid figure-img" style="width:88.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-chance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.3: اگر یک بسته در هر هزار بسته نااستریل باشد، آزمودن چند ده بسته تقریباً هیچ‌گاه آن را نشان نمی‌دهد. اگر کسر بسته‌های نااستریل یک‌دهم شود، حدود ده برابر بسته لازم است.
+</figcaption>
+</figure>
+</div>
+<p>این محاسبه حتی خوش‌بینانه است، چون فرض کرده آزمایشگاه هر بسته نااستریل را بی‌خطا می‌شناسد. راهنمای اعتبارسنجی فرایند سازمان غذا و داروی آمریکا همین نتیجه را به صورت اصل نوشته است: کیفیت را نمی‌توان فقط با بازرسی یا آزمون محصول پایانی تضمین کرد <span class="citation" data-cites="fda2011validation">(<a href="#ref-fda2011validation" role="doc-biblioref">Food and Drug Administration 2011</a>)</span>. آن راهنما برای ساخت داروست، ولی احتمال <a href="#eq-ch01-miss" class="quarto-xref">معادله&nbsp;<span>1.1</span></a> به نوع محصول بستگی ندارد.</p>
+<p>پس اطمینان از راه دیگری می‌آید: نشان می‌دهیم که فرایند، اگر درست اجرا شود، بسته را استریل می‌کند؛ و برای هر محموله ثبت می‌کنیم که درست اجرا شده است. دما، فشار، زمان، کیفیت بخار و آب، کالیبراسیون حسگر، نشانگرهای شیمیایی و زیستی (<a href="10-lethality.html" class="quarto-xref"><span>فصل 10</span></a>) و کار کارکنان همه بخشی از این مدرک‌اند. به این دلیل موضوع این کتاب یک <strong>سامانه</strong> (<span class="ltr" dir="ltr">system</span>) است: مجموعه‌ای از اجزا که هر کدام بر کار دیگری اثر می‌گذارد و فقط با هم وظیفه را انجام می‌دهند.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>استریل بودن را نه می‌توان دید و نه با آزمودن چند بسته ثابت کرد. اطمینان از دو چیز به دست می‌آید: نشان داده‌ایم که فرایند، اگر درست اجرا شود، بسته را استریل می‌کند؛ و برای هر محموله ثبت کرده‌ایم که درست اجرا شده است.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>بسته و محموله چه فرقی دارند؟</li>
+<li>چرا یک چرخه درست نمی‌تواند پاک‌سازی بد را جبران کند؟</li>
+<li>در <a href="#eq-ch01-miss" class="quarto-xref">معادله&nbsp;<span>1.1</span></a>، اگر هم <span class="math inline">\(q\)</span> نصف شود و هم <span class="math inline">\(n\)</span> دو برابر، <span class="math inline">\(Q\)</span> تقریباً چه می‌شود؟</li>
+</ol>
+</div>
+</div>
+<p>بخار این زنجیره از آب ساخته می‌شود. درس بعد همین آب را تا چاه دنبال می‌کند.</p>
+</section>
+</section>
+<section id="sec-ch01-b-water" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="sec-ch01-b-water"><span class="header-section-number">1.3</span> آب لازم برای یک واحد استریل‌سازی</h2>
+<p>شیر آب یک چاه را باز کنید و سطل‌ها را بشمارید. برای استریل کردن یک جعبه پر از ابزار جراحی، به اندازه <span class="math inline">\(30\times30\times60\)</span> سانتی‌متر، چند سطل ده‌لیتری آب از چاه برداشته می‌شود؟ پیش از خواندن، عددی بنویسید.</p>
+<section id="یکای-کار" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="یکای-کار">یکای کار</h5>
+<p>برای شمردن کار به یکا نیاز داریم، چون بسته‌ها هم‌اندازه نیستند. <strong>واحد استریل‌سازی</strong> (<span class="ltr" dir="ltr">sterilization unit</span>) حجم همان جعبه، یعنی ۵۴ لیتر، از کالای آماده استریل‌سازی است. در این فصل هر جا «واحد» تنها آمده، همین منظور است. محموله پر در استریل‌کننده ما ۸ واحد دارد و محموله میانگین ۶٫۸ واحد.</p>
+</section>
+<section id="راه-آب" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="راه-آب">راه آب</h5>
+<p><a href="#fig-ch01-water" class="quarto-xref">شکل&nbsp;<span>1.4</span></a> را از راست به چپ بخوانید. آب خام نخست از فیلتر و سختی‌گیر می‌گذرد. سختی‌گیر کلسیم و منیزیم را، که رسوب سخت می‌سازند، می‌گیرد. حدود روزی یک بار با آب‌نمک احیا می‌شود، یعنی دوباره آماده کار می‌شود.</p>
+<p>بخشی از آب نرم با پمپ از غشایی می‌گذرد که آب را بسیار بهتر از نمک عبور می‌دهد. این فرایند <strong>اسمز معکوس</strong> (<span class="ltr" dir="ltr">reverse osmosis, RO</span>) است. آبی که از غشا می‌گذرد تراوه نام دارد. بقیه آب، که از غشا نمی‌گذرد و بیشتر نمک‌ها را با خود بیرون می‌برد، شورابه است. تراوه به مولد بخار، به <strong>آبکشی</strong> ابزار (<span class="ltr" dir="ltr">final rinse</span>، آخرین شستن ابزار با آب خالص) و، پس از گذر دوم، به بخش دیالیز می‌رود. گذر دوم یعنی تراوه را یک بار دیگر از غشای اسمز معکوس می‌گذرانند. <strong>دیالیز</strong> (<span class="ltr" dir="ltr">dialysis</span>) بخشی از کار کلیه را از راه یک غشا انجام می‌دهد. آب آن را در <a href="16-dialysis-water.html" class="quarto-xref"><span>فصل 16</span></a> بررسی می‌کنیم.</p>
+<p>بقیه آب نرم به پمپ خلأ، به خنک کردن آب داغ تخلیه و به دستگاه شست‌وشو می‌رود.</p>
+<div id="fig-ch01-water" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-water-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-water.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-water-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.4: آب لازم برای هر واحد استریل‌سازی که به کار روز افزوده شود، بر حسب لیتر. از ۸۲ لیتر آب خام فقط ۱٫۸ لیتر آب جبرانی مولد بخار می‌شود؛ بخش بزرگ آن آب نرم پمپ خلأ، خنک کردن و شست‌وشو است.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="چرا-هر-چه-به-چاه-نزدیکتر-میشویم-مصرف-بیشتر-است" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-هر-چه-به-چاه-نزدیکتر-میشویم-مصرف-بیشتر-است">چرا هر چه به چاه نزدیک‌تر می‌شویم، مصرف بیشتر است؟</h5>
+<p>هیچ دستگاهی همه آب ورودی را به خروجی مفید تبدیل نمی‌کند. <span class="math inline">\(m_1\)</span> ورودی یک دستگاه و <span class="math inline">\(m_2\)</span> خروجی مفید آن است. نسبت خروجی مفید به ورودی را نسبت تبدیل می‌نامیم؛ در اسمز معکوس نام آن بازیابی است:</p>
+<p><span id="eq-ch01-yield"><span class="math display">\[
+Y=\frac{m_2}{m_1}\qquad\Rightarrow\qquad m_1=\frac{m_2}{Y}
+\tag{1.2}\]</span></span></p>
+<p>ورودی هر دستگاه خروجی دستگاه پیش از آن است. پس برای زنجیره‌ای از دستگاه‌ها تقسیم‌ها پشت سر هم می‌آیند و نسبت‌ها در هم ضرب می‌شوند. اگر میان راه جریان <span class="math inline">\(b\)</span> هم برداشته شود، پیش از تقسیم بعدی به آن افزوده می‌شود:</p>
+<p><span id="eq-ch01-chain"><span class="math display">\[
+m_r=\frac{1}{Y_s}\left(\frac{m_p}{Y}+b\right)
+\tag{1.3}\]</span></span></p>
+<p>در اینجا <span class="math inline">\(m_r\)</span> آب خام، <span class="math inline">\(m_p\)</span> تراوه لازم، <span class="math inline">\(Y\)</span> بازیابی واحد اسمز معکوس (تراوه تقسیم بر خوراک)، <span class="math inline">\(b\)</span> آب نرمی که به اسمز معکوس نمی‌رود، و <span class="math inline">\(Y_s\)</span> نسبت تبدیل سختی‌گیر است. <span class="math inline">\(m_r\)</span>، <span class="math inline">\(m_p\)</span> و <span class="math inline">\(b\)</span> بر حسب لیتر برای یک واحد استریل‌سازی‌اند؛ <span class="math inline">\(Y\)</span> و <span class="math inline">\(Y_s\)</span> نسبت‌اند و یکا ندارند.</p>
+<p><strong>یک عدد آسان.</strong> اگر <span class="math inline">\(Y=0.5\)</span> و <span class="math inline">\(Y_s=1\)</span> و <span class="math inline">\(b=0\)</span> باشد، هر لیتر تراوه ۲ لیتر آب خام می‌خواهد.</p>
+<p><strong>خواندن رابطه.</strong> <span class="math inline">\(Y\)</span> در مخرج است: اگر به صفر نزدیک شود، آب خام بی‌نهایت زیاد می‌شود. <span class="math inline">\(b\)</span> بر <span class="math inline">\(Y\)</span> تقسیم نمی‌شود، پس بهتر شدن غشا آن بخش را کم نمی‌کند.</p>
+</section>
+<section id="حساب-پروژه" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="حساب-پروژه">حساب پروژه</h5>
+<p>عددهای این بخش برای یک واحد <strong>اضافه</strong> در روز طراحی است، یعنی شلوغ‌ترین روزی که طرح باید برای آن کافی باشد. مصرف دستگاه‌ها ورودی‌های طرح‌اند؛ <a href="19-cycles.html" class="quarto-xref"><span>فصل 19</span></a>، <a href="23-steam-generation.html" class="quarto-xref"><span>فصل 23</span></a> و <a href="27-pretreatment.html" class="quarto-xref"><span>فصل 27</span></a> آن‌ها را حساب می‌کنند.</p>
+<ol type="1">
+<li><p><strong>تراوه.</strong> آبکشی ابزار ۱۰ لیتر می‌خواهد. مولد بخار در روز طراحی ۶۴۵٫۶ لیتر آب تازه برای ۳۶۷٫۱ واحد می‌خواهد، یعنی به طور میانگین ۱٫۷۵۹ لیتر برای هر واحد. این کمتر از بخار مصرفی است، چون آب چگالیده ژاکت‌ها و لوله‌ها به مولد بازمی‌گردد. ژاکت پوسته بخار دور محفظه است. هدررفت آب را هم ۳ درصد مصرف گرفته‌ایم، پس ضریب ۱٫۰۳ می‌آید:</p>
+<p><span class="math display">\[
+m_p=1.03\,(10+1.759)=12.11\ \mathrm{L}
+\]</span></p></li>
+<li><p><strong>خوراک اسمز معکوس</strong> با <span class="math inline">\(Y=0.70\)</span>: <span class="math inline">\(12.11/0.70=17.30\ \mathrm L\)</span>. پس ۵٫۱۹ لیتر شورابه می‌شود.</p></li>
+<li><p><strong>آب نرم دیگر.</strong> پمپ خلأ در هر چرخه ۱۵۲٫۵ و خنک کردن تخلیه ۱۰۰٫۲ لیتر می‌خواهد. دستگاه شست‌وشو برای هر واحد ۲۵ لیتر می‌خواهد:</p>
+<p><span class="math display">\[
+b=\frac{152.5+100.2}{6.8}+25=62.16\ \mathrm L
+\]</span></p></li>
+<li><p><strong>سختی‌گیر.</strong> احیا در روز طراحی ۱٫۷۷ متر مکعب آب برای ۴۷٫۲ متر مکعب آب نرم می‌برد، یعنی ۰٫۰۳۷۶ لیتر برای هر لیتر. پس <span class="math inline">\(Y_s=1/1.0376\)</span> است:</p>
+<p><span class="math display">\[
+m_r=1.0376\,(17.30+62.16)=82.4\ \mathrm L
+\]</span></p></li>
+</ol>
+<p>پاسخ، هشت سطل ده‌لیتری و کمی بیشتر است. از این مقدار فقط ۱٫۸ لیتر آب جبرانی بخار است: ۲ درصد. اگر فقط به بخار نگاه می‌کردیم، چهل و شش لیتر از هر چهل و هفت لیتر را نمی‌دیدیم.</p>
+<p>یک ساده‌سازی در گام ۱ هست. بخار ژاکت با ساعت کار می‌رود، نه با تعداد واحدها. پس یک واحد اضافه فقط بخار محفظه را زیاد می‌کند: <span class="math inline">\(11.29/6.8=1.66\)</span> کیلوگرم. آب چگالیده محفظه به مولد بازنمی‌گردد و ۴٫۶ درصد هم برای بیرون ریختن نمک مولد لازم است. مقدار دقیق <span class="math inline">\(1.046\times1.66=1.74\)</span> لیتر است، نه ۱٫۷۵۹. میانگین را نگه می‌داریم، چون آب خام را فقط ۰٫۰۴ لیتر تغییر می‌دهد.</p>
+<p>آب شست‌وشوی فیلتر در این عدد نیست، چون فیلتر را روزی یک بار می‌شویند، چه تعداد واحدها کم باشد و چه زیاد. مصرف <strong>ثابت</strong> و مصرف <strong>هر واحد</strong> را باید از هم جدا نوشت. درس ظرفیت همین جدایی را به کار می‌برد.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>آبی که هر دستگاه می‌گیرد باید از دستگاه پیش از آن بیرون بیاید. ورودی برابر است با خروجی مفید تقسیم بر نسبت تبدیل، و این نسبت از ۱ کوچک‌تر است. پس هر چه به منبع آب نزدیک‌تر شویم، مصرف بیشتر است.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>تراوه و شورابه چیستند؟</li>
+<li>چرا بهتر شدن بازیابی غشا آب خام این پروژه را فقط اندکی کم می‌کند؟</li>
+<li>اگر آب پمپ خلأ دوباره به کار رود، کدام جمله <a href="#eq-ch01-chain" class="quarto-xref">معادله&nbsp;<span>1.3</span></a> تغییر می‌کند؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-c-boundary" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-ch01-c-boundary"><span class="header-section-number">1.4</span> مرز سامانه و مرزهای اتصال</h2>
+<p>سه نفر آب مصرفی یک واحد استریل‌سازی را گزارش می‌دهند. سازنده دستگاه می‌گوید ۳۹ لیتر. مدیر بخش استریل می‌گوید ۷۴ لیتر. مهتاب می‌گوید ۸۲ لیتر. کدام یک اشتباه می‌کند؟</p>
+<p>هیچ کدام. هر سه دور چیز دیگری خط کشیده‌اند:</p>
+<div id="tbl-ch01-three" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-three-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.1: آب یک واحد، با سه مرز. بخار را با جرم آب آن شمرده‌ایم: یک کیلوگرم، نزدیک یک لیتر.
+</figcaption>
+<div aria-describedby="tbl-ch01-three-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 52%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>مرز</th>
+<th>آنچه از مرز می‌گذرد</th>
+<th>لیتر برای هر واحد</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>استریل‌کننده</td>
+<td>بخار ۱٫۸۸، آب پمپ خلأ ۲۲٫۴۳، آب خنک‌کننده ۱۴٫۷۳</td>
+<td>۳۹٫۰</td>
+</tr>
+<tr class="even">
+<td>بخش استریل</td>
+<td>سه جریان بالا، دستگاه شست‌وشو ۲۵، آبکشی ۱۰</td>
+<td>۷۴٫۰</td>
+</tr>
+<tr class="odd">
+<td>همه سامانه آب و بخار</td>
+<td>آب خام، <a href="#eq-ch01-chain" class="quarto-xref">معادله&nbsp;<span>1.3</span></a></td>
+<td>۸۲٫۴</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>مرز سامانه</strong> (<span class="ltr" dir="ltr">system boundary</span>) خطی بسته است که می‌گوید چه چیزی درون بررسی ماست. مصرف، بازده، هزینه و مسئولیت فقط با مرز خود معنا دارند. پیش از مقایسه دو عدد بپرسید: هر دو یک مرز دارند؟</p>
+<section id="مرز-سامانه-این-کتاب" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="مرز-سامانه-این-کتاب">مرز سامانه این کتاب</h5>
+<p><a href="#fig-ch01-boundary" class="quarto-xref">شکل&nbsp;<span>1.5</span></a> مرز ما را نشان می‌دهد. درون آن استریل‌کننده‌ها، خدمات بخار ویژه آن‌ها، پیش‌تصفیه، اسمز معکوس، گذر دوم و حلقه دیالیز است. حلقه دیالیز لوله‌ای است که آب را پیوسته تا محل اتصال دستگاه‌های دیالیز می‌برد و بازمی‌گرداند. بیرون مرز چاه و شبکه آب، برق، فاضلاب و تهویه، کارکنان و دستگاه‌های شست‌وشوی بخش استریل، و خود بخش دیالیز است. بیرون بودن یعنی آن را طراحی نمی‌کنیم. ولی چیزی را که از آن می‌گیریم یا به آن می‌دهیم، با عدد می‌نویسیم.</p>
+<div id="fig-ch01-boundary" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-boundary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-boundary.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-boundary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.5: مرز سامانه این کتاب و ده مرز اتصال آن. پیکان ۲ نماینده همه برق و پیکان ۳ نماینده همه آب‌های تخلیه است. پیکان ۶ دو سر دارد، چون آب مصرف‌نشده بازمی‌گردد. هر جا خطی از یک جزء به جزء دیگر می‌رود، باید مقدار، حد و مسئول آن نوشته شود.
+</figcaption>
+</figure>
+</div>
+<p><strong>مرز اتصال</strong> (<span class="ltr" dir="ltr">interface</span>) جایی است که دو جزء یا دو مسئول به هم می‌رسند و چیزی میان آن‌ها رد و بدل می‌شود: آب، بخار، گرما، سیگنال، یا اطلاعات.</p>
+</section>
+<section id="چند-مرز-اتصال-ممکن-است" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چند-مرز-اتصال-ممکن-است">چند مرز اتصال ممکن است؟</h5>
+<p>سامانه‌ای با <span class="math inline">\(n\)</span> جزء را در نظر بگیرید. هر جزء می‌تواند با <span class="math inline">\(n-1\)</span> جزء دیگر مرز اتصال داشته باشد. اگر برای همه اجزا جمع بزنیم، <span class="math inline">\(n(n-1)\)</span> به دست می‌آید. ولی مرز اتصال «الف با ب» همان «ب با الف» است و دو بار شمرده شده. پس بیشترین تعداد جفت‌ها، <span class="math inline">\(n_{\max}\)</span>، چنین است:</p>
+<p><span id="eq-ch01-pairs"><span class="math display">\[
+n_{\max}=\frac{n(n-1)}{2}
+\tag{1.4}\]</span></span></p>
+<p>سه جزء ۳ جفت دارد. تعداد خانه‌ها در <a href="#fig-ch01-boundary" class="quarto-xref">شکل&nbsp;<span>1.5</span></a> برابر ۹ است، پس ۳۶ جفت ممکن است. همه جفت‌ها به کار نمی‌آیند، ولی رشد با مجذور <span class="math inline">\(n\)</span> یک هشدار است: با دو برابر شدن اجزا، جفت‌هایی که باید درباره آن‌ها پرسید حدود چهار برابر می‌شود. فهرست اجزا برای یافتن آن‌ها کافی نیست؛ فهرست مرزهای اتصال لازم است.</p>
+</section>
+<section id="مسئول-هر-سوی-مرز-اتصال" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="مسئول-هر-سوی-مرز-اتصال">مسئول هر سوی مرز اتصال</h5>
+<p><a href="#tbl-ch01-interfaces" class="quarto-xref">جدول&nbsp;<span>1.2</span></a> ده مرز اتصال پروژه را نشان می‌دهد. ستون آخر، پیشنهاد گروه طراحی برای تقسیم کار است و قرارداد باید آن را تثبیت کند.</p>
+<div id="tbl-ch01-interfaces" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-interfaces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.2: مرزهای اتصال بیمارستان نمونه. مقدارها از طرح نخست‌اند، جز فشار بخار که بازنگری شده است. فشار مطلق از خلأ کامل سنجیده می‌شود. کسر خشکی، سهم جرم بخار از کل مخلوط بخار و آب است (<a href="04-water-and-steam.html" class="quarto-xref"><span>فصل 4</span></a>).
+</figcaption>
+<div aria-describedby="tbl-ch01-interfaces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 27%">
+<col style="width: 37%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>شماره</th>
+<th>آنچه می‌گذرد</th>
+<th>مقدار در روز طراحی</th>
+<th>تحویل‌دهنده؛ گیرنده</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>۱</td>
+<td>آب خام</td>
+<td>۵۲٫۲ متر مکعب در روز</td>
+<td>تأسیسات بیمارستان؛ بهره‌بردار تصفیه آب</td>
+</tr>
+<tr class="even">
+<td>۲</td>
+<td>برق مولدهای بخار کاری</td>
+<td>حداکثر ۵۴٫۷ کیلووات</td>
+<td>تأسیسات بیمارستان؛ بهره‌بردار بخار</td>
+</tr>
+<tr class="odd">
+<td>۳</td>
+<td>آب تخلیه و شورابه</td>
+<td>آب استریل‌کننده حداکثر ۶۰ درجه سلسیوس؛ شورابه ۸٫۸ متر مکعب در روز</td>
+<td>بهره‌بردار هر دستگاه؛ تأسیسات بیمارستان</td>
+</tr>
+<tr class="even">
+<td>۴</td>
+<td>آب جبرانی مولد</td>
+<td>۶۴۶ کیلوگرم در روز</td>
+<td>بهره‌بردار تصفیه آب؛ بهره‌بردار بخار</td>
+</tr>
+<tr class="odd">
+<td>۵</td>
+<td>بخار نزدیک اشباع</td>
+<td>۳۶۰ کیلوپاسکال مطلق (مقدار نخست ۴۰۰)، کسر خشکی دست‌کم ۰٫۹۷</td>
+<td>بهره‌بردار بخار؛ بهره‌بردار استریل‌کننده</td>
+</tr>
+<tr class="even">
+<td>۶</td>
+<td>تراوه به گذر دوم، و بازگشت آب مصرف‌نشده</td>
+<td>خالص ۱۵٫۲ متر مکعب در روز: ۱۰٫۱ آب دیالیز و ۵٫۱ شورابه بازگشتی</td>
+<td>بهره‌بردار تصفیه آب، هر دو سو</td>
+</tr>
+<tr class="odd">
+<td>۷</td>
+<td>آب دیالیز</td>
+<td>۱۰٫۱ متر مکعب در روز</td>
+<td>بهره‌بردار تصفیه آب؛ مسئول بخش دیالیز</td>
+</tr>
+<tr class="even">
+<td>۸</td>
+<td>آب شست‌وشو</td>
+<td>تراوه ۴٫۲ و آب نرم ۹٫۲ متر مکعب در روز</td>
+<td>بهره‌بردار تصفیه آب؛ مدیر بخش استریل</td>
+</tr>
+<tr class="odd">
+<td>۹</td>
+<td>محموله و پرونده چرخه</td>
+<td>۵۴ محموله در روز</td>
+<td>مدیر بخش استریل، هر دو سو</td>
+</tr>
+<tr class="even">
+<td>۱۰</td>
+<td>آب نرم پمپ خلأ و خنک کردن</td>
+<td>۱۳٫۶ متر مکعب در روز</td>
+<td>بهره‌بردار تصفیه آب؛ بهره‌بردار استریل‌کننده</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>پمپ گذر دوم در هر ساعت ۱٫۸۲ متر مکعب تراوه می‌گیرد، بیشتر از ۱٫۲ متر مکعبی که گذر نخست می‌سازد. این ممکن است، چون آب در حلقه می‌چرخد و بخش مصرف‌نشده آن به مخزن تراوه بازمی‌گردد. برای موازنه، فقط جریان خالص سطر ۶ مهم است.</p>
+<p>چرا باید برای هر مرز اتصال دو نام نوشت؟ چون هر سو می‌تواند گمان کند کار با دیگری است. راهنمای فنی وزارت بهداشت بریتانیا (<span class="ltr" dir="ltr">HTM 01-01</span>) این نکته را درباره آزمون نصب روشن نوشته است: پیمانکاری که استریل‌کننده را نصب می‌کند، مسئول کار درست خدمات و تجهیزات جنبی نیست، مگر آنکه قرارداد خرید چنین گفته باشد <span class="citation" data-cites="htm0101c">(<a href="#ref-htm0101c" role="doc-biblioref">Department of Health 2016</a>)</span>. دستگاهی را تصور کنید که سالم تحویل شده است، ولی بخار مرطوب به آن می‌رسد. اگر مرز اتصال ۵ در قرارداد نباشد، بسته‌ها خیس بیرون می‌آیند و هیچ کس مسئول نیست.</p>
+<p>پس برای هر مرز اتصال پنج چیز بنویسید. نمونه کامل، مرز اتصال ۵ است:</p>
+<ul>
+<li><strong>چه چیزی می‌گذرد:</strong> بخار نزدیک اشباع.</li>
+<li><strong>چه مقدار:</strong> ۷۲۱ کیلوگرم در روز طراحی و ۱۴۸ کیلوگرم بر ساعت در شلوغ‌ترین دقیقه.</li>
+<li><strong>حد پذیرش:</strong> فشار ۳۶۰ کیلوپاسکال مطلق و کسر خشکی دست‌کم ۰٫۹۷. مقدار نخست فشار ۴۰۰ بود و از فشار طراحی محفظه می‌گذشت: در هرات ۳۰۹ کیلوپاسکال بالاتر از فشار هواست، ولی محفظه برای ۳۰۰ طراحی شده است (<a href="25-steam-distribution.html" class="quarto-xref"><span>فصل 25</span></a>).</li>
+<li><strong>دو مسئول:</strong> بهره‌بردار بخار تحویل می‌دهد و بهره‌بردار استریل‌کننده می‌گیرد.</li>
+<li><strong>محل اندازه‌گیری:</strong> فشارسنج و محل نمونه‌گیری روی لوله بخار، درست پیش از هر استریل‌کننده.</li>
+</ul>
+<p>سطرهای دیگر جدول هنوز پیش‌نویس‌اند. <a href="18-architecture.html" class="quarto-xref"><span>فصل 18</span></a> مرزها را با شماره‌گذاری خود دوباره فهرست می‌کند و برای بخار و سه مرز دیگر برگه کامل می‌نویسد.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>مصرف و مسئولیت فقط برای یک مرز سامانه مشخص معنا دارند. هر چیزی که از یک مرز اتصال می‌گذرد، مقدار، حد پذیرش و یک مسئول در هر سو می‌خواهد.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>مرز اتصال چیست؟ یک مثال غیر از آب و بخار بیاورید.</li>
+<li>چرا سازنده و مهتاب برای آب یک واحد دو عدد درست و متفاوت دارند؟</li>
+<li>به <a href="#fig-ch01-boundary" class="quarto-xref">شکل&nbsp;<span>1.5</span></a> یک مخزن سوخت اضافه می‌شود. بیشترین تعداد جفت‌ها چند می‌شود؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-d-capacity" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="sec-ch01-d-capacity"><span class="header-section-number">1.5</span> ظرفیت سامانه و گلوگاه</h2>
+<p>پیشنهاد فروشنده روی میز است. شش دستگاه تقسیم بر چهار دستگاه ۱٫۵ است، پس ۳۷۲ واحد به ۵۵۷ می‌رسد. شما هم همین را می‌گویید، یا چیزی کم است؟</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">نکته</span>اول حدس بزنید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>اگر استریل‌کننده‌ها دیگر محدودیتی نداشته باشند، کدام جزء زودتر از بقیه به حد خود می‌رسد: مولدهای بخار، واحد اسمز معکوس، سختی‌گیر، یا گروهی که محموله‌ها را در دستگاه‌ها می‌گذارد؟</p>
+</div>
+</div>
+<p>برای هر واحد استریل‌سازی همه این‌ها لازم‌اند: زمان دستگاه، بخار، تراوه، آب نرم و دست کارکنان. زیاد بودن بخار کمبود تراوه را جبران نمی‌کند. پس نمی‌توان ظرفیت‌ها را جمع زد یا میانگین گرفت.</p>
+<p>مشکل دیگر این است که ظرفیت‌ها یکای مشترک ندارند. دقیقه، کیلوگرم و متر مکعب را نمی‌توان مقایسه کرد. راه حل این است: از هر جزء بپرسیم «به تنهایی برای روزی چند واحد استریل‌سازی کافی است؟»</p>
+<section id="ساختن-رابطه" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="ساختن-رابطه">ساختن رابطه</h5>
+<p><strong>ظرفیت</strong> (<span class="ltr" dir="ltr">capacity</span>) یک جزء، بیشترین مقداری است که در زمان معین تحویل می‌دهد. سه کمیت برای جزء <span class="math inline">\(i\)</span> می‌نویسیم:</p>
+<ul>
+<li><span class="math inline">\(G_i\)</span>: ظرفیت روزانه، با یکای خود جزء (مثلاً متر مکعب تراوه در روز)؛</li>
+<li><span class="math inline">\(G_{0,i}\)</span>: مصرف روزانه‌ای که به تعداد واحدها بستگی ندارد؛</li>
+<li><span class="math inline">\(g_i\)</span>: مصرف هر واحد استریل‌سازی.</li>
+</ul>
+<ol type="1">
+<li>اگر در روز <span class="math inline">\(X\)</span> واحد استریل شود، مصرف جزء <span class="math inline">\(i\)</span> برابر <span class="math inline">\(G_{0,i}+g_iX\)</span> است. فرض این گام: مصرف هر واحد، چه روز خلوت باشد و چه شلوغ، یکسان است.</li>
+<li>مصرف نمی‌تواند از ظرفیت بیشتر باشد: <span class="math inline">\(G_{0,i}+g_iX\le G_i\)</span>.</li>
+<li>نابرابری را برای <span class="math inline">\(X\)</span> حل می‌کنیم. حد جزء <span class="math inline">\(i\)</span>، که آن را <span class="math inline">\(X_i\)</span> می‌نامیم، چنین است:</li>
+</ol>
+<p><span id="eq-ch01-limit"><span class="math display">\[
+X_i=\frac{G_i-G_{0,i}}{g_i}
+\tag{1.5}\]</span></span></p>
+<ol start="4" type="1">
+<li>نابرابری باید برای <strong>همه</strong> اجزا برقرار باشد. تعدادی که از کوچک‌ترین حد بیشتر باشد، دست‌کم یک جزء را از حد می‌گذراند. تعداد برابر با کوچک‌ترین حد، از هیچ کدام نمی‌گذرد. پس:</li>
+</ol>
+<p><span id="eq-ch01-min"><span class="math display">\[
+X_{\max}=\min_i X_i
+\tag{1.6}\]</span></span></p>
+<p>جزئی که کوچک‌ترین <span class="math inline">\(X_i\)</span> را دارد <strong>گلوگاه</strong> (<span class="ltr" dir="ltr">bottleneck</span>) است.</p>
+<p><strong>خواندن رابطه.</strong> اگر ظرفیت جزئی را بزرگ کنید که گلوگاه نیست، کوچک‌ترین حد تغییر نمی‌کند و <span class="math inline">\(X_{\max}\)</span> ثابت می‌ماند. اگر گلوگاه را بزرگ کنید، <span class="math inline">\(X_{\max}\)</span> حداکثر تا دومین حد کوچک بالا می‌رود.</p>
+</section>
+<section id="حد-هر-جزء-در-پروژه" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="حد-هر-جزء-در-پروژه">حد هر جزء در پروژه</h5>
+<p>کارکنان از ساعت ۷ تا ۲۳ کار می‌کنند. یک ساعت صرف آزمون‌های روزانه می‌شود، پس ۹۰۰ دقیقه می‌ماند. گروه طراحی <strong>فرض</strong> کرده است فقط ۸۵ درصد این زمان واقعاً به کار می‌آید؛ بقیه انتظار است. این کسر را بازده زمانی می‌نامیم. فقط دستگاه‌های <strong>کاری</strong> (<span class="ltr" dir="ltr">duty</span>) را می‌شماریم، یعنی آن‌هایی که کار روزانه را انجام می‌دهند. دستگاه ذخیره، که نصب شده ولی برای جانشینی است، در ظرفیت نمی‌آید؛ دلیل آن را در درس خرابی می‌بینید.</p>
+<p>نخست استریل‌کننده‌ها. هر محموله یک دستگاه را ۵۶ دقیقه مشغول می‌کند: ۴۶ دقیقه چرخه و ۱۰ دقیقه بارگیری. هر محموله میانگین ۶٫۸ واحد دارد، پس هر واحد <span class="math inline">\(56/6.8=8.235\)</span> دقیقه می‌خواهد. مصرف ثابت صفر است و <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a> برای چهار دستگاه می‌دهد:</p>
+<p><span class="math display">\[
+X=\frac{4\times900\times0.85}{8.235}=\frac{3060}{8.235}=371.6
+\]</span></p>
+<p>این ۵۶ دقیقه از چرخه نخست طرح است که سه تخلیه هوا دارد: پمپ خلأ سه بار هوا را از محفظه بیرون می‌کشد. پس از سه بار، هنوز هوای زیادی در مرکز بسته می‌ماند (<a href="11-air-removal.html" class="quarto-xref"><span>فصل 11</span></a>). چرخه بازنگری‌شده چهار تخلیه هوا دارد و مرحله تماس آن، یعنی مرحله استریل‌سازی در دمای بالا، ۴ دقیقه و ۱۵ ثانیه است، به جای ۴ دقیقه. ۱۵ ثانیه افزوده برای آن است که همه بسته به دمای استریل‌سازی برسد؛ زمان نگه‌داری در این دما همان ۴ دقیقه می‌ماند. پس چرخه ۴۸٫۷۵ دقیقه و زمان اشغال ۵۸٫۷۵ دقیقه می‌شود (<a href="19-cycles.html" class="quarto-xref"><span>فصل 19</span></a>). عددهای این فصل با چرخه نخست حساب شده‌اند.</p>
+<p>حد جزءهای دیگر را با همین رابطه در <a href="#tbl-ch01-limits" class="quarto-xref">جدول&nbsp;<span>1.3</span></a> ببینید.</p>
+<div id="tbl-ch01-limits" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.3: حد هر جزء از <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a>، بر حسب واحد استریل‌سازی در روز. یکای <span class="math inline">\(G_{0,i}\)</span> همان یکای <span class="math inline">\(G_i\)</span> در سطر خودش است. حدها به نزدیک‌ترین عدد گرد شده‌اند، جز ۴۴۷ که چون پاسخ فصل است رو به پایین گرد شده.
+</figcaption>
+<div aria-describedby="tbl-ch01-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 30%">
+<col style="width: 18%">
+<col style="width: 24%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>جزء</th>
+<th><span class="math inline">\(G_i\)</span> در روز</th>
+<th><span class="math inline">\(G_{0,i}\)</span></th>
+<th><span class="math inline">\(g_i\)</span> برای هر واحد</th>
+<th><span class="math inline">\(X_i\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>۴ استریل‌کننده</td>
+<td>۳۰۶۰ دقیقه</td>
+<td>۰</td>
+<td>۸٫۲۳۵ دقیقه</td>
+<td>۳۷۲</td>
+</tr>
+<tr class="even">
+<td>اسمز معکوس</td>
+<td><span class="math inline">\(1.2\times18=21.60\)</span> متر مکعب تراوه</td>
+<td>۱۶٫۱۸</td>
+<td>۰٫۰۱۲۱۱ متر مکعب</td>
+<td>۴۴۷</td>
+</tr>
+<tr class="odd">
+<td>سختی‌گیر</td>
+<td>۵۵٫۸۹ متر مکعب آب نرم</td>
+<td>۱۷٫۹۹</td>
+<td>۰٫۰۷۹۴۶ متر مکعب</td>
+<td>۴۷۷</td>
+</tr>
+<tr class="even">
+<td>گروه بارگذاری</td>
+<td><span class="math inline">\(900\times0.85=765\)</span> دقیقه</td>
+<td>۰</td>
+<td><span class="math inline">\(10/6.8=1.471\)</span> دقیقه</td>
+<td>۵۲۰</td>
+</tr>
+<tr class="odd">
+<td>۲ مولد بخار</td>
+<td><span class="math inline">\(80\times15=1200\)</span> کیلوگرم</td>
+<td>۶۰٫۲</td>
+<td>۱٫۸۸۵ کیلوگرم</td>
+<td>۶۰۵</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>عددهای دیگر جدول از اینجا آمده‌اند:</p>
+<ul>
+<li><strong>گروه بارگذاری:</strong> میان دو آغاز دست‌کم ۱۰ دقیقه فاصله است، چون یک گروه همه محموله‌ها را در دستگاه‌ها می‌گذارد. این مقدار نخست است. مقدار بازنگری‌شده ۱۴ دقیقه است تا اوج بخار پایین بیاید (<a href="20-fleet.html" class="quarto-xref"><span>فصل 20</span></a>).</li>
+<li><strong>اسمز معکوس:</strong> واحد اسمز معکوس ۱٫۲ متر مکعب تراوه در ساعت می‌دهد و روزی ۱۸ ساعت کار می‌کند. شش ساعت دیگر برای شست‌وشوی فیلتر و غشا، احیای سختی‌گیر و جبران وقفه است. بیشتر مصرف ثابت آن آب دیالیز است؛ درس بعد ۱۶٫۱۸ و مصرف ثابت سختی‌گیر را می‌سازد.</li>
+<li><strong>سختی‌گیر:</strong> ۳۰۰ لیتر رزین دارد، یعنی دانه‌هایی که کلسیم و منیزیم را از آب می‌گیرند. سختی را به جرم هم‌ارز کربنات کلسیم (<span class="math inline">\(\mathrm{CaCO_3}\)</span>) می‌نویسند (<a href="12-water-chemistry.html" class="quarto-xref"><span>فصل 12</span></a>). هر لیتر رزین ۵۰ گرم سختی می‌گیرد و هر متر مکعب آب ۲۶۸٫۴ گرم سختی دارد. با یک احیا در روز: <span class="math inline">\(300\times50/268.4=55.89\)</span> متر مکعب.</li>
+<li><strong>مولدهای بخار:</strong> دو مولد با هم ۸۰ کیلوگرم بر ساعت می‌دهند. در لوله‌ها ۴٫۰ کیلوگرم بر ساعت چگالیده می‌شود، یعنی ۶۰٫۲ کیلوگرم در ۱۵ ساعت. ۱٫۸۸۵ کیلوگرم میانگین است و بخار ژاکت را هم دارد. اگر بخار ژاکت را مصرف ثابت بگیریم، حد ۶۲۷ می‌شود و گلوگاه همان می‌ماند.</li>
+</ul>
+<p>حد اسمز معکوس را با هم حساب کنیم. <span class="math inline">\(g\)</span> را با یک رقم بیشتر می‌نویسیم. پاسخ را رو به پایین به ۴۴۷ واحد کامل گرد می‌کنیم، چون نیم واحد را نمی‌توان استریل کرد:</p>
+<p><span class="math display">\[
+X_{\mathrm{RO}}=\frac{21.60-16.18}{0.012112}=447.5
+\]</span></p>
+</section>
+<section id="دو-دستگاه-تازه-چه-میکنند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="دو-دستگاه-تازه-چه-میکنند">دو دستگاه تازه چه می‌کنند؟</h5>
+<p>با شش دستگاه، حد استریل‌کننده‌ها <span class="math inline">\(6/4\times371.6=557\)</span> می‌شود. عدد فروشنده درست است، ولی فقط برای همان یک میله در <a href="#fig-ch01-limits" class="quarto-xref">شکل&nbsp;<span>1.6</span></a>. کوچک‌ترین حد اکنون ۴۴۷ است:</p>
+<p><span class="math display">\[
+X_{\max}=\min(557,\,447,\,477,\,520,\,605)=447
+\]</span></p>
+<div id="fig-ch01-limits" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-limits.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-limits-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.6: با چهار استریل‌کننده، خود استریل‌کننده‌ها گلوگاه‌اند. با شش دستگاه گلوگاه به اسمز معکوس می‌رود و کل سامانه از ۳۷۲ فقط به ۴۴۷ می‌رسد. حد بخار از جمع روزانه است و اوج‌های کوتاه را نشان نمی‌دهد.
+</figcaption>
+</figure>
+</div>
+<p>پاسخ حدس همین است: پس از استریل‌کننده‌ها، اسمز معکوس زودتر از بقیه به حد خود می‌رسد. افزایش واقعی ۲۰ درصد است، نه ۵۰ درصد. پنج دستگاه به تنهایی برای ۴۶۵ واحد کافی‌اند که از ۴۴۷ بیشتر است. پس با ساعت کار کنونی واحد اسمز معکوس، دستگاه دوم حتی یک واحد نمی‌افزاید.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>ظرفیت سامانه برابر است با کوچک‌ترین حد میان اجزای لازم، وقتی همه حدها با یک یکا نوشته شوند. بزرگ کردن جزئی که گلوگاه نیست، ظرفیت سامانه را تغییر نمی‌دهد.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>گلوگاه را تعریف کنید.</li>
+<li>چرا حدها را میانگین نمی‌گیریم؟</li>
+<li>اگر واحد اسمز معکوس روزی ۱۹ ساعت کار کند، با شش دستگاه گلوگاه کجاست؟ (حد اسمز معکوس ۵۴۷ می‌شود.)</li>
+</ol>
+</div>
+</div>
+<p>واحدی که آب را خالص می‌کند، در اتاق دیگری است و در پیشنهاد فروشنده نامی از آن نیست. چرا ظرفیتش به این زودی تمام شد؟</p>
+</section>
+</section>
+<section id="sec-ch01-e-shared" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="sec-ch01-e-shared"><span class="header-section-number">1.6</span> جزء مشترک: واحد اسمز معکوس برای استریل‌سازی و دیالیز</h2>
+<p>مسئول بخش دیالیز هم درخواستی دارد: ۲۸ ایستگاه به جای ۲۴ ایستگاه. هر ایستگاه، تخت یا صندلی یک بیمار با یک دستگاه دیالیز است و در هر نوبت یک درمان انجام می‌دهد. این درخواست در برگه دیگری ثبت شده است و کسی آن را به استریل‌سازی مربوط نمی‌داند.</p>
+<p>واحد اسمز معکوس یکی است و تراوه آن به هر دو بخش می‌رود. ببینیم مصرف ثابت ۱۶٫۱۸ متر مکعب در جدول درس پیش از چه ساخته شده است.</p>
+<section id="موازنه-تراوه" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="موازنه-تراوه">موازنه تراوه</h5>
+<p>سه مصرف را می‌نویسیم. <span class="math inline">\(X_d\)</span> تعداد درمان‌های دیالیز در روز و <span class="math inline">\(X\)</span> تعداد واحدهای استریل‌سازی است.</p>
+<ol type="1">
+<li>هر درمان، همراه با آبکشی دستگاه، ۱۴۰ لیتر آب دیالیز می‌خواهد. ۳ درصد هم برای هدررفت آب می‌افزاییم: <span class="math inline">\(g_d=1.03\times0.140=0.1442\)</span> متر مکعب.</li>
+<li>گذر دوم ۱۵ درصد خوراک خود را شورابه می‌کند. خوراک آن ۱٫۸۲۳۵ متر مکعب بر ساعت است و روزی معادل ۱۸٫۷۵ ساعت با تمام توان کار می‌کند: <span class="math inline">\(1.8235\times0.15\times18.75=5.13\)</span> متر مکعب. این شورابه به خوراک گذر نخست بازمی‌گردد، ولی پیش از آن یک بار از مخزن تراوه برداشته شده است. سینک‌های شست‌وشوی دستی هم ۰٫۵ متر مکعب می‌خواهند: <span class="math inline">\(G_0=1.03\,(5.13+0.5)=5.80\)</span> متر مکعب.</li>
+<li>هر واحد استریل‌سازی <span class="math inline">\(g=0.01211\)</span> متر مکعب می‌خواهد.</li>
+</ol>
+<p>چرا <span class="math inline">\(G_0\)</span> به تعداد درمان‌ها بستگی ندارد؟ گذر دوم آب را پیوسته در حلقه می‌گرداند و بسیار بیشتر از مصرف می‌سازد: ۲۹ متر مکعب در روز در برابر ۱۰ متر مکعب. مازاد به مخزن بازمی‌گردد. پس چند درمان بیشتر، ساعت کار گذر دوم و شورابه آن را تغییر نمی‌دهد.</p>
+<p>مجموع نباید از ظرفیت <span class="math inline">\(G=21.60\)</span> بیشتر شود:</p>
+<p><span id="eq-ch01-shared"><span class="math display">\[
+G_0+g_d\,X_d+g\,X\le G
+\tag{1.7}\]</span></span></p>
+<p>با ۷۲ درمان (۲۴ ایستگاه، سه نوبت) دو جمله نخست، مصرف ثابت اسمز معکوس در <a href="#tbl-ch01-limits" class="quarto-xref">جدول&nbsp;<span>1.3</span></a> را می‌سازند:</p>
+<p><span class="math display">\[
+G_{0,\mathrm{RO}}=G_0+g_d\,X_d=5.80+0.1442\times72=5.80+10.38=16.18\ \mathrm{m^3}
+\]</span></p>
+<p>سختی‌گیر باید خوراک همین تراوه را بدهد. شورابه گذر دوم خود به خوراک بازمی‌گردد و از آن کم می‌شود: <span class="math inline">\(16.18/0.70-5.129=17.99\)</span> متر مکعب.</p>
+<p>پس مصرف «ثابت» از دید بخش استریل ثابت بود، ولی در واقع به تصمیم بخش دیگری بستگی دارد. در روز طراحی ۲۰٫۶۳ متر مکعب تراوه مصرف می‌شود. دیالیز و گذر دوم <span class="math inline">\(1.03\,(10.08+5.13)/20.63=0.76\)</span>، یعنی ۷۶ درصد از تراوه مصرف‌شده را می‌گیرند.</p>
+</section>
+<section id="هر-درمان-دیالیز-معادل-تراوه-چند-واحد-استریلسازی-است" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="هر-درمان-دیالیز-معادل-تراوه-چند-واحد-استریلسازی-است">هر درمان دیالیز معادل تراوه چند واحد استریل‌سازی است؟</h5>
+<p>وقتی همه ظرفیت مصرف شود، در <a href="#eq-ch01-shared" class="quarto-xref">معادله&nbsp;<span>1.7</span></a> علامت تساوی برقرار است. اگر یک درمان به <span class="math inline">\(X_d\)</span> افزوده شود، <span class="math inline">\(X\)</span> باید به اندازه‌ای کم شود که مجموع ثابت بماند: <span class="math inline">\(g_d+g\,\Delta X=0\)</span>. پس:</p>
+<p><span id="eq-ch01-trade"><span class="math display">\[
+\Delta X=-\frac{g_d}{g}=-\frac{0.1442}{0.01211}=-11.9
+\tag{1.8}\]</span></span></p>
+<p>هر درمان دیالیز به اندازه ۱۲ واحد استریل‌سازی تراوه می‌برد. این، شیب خط حد تراوه در <a href="#fig-ch01-region" class="quarto-xref">شکل&nbsp;<span>1.7</span></a> است.</p>
+<div id="fig-ch01-region" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-region-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-region.svg" class="img-fluid figure-img" style="width:92.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-region-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.7: هر درمان دیالیز بیشتر، حد استریل‌سازی را حدود ۱۲ واحد پایین می‌آورد. هر نقطه درون ناحیه رنگی با چهار استریل‌کننده و واحد اسمز معکوس کنونی شدنی است. دو دایره توخالی نیاز آینده‌اند: با ۷۲ درمان، نیاز تقریباً روی خط حد تراوه است و با ۸۴ درمان از آن بیرون می‌افتد. خط در ۵۲۰ واحد، حد گروه بارگذاری، پایان می‌یابد.
+</figcaption>
+</figure>
+</div>
+<p>چهار ایستگاه تازه در سه نوبت، ۱۲ درمان بیشتر است. از <span class="math inline">\(X_d=84\)</span>:</p>
+<p><span class="math display">\[
+X_{\mathrm{RO}}=\frac{21.60-5.80-0.1442\times84}{0.01211}=305
+\]</span></p>
+<p>این حد، ۳۰۵ واحد، حتی از نیاز کنونی روز طراحی، یعنی ۳۶۷ واحد، کمتر است. تصمیمی که در برگه دیالیز گرفته شود، بخش استریل را حتی بدون اتاق عمل تازه به کمبود می‌رساند. اکنون نیاز ۴۳۴ واحد را بگذارید. حد درمان‌ها:</p>
+<p><span class="math display">\[
+X_d=\frac{21.60-5.80-0.01211\times434.1}{0.1442}=73.1
+\]</span></p>
+<p>یعنی با چهار اتاق عمل تازه، حداکثر ۷۳ درمان در روز شدنی است، فقط یکی بیش از امروز. ظرفیت آزاد واحد اسمز معکوس را نیاز اتاق‌های عمل مصرف کرده است.</p>
+<p><a href="#eq-ch01-shared" class="quarto-xref">معادله&nbsp;<span>1.7</span></a> نمی‌گوید کدام بخش مقدم است. فقط می‌گوید هر دو خواسته با هم ممکن نیستند، مگر آنکه <span class="math inline">\(G\)</span> بزرگ شود. انتخاب میان آن‌ها کار بیمارستان است و باید <strong>پیش از</strong> کمبود نوشته شود.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>وقتی یک جزء چند مصرف‌کننده دارد، مقداری که برای هر مصرف‌کننده می‌ماند به مصرف دیگران بستگی دارد. پس باید مصرف همه را در یک نابرابری نوشت.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>شیب خط حد تراوه چه معنایی دارد؟</li>
+<li>چرا مصرف «ثابت» اسمز معکوس واقعاً ثابت نیست؟</li>
+<li>اگر آب آبکشی هر دستگاه دیالیز کم شود، خط حد تراوه به کدام سو می‌رود؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-f-failure" class="level2" data-number="1.7">
+<h2 data-number="1.7" class="anchored" data-anchor-id="sec-ch01-f-failure"><span class="header-section-number">1.7</span> وقتی یک جزء از کار می‌افتد</h2>
+<p>ساعت ده صبح کابل مشترک پمپ‌های اسمز معکوس می‌سوزد و هر دو پمپ می‌ایستند. همه استریل‌کننده‌ها سالم‌اند. یک ساعت بعد هم کار می‌کنند، چون مخزن تراوه پر بوده است. ولی اگر پمپ‌ها تا شب به کار نیفتند، مخزن خالی می‌شود و دستگاه‌های سالم هم می‌ایستند. پس سالم بودن دستگاه‌ها برای کار بخش کافی نیست.</p>
+<section id="نسبت-زمان-کار-به-کل-زمان" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="نسبت-زمان-کار-به-کل-زمان">نسبت زمان کار به کل زمان</h5>
+<p>جزئی را در نظر بگیرید که به طور میانگین زمان <span class="math inline">\(t_f\)</span> کار می‌کند، خراب می‌شود و در زمان میانگین <span class="math inline">\(t_r\)</span> درست می‌شود. در هر دور، زمان کل <span class="math inline">\(t_f+t_r\)</span> و زمان کار <span class="math inline">\(t_f\)</span> است. نسبت زمان کار به زمان کل را دسترس‌پذیری می‌نامند:</p>
+<p><span id="eq-ch01-avail"><span class="math display">\[
+A_v=\frac{t_f}{t_f+t_r}
+\tag{1.9}\]</span></span></p>
+<p>داده خرابی این کتاب ساختگی است و باید جای خود را به پرونده‌های واقعی بدهد. با <span class="math inline">\(t_f=1500\)</span> و <span class="math inline">\(t_r=24\)</span> ساعت، یک استریل‌کننده <span class="math inline">\(A_v=1500/1524=0.98425\)</span> دارد.</p>
+</section>
+<section id="اجزایی-که-همه-لازماند" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="اجزایی-که-همه-لازماند">اجزایی که همه لازم‌اند</h5>
+<p>کار بخش استریل به پنج مجموعه نیاز دارد: برق، پیش‌تصفیه، اسمز معکوس، مولد بخار و استریل‌کننده‌ها. اگر همه لازم و خرابی‌هایشان مستقل باشد، احتمال سالم بودن همه با هم، حاصل‌ضرب احتمال‌هاست:</p>
+<p><span id="eq-ch01-series"><span class="math display">\[
+A_v=\prod_i A_{v,i}
+\tag{1.10}\]</span></span></p>
+<p>این را آرایش سری می‌نامند، حتی اگر دستگاه‌ها کنار هم ایستاده باشند. هر عامل از ۱ کوچک‌تر است، پس حاصل‌ضرب از کوچک‌ترین عامل هم کوچک‌تر است. اینجا، بر خلاف ظرفیت، کوچک‌ترین عدد کافی نیست: هر جزء <strong>لازم</strong> که افزوده شود، نتیجه را پایین‌تر می‌آورد. برای پروژه (<a href="#fig-ch01-series" class="quarto-xref">شکل&nbsp;<span>1.8</span></a>):</p>
+<p><span class="math display">\[
+A_v=0.99704\times0.99961\times0.99944\times0.99867\times0.99990=0.99467
+\]</span></p>
+<p>پیش‌تصفیه و برق یک خط تنها دارند و عدد آن‌ها از <a href="#eq-ch01-avail" class="quarto-xref">معادله&nbsp;<span>1.9</span></a> می‌آید: <span class="math inline">\(6000/6008=0.99867\)</span> و <span class="math inline">\(500/500.05=0.99990\)</span>. سه مجموعه دیگر دستگاه ذخیره دارند: یک استریل‌کننده از پنج، یک مولد از سه و یک رشته اسمز معکوس از دو. عدد آن‌ها را <a href="33-reliability.html" class="quarto-xref"><span>فصل 33</span></a> با رابطه‌ای مانند <a href="#eq-ch01-spare" class="quarto-xref">معادله&nbsp;<span>1.11</span></a> حساب می‌کند.</p>
+<p>بخش استریل سالی حدود ۳۵۰ روز و روزی ۱۶ ساعت کار می‌کند. زمان کمبود <span class="math inline">\((1-A_v)\times350\times16=30\)</span> ساعت در سال است. کمبود یعنی کمتر از توان کامل، نه توقف کار: با سه دستگاه از چهار، ۷۵ درصد ظرفیت می‌ماند. ذخیره مخزن را هم نشمرده‌ایم، پس ۳۰ ساعت برآوردی محتاطانه است.</p>
+<div id="fig-ch01-series" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-series-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-series.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-series-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.8: کار بخش استریل به پنج مجموعه نیاز دارد. درون مجموعه استریل‌کننده‌ها، دستگاه پنجم جای یک دستگاه خراب را می‌گیرد. دسترس‌پذیری کل از دسترس‌پذیری هر مجموعه کمتر است.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="دستگاه-ذخیره" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="دستگاه-ذخیره">دستگاه ذخیره</h5>
+<p>پروژه پنج استریل‌کننده دارد: چهار دستگاه کاری و یک دستگاه <strong>ذخیره</strong> (<span class="ltr" dir="ltr">standby</span>)، یعنی دستگاهی که نصب شده است ولی در ظرفیت شمرده نمی‌شود. چرا؟ برای هر دستگاه <span class="math inline">\(a=0.98425\)</span> بگیرید.</p>
+<ol type="1">
+<li>بدون دستگاه ذخیره، هر چهار دستگاه باید سالم باشند: <span class="math inline">\(a^4=0.9385\)</span>.</li>
+<li>با پنج دستگاه، دو حالت مجاز است: هر پنج سالم، با احتمال <span class="math inline">\(a^5\)</span>؛ یا درست یکی خراب. دستگاه خراب هر یک از پنج تا می‌تواند باشد:</li>
+</ol>
+<p><span id="eq-ch01-spare"><span class="math display">\[
+A_{v,\,4/5}=a^5+5a^4(1-a)=0.9237+0.0739=0.9976
+\tag{1.11}\]</span></span></p>
+<p>کمبود از ۶٫۲ درصد زمان به ۰٫۲ درصد می‌رسد. عدد ۰٫۹۹۷۰۴ در <a href="#fig-ch01-series" class="quarto-xref">شکل&nbsp;<span>1.8</span></a> کمی کوچک‌تر است، چون <a href="33-reliability.html" class="quarto-xref"><span>فصل 33</span></a> خرابی با علت مشترک را هم در نظر می‌گیرد. گاهی یک علت درون خود مجموعه، مانند خطای مشترک در برنامه کنترل یا اشتباهی تکراری در نگه‌داری، همه دستگاه‌ها را با هم از کار می‌اندازد. افزودن یک دستگاه مشابه در برابر چنین علتی کمک نمی‌کند. قطع بخار در این عدد نیست، چون مولد بخار عامل جداگانه خود را دارد.</p>
+<p>این نتیجه جمله وسوسه‌انگیزی را رد می‌کند: «دستگاه پنجم بیکار است؛ همان را به کار بگیرید.» اگر هر پنج دستگاه لازم باشند، <span class="math inline">\(a^5=0.924\)</span> است. در روزی که هر پنج دستگاه سالم‌اند، ظرفیت بیشتر است، ولی در ۷٫۶ درصد زمان، دستگاه کافی نیست. پس اگر به پنج دستگاه کاری نیاز داریم، باید شش دستگاه داشته باشیم. آن‌گاه مانند <a href="#eq-ch01-spare" class="quarto-xref">معادله&nbsp;<span>1.11</span></a>، <span class="math inline">\(a^6+6a^5(1-a)=0.9964\)</span> است.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>دسترس‌پذیری اجزای لازم در هم ضرب می‌شود، پس دسترس‌پذیری سامانه از دسترس‌پذیری هر یک از آن‌ها کمتر است. دستگاه ذخیره در ظرفیت شمرده نمی‌شود؛ وقتی دستگاهی خراب شود، جای آن را می‌گیرد.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>دستگاه ذخیره چیست؟</li>
+<li>چرا دسترس‌پذیری سامانه از کوچک‌ترین جزء هم کمتر است، ولی ظرفیت با کوچک‌ترین حد برابر است؟</li>
+<li>زمان تعمیر پمپ آب نصف می‌شود. کدام کمیت در <a href="#eq-ch01-avail" class="quarto-xref">معادله&nbsp;<span>1.9</span></a> تغییر می‌کند؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-g-life-cycle" class="level2" data-number="1.8">
+<h2 data-number="1.8" class="anchored" data-anchor-id="sec-ch01-g-life-cycle"><span class="header-section-number">1.8</span> چرخه عمر: از نیازمندی تا برچیدن</h2>
+<p>نامه چهار اتاق عمل تازه امروز رسید، وقتی هنوز فقط کاغذ در کار است. اگر همین نامه یک سال دیگر می‌رسید، لوله‌ها جوش خورده و دیوارها بسته بودند. نیاز همان نیاز است؛ چرا هزینه پاسخ به آن فرق می‌کند؟</p>
+<section id="یازده-مرحله" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="یازده-مرحله">یازده مرحله</h5>
+<p><strong>چرخه عمر</strong> (<span class="ltr" dir="ltr">life cycle</span>) همه مرحله‌هایی است که یک سامانه از نخستین نیاز تا کنار گذاشتن می‌گذراند (<a href="#fig-ch01-stages" class="quarto-xref">شکل&nbsp;<span>1.9</span></a>). آغاز آن <strong>نیازمندی</strong> (<span class="ltr" dir="ltr">requirement</span>) است: جمله‌ای درباره کاری که سامانه باید انجام دهد، که بتوان درستی آن را اندازه گرفت. «بخش استریل قوی» نیازمندی نیست. «۴۳۴ واحد در روز طراحی، با یک استریل‌کننده خراب» نیازمندی است.</p>
+<div id="fig-ch01-stages" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ch01-stages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/ch01-stages.svg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ch01-stages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;1.9: هر مرحله بر مدرک مرحله پیش تکیه می‌کند. هر تغییر در زمان بهره‌برداری باید دوباره از نیازمندی بررسی شود، نه فقط در دستگاهی که عوض می‌شود.
+</figcaption>
+</figure>
+</div>
+<p>مسئولیت‌های بیمارستان نمونه در <a href="#tbl-ch01-duty" class="quarto-xref">جدول&nbsp;<span>1.4</span></a> آمده است. در هر سطر فقط یک نفر یا گروه <strong>پاسخ‌گو</strong> است، یعنی کسی که باید حاصل آن مرحله را تحویل دهد. مرز اتصال دو مسئول داشت، چون دو کار جداست: تحویل دادن و تحویل گرفتن. ولی اگر برای یک حاصل دو پاسخ‌گو بنویسید، هر کدام منتظر دیگری می‌ماند.</p>
+<div id="tbl-ch01-duty" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-duty-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.4: جدول مسئولیت در چرخه عمر بیمارستان نمونه. تقسیم کار، پیشنهاد آموزشی است؛ قرارداد و قانون محل بر آن مقدم‌اند.
+</figcaption>
+<div aria-describedby="tbl-ch01-duty-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 30%">
+<col style="width: 18%">
+<col style="width: 27%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>مرحله</th>
+<th>حاصل نوشته‌شده</th>
+<th>پاسخ‌گو</th>
+<th>همکار یا تأییدکننده</th>
+<th>فصل</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>نیازمندی</td>
+<td>مبنای طراحی</td>
+<td>بیمارستان</td>
+<td>گروه طراحی</td>
+<td>۱۵ تا ۱۷</td>
+</tr>
+<tr class="even">
+<td>انتخاب طرح</td>
+<td>مقایسه گزینه‌ها، مرزهای اتصال</td>
+<td>گروه طراحی</td>
+<td>بیمارستان</td>
+<td>۱۸</td>
+</tr>
+<tr class="odd">
+<td>طراحی</td>
+<td>محاسبه، نقشه، مشخصات فنی</td>
+<td>گروه طراحی</td>
+<td>بازبین مستقل</td>
+<td>۱۹ تا ۳۵</td>
+</tr>
+<tr class="even">
+<td>خرید</td>
+<td>قرارداد، برنامه بازرسی</td>
+<td>بیمارستان</td>
+<td>گروه طراحی</td>
+<td>۳۸</td>
+</tr>
+<tr class="odd">
+<td>ساخت تجهیزات</td>
+<td>دستگاه، گواهی مواد و جوش</td>
+<td>سازنده</td>
+<td>نهاد بازرسی</td>
+<td>۳۴ تا ۳۸</td>
+</tr>
+<tr class="even">
+<td>نصب</td>
+<td>نقشه چون‌ساخت</td>
+<td>پیمانکار نصب</td>
+<td>تأسیسات بیمارستان</td>
+<td>۳۹</td>
+</tr>
+<tr class="odd">
+<td>راه‌اندازی</td>
+<td>نتیجه آزمون‌ها</td>
+<td>پیمانکار نصب</td>
+<td>گروه طراحی، سازنده</td>
+<td>۴۰</td>
+</tr>
+<tr class="even">
+<td>اعتبارسنجی</td>
+<td>مدرک کارایی فرایند</td>
+<td>بیمارستان</td>
+<td>گروه صلاحیت‌دار آزمون</td>
+<td>۴۱</td>
+</tr>
+<tr class="odd">
+<td>بهره‌برداری</td>
+<td>پرونده چرخه و نگه‌داری</td>
+<td>بیمارستان</td>
+<td>سازنده</td>
+<td>۴۲ و ۴۳</td>
+</tr>
+<tr class="even">
+<td>تغییر</td>
+<td>درخواست و ارزیابی تغییر</td>
+<td>بیمارستان</td>
+<td>گروه طراحی</td>
+<td>۴۴</td>
+</tr>
+<tr class="odd">
+<td>برچیدن</td>
+<td>مدرک برچیدن ایمن</td>
+<td>بیمارستان</td>
+<td>پیمانکار</td>
+<td>۴۴</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="چرا-اصلاح-دیر-گران-است" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-اصلاح-دیر-گران-است">چرا اصلاح دیر گران است؟</h5>
+<p>فرض کنید اشتباهی در نیازمندی، یعنی مرحله ۱، باشد و در مرحله <span class="math inline">\(k\)</span> پیدا شود. هزینه اصلاح دو بخش دارد: اصلاح خود مدرک، <span class="math inline">\(C_1\)</span>، و دوباره انجام دادن کاری که در مرحله‌های ۲ تا <span class="math inline">\(k-1\)</span> بر آن تکیه کرده است. <span class="math inline">\(W_j\)</span> هزینه مرحله <span class="math inline">\(j\)</span>، با همان یکای <span class="math inline">\(C_1\)</span>، و <span class="math inline">\(r_j\)</span> کسری از کار آن مرحله است که باید دوباره انجام شود:</p>
+<p><span id="eq-ch01-rework"><span class="math display">\[
+C_k=C_1+\sum_{j=2}^{k-1} r_j\,W_j
+\tag{1.12}\]</span></span></p>
+<p>این یک مدل حسابداری است، نه قانون طبیعت. <span class="math inline">\(r_j\)</span> را به مرحله کشف وابسته نگرفته‌ایم. با این فرض، جهت تغییر روشن است: هر مرحله یک جمله به مجموع می‌افزاید و جمله‌ها منفی نیستند، پس با پیش رفتن مرحله‌ها <span class="math inline">\(C_k\)</span> کم نمی‌شود. یک نمونه ساختگی: هزینه اصلاح مدرک را ۱ بگیرید. اگر تا پایان ساخت ۱۰۰ برابر آن کار شده باشد و ۱۵ درصد آن باید تکرار شود، <span class="math inline">\(C_k=1+0.15\times100=16\)</span> است.</p>
+<p>اندازه واقعی چقدر است؟ پژوهشی در ناسا نسبت هزینه اصلاح اشتباه نیازمندی را برای سامانه‌های سخت‌افزاری و نرم‌افزاری با سه روش برآورد کرده است <span class="citation" data-cites="stecklein2010">(<a href="#ref-stecklein2010" role="doc-biblioref">Stecklein و همکاران 2004</a>)</span>:</p>
+<div id="tbl-ch01-error-cost" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-error-cost-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.5: هزینه اصلاح اشتباهی در نیازمندی، بر حسب مرحله‌ای که پیدا می‌شود. گستره‌ها از هواپیما و فضاپیما به دست آمده‌اند، نه از بیمارستان. عدد ۱۵۰۰ به ماهواره‌ای فرضی مربوط است که پس از پرتاب تعمیر نمی‌شود.
+</figcaption>
+<div aria-describedby="tbl-ch01-error-cost-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>مرحله کشف</th>
+<th>هزینه نسبت به مرحله نیازمندی</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>نیازمندی</td>
+<td>۱</td>
+</tr>
+<tr class="even">
+<td>طراحی</td>
+<td>۳ تا ۸</td>
+</tr>
+<tr class="odd">
+<td>ساخت</td>
+<td>۷ تا ۱۶</td>
+</tr>
+<tr class="even">
+<td>یکپارچه‌سازی و آزمون</td>
+<td>۲۱ تا ۷۸</td>
+</tr>
+<tr class="odd">
+<td>بهره‌برداری</td>
+<td>۲۹ تا بیش از ۱۵۰۰</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>روند این جدول برای ما مفید است، نه خود عددها. استریل‌کننده را، بر خلاف ماهواره، می‌توان تعمیر کرد. ولی اگر نیاز آب دیالیز پس از نصب معلوم شود، پمپ، غشا، لوله و کف‌سازی با هم تغییر می‌کنند.</p>
+</section>
+<section id="تغییر" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="تغییر">تغییر</h5>
+<p>به همین دلیل پس از تأیید مبنای طراحی، کسی عددی را در نقشه خود به‌تنهایی عوض نمی‌کند. <strong>کنترل تغییر</strong> (<span class="ltr" dir="ltr">change control</span>) یعنی هر تغییر پیش از اجرا نوشته شود، اثر آن بر همه مرزهای اتصال بررسی شود و پاسخ‌گوی همان مرحله آن را بپذیرد. درخواست چهار ایستگاه دیالیز نمونه روشن آن است: تغییر در یک برگه، کمبود در بخش دیگر.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>هر مرحله بر مدرک مرحله‌های پیش ساخته می‌شود. پس اشتباهی که دیرتر پیدا شود، کار بیشتری را باطل می‌کند و هر تغییر باید تا نیازمندی دنبال شود.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>یک نیازمندی درست چه ویژگی‌ای دارد؟</li>
+<li>چرا <span class="math inline">\(C_k\)</span> در <a href="#eq-ch01-rework" class="quarto-xref">معادله&nbsp;<span>1.12</span></a> با پیش رفتن مرحله‌ها کم نمی‌شود؟</li>
+<li>پس از نصب، سازنده غشایی از نوع دیگر پیشنهاد می‌کند. کدام مرزهای اتصال <a href="#tbl-ch01-interfaces" class="quarto-xref">جدول&nbsp;<span>1.2</span></a> را باید دوباره بررسی کرد؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-h-levels" class="level2" data-number="1.9">
+<h2 data-number="1.9" class="anchored" data-anchor-id="sec-ch01-h-levels"><span class="header-section-number">1.9</span> از محاسبه تا تأیید: این کتاب تا کدام سطح پیش می‌رود؟</h2>
+<p>ابراهیم دیواره استریل‌کننده را حساب کرده است: ورق ۸ میلی‌متر برای محفظه‌ای به قطر ۹۵۰ میلی‌متر. نقشه هم آماده است. کارگاه تلفن می‌زند: «ورق را ببریم؟»</p>
+<p>محاسبه درست، برای بریدن ورق کافی نیست. پنج پرسش جدا باید پاسخ داشته باشند و پاسخ هر کدام با شخص یا نهاد دیگری است:</p>
+<div id="tbl-ch01-levels" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-levels-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.6: پنج سطح کار. تأیید یک سطح، سطح دیگر را ثابت نمی‌کند.
+</figcaption>
+<div aria-describedby="tbl-ch01-levels-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 33%">
+<col style="width: 26%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>سطح</th>
+<th>پرسشی که پاسخ می‌دهد</th>
+<th>چه کسی تأیید می‌کند</th>
+<th>در این کتاب</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>طراحی مرجع</td>
+<td>آیا این طرح معقول است و اندازه‌ها حدوداً چقدرند؟</td>
+<td>گروه طراحی</td>
+<td>کامل</td>
+</tr>
+<tr class="even">
+<td>طراحی تفصیلی</td>
+<td>هر قطعه، پیچ و سیم دقیقاً چیست؟</td>
+<td>مهندس مسئول هر رشته</td>
+<td>فقط برای چند نمونه</td>
+</tr>
+<tr class="odd">
+<td>طراحی تأییدشده تجهیز تحت فشار</td>
+<td>آیا بدنه بر پایه مقررات ایمن است؟</td>
+<td>سازنده و نهاد صلاحیت‌دار</td>
+<td>انجام نمی‌شود</td>
+</tr>
+<tr class="even">
+<td>نقشه ساختمانی تأییدشده</td>
+<td>آیا در این ساختمان می‌توان آن را ساخت؟</td>
+<td>مسئول قانونی ساختمان</td>
+<td>انجام نمی‌شود</td>
+</tr>
+<tr class="odd">
+<td>فرایند اعتبارسنجی‌شده</td>
+<td>آیا این دستگاه، این محموله را استریل می‌کند؟</td>
+<td>بیمارستان با آزمون در محل</td>
+<td>فقط روش آن</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>طراحی مرجع</strong> (<span class="ltr" dir="ltr">reference design</span>) طرحی کامل و سازگار است که روش و اندازه‌ها را نشان می‌دهد، ولی برای یک محل و یک سازنده نهایی نشده است. این کتاب یک طراحی مرجع می‌سازد. <strong>طراحی تفصیلی</strong> (<span class="ltr" dir="ltr">detailed design</span>) همه چیزی را معین می‌کند که کارگاه و پیمانکار لازم دارند.</p>
+<section id="چرا-تجهیز-تحت-فشار-جداست" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="چرا-تجهیز-تحت-فشار-جداست">چرا تجهیز تحت فشار جداست؟</h5>
+<p>بخار و گاز فشرده انرژی ذخیره می‌کنند. اگر بدنه بشکند، این انرژی یکباره آزاد می‌شود. مقیاس این انرژی از یکاها پیداست. فشار، نیرو بر سطح است و حجم، سطح ضرب در طول. پس فشار ضرب در حجم، نیرو ضرب در طول، یعنی انرژی است:</p>
+<p><span id="eq-ch01-pv"><span class="math display">\[
+E_s\sim P_g\,V,\qquad \mathrm{kPa}\times\mathrm{L}=\mathrm{J}
+\tag{1.13}\]</span></span></p>
+<p><span class="math inline">\(P_g\)</span> فشار نسبی، یعنی فشار بالاتر از جو، و <span class="math inline">\(V\)</span> حجم داخلی است. نشانه <span class="math inline">\(\sim\)</span> یعنی این مرتبه بزرگی است، نه انرژی دقیق انفجار؛ آبی که با بخار در تعادل است می‌تواند انرژی بسیار بیشتری آزاد کند.</p>
+<p>مقررات هم از همین حاصل‌ضرب استفاده می‌کند. رهنمود تجهیزات تحت فشار اتحادیه اروپا برای مخزن بخار آب دو شرط می‌گذارد: حجم بیشتر از ۱ لیتر، و حاصل‌ضرب بیشترین فشار مجاز (نسبی) و حجم بیشتر از ۵ کیلوژول. مخزنی که هر دو شرط را دارد، باید نیازهای اصلی ایمنی رهنمود را برآورده کند. سازنده آن هم باید مدرک فنی و ارزیابی انطباق داشته باشد <span class="citation" data-cites="ped2014">(<a href="#ref-ped2014" role="doc-biblioref">European Parliament and Council 2014</a>)</span>. متن رهنمود این آستانه را <span class="math inline">\(50\ \mathrm{bar\,L}\)</span> نوشته است و هر <span class="math inline">\(\mathrm{bar\,L}\)</span> برابر ۱۰۰ ژول است. مولد بخار قاعده جداگانه‌ای دارد: اگر بالای ۱۱۰ درجه سلسیوس کار کند و خطر داغ شدن بیش از حد داشته باشد، حجم بیشتر از ۲ لیتر کافی است. محفظه ما قطر ۹۵۰ و طول ۱۳۵۰ میلی‌متر دارد، یعنی ۹۵۷ لیتر. فشار طراحی آن <span class="math inline">\(0.3\ \mathrm{MPa}\)</span> نسبی است:</p>
+<p><span class="math display">\[
+P_gV=300\ \mathrm{kPa}\times957\ \mathrm L=287\ \mathrm{kJ}
+\]</span></p>
+<p>این مقدار ۵۷ برابر آن آستانه است. پس، دست‌کم در بازار اروپا، چنین محفظه‌ای با محاسبه یک کتاب ساخته نمی‌شود. مقررات جاری افغانستان و ایران را برای این فصل باز نکرده‌ایم: <strong>وارسی نشده</strong>. <a href="17-design-basis.html" class="quarto-xref"><span>فصل 17</span></a> این موضوع را دنبال می‌کند.</p>
+<p>پاسخ ابراهیم به کارگاه: «نه. این عدد برای طراحی مرجع است. تنش مجاز، روش جوش و بازرسی باید بر پایه مقررات و به دست شخص صلاحیت‌دار تأیید شود.»</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>محدوده ادعاهای این کتاب
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>هیچ نتیجه این کتاب نمی‌گوید دستگاه، چرخه یا آب برای بیمار آماده یا تأییدشده است.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>معقول بودن طرح، کامل بودن جزئیات، ایمنی بدنه، اجازه ساخت در ساختمان و استریل شدن محموله، پنج ادعای جدا هستند. هر کدام مدرک و تأییدکننده خود را دارد.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>طراحی مرجع با طراحی تفصیلی چه فرقی دارد؟</li>
+<li>چرا فشار ضرب در حجم معیار خطر است، نه فشار به تنهایی؟</li>
+<li>دستگاهی گواهی کامل تجهیز تحت فشار دارد. آیا می‌توان گفت محموله را استریل می‌کند؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-i-decision" class="level2" data-number="1.10">
+<h2 data-number="1.10" class="anchored" data-anchor-id="sec-ch01-i-decision"><span class="header-section-number">1.10</span> تصمیم سفارش: اوج بخار و کمبود مخزن که جمع روزانه نشان نمی‌دهد</h2>
+<p>برگه سفارش باز است. نیاز از کجا آمد و پاسخ چیست؟</p>
+<section id="نیاز" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="نیاز">نیاز</h5>
+<p>چهار اتاق عمل، هر کدام با روزی ۴ عمل و هر عمل با ۲٫۵ واحد، امروز در یک روز میانگین ۴۰ واحد نیاز دارند. طرح باید برای شلوغ‌ترین روز ده سال بعد کافی باشد. پس سه ضریب در آن ضرب می‌شود که هر سه فرض طرح‌اند. با رشد سالی ۲ درصد، ضریب رشد <span class="math inline">\(f_g=1.02^{10}=1.219\)</span> است. ضریب روز اوج، یعنی نسبت روز شلوغ به روز میانگین، <span class="math inline">\(f_p=1.25\)</span> و ضریب ذخیره اضطراری <span class="math inline">\(f_r=1.1\)</span> است. هر ضریب بر عدد پیش از خود اثر می‌گذارد، پس ضرب می‌شوند:</p>
+<p><span id="eq-ch01-need"><span class="math display">\[
+X_n=n_r\,n_c\,n_u\,f_g\,f_p\,f_r=4\times4\times2.5\times1.219\times1.25\times1.1=67
+\tag{1.14}\]</span></span></p>
+<p><span class="math inline">\(X_n\)</span> نیاز تازه، <span class="math inline">\(n_r\)</span> تعداد اتاق‌ها، <span class="math inline">\(n_c\)</span> عمل هر اتاق در روز و <span class="math inline">\(n_u\)</span> واحد استریل‌سازی برای هر عمل است. نیاز کل <span class="math inline">\(367+67=434\)</span> واحد در روز طراحی است.</p>
+</section>
+<section id="پاسخ-از-جمع-روزانه" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="پاسخ-از-جمع-روزانه">پاسخ از جمع روزانه</h5>
+<div id="tbl-ch01-options" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-options-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.7: ظرفیت سامانه از <a href="#eq-ch01-min" class="quarto-xref">معادله&nbsp;<span>1.6</span></a> با ۷۲ درمان دیالیز در روز و بازده زمانی ۰٫۸۵.
+</figcaption>
+<div aria-describedby="tbl-ch01-options-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 23%">
+<col style="width: 20%">
+<col style="width: 19%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>دستگاه‌های کاری</th>
+<th>حد استریل‌کننده‌ها</th>
+<th>کوچک‌ترین حد</th>
+<th>گلوگاه</th>
+<th>آیا برای ۴۳۴ واحد کافی است؟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>۴</td>
+<td>۳۷۲</td>
+<td>۳۷۲</td>
+<td>استریل‌کننده</td>
+<td>نه</td>
+</tr>
+<tr class="even">
+<td>۵</td>
+<td>۴۶۵</td>
+<td>۴۴۷</td>
+<td>اسمز معکوس</td>
+<td>بله، با ۳ درصد ذخیره</td>
+</tr>
+<tr class="odd">
+<td>۶</td>
+<td>۵۵۷</td>
+<td>۴۴۷</td>
+<td>اسمز معکوس</td>
+<td>بله، با همان ۳ درصد</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>با بازده زمانی ۰٫۸۵، دستگاه نخست لازم است و دستگاه دوم چیزی نمی‌افزاید. این پاسخ سه شرط دارد.</p>
+<p><strong>شرط نخست، ۰٫۸۵ است.</strong> بدون هیچ انتظاری، حد چهار دستگاه <span class="math inline">\(3600/8.235=437\)</span> واحد است. پس آن‌ها هم برای ۴۳۴ واحد کافی‌اند، اگر ۹۹ درصد زمان به کار آید. دستگاه پنجم برای تأخیر و انتظار جا باز می‌کند، نه برای روزی که همه چیز بی‌نقص است.</p>
+<p><strong>شرط دوم، زمان است.</strong> نیازی که گفتیم ده سال بعد می‌رسد. بیمارستان امروز در روز میانگین ۲۱۹ واحد نیاز دارد. با چهار اتاق تازه و بدون رشد، روز شلوغ با ذخیره اضطراری چنین است:</p>
+<p><span class="math display">\[
+(219+40)\times1.25\times1.1=356\ \text{واحد}
+\]</span></p>
+<p>با چرخه نخست، چهار دستگاه برای این روز کافی‌اند. با رشد سالی ۲ درصد، نیاز پس از حدود دو سال از ۳۷۲ می‌گذرد.</p>
+<p><strong>شرط سوم، آبکشی است.</strong> ذخیره ۳ درصدی کوچک است. اگر هر واحد به جای ۱۰ لیتر ۱۰٫۵ لیتر بخواهد، تراوه آن <span class="math inline">\(1.03\,(10.5+1.759)=12.63\)</span> لیتر و حد اسمز معکوس <span class="math inline">\((21.60-16.18)/0.01263=429\)</span> واحد می‌شود. این کمتر از ۴۳۴ است.</p>
+<p>ولی آیا «برای جمع روز کافی است» یعنی «برای هر ساعت کافی است»؟</p>
+</section>
+<section id="جمع-روزانه-شرط-لازم-است-نه-کافی" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="جمع-روزانه-شرط-لازم-است-نه-کافی">جمع روزانه شرط لازم است، نه کافی</h5>
+<p>اگر مصرف روز از ظرفیت روز بیشتر باشد، طرح حتماً شکست می‌خورد. عکس آن درست نیست. مصرف می‌تواند در روز کم و در یک ربع ساعت زیاد باشد.</p>
+<p><strong>بخار.</strong> هر استریل‌کننده در مدت <span class="math inline">\(t_o=56\)</span> دقیقه اشغال، <span class="math inline">\(m_s=12.82\)</span> کیلوگرم بخار می‌گیرد. در ساعت‌های شلوغ، <span class="math inline">\(n_s\)</span> دستگاه بی‌وقفه کار می‌کنند و <span class="math inline">\(\dot m_l=4.0\ \mathrm{kg/h}\)</span> بخار هم در لوله‌ها چگالیده می‌شود. دبی میانگین این ساعت‌ها، <span class="math inline">\(\bar{\dot m}\)</span>، چنین است:</p>
+<p><span id="eq-ch01-steam"><span class="math display">\[
+\bar{\dot m}=n_s\,\frac{m_s}{t_o}+\dot m_l=5\times\frac{12.82}{56/60}+4.0=68.7+4.0=72.7\ \mathrm{kg/h}
+\tag{1.15}\]</span></span></p>
+<p>رابطه تا وقتی درست است که فاصله آغازها، <span class="math inline">\(t_o/n_s\)</span>، از ۱۰ دقیقه کمتر نشود؛ با پنج دستگاه ۱۱٫۲ دقیقه است. میانگین کل روز کمتر است: با ۴۳۴ واحد در ۱۵ ساعت، <span class="math inline">\((434/6.8)\times12.82/15+4.0=58.6\ \mathrm{kg/h}\)</span>.</p>
+<p>این دبی‌ها را با دو حد می‌سنجیم. حد نخست، <strong>ظرفیت</strong> دو مولد، ۸۰ کیلوگرم بر ساعت است و باید بخار لوله‌ها را هم بدهد. حد دوم، <strong>حاشیه طرح</strong> است. گروه طراحی می‌خواهد ظرفیت مولدها دست‌کم ۲۰ درصد بیشتر از اوج مصرف دستگاه‌ها باشد تا بخار لوله‌ها، رطوبت بخار و فرسودگی را بپوشاند. پس اوج دستگاه‌ها نباید از <span class="math inline">\(80/1.2=66.7\)</span> بگذرد. میانگین ساعت‌های شلوغ، ۶۸٫۷، از همین حد گذشته است.</p>
+<p>اوج از میانگین هم بلندتر است، چون هر دستگاه بخار را در چند نوبت کوتاه می‌گیرد و نوبت‌ها گاه هم‌زمان می‌شوند. برنامه دقیقه‌به‌دقیقه پروژه، بالاترین میانگین پانزده‌دقیقه‌ای را می‌دهد:</p>
+<div id="tbl-ch01-peaks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-peaks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.8: اوج پانزده‌دقیقه‌ای بخار، بر حسب کیلوگرم بر ساعت، و پایان کار، برای تعداد دستگاه و فاصله آغازها. اوج‌ها و ساعت‌ها را برنامه‌ای داده است که هیچ تأخیری ندارد. حد گروه بارگذاری از <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a> با بازده زمانی ۰٫۸۵ است.
+</figcaption>
+<div aria-describedby="tbl-ch01-peaks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 13%">
+<col style="width: 15%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>دستگاه کاری؛ واحد در روز</th>
+<th>فاصله دو آغاز (دقیقه)</th>
+<th>حد گروه بارگذاری</th>
+<th>اوج بخار دستگاه‌ها (حد ۶۶٫۷)</th>
+<th>اوج با بخار لوله‌ها (حد ۸۰)</th>
+<th>خروج آخرین محموله</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>۴؛ ۳۶۷ (طرح کنونی)</td>
+<td>۱۰</td>
+<td>۵۲۰</td>
+<td>۶۱٫۱</td>
+<td>۶۵٫۲</td>
+<td>۲۳:۵۵</td>
+</tr>
+<tr class="even">
+<td>۴؛ ۴۳۴</td>
+<td>۱۰</td>
+<td>۵۲۰</td>
+<td>۶۹٫۵</td>
+<td>۷۳٫۵</td>
+<td>۰۰:۲۱</td>
+</tr>
+<tr class="odd">
+<td>۵؛ ۴۳۴</td>
+<td>۱۰</td>
+<td>۵۲۰</td>
+<td>۸۵٫۷</td>
+<td>۸۹٫۷</td>
+<td>۲۳:۵۵</td>
+</tr>
+<tr class="even">
+<td>۵؛ ۴۳۴</td>
+<td>۱۲</td>
+<td>۴۳۳</td>
+<td>۷۸٫۴</td>
+<td>۸۲٫۴</td>
+<td>۲۳:۵۵</td>
+</tr>
+<tr class="odd">
+<td>۵؛ ۴۳۴</td>
+<td>۱۳</td>
+<td>۴۰۰</td>
+<td>۷۴٫۸</td>
+<td>۷۸٫۸</td>
+<td>۲۳:۵۵</td>
+</tr>
+<tr class="even">
+<td>۵؛ ۴۳۴</td>
+<td>۱۴</td>
+<td>۳۷۲</td>
+<td>۶۲٫۸</td>
+<td>۶۶٫۸</td>
+<td>۰۰:۲۲</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>با پنج دستگاه و فاصله ۱۰ دقیقه، اوج از هر دو حد می‌گذرد. این هنوز به معنای کمبود بخار نیست. وقتی مصرف از ظرفیت بیشتر شود، آب داغ مولد کمی بخار اضافی می‌دهد. برنامه می‌گوید در بدترین زمان ۳٫۳ کیلوگرم از این بخار لازم است و <a href="23-steam-generation.html" class="quarto-xref"><span>فصل 23</span></a> حد آن را ۴٫۶ کیلوگرم حساب می‌کند. پس دستگاه‌ها بخار می‌گیرند، ولی حاشیه طرح از میان رفته است. دبی شلوغ‌ترین دقیقه هم از ۱۴۸ به ۲۰۴ کیلوگرم بر ساعت می‌رسد، در حالی که خط اصلی بخار در طرح نخست برای ۱۴۸ اندازه شده است (<a href="25-steam-distribution.html" class="quarto-xref"><span>فصل 25</span></a>).</p>
+<p>فاصله ۱۴ دقیقه هر دو اوج را پایین می‌آورد، ولی مزیت دستگاه پنجم را هم از میان می‌برد. با این فاصله در هر لحظه فقط <span class="math inline">\(56/14=4\)</span> دستگاه مشغول‌اند. چهار دستگاه هم با همین فاصله در همین ساعت تمام می‌کنند. با ۱۲ و ۱۳ دقیقه هم حد گروه بارگذاری از ۴۳۴ کمتر است، پس این دو سطر فقط در روزی بی‌تأخیر شدنی‌اند.</p>
+<p>همه ساعت‌های ستون آخر پس از پایان نوبت کار، ساعت ۲۳، هستند. حتی طرح کنونی ۵۵ دقیقه کار پس از نوبت دارد؛ <a href="20-fleet.html" class="quarto-xref"><span>فصل 20</span></a> به این ضعف بازمی‌گردد. با شش دستگاه هم آخرین محموله ۲۳:۵۵ بیرون می‌آید، زیرا بسته‌ها تا ساعت ۲۳ از راه می‌رسند. دستگاه بیشتر، ابزاری را که نرسیده استریل نمی‌کند.</p>
+<p><strong>مخزن.</strong> در ساعت‌های شلوغ، مصرف تراوه از ۱٫۲ متر مکعب بر ساعت بیشتر است و مخزن این کمبود را جبران می‌کند. مخزن دو حجم می‌خواهد:</p>
+<ul>
+<li><span class="math inline">\(V_b\)</span> بزرگ‌ترین کمبود انباشته است. ساعت به ساعت، مصرف منهای تولید را جمع می‌زنیم و هر جا مخزن پر شد از صفر آغاز می‌کنیم. با ۴۳۴ واحد، ۲٫۴۹ متر مکعب است.</li>
+<li><span class="math inline">\(V_r\)</span> بزرگ‌ترین مصرف چهار ساعت پیاپی است، چون گروه طراحی می‌خواهد مخزن ۴ ساعت بدون واحد اسمز معکوس کافی باشد. با ۴۳۴ واحد، ۶٫۲۰ متر مکعب است، یعنی میانگین ۱٫۵۵ متر مکعب بر ساعت.</li>
+</ul>
+<p><a href="30-storage-and-loops.html" class="quarto-xref"><span>فصل 30</span></a> هر دو را ساعت به ساعت حساب می‌کند. شرط چنین است:</p>
+<p><span id="eq-ch01-tank"><span class="math display">\[
+V_b+V_r\le V_u:\qquad 2.49+6.20=8.69&gt;8.50\ \mathrm{m^3}
+\tag{1.16}\]</span></span></p>
+<p>حجم قابل برداشت مخزن، <span class="math inline">\(V_u\)</span>، برای این دو کمی کم است. ذخیره طرح کنونی <span class="math inline">\(4\times(8.50-1.76)/5.90=4.6\)</span> ساعت است. با ۴۳۴ واحد به <span class="math inline">\(4\times(8.50-2.49)/6.20=3.9\)</span> ساعت می‌رسد، یعنی کمی کمتر از ۴ ساعتی که خواسته بودیم. بیمارستان می‌تواند این را بپذیرد، ولی باید آگاهانه بپذیرد.</p>
+</section>
+<section id="آنچه-گروه-طراحی-مینویسد" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="آنچه-گروه-طراحی-مینویسد">آنچه گروه طراحی می‌نویسد</h5>
+<ol type="1">
+<li>دو دستگاه نخرید. برای جمع روز، یک دستگاه کافی است: پنج دستگاه کاری و یک دستگاه ذخیره، در مجموع شش دستگاه نصب‌شده. این پاسخ برای فاصله آغاز ۱۰ دقیقه است. با فاصله بازنگری‌شده ۱۴ دقیقه، حد گروه بارگذاری ۳۷۲ واحد است و هیچ تعداد دستگاه به ۴۳۴ نمی‌رسد (<a href="#tbl-ch01-peaks" class="quarto-xref">جدول&nbsp;<span>1.8</span></a>). پس پیش از سفارش باید فاصله آغازها و ظرفیت بخار با هم انتخاب شوند.</li>
+<li>جای دستگاه، لوله و برق آن را اکنون بسازید. زمان خرید را رشد اندازه‌گیری‌شده تعیین می‌کند؛ با رشد فرضی و چرخه نخست، حدود دو سال پس از باز شدن اتاق‌ها. با چرخه بازنگری‌شده این مهلت از میان می‌رود (<a href="#sec-ch01-scope" class="quarto-xref"><span>بخش 1.17</span></a>).</li>
+<li>پیش از امضا سه چیز بررسی شود: بازده زمانی واقعی بخش، آب واقعی آبکشی، و خدمات بخار، چون با دستگاه پنجم حاشیه مولدها و اندازه خط اصلی دیگر کافی نیست.</li>
+<li>تا وقتی واحد اسمز معکوس تغییر نکند، ایستگاه دیالیز تازه‌ای افزوده نشود. با ۴۳۴ واحد، روزی فقط یک درمان می‌توان افزود.</li>
+<li>اگر نیاز از ۴۴۷ گذشت، نخست ساعت کار واحد اسمز معکوس بررسی شود، نه خرید استریل‌کننده. یک ساعت کار بیشتر، حد آن را از ۴۴۷ به ۵۴۷ می‌برد و پنج استریل‌کننده با ۴۶۵ واحد گلوگاه می‌شوند. ولی این یک ساعت از زمان آزاد برای شست‌وشوی غشا و تعمیر کم می‌شود.</li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">مهم</span>ایده اصلی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>کافی بودن ظرفیت برای جمع روز شرط لازم است، نه شرط کافی. اوج‌های کوتاه مصرف و ذخیره مخزن را باید جداگانه با حد خودشان مقایسه کرد.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">راهنمایی</span>خودتان را بیازمایید
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>شرط لازم و شرط کافی در این درس چه بودند؟</li>
+<li>چرا اوج بخار از میانگین <a href="#eq-ch01-steam" class="quarto-xref">معادله&nbsp;<span>1.15</span></a> بیشتر است؟</li>
+<li>اگر بسته‌ها زودتر در روز برسند، کدام عدد <a href="#tbl-ch01-peaks" class="quarto-xref">جدول&nbsp;<span>1.8</span></a> تغییر می‌کند؟</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+<section id="sec-ch01-examples" class="level2" data-number="1.11">
+<h2 data-number="1.11" class="anchored" data-anchor-id="sec-ch01-examples"><span class="header-section-number">1.11</span> مثال‌های حل‌شده</h2>
+<p>عددهای مثال نخست ساختگی‌اند. دو مثال دیگر عددهای پروژه را به کار می‌برند.</p>
+<div id="exm-ch01-clinic" class="theorem example">
+<p><span class="theorem-title"><strong>مثال 1.1</strong></span> <strong>درمانگاه کوچک.</strong> درمانگاهی دو استریل‌کننده دارد. هر محموله ۵ واحد استریل‌سازی دارد و دستگاه را ۴۵ دقیقه مشغول می‌کند. روز کار ۶۰۰ دقیقه است و بازده زمانی، یعنی کسری از این زمان که واقعاً به کار می‌آید، ۰٫۸ است. مولد بخار ۳۰ کیلوگرم بر ساعت می‌دهد، ۱۰ ساعت کار می‌کند، روزی ۲۰ کیلوگرم در لوله هدر می‌دهد و هر واحد ۲٫۲ کیلوگرم بخار می‌خواهد. واحد اسمز معکوس روزی ۲٫۰ متر مکعب تراوه می‌دهد؛ ۰٫۹ متر مکعب آن ثابت مصرف می‌شود و هر واحد ۱۵ لیتر می‌خواهد. درمانگاه می‌خواهد روزی ۱۰۰ واحد استریل کند. آیا استریل‌کننده سوم لازم است؟</p>
+</div>
+<p><strong>حل.</strong> نقشه راه: سه حد را از <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a> حساب می‌کنیم و کوچک‌ترین را برمی‌داریم.</p>
+<ol type="1">
+<li><p>استریل‌کننده‌ها. ظرفیت <span class="math inline">\(2\times600\times0.8=960\)</span> دقیقه و مصرف هر واحد <span class="math inline">\(45/5=9\)</span> دقیقه است:</p>
+<p><span class="math display">\[
+X_1=\frac{960}{9}=106.7
+\]</span></p></li>
+<li><p>بخار:</p>
+<p><span class="math display">\[
+X_2=\frac{30\times10-20}{2.2}=127.3
+\]</span></p></li>
+<li><p>تراوه:</p>
+<p><span class="math display">\[
+X_3=\frac{2.0-0.9}{0.015}=73.3
+\]</span></p></li>
+<li><p>کوچک‌ترین حد ۷۳ واحد است. گلوگاه واحد اسمز معکوس است و استریل‌کننده سوم چیزی نمی‌افزاید.</p></li>
+<li><p>برای ۱۰۰ واحد، ظرفیت لازم تراوه را از <span class="math inline">\(G=G_0+gX\)</span> می‌یابیم: <span class="math inline">\(0.9+0.015\times100=2.4\)</span> متر مکعب در روز.</p></li>
+</ol>
+<p><strong>وارسی.</strong> با تراوه کافی، دو حد دیگر ۱۰۷ و ۱۲۷ هستند و هر دو از ۱۰۰ بیشترند. پس بزرگ کردن واحد اسمز معکوس، در جمع روزانه، کافی است. اوج‌های ساعتی را هنوز نمی‌دانیم.</p>
+<div id="exm-ch01-recovery" class="theorem example">
+<p><span class="theorem-title"><strong>مثال 1.2</strong></span> <strong>غشا با بازیابی کمتر.</strong> سیلیس آب کابل بازیابی را از ۰٫۷۰ به ۰٫۶۰ می‌آورد. اگر همه عددهای دیگر <a href="#eq-ch01-chain" class="quarto-xref">معادله&nbsp;<span>1.3</span></a> ثابت بمانند، آب خام یک واحد چند لیتر می‌شود؟ یک گام را خودتان بنویسید.</p>
+</div>
+<p><strong>حل.</strong></p>
+<ol type="1">
+<li>تراوه تغییر نمی‌کند: <span class="math inline">\(m_p=12.11\ \mathrm L\)</span>.</li>
+<li>خوراک اسمز معکوس را خودتان با <span class="math inline">\(Y=0.60\)</span> حساب کنید.</li>
+<li>آب نرم دیگر <span class="math inline">\(b=62.16\ \mathrm L\)</span> را بیفزایید و در ۱٫۰۳۷۶ ضرب کنید.</li>
+</ol>
+<p>پاسخ گام ۲، <span class="math inline">\(20.19\ \mathrm L\)</span> و پاسخ پایانی <span class="math inline">\(85.4\ \mathrm L\)</span> است. آب خام فقط ۳٫۶ درصد زیاد می‌شود، هر چند خوراک غشا ۱۷ درصد بیشتر شده است. علت آن است که <span class="math inline">\(b\)</span> بخش بزرگ‌تر مجموع است و به <span class="math inline">\(Y\)</span> بستگی ندارد. در کابل آب تغییرهای دیگری هم دارد؛ <a href="45-herat-and-kabul.html" class="quarto-xref"><span>فصل 45</span></a> همه را با هم حساب می‌کند.</p>
+<div id="exm-ch01-both" class="theorem example">
+<p><span class="theorem-title"><strong>مثال 1.3</strong></span> <strong>هر دو خواسته با هم.</strong> بیمارستان هم ۴۳۴ واحد استریل‌سازی و هم ۲۸ ایستگاه دیالیز در سه نوبت می‌خواهد. واحد اسمز معکوس باید روزی چند ساعت کار کند؟</p>
+</div>
+<p><strong>نقشه راه و پاسخ.</strong> تعداد درمان را حساب کنید، سمت چپ <a href="#eq-ch01-shared" class="quarto-xref">معادله&nbsp;<span>1.7</span></a> را به دست آورید و بر ۱٫۲ متر مکعب بر ساعت تقسیم کنید. با عددهای گردشده درس، نتیجه ۱۹٫۳ ساعت است. پس از ۲۴ ساعت، ۴٫۷ ساعت برای شست‌وشوی فیلتر و غشا، احیا و خرابی می‌ماند، نه شش ساعت. حد سختی‌گیر را هم باید دوباره حساب کرد: با ۸۴ درمان به ۴۴۶ واحد می‌رسد و هنوز از ۴۳۴ بیشتر است.</p>
+</section>
+<section id="sec-ch01-summary" class="level2" data-number="1.12">
+<h2 data-number="1.12" class="anchored" data-anchor-id="sec-ch01-summary"><span class="header-section-number">1.12</span> جمع‌بندی</h2>
+<p>پرسش آغاز فصل این بود: اگر دو استریل‌کننده دیگر به کار بیفتد، بیمارستان واقعاً روزی حداکثر چند واحد می‌تواند استریل کند، و کدام خرید لازم است؟ پاسخ <strong>۴۴۷ واحد</strong> است، نه ۵۵۷. افزایش نسبت به ۳۷۲ واحد، ۲۰ درصد است، نه ۵۰ درصد. نیاز تازه روز طراحی ۴۳۴ واحد است. پس برای جمع روز <strong>یک</strong> دستگاه کاری دیگر کافی است و دستگاه دوم ظرفیت سامانه را تغییر نمی‌دهد.</p>
+<p>عدد فروشنده برای خود استریل‌کننده‌ها درست بود. ولی هر واحد به تراوه هم نیاز دارد و تراوه‌ای که پس از مصرف دیالیز می‌ماند، برای ۴۴۷ واحد کافی است. این حد به دو انتخاب بستگی دارد: ۷۲ درمان دیالیز و ۱۸ ساعت کار واحد اسمز معکوس در روز. اگر یکی تغییر کند، پاسخ هم تغییر می‌کند. همه این عددها از چرخه نخست طرح‌اند؛ اثر چرخه بازنگری‌شده در <a href="#sec-ch01-scope" class="quarto-xref"><span>بخش 1.17</span></a> آمده است.</p>
+<p>همان یک دستگاه هم از روز نخست لازم نیست. با چهار اتاق تازه و بدون رشد، نیاز ۳۵۶ واحد است و چهار دستگاه با چرخه نخست کافی‌اند. با رشد سالی ۲ درصد، حدود دو سال بعد دیگر کافی نیستند. این نتیجه بر بازده زمانی فرضی ۰٫۸۵ استوار است و باید با اندازه‌گیری در بخش سنجیده شود.</p>
+<p>سفارش هنوز قطعی نیست. با فاصله ۱۰ دقیقه میان آغازها، اوج پانزده‌دقیقه‌ای بخار دستگاه‌ها به ۸۵٫۷ کیلوگرم بر ساعت می‌رسد و از حد حاشیه طرح، ۶۶٫۷، می‌گذرد. با بخار لوله‌ها ۸۹٫۷ است، بیشتر از ظرفیت دو مولد کاری، ۸۰ کیلوگرم بر ساعت. ذخیره مخزن هم از ۴٫۶ ساعت به ۳٫۹ ساعت کم می‌شود و از ۴ ساعتی که گروه طراحی خواسته است، پایین‌تر می‌رود. کافی بودن برای جمع روز، شرط لازم است، نه کافی.</p>
+<div id="tbl-ch01-summary" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.9: رابطه‌های فصل و شرط هر کدام
+</figcaption>
+<div aria-describedby="tbl-ch01-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 41%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کمیت</th>
+<th>رابطه</th>
+<th>شرط</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>احتمال نبودن بسته نااستریل در نمونه</td>
+<td><span class="math inline">\(Q=(1-q)^n\)</span></td>
+<td>نمونه تصادفی، آزمون بی‌خطا</td>
+</tr>
+<tr class="even">
+<td>ورودی از خروجی</td>
+<td><span class="math inline">\(m_1=m_2/Y\)</span></td>
+<td>حالت پایا، <span class="math inline">\(Y\)</span> معلوم</td>
+</tr>
+<tr class="odd">
+<td>بیشترین تعداد مرزهای اتصال</td>
+<td><span class="math inline">\(n(n-1)/2\)</span></td>
+<td>هر جفت، یک مرز اتصال</td>
+</tr>
+<tr class="even">
+<td>حد یک جزء</td>
+<td><span class="math inline">\(X_i=(G_i-G_{0,i})/g_i\)</span></td>
+<td>مصرف هر واحد ثابت</td>
+</tr>
+<tr class="odd">
+<td>ظرفیت سامانه</td>
+<td><span class="math inline">\(X_{\max}=\min_iX_i\)</span></td>
+<td>همه اجزا لازم؛ جمع روزانه</td>
+</tr>
+<tr class="even">
+<td>جزء مشترک</td>
+<td><span class="math inline">\(G_0+g_dX_d+gX\le G\)</span></td>
+<td>مصرف خطی</td>
+</tr>
+<tr class="odd">
+<td>دسترس‌پذیری یک جزء</td>
+<td><span class="math inline">\(A_v=t_f/(t_f+t_r)\)</span></td>
+<td>زمان‌های میانگین بلندمدت</td>
+</tr>
+<tr class="even">
+<td>چند جزء که همه لازم‌اند</td>
+<td><span class="math inline">\(A_v=\prod_iA_{v,i}\)</span></td>
+<td>خرابی‌های مستقل</td>
+</tr>
+<tr class="odd">
+<td>میانگین بخار در ساعت‌های شلوغ</td>
+<td><span class="math inline">\(\bar{\dot m}=n_sm_s/t_o+\dot m_l\)</span></td>
+<td>کار بی‌وقفه؛ <span class="math inline">\(t_o/n_s\ge10\)</span> دقیقه</td>
+</tr>
+<tr class="even">
+<td>شرط مخزن</td>
+<td><span class="math inline">\(V_b+V_r\le V_u\)</span></td>
+<td>کمبود انباشته و مصرف چهار ساعت</td>
+</tr>
+<tr class="odd">
+<td>هزینه اصلاح دیر</td>
+<td><span class="math inline">\(C_k=C_1+\sum_{j=2}^{k-1}r_jW_j\)</span></td>
+<td>مدل حسابداری</td>
+</tr>
+<tr class="even">
+<td>مقیاس انرژی ذخیره‌شده</td>
+<td><span class="math inline">\(E_s\sim P_gV\)</span></td>
+<td>فقط مرتبه بزرگی</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>فصل‌های بعد همین سامانه را از نو می‌سازند، این بار با دلیل هر عدد. <a href="02-quantities.html" class="quarto-xref"><span>فصل 2</span></a> از خود عددها آغاز می‌کند: یکا، محاسبه و عدم قطعیت.</p>
+</section>
+<section id="sec-ch01-exercises" class="level2" data-number="1.13">
+<h2 data-number="1.13" class="anchored" data-anchor-id="sec-ch01-exercises"><span class="header-section-number">1.13</span> تمرین‌ها</h2>
+<div id="exr-ch01-1" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.1</strong></span> برای هر یک بگویید درون مرز <a href="#fig-ch01-boundary" class="quarto-xref">شکل&nbsp;<span>1.5</span></a> است یا بیرون آن: مولد بخار، کابل برق بیمارستان، حلقه آب دیالیز، دستگاه دیالیز، فاضلاب. برای یکی از موردهای بیرونی، بگویید چه عددی را باید از صاحب آن گرفت.</p>
+</div>
+<div id="exr-ch01-2" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.2</strong></span> در یک انبار، ۰٫۵ درصد بسته‌ها نااستریل‌اند. احتمال آنکه نمونه‌ای ۶۰تایی هیچ بسته نااستریلی نشان ندهد چقدر است؟ برای آنکه این احتمال ۱۰ درصد شود، چند بسته لازم است؟</p>
+</div>
+<div id="exr-ch01-3" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.3</strong></span> سامانه‌ای ۸ جزء دارد. بیشترین تعداد مرزهای اتصال چند است؟ اگر فقط ۱۱ مرز اتصال واقعاً به کار باشد، با ۱۷ جفت دیگر چه باید کرد؟</p>
+</div>
+<div id="exr-ch01-4" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.4</strong></span> <strong>اثر کدام بیشتر است؟</strong> دو پیشنهاد داریم: (الف) برای خشک‌تر شدن بخار، آب جبرانی مولد برای هر واحد ۲۰ درصد بیشتر شود؛ (ب) آب پمپ خلأ نصف شود. اثر هر کدام را بر آب خام یک واحد حساب کنید.</p>
+</div>
+<div id="exr-ch01-5" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.5</strong></span> برای پایین آوردن اوج مصرف بخار، سامیار فاصله دو آغاز را ۱۵ دقیقه می‌گذارد. حد گروه بارگذاری چند واحد می‌شود؟ با پنج دستگاه کاری، گلوگاه کجاست؟</p>
+</div>
+<div id="exr-ch01-6" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.6</strong></span> دو ایستگاه دیالیز، در سه نوبت، افزوده می‌شود. حد اسمز معکوس برای استریل‌سازی چند واحد است؟ آیا برای نیاز کنونی روز طراحی، ۳۶۷ واحد، کافی است؟</p>
+</div>
+<div id="exr-ch01-7" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.7</strong></span> درمانگاهی یک استریل‌کننده با دسترس‌پذیری ۰٫۹۷ و برقی با دسترس‌پذیری ۰٫۹۹ دارد. دسترس‌پذیری کل چقدر است؟ اگر استریل‌کننده دوم دستگاه ذخیره باشد، چقدر می‌شود؟ خرابی‌ها را مستقل بگیرید.</p>
+</div>
+<div id="exr-ch01-8" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.8</strong></span> با <a href="#eq-ch01-steam" class="quarto-xref">معادله&nbsp;<span>1.15</span></a>، دبی میانگین بخار شش دستگاه را حساب کنید. آیا با فاصله ۱۰ دقیقه میان آغازها به این دبی می‌رسند؟ بیشترین دبی میانگین ممکن چقدر است و از ظرفیت ۸۰ کیلوگرم بر ساعت بیشتر است؟</p>
+</div>
+<div id="exr-ch01-9" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.9</strong></span> یک جداکننده قطره به حجم ۴۰ لیتر با بیشترین فشار مجاز <span class="math inline">\(500\ \mathrm{kPa}\)</span> نسبی و جداکننده دیگری به حجم ۸ لیتر با همان فشار داریم. حاصل‌ضرب فشار و حجم کدام یک از آستانه ۵ کیلوژول رهنمود اروپا بیشتر است؟ آیا کمتر بودن از آستانه یعنی بی‌خطر بودن؟</p>
+</div>
+<div id="exr-ch01-10" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین 1.10</strong></span> <strong>تصمیم.</strong> پس از نصب همه تجهیزات، بیمارستان می‌خواهد دمای آبکشی و مقدار آب آن را زیاد کند. به زبان این فصل بنویسید: این تغییر به کدام مرحله بازمی‌گردد، کدام مرزهای اتصال <a href="#tbl-ch01-interfaces" class="quarto-xref">جدول&nbsp;<span>1.2</span></a> را تغییر می‌دهد و کدام حدها باید دوباره حساب شوند؟</p>
+</div>
+</section>
+<section id="sec-ch01-answers" class="level2" data-number="1.14">
+<h2 data-number="1.14" class="anchored" data-anchor-id="sec-ch01-answers"><span class="header-section-number">1.14</span> پاسخ‌ها</h2>
+<p><strong>پاسخ آزمون‌های درس‌ها.</strong></p>
+<ul>
+<li><em>زنجیره:</em> ۱) بسته یک مجموعه پوشیده است؛ محموله همه بسته‌هایی است که با هم در دستگاه‌اند. ۲) آلودگی باقی‌مانده راه بخار را می‌بندد، پس شرط لازم مرحله بعد از میان رفته است. ۳) تقریباً تغییر نمی‌کند، چون <span class="math inline">\(Q\approx e^{-qn}\)</span> و <span class="math inline">\(qn\)</span> ثابت مانده است.</li>
+<li><em>آب:</em> ۱) تراوه آبی است که از غشا گذشته است؛ شورابه بقیه آب است که از غشا نمی‌گذرد و بیشتر نمک‌ها را بیرون می‌برد. ۲) چون ۶۲ لیتر از ۷۹ لیتر آب نرم به غشا نمی‌رود. ۳) <span class="math inline">\(b\)</span> کم می‌شود.</li>
+<li><em>مرز:</em> ۱) محل رسیدن دو جزء یا دو مسئول؛ مانند سیگنال آماده بودن بخار یا پرونده چرخه. ۲) دو مرز سامانه متفاوت دارند. ۳) با ۱۰ خانه، <span class="math inline">\(10\times9/2=45\)</span>.</li>
+<li><em>ظرفیت:</em> ۱) جزئی با کوچک‌ترین حد. ۲) هر واحد به همه اجزا نیاز دارد و زیادی یکی کمبود دیگری را جبران نمی‌کند. ۳) سختی‌گیر با ۴۷۷ واحد.</li>
+<li><em>جزء مشترک:</em> ۱) تعداد واحدهای استریل‌سازی که تراوه یک درمان می‌توانست برساند، با علامت منفی. ۲) به تعداد درمان‌های دیالیز بستگی دارد. ۳) شیب ملایم‌تر می‌شود و ناحیه شدنی به سوی درمان‌های بیشتر بزرگ می‌شود.</li>
+<li><em>خرابی:</em> ۱) دستگاهی که نصب شده است ولی در ظرفیت شمرده نمی‌شود؛ جای دستگاه خراب را می‌گیرد. ۲) اجزا معمولاً در زمان‌های متفاوت خراب می‌شوند، پس زمان‌های توقف آن‌ها با هم جمع می‌شود. ولی ظرفیت همه اجزا در یک زمان به کار می‌رود، پس فقط کوچک‌ترین حد تعیین‌کننده است. ۳) <span class="math inline">\(t_r\)</span> نصف می‌شود.</li>
+<li><em>چرخه عمر:</em> ۱) می‌گوید سامانه چه کاری می‌کند و می‌توان آن را اندازه گرفت. ۲) جمله‌های مجموع منفی نیستند. ۳) دست‌کم مرزهای اتصال ۱، ۳ (شورابه)، ۴، ۶ و ۸، و چون آب دیالیز از همان تراوه است، مرز اتصال ۷.</li>
+<li><em>سطح‌ها:</em> ۱) طراحی مرجع روش و اندازه را نشان می‌دهد؛ طراحی تفصیلی همه چیز لازم برای ساخت را معین می‌کند. ۲) حاصل‌ضرب آن‌ها مقیاس انرژی ذخیره‌شده است. ۳) نه؛ گواهی درباره ایمنی بدنه است، نه استریل شدن محموله.</li>
+<li><em>تصمیم:</em> ۱) لازم: مصرف روز از ظرفیت روز بیشتر نباشد. کافی: این شرط همراه با کافی بودن در هر اوج مصرف و برای ذخیره مخزن. ۲) دستگاه‌ها بخار را در نوبت‌های کوتاه می‌گیرند و نوبت‌ها گاه هم‌زمان می‌شوند. ۳) ساعت خروج آخرین محموله، و با تغییر نظم آغازها شاید اوج بخار.</li>
+</ul>
+<p><strong>پاسخ تمرین‌ها.</strong></p>
+<ol type="1">
+<li>درون: مولد بخار و حلقه آب دیالیز. بیرون: کابل برق، دستگاه دیالیز، فاضلاب. مثلاً بیشترین توان و مدت قطع برق را باید از تأسیسات بیمارستان گرفت.</li>
+<li>از <a href="#eq-ch01-miss" class="quarto-xref">معادله&nbsp;<span>1.1</span></a>: <span class="math inline">\(0.995^{60}=0.740\)</span>. برای ۱۰ درصد: <span class="math inline">\(n=\ln0.10/\ln0.995=459.4\)</span>، پس ۴۶۰ بسته.</li>
+<li>از <a href="#eq-ch01-pairs" class="quarto-xref">معادله&nbsp;<span>1.4</span></a>: <span class="math inline">\(8\times7/2=28\)</span>. درباره هر یک از ۱۷ جفت دیگر یک بار بپرسید و بنویسید «مرز اتصالی ندارد». مرز اتصال فراموش‌شده با مرز اتصالی که وجود ندارد فرق دارد.</li>
+<li>(الف) تراوه <span class="math inline">\(1.03\,(10+1.2\times1.759)=12.47\ \mathrm L\)</span> و آب خام از <a href="#eq-ch01-chain" class="quarto-xref">معادله&nbsp;<span>1.3</span></a> <span class="math inline">\(1.0376\,(12.47/0.70+62.16)=83.0\ \mathrm L\)</span>، یعنی ۰٫۶ درصد بیشتر. (ب) <span class="math inline">\(b\)</span> به اندازه <span class="math inline">\(22.43/2=11.21\ \mathrm L\)</span> کم می‌شود و آب خام <span class="math inline">\(70.8\ \mathrm L\)</span>، یعنی ۱۴ درصد کمتر. صرفه‌جویی بزرگ در پمپ خلأ است، نه در مولد بخار.</li>
+<li>از <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a>: <span class="math inline">\(900\times0.85/(15/6.8)=347\)</span> واحد. این از همه حدهای دیگر کوچک‌تر است؛ گلوگاه گروه بارگذاری است و این حد حتی برای ۳۶۷ واحد کافی نیست. پایین آوردن یک اوج، گلوگاه تازه‌ای ساخت.</li>
+<li><span class="math inline">\(X_d=78\)</span> است. از <a href="#eq-ch01-shared" class="quarto-xref">معادله&nbsp;<span>1.7</span></a>: <span class="math inline">\((21.60-5.80-0.1442\times78)/0.01211=376\)</span> واحد. این حد برای ۳۶۷ واحد کافی است، با ۲ درصد ذخیره؛ برای ۴۳۴ واحد کافی نیست.</li>
+<li>از <a href="#eq-ch01-series" class="quarto-xref">معادله&nbsp;<span>1.10</span></a>: <span class="math inline">\(0.97\times0.99=0.960\)</span>. با دستگاه دوم، دست‌کم یکی سالم است: <span class="math inline">\(1-(1-0.97)^2=0.9991\)</span> و کل <span class="math inline">\(0.9991\times0.99=0.989\)</span>. اکنون بخش بزرگ‌تر زمان توقف از قطع برق است.</li>
+<li>رابطه <span class="math inline">\(6\times12.82/(56/60)+4.0=86.4\ \mathrm{kg/h}\)</span> می‌دهد. ولی شش دستگاه بی‌وقفه هر <span class="math inline">\(56/6=9.3\)</span> دقیقه یک آغاز می‌خواهند و گروه بارگذاری به ۱۰ دقیقه نیاز دارد. پس بیشترین میانگین با شش آغاز در ساعت، <span class="math inline">\(6\times12.82+4.0=80.9\ \mathrm{kg/h}\)</span> است. این هم از ۸۰ بیشتر است، ولی فقط با ۱ درصد اختلاف. میانگین آن‌قدر به ظرفیت نزدیک است که برای اوج هیچ جایی نمی‌ماند.</li>
+<li>از <a href="#eq-ch01-pv" class="quarto-xref">معادله&nbsp;<span>1.13</span></a>: <span class="math inline">\(500\times40=20000\ \mathrm J=20\ \mathrm{kJ}\)</span> از آستانه بیشتر است و <span class="math inline">\(500\times8=4\ \mathrm{kJ}\)</span> کمتر. کمتر بودن از آستانه فقط نوع مقررات را تغییر می‌دهد. بخار داغ مخزن کوچک هم پوست را می‌سوزاند.</li>
+<li>به نیازمندی بازمی‌گردد. دست‌کم مرزهای اتصال ۱، ۲ (اگر آب با برق گرم شود)، ۳ و ۸ تغییر می‌کنند. <span class="math inline">\(g\)</span> تراوه بزرگ‌تر می‌شود، پس حد اسمز معکوس، سختی‌گیر، کمبود مخزن در ساعت‌های شلوغ و حد درمان‌های دیالیز را باید دوباره حساب کرد. توان برق و دمای آب تخلیه هم وارسی می‌خواهند. صلاحیت‌سنجی شست‌وشو نیز تکرار می‌شود.</li>
+</ol>
+</section>
+<section id="sec-ch01-data" class="level2" data-number="1.15">
+<h2 data-number="1.15" class="anchored" data-anchor-id="sec-ch01-data"><span class="header-section-number">1.15</span> داده‌ها و منشأ عددها</h2>
+<p>همه عددهای پروژه با نام از <span class="ltr" dir="ltr">companion/design</span> خوانده شده‌اند و مقدارهای بازنگری‌شده از <span class="ltr" dir="ltr">companion/revised_steam</span>. هر عدد در فصلی که در ستون آخر آمده، با دلیل به دست می‌آید.</p>
+<div id="tbl-ch01-data" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ch01-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1.10: منشأ عددها و ادعاهای فصل
+</figcaption>
+<div aria-describedby="tbl-ch01-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 26%">
+<col style="width: 32%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>کمیت</th>
+<th>مقدار</th>
+<th>منشأ</th>
+<th>فصل محاسبه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>۴۳۴ واحد؛ چهار اتاق عمل تازه</td>
+<td><span class="math inline">\(367.07+67.05\)</span></td>
+<td>فرض این فصل برای داستان؛ ضریب‌ها از پروژه</td>
+<td>۱ و ۱۵</td>
+</tr>
+<tr class="even">
+<td>نیاز امروز؛ رشد، روز اوج، ذخیره اضطراری</td>
+<td>۲۱۹ واحد در روز؛ ۲ درصد در سال، ۱٫۲۵، ۱٫۱</td>
+<td>فرض آموزشی</td>
+<td>۱۵</td>
+</tr>
+<tr class="odd">
+<td>واحد استریل‌سازی، ۶٫۸ واحد در محموله</td>
+<td>۵۴ لیتر</td>
+<td>فرض آموزشی</td>
+<td>۱۵ و ۲۰</td>
+</tr>
+<tr class="even">
+<td>زمان اشغال ۵۶ دقیقه، بخار هر چرخه</td>
+<td>۱۲٫۸۲ کیلوگرم؛ محفظه ۱۱٫۲۹</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۱۹</td>
+</tr>
+<tr class="odd">
+<td>زمان اشغال بازنگری‌شده</td>
+<td>۵۸٫۷۵ دقیقه</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۱۹</td>
+</tr>
+<tr class="even">
+<td>فشار بخار پیش از استریل‌کننده</td>
+<td>۳۶۰ کیلوپاسکال مطلق (مقدار نخست ۴۰۰)</td>
+<td>انتخاب طرح</td>
+<td>۲۵</td>
+</tr>
+<tr class="odd">
+<td>آب پمپ خلأ و خنک کردن در هر چرخه</td>
+<td>۱۵۲٫۵ و ۱۰۰٫۲ لیتر</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۱۹</td>
+</tr>
+<tr class="even">
+<td>بازده زمانی ۰٫۸۵، فاصله ۱۰ دقیقه (مقدار نخست؛ مقدار بازنگری‌شده ۱۴ دقیقه است)</td>
+<td></td>
+<td>فرض</td>
+<td>۲۰</td>
+</tr>
+<tr class="odd">
+<td>ظرفیت مولد، ضریب ۱٫۲، برق مولدها</td>
+<td><span class="math inline">\(2\times40\ \mathrm{kg/h}\)</span>، ۵۴٫۷ کیلووات</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۲۳</td>
+</tr>
+<tr class="even">
+<td>آب جبرانی مولدها؛ بخار اضافی از آب داغ</td>
+<td>۶۴۵٫۶ کیلوگرم در روز؛ ۴٫۶ کیلوگرم</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۲۳</td>
+</tr>
+<tr class="odd">
+<td>بخار چگالیده در لوله‌ها</td>
+<td>۴٫۰۲ کیلوگرم بر ساعت</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۲۶</td>
+</tr>
+<tr class="even">
+<td>سختی آب، رزین، آب احیا و شست‌وشوی فیلتر</td>
+<td><span class="math inline">\(268.4\ \mathrm{g/m^3}\)</span>، ۳۰۰ لیتر</td>
+<td>آب نمونه فرضی</td>
+<td>۱۷ و ۲۷</td>
+</tr>
+<tr class="odd">
+<td>تراوه، بازیابی، ۱۸ ساعت کار</td>
+<td><span class="math inline">\(1.2\ \mathrm{m^3/h}\)</span>، ۰٫۷۰</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۲۸</td>
+</tr>
+<tr class="even">
+<td>گذر دوم: خوراک، بازیابی، ساعت کار</td>
+<td><span class="math inline">\(1.8235\ \mathrm{m^3/h}\)</span>، ۰٫۸۵، ۱۸٫۷۵</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۳۱</td>
+</tr>
+<tr class="odd">
+<td>آب هر درمان دیالیز، برای موازنه آب</td>
+<td>۱۴۰ لیتر</td>
+<td>فرض؛ دستور درمان نیست</td>
+<td>۱۶</td>
+</tr>
+<tr class="even">
+<td>مخزن تراوه</td>
+<td>۸٫۵۰ متر مکعب قابل برداشت</td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۳۰</td>
+</tr>
+<tr class="odd">
+<td>زمان خرابی و تعمیر: استریل‌کننده؛ مولد؛ اسمز معکوس (ساعت)</td>
+<td>۱۵۰۰ و ۲۴؛ ۴۰۰۰ و ۲۴؛ ۲۵۰۰ و ۲۴</td>
+<td>ساختگی</td>
+<td>۳۳</td>
+</tr>
+<tr class="even">
+<td>زمان خرابی و تعمیر: پیش‌تصفیه؛ برق (ساعت)</td>
+<td>۶۰۰۰ و ۸؛ ۵۰۰ و ۰٫۰۵</td>
+<td>ساختگی</td>
+<td>۳۳</td>
+</tr>
+<tr class="odd">
+<td>حجم و فشار طراحی محفظه</td>
+<td>۹۵۷ لیتر، <span class="math inline">\(0.3\ \mathrm{MPa}\)</span></td>
+<td>محاسبه با ورودی فرضی</td>
+<td>۳۴</td>
+</tr>
+<tr class="even">
+<td>زنجیره استریل‌سازی و تعریف‌ها</td>
+<td></td>
+<td>سند خوانده‌شده <span class="citation" data-cites="cdc2008practices cdc2008glossary">(<a href="#ref-cdc2008practices" role="doc-biblioref">Centers for Disease Control and Prevention 2008b</a>, <a href="#ref-cdc2008glossary" role="doc-biblioref">2008a</a>)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مسئولیت خدمات جنبی؛ معنای نوار نشانگر</td>
+<td></td>
+<td>سند خوانده‌شده <span class="citation" data-cites="htm0101c">(<a href="#ref-htm0101c" role="doc-biblioref">Department of Health 2016</a>)</span>، بندهای ۲٫۶ و ۴٫۲۳</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>اصل ناکافی بودن آزمون محصول</td>
+<td></td>
+<td>سند خوانده‌شده <span class="citation" data-cites="fda2011validation">(<a href="#ref-fda2011validation" role="doc-biblioref">Food and Drug Administration 2011</a>)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>نسبت هزینه اشتباه</td>
+<td><a href="#tbl-ch01-error-cost" class="quarto-xref">جدول&nbsp;<span>1.5</span></a></td>
+<td>سند خوانده‌شده <span class="citation" data-cites="stecklein2010">(<a href="#ref-stecklein2010" role="doc-biblioref">Stecklein و همکاران 2004</a>)</span></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>آستانه فشار ضرب در حجم؛ مولد بخار</td>
+<td><span class="math inline">\(50\ \mathrm{bar\,L}\)</span>؛ ۲ لیتر</td>
+<td>سند خوانده‌شده <span class="citation" data-cites="ped2014">(<a href="#ref-ped2014" role="doc-biblioref">European Parliament and Council 2014</a>)</span>، ماده ۴</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-ch01-tools" class="level2" data-number="1.16">
+<h2 data-number="1.16" class="anchored" data-anchor-id="sec-ch01-tools"><span class="header-section-number">1.16</span> ابزارهای محاسباتی و وارسی</h2>
+<p>برنامه <span class="ltr" dir="ltr">ch01_system.py</span> در پوشه <span class="ltr" dir="ltr">companion/ch01</span> آب هر واحد، حد هر جزء، تراوه مشترک و دسترس‌پذیری را حساب می‌کند. مثال‌ها و پاسخ‌ها در <span class="ltr" dir="ltr">ch01_answers.py</span> هستند. هسته محاسبه ظرفیت، <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a> و <a href="#eq-ch01-min" class="quarto-xref">معادله&nbsp;<span>1.6</span></a>، دو تابع کوتاه است:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> units_from(capacity, fixed, per_unit):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Units a day that one component allows."""</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> (capacity <span class="op">-</span> fixed) <span class="op">/</span> per_unit</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> weakest(limits):</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Name and value of the smallest limit."""</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    name <span class="op">=</span> <span class="bu">min</span>(limits, key<span class="op">=</span>limits.get)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> name, limits[name]</span></code></pre></div><button title="کپی" class="code-copy-button"><i class="bi"></i></button></div>
+<p>اوج بخار و کمبود مخزن با برنامه خود پروژه به دست آمده‌اند. آن برنامه روز را دقیقه به دقیقه دنبال می‌کند: وقتی یک محموله کامل، یک دستگاه آزاد و فاصله مجاز موجود باشد، چرخه آغاز می‌شود؛ سپس بخار همه چرخه‌های در حال کار جمع می‌شود. رابطه دستی آن <a href="#eq-ch01-steam" class="quarto-xref">معادله&nbsp;<span>1.15</span></a> است. بخار لازم از آب داغ مولد، بزرگ‌ترین مقدار انباشته مصرف منهای ۷۶ کیلوگرم بر ساعت است، یعنی ظرفیت دو مولد پس از بخار لوله‌ها.</p>
+<p><strong>وارسی با راه دیگر.</strong></p>
+<ul>
+<li>مصرف ثابت به علاوه ۳۶۷ برابر مصرف هر واحد، با تراوه و آب نرم کل روز در پروژه مقایسه شد. پروژه این جمع را ساعت به ساعت می‌سازد. اختلاف کمتر از ۰٫۱ درصد است. بخش آب مولد در این مقایسه نمی‌تواند خطا را نشان دهد، چون ۱٫۷۵۹ لیتر خود از تقسیم جمع روز به دست آمده است.</li>
+<li>آب خام روز با دست: سهم واحدها <span class="math inline">\(0.0824\times367=30.24\)</span>، سهم مصرف ثابت آب نرم <span class="math inline">\(1.0376\times17.99=18.67\)</span> و شست‌وشوی فیلتر ۳٫۳۱ متر مکعب است. جمع آن‌ها همان ۵۲٫۲ متر مکعب <a href="#tbl-ch01-interfaces" class="quarto-xref">جدول&nbsp;<span>1.2</span></a> است.</li>
+<li>کوچک‌ترین حد یک بار هم با افزودن یک‌به‌یک واحدها تا رسیدن نخستین جزء به حد خود پیدا شد.</li>
+<li><a href="#eq-ch01-miss" class="quarto-xref">معادله&nbsp;<span>1.1</span></a> با بیست هزار نمونه تصادفی و <a href="#eq-ch01-spare" class="quarto-xref">معادله&nbsp;<span>1.11</span></a> با شمردن همه حالت‌ها آزموده شد.</li>
+<li>برنامه دقیقه‌به‌دقیقه برای روز طراحی، همان اوج، همان ساعت پایان و همان بخار لازم از آب داغ پروژه را بازمی‌سازد. این برنامه خود پروژه است، پس توافق دو نتیجه درستی قاعده‌های آن را نشان نمی‌دهد.</li>
+</ul>
+<p><strong>آنچه این وارسی‌ها نشان نمی‌دهند.</strong> هر دو راه، ورودی‌های فرضی یکسانی دارند. درستی خود ورودی‌ها، مانند ۱۰ لیتر آب شست‌وشو یا ۲٫۵ واحد برای هر عمل، فقط با اندازه‌گیری در بیمارستان معلوم می‌شود.</p>
+</section>
+<section id="sec-ch01-scope" class="level2" data-number="1.17">
+<h2 data-number="1.17" class="anchored" data-anchor-id="sec-ch01-scope"><span class="header-section-number">1.17</span> دامنه کاربرد</h2>
+<ul>
+<li>حد ۴۴۷ واحد به ۱۸ ساعت کار و یک رشته اسمز معکوس کاری بستگی دارد. رشته یعنی یک واحد کامل با پمپ و غشاهای خود. رشته ذخیره را نشمرده‌ایم، همان‌گونه که استریل‌کننده ذخیره را نشمرده‌ایم.</li>
+<li>همه حدهای فصل با چرخه نخست و فاصله ۱۰ دقیقه حساب شده‌اند. با زمان اشغال بازنگری‌شده، <a href="#eq-ch01-limit" class="quarto-xref">معادله&nbsp;<span>1.5</span></a> برای چهار دستگاه <span class="math inline">\(4\times765/(58.75/6.8)=354\)</span> واحد می‌دهد که از نیاز ۳۶۷ کمتر است. پس در روز طراحی هر پنج دستگاه کار می‌کنند و دستگاه ذخیره‌ای نمی‌ماند (<a href="20-fleet.html" class="quarto-xref"><span>فصل 20</span></a>). این حد از ۳۵۶ واحد روز شلوغ آغاز کار اتاق‌های تازه هم کمی کمتر است. پس با چرخه بازنگری‌شده، چهار دستگاه از همان آغاز برای آن روز کافی نیستند و مهلت حدود دوساله خرید فقط برای چرخه نخست درست است.</li>
+<li>با فاصله بازنگری‌شده ۱۴ دقیقه، حد گروه بارگذاری <span class="math inline">\(765/(14/6.8)=372\)</span> واحد است. پس با این فاصله، دستگاه بیشتر به تنهایی نیاز ۴۳۴ واحد را برآورده نمی‌کند؛ فاصله کوتاه‌تر هم به بخار بیشتر نیاز دارد.</li>
+<li>بازده زمانی ۰٫۸۵ یک فرض برنامه‌ریزی است. در برنامه دقیقه‌به‌دقیقه که انتظار و خرابی ندارد، چهار دستگاه هم ۴۳۴ واحد را استریل می‌کنند و ساعت ۰۰:۲۱ تمام می‌کنند. آن روز هیچ ذخیره‌ای برای تأخیر ندارد.</li>
+<li>برای دستگاه‌های شست‌وشو، تعداد کارکنان پاک‌سازی و فضای انبار ظرفیتی در داده‌های پروژه نیست. هر کدام می‌تواند گلوگاه واقعی باشد و باید در محل بررسی شود.</li>
+<li>تقسیم مسئولیت در <a href="#tbl-ch01-duty" class="quarto-xref">جدول&nbsp;<span>1.4</span></a> و <a href="#tbl-ch01-interfaces" class="quarto-xref">جدول&nbsp;<span>1.2</span></a> پیشنهاد آموزشی است. مقررات افغانستان و ایران و متن استانداردهای غیررایگان استریل‌سازی باز نشده‌اند.</li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-cdc2008glossary" class="csl-entry" role="listitem">
+Centers for Disease Control and Prevention. 2008a. <em>Guideline for Disinfection and Sterilization in Healthcare Facilities (2008): Glossary</em>. <a href="https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/glossary.html">https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/glossary.html</a>.
+</div>
+<div id="ref-cdc2008practices" class="csl-entry" role="listitem">
+Centers for Disease Control and Prevention. 2008b. <em>Guideline for Disinfection and Sterilization in Healthcare Facilities (2008): Sterilizing Practices</em>. <a href="https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html">https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/sterilizing-practices.html</a>.
+</div>
+<div id="ref-htm0101c" class="csl-entry" role="listitem">
+Department of Health. 2016. <em>Health Technical Memorandum 01-01: Management and Decontamination of Surgical Instruments (Medical Devices) Used in Acute Care. Part C: Steam Sterilization</em>. Department of Health, United Kingdom. <a href="https://www.england.nhs.uk/wp-content/uploads/2021/05/HTM0101PartC.pdf">https://www.england.nhs.uk/wp-content/uploads/2021/05/HTM0101PartC.pdf</a>.
+</div>
+<div id="ref-ped2014" class="csl-entry" role="listitem">
+European Parliament and Council. 2014. <em>Directive 2014/68/EU on the Harmonisation of the Laws of the Member States Relating to the Making Available on the Market of Pressure Equipment</em>. <a href="https://www.legislation.gov.uk/eudr/2014/68/article/4">https://www.legislation.gov.uk/eudr/2014/68/article/4</a>.
+</div>
+<div id="ref-fda2011validation" class="csl-entry" role="listitem">
+Food and Drug Administration. 2011. <em>Guidance for Industry. Process Validation: General Principles and Practices</em>. <span>U.S. Department of Health and Human Services</span>. <a href="https://www.fda.gov/media/71021/download">https://www.fda.gov/media/71021/download</a>.
+</div>
+<div id="ref-stecklein2010" class="csl-entry" role="listitem">
+Stecklein, Jonette M., Jim Dabney, Brandon Dick, Bill Haskins, Randy Lovell, و Gregory Moroney. 2004. <em>Error Cost Escalation Through the Project Life Cycle</em>. NASA Johnson Space Center. <a href="https://ntrs.nasa.gov/citations/20100036670">https://ntrs.nasa.gov/citations/20100036670</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "کپی شد");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "کپی شد");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../index.html" class="pagination-link" aria-label="پیش‌گفتار">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">پیش‌گفتار</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/02-quantities.html" class="pagination-link" aria-label="یکا، محاسبه و عدم قطعیت">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">یکا، محاسبه و عدم قطعیت</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,19 @@
+% Chapter 8: map of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=30mm, minimum height=13mm}}
+  \node[blkA,b] (a) at (105mm,0) {عدد نمایشگر و\\مقدار واقعی};
+  \node[blkA,b] (b) at (70mm,0) {از حسگر تا\\نمایشگر};
+  \node[blkA,b] (c) at (35mm,0) {تأخیر حسگر};
+  \node[blk,b] (d) at (0,0) {فشار، سطح، دبی\\و رسانایی};
+  \node[blkB,b] (f) at (0,-22mm) {کنترل روشن\\و خاموش};
+  \node[blkB,b] (g) at (35mm,-22mm) {کنترل \mbox{PID}};
+  \node[blk,b] (h) at (70mm,-22mm) {ترتیب کار و\\قفل ایمنی};
+  \node[blk,b] (i) at (105mm,-22mm) {سامانه حفاظت\\و هشدار};
+  \node[blkC,b, minimum width=44mm] (k) at (52.5mm,-43mm) {مقدار مطلوب چقدر باشد؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(f);
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i.south) |- (k.east);
+\end{tikzpicture}}
+\end{document}

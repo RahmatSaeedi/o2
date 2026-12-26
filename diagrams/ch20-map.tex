@@ -1,0 +1,22 @@
+% Chapter 20: map of the lessons
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={minimum width=31mm, minimum height=13mm}]
+  \node[blk]  (a) at (117mm,0) {تعداد محموله};
+  \node[blk]  (b) at (78mm,0)  {ظرفیت یک\\استریل‌کننده};
+  \node[blkA] (c) at (39mm,0)  {برنامه روز و صف};
+  \node[blkA] (d) at (0,0)     {آخرین محموله};
+  \node[blkA] (e) at (0,-22mm)    {روزهای نامنظم};
+  \node[blkB] (f) at (39mm,-22mm) {فاصله آغاز\\و اوج بخار};
+  \node[blkB] (g) at (78mm,-22mm) {آب، برق، خلأ\\و زهکش};
+  \node[blkD] (h) at (117mm,-22mm){استریل‌کننده\\ذخیره};
+  \node[blkD] (i) at (117mm,-44mm){اندازه محفظه};
+  \node[blkD] (j) at (78mm,-44mm) {کدام ورودی\\تعیین‌کننده است؟};
+  \node[blkC] (k) at (39mm,-44mm) {تصمیم و مکان};
+  \end{scope}
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+  \draw[flow] (i)--(j); \draw[flow] (j)--(k);
+\end{tikzpicture}}
+\end{document}

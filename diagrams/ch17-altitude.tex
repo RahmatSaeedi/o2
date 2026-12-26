@@ -1,0 +1,15 @@
+% Chapter 17, lesson b: standard atmosphere (data/ch17-altitude.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=0, xmax=3000, ymin=60, ymax=106, xtick={0,920,1791,2500},
+      ytick={60,70,80,90,100}, xlabel={ارتفاع از سطح دریا (متر)}, ylabel={فشار مطلق جو ($\mathrm{kPa}$)}]
+    \addplot[s1] table[col sep=comma, x=h, y=p] {data/ch17-altitude.csv};
+    \draw[cRule, line width=0.5pt] (axis cs:920,60)--(axis cs:920,90.75) (axis cs:1791,60)--(axis cs:1791,81.58);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(0,101.325) (920,90.75) (1791,81.58)};
+    \node[anchor=south west] at (axis cs:40,101.4) {سطح دریا: $101.3$};
+    \node[anchor=south west] at (axis cs:940,90.9) {هرات: $90.75$};
+    \node[anchor=south west] at (axis cs:1811,81.7) {کابل: $81.58$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 43: largest retained share that still dries
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=115mm, height=70mm, xmin=0, xmax=62, ymin=0, ymax=100, xtick={10,20,30,40,50,60}, ytick={0,20,40,60,80,100},
+     xlabel={فشار مرحله خشک کردن ($\mathrm{kPa}$ مطلق)}, ylabel={درصد از کل آب چگالیده روی محموله}]
+    \addplot[s1] table[col sep=comma, x=p, y=f] {data/ch43-drying.csv};
+    \addplot[sLimit] coordinates {(5,20)(60,20)};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(10,79.7)(30,59.4)};
+    \node[anchor=south west] at (axis cs:10.5,80) {۸۰ درصد در ۱۰ کیلوپاسکال};
+    \node[anchor=south west] at (axis cs:30.5,60) {۵۹ درصد در ۳۰ کیلوپاسکال};
+    \node[anchor=west, text=c1] at (axis cs:10,46) {بیشترین آبی که بخار می‌شود};
+    \node[anchor=south, text=cInkB] at (axis cs:33,21) {آب مانده در محموله در طرح ما: ۲۰ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

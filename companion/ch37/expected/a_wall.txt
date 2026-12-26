@@ -1,0 +1,9 @@
+design 1.0 MPa gauge -> 184.1 C; S = 110.1 MPa (cold 115.1)
+pressure wall 0.1208 mm; nominal 2.11; less 12.5 % = 1.846 mm; ratio 15.3
+pressure allowed by the thin wall 16.1 MPa
+hoop stress at 1.0 MPa, nominal wall: 5.83 MPa
+  DN15: OD 21.3, wall 2.11, inside 17.08, pressure wall 0.096
+  DN20: OD 26.7, wall 2.11, inside 22.48, pressure wall 0.121
+  DN25: OD 33.4, wall 2.77, inside 27.86, pressure wall 0.151
+RO high-pressure pipe, revised design 1.9 MPa, 20 C, DN15: pressure wall
+      0.175 mm; thinnest pipe 1.846 mm; ratio 10.6

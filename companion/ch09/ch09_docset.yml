@@ -1,0 +1,86 @@
+# The teaching document set of chapter 9 (invented). Issue A holds planted faults; issue B is corrected.
+# Coordinates in mm: [east, north, above finished floor].
+A: &A
+  register: {PFD-001: A, PID-001: A, GA-001: A, ISO-101: A, LL-001: A, IL-001: A, CS-001: A, SL-001: A, VND-201: B}
+  based_on:                      # the issue of the vendor drawing that each document used
+    - {doc: PID-001, uses: VND-201, rev: A}
+    - {doc: GA-001, uses: VND-201, rev: A}
+    - {doc: ISO-101, uses: VND-201, rev: A}
+    - {doc: LL-001, uses: VND-201, rev: A}
+    - {doc: IL-001, uses: VND-201, rev: A}
+    - {doc: CS-001, uses: VND-201, rev: A}
+    - {doc: SL-001, uses: VND-201, rev: A}
+  streams: {S1: 44, S2: 2, S3: 42, S4: 12, S5: 300, S6: 342}
+  nodes:
+    - {name: V-101, in: [S1], out: [S2, S3]}
+    - {name: STZ-101, in: [S3, S5], out: [S4, S6]}
+  nozzles:                       # from the current vendor drawing, in room coordinates
+    N1: {dn: 25, at: [2840, 1500, 1800]}
+    N2: {dn: 20, at: [2840, 1700, 600]}
+    N3: {dn: 50, at: [3400, 1900, 200]}
+    N4: {dn: 20, at: [2840, 1900, 300]}
+  lines:                         # end: the size and place that the line drawing shows at the nozzle
+    - {tag: ST-101, dn: 40, nozzle: N1, end_dn: 40, end_at: [2900, 1500, 1850], steam: true,
+       path: [[0, 0, 3400], [0, 0, 3700], [0, 1500, 3685], [2000, 1500, 3665], [2000, 1500, 1850], [2900, 1500, 1850]],
+       drains_at: []}
+    - {tag: CD-102, dn: 20, nozzle: N4, end_dn: 20, end_at: [2840, 1900, 300]}
+    - {tag: SW-103, dn: 20, nozzle: N2, end_dn: 20, end_at: [2840, 1700, 600]}
+    - {tag: DR-104, dn: 50, nozzle: N3, end_dn: 50, end_at: [3400, 1900, 200]}
+  valves:
+    - {tag: HV-101, at: [1000, 1500, 3675]}
+    - {tag: HV-103, at: [2200, 1700, 1200]}
+  reach: [900, 1900]
+  instruments:                   # every row is one real instrument
+    - {tag: PT-101, place: steam branch, line: ST-101}
+    - {tag: PSL-101, place: steam branch, line: ST-101}
+    - {tag: ZS-101, place: HV-101}
+    - {tag: PR-101, place: building panel}
+    - {tag: PI-101, place: steam branch, line: ST-101}
+    - {tag: PI-101, place: soft-water line}
+  signals:
+    - {name: steam pressure, from: PT-101, source_terminal: "JB1:1-2", to: STZ-101, target_terminal: "X2:1-2"}
+    - {name: steam pressure record, from: PT-101, source_terminal: "JB1:1-2", to: PR-101, target_terminal: "X3:1-2"}
+    - {name: steam ready, from: null, source_terminal: null, to: STZ-101, target_terminal: "X1:5-6"}
+  tappings: {}
+B:
+  register: {PFD-001: B, PID-001: B, GA-001: B, ISO-101: B, LL-001: B, IL-001: B, CS-001: B, SL-001: B, VND-201: B}
+  based_on:
+    - {doc: PID-001, uses: VND-201, rev: B}
+    - {doc: GA-001, uses: VND-201, rev: B}
+    - {doc: ISO-101, uses: VND-201, rev: B}
+    - {doc: LL-001, uses: VND-201, rev: B}
+    - {doc: IL-001, uses: VND-201, rev: B}
+    - {doc: CS-001, uses: VND-201, rev: B}
+    - {doc: SL-001, uses: VND-201, rev: B}
+  streams: {S1: 44, S2: 2, S3: 42, S4: 12, S5: 300, S6: 330}
+  nodes:
+    - {name: V-101, in: [S1], out: [S2, S3]}
+    - {name: STZ-101, in: [S3, S5], out: [S4, S6]}
+  nozzles:
+    N1: {dn: 25, at: [2840, 1500, 1800]}
+    N2: {dn: 20, at: [2840, 1700, 600]}
+    N3: {dn: 50, at: [3400, 1900, 200]}
+    N4: {dn: 20, at: [2840, 1900, 300]}
+  lines:
+    - {tag: ST-101, dn: 40, nozzle: N1, end_dn: 25, end_at: [2840, 1500, 1800], steam: true,
+       path: [[0, 0, 3400], [0, 0, 3700], [0, 1500, 3685], [2000, 1500, 3665], [2000, 1500, 1807], [2840, 1500, 1807]],
+       drains_at: [[2000, 1500, 1807]]}
+    - {tag: CD-102, dn: 20, nozzle: N4, end_dn: 20, end_at: [2840, 1900, 300]}
+    - {tag: SW-103, dn: 20, nozzle: N2, end_dn: 20, end_at: [2840, 1700, 600]}
+    - {tag: DR-104, dn: 50, nozzle: N3, end_dn: 50, end_at: [3400, 1900, 200]}
+  valves:
+    - {tag: HV-101, at: [2207, 1500, 1807]}
+    - {tag: HV-103, at: [2200, 1700, 1200]}
+  reach: [900, 1900]
+  instruments:
+    - {tag: PT-101, place: steam branch, line: ST-101}
+    - {tag: PSL-101, place: steam branch, line: ST-101}
+    - {tag: ZS-101, place: HV-101}
+    - {tag: PR-101, place: building panel}
+    - {tag: PI-101, place: steam branch, line: ST-101}
+    - {tag: PI-103, place: soft-water line}
+  signals:
+    - {name: steam pressure, from: PT-101, source_terminal: "JB1:1-2", to: STZ-101, target_terminal: "X2:1-2"}
+    - {name: steam pressure record, from: PT-101, source_terminal: "JB1:1-2", to: PR-101, target_terminal: "X3:1-2"}
+    - {name: steam ready, from: K1, source_terminal: "K1:11-14", to: STZ-101, target_terminal: "X1:5-6"}
+  tappings: {PT-101: 80, PSL-101: 160, PI-101: 240}   # mm along ST-101 from the reducer end of the last pipe

@@ -1,0 +1,7 @@
+second pass 24 h: concentrate 6.565 m3/d, returned 5.068, drained 1.496
+permeate of the day 22.236 m3, first pass runs 18.53 h, idle 5.47 h
+  winter: tank 7.0 mg/L, second-pass concentrate 46 mg/L
+  summer: tank 12.5 mg/L, second-pass concentrate 81 mg/L
+tank: balancing 1.870 + reserve 5.937 = 7.808 of 8.5 m3; least cover 5.54 h,
+    one tank 1.98 h
+height of 0.03 MPa of water: 3.07 m

@@ -1,0 +1,20 @@
+% Chapter 29: heights and valves that protect the membrane when the pump stops
+\input{_preamble}
+\tikzset{pe/.style={draw=c3, line width=1.4pt}, vs/.style={draw=cInk, line width=0.7pt, fill=white}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, fill=cFill] (78mm,0) rectangle (118mm,7mm); \draw[pe, line width=1pt] (81mm,4.8mm)--(115mm,4.8mm);
+  \node[anchor=north, align=center] at (98mm,-1mm) {لوله فشار، پمپ خاموش:\\فشار نسبی صفر};
+  \draw[pe] (78mm,4.8mm)--(68mm,4.8mm)--(68mm,17mm) (68mm,17mm)--(68mm,42mm)--(30mm,42mm);
+  \draw[vs] (68mm,16mm)--(65mm,22mm)--(71mm,22mm)--cycle; \draw[vs, line width=1pt] (65mm,16mm)--(71mm,16mm);
+  \node[anchor=west] at (72mm,19mm) {شیر یک‌طرفه};
+  \draw[pe] (68mm,8mm)--(52mm,8mm)--(52mm,-8mm);
+  \draw[vs] (49mm,-2mm)--(55mm,2mm)--(49mm,2mm)--(55mm,-2mm)--cycle;
+  \node[anchor=north, align=center] at (52mm,-9mm) {شیر تخلیه تراوه:\\با قطع برق باز می‌شود};
+  \fill[c1!18] (4mm,14mm) rectangle (30mm,38mm); \draw[cInkB, line width=0.8pt] (4mm,46mm)--(4mm,14mm)--(30mm,14mm)--(30mm,46mm);
+  \draw[c1, line width=0.8pt] (4mm,38mm)--(30mm,38mm); \draw[pe] (30mm,42mm)--(26mm,42mm)--(26mm,40mm);
+  \node at (17mm,26mm) {مخزن تراوه};
+  \draw[cRule, line width=0.5pt] (68mm,42mm)--(126mm,42mm) (118mm,0)--(126mm,0);
+  \draw[dimline] (123mm,0)--(123mm,42mm); \node[anchor=west, align=center] at (124.5mm,21mm) {کمتر از\\$3$ متر};
+\end{tikzpicture}}
+\end{document}

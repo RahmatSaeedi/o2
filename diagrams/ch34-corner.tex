@@ -1,0 +1,23 @@
+% Chapter 34: corner of door, bar, end ring and gasket
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % end ring with its lip and the window of the bar
+  \fill[c1!45] (0,0) rectangle (34mm,58mm); \fill[c1!45] (-46mm,40mm) rectangle (0,58mm);
+  \fill[white] (0,8mm) rectangle (11mm,18mm); \fill[white] (-34mm,39.9mm) rectangle (-21mm,54mm);
+  % door plate, gasket, bar
+  \fill[c4!45] (-20mm,-16mm) rectangle (-4mm,33mm); \draw[cInkB] (-20mm,-16mm)--(-20mm,33mm)--(-4mm,33mm)--(-4mm,-16mm);
+  \fill[c5!70, rounded corners=1.5pt] (-4mm,8.6mm) rectangle (6mm,17.4mm);
+  \fill[c3!75] (-34mm,8mm) rectangle (-20mm,53mm); \draw[cInkB] (-34mm,8mm) rectangle (-20mm,53mm);
+  % pressure on the door
+  \foreach \y in {-12,-6,0,6}{\draw[flow, draw=c2] (8mm,\y mm)--(-3.6mm,\y mm);}
+  \node[anchor=west] at (9mm,-8mm) {فشار محفظه}; 
+  % names
+  \node at (-12mm,-9mm) {ورقِ در}; \node[rotate=90] at (-27mm,24mm) {زبانه قفل}; \node at (20mm,40mm) {حلقه انتهایی}; \node[anchor=west] at (12mm,13mm) {واشر در شیار};
+  % distances
+  \draw[cMuted, line width=.3pt] (-4mm,13mm)--(-62mm,13mm) (-20mm,33mm)--(-62mm,33mm) (-34mm,47mm)--(-62mm,47mm);
+  \draw[dimline] (-52mm,13mm)--(-52mm,33mm) node[midway, left] {$e_b$}; \draw[dimline] (-52mm,33mm)--(-52mm,47mm) node[midway, left] {$e_1$};
+  \draw[flow, draw=cInk] (-46mm,47mm)--(-34.4mm,47mm); \draw[cInkB, line width=.4pt] (-41mm,48mm)--(-41mm,63mm) node[above] {تکیه زبانه به حلقه};
+  \draw[cInkB, line width=.4pt] (-2mm,36mm)--(6mm,63mm) node[above, anchor=south west] {شکاف $\delta$}; \draw[dimline] (-4mm,36mm)--(0,36mm);
+\end{tikzpicture}}
+\end{document}

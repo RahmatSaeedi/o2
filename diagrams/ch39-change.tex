@@ -1,0 +1,23 @@
+% Chapter 39: steam main taken under a duct makes a pocket for condensate; steam flows right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % planned route
+  \draw[draw=cMuted, line width=1pt, densely dashed] (126mm,2.6mm)--(0,-1mm);
+  % duct
+  \draw[draw=c4, fill=c4!10, line width=1pt] (48mm,-10mm) rectangle (76mm,14mm);
+  \node at (62mm,8mm) {کانال هوا};
+  % built route: outline of the pipe
+  \draw[draw=c1, line width=7pt, line join=round] (126mm,2.6mm)--(84mm,1.4mm)--(84mm,-20mm)--(40mm,-20mm)--(40mm,0.1mm)--(0,-1mm);
+  \draw[draw=white, line width=5pt, line join=round] (126.5mm,2.6mm)--(84mm,1.4mm)--(84mm,-20mm)--(40mm,-20mm)--(40mm,0.1mm)--(-0.5mm,-1mm);
+  % water in the pocket
+  \draw[draw=c3!80, line width=5pt, line join=round] (84mm,-15mm)--(84mm,-20mm)--(40mm,-20mm)--(40mm,-15mm);
+  \draw[flow] (118mm,2.4mm)--(98mm,1.8mm);
+  \node[anchor=south] at (108mm,6mm) {بخار};
+  \draw[flow, line width=0.7pt] (62mm,-31mm)--(62mm,-23.5mm);
+  \node[anchor=north] at (62mm,-31mm) {آب چگالیده، بی راه خروج};
+  \node[note, anchor=south] at (17mm,3mm) {به دستگاه‌ها};
+  \draw[draw=cInkB, line width=0.4pt] (52mm,1mm)--(50mm,20mm);
+  \node[note, anchor=south] at (50mm,20mm) {مسیر نقشه};
+\end{tikzpicture}}
+\end{document}

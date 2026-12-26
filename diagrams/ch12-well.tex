@@ -1,0 +1,24 @@
+% Chapter 12, lesson k: from the well to the sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,-46mm) rectangle (34mm,0);
+  \fill[white] (11mm,-46mm) rectangle (23mm,0);
+  \fill[c1!22] (11mm,-46mm) rectangle (23mm,-14mm);
+  \draw[cInkB, line width=0.9pt] (11mm,0)--(11mm,-34mm) (23mm,0)--(23mm,-34mm);
+  \draw[cInkB, line width=0.9pt, densely dotted] (11mm,-34mm)--(11mm,-46mm) (23mm,-34mm)--(23mm,-46mm);
+  \draw[cInkB, line width=0.6pt] (0,0)--(11mm,0) (23mm,0)--(34mm,0);
+  \draw[c1, line width=1.6pt] (17mm,-30mm)--(17mm,12mm)--(100mm,12mm);
+  \draw[cInkB, fill=c1!50] (14.5mm,-34mm) rectangle (19.5mm,-28mm);
+  \draw[flow, draw=c1, line width=1.6pt] (100mm,12mm)--(124mm,12mm);
+  \node[anchor=west] at (125mm,12mm) {به مخزن};
+  \draw[cInkB, line width=0.4pt] (19.5mm,-31mm)--(38mm,-31mm) node[anchor=west] {پمپ};
+  \draw[cInkB, line width=0.4pt] (23mm,-20mm)--(38mm,-20mm) node[anchor=west, align=right] {آب مانده در لوله جدار چاه:\\پیش از نمونه‌برداری بیرون ریخته شود};
+  \draw[c1, line width=1pt] (52mm,12mm)--(52mm,4mm);
+  \node[blkA, minimum width=33mm, minimum height=12mm] (cell) at (52mm,-2mm) {سلول جریانی بسته:\\دما، pH، رسانایی};
+  \draw[c1, line width=1pt] (98mm,12mm)--(98mm,4mm);
+  \node[blkB, minimum width=33mm, minimum height=12mm] at (98mm,-2mm) {بطری‌ها: پر، بی‌حباب،\\سرد، با برچسب};
+  \draw[flow] (114.5mm,-2mm)--(132mm,-2mm) node[anchor=west] {آزمایشگاه};
+  \node[anchor=south, text=cInkB] at (52mm,14mm) {هم‌زمان، سر چاه};
+\end{tikzpicture}}
+\end{document}

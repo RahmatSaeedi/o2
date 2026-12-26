@@ -1,0 +1,22 @@
+design state      T    P MPa   TCF    NDP    A25    A25/new
+winter, aged      10  1.1837 0.5847 1.0737 29.50  0.762
+summer, aged      26  0.7406 1.0300 0.6259 28.73  0.742
+pressure winter/summer 1.598
+mean concentration 1384 mg/L
+
+start-up  P 0.68 T 22 TCF 0.9022 pi 0.0877 NDP 0.5665 A25 36.24 change +0.0 %
+        P change +0.0 %
+day A     P 0.90 T 12 TCF 0.6302 pi 0.0847 NDP 0.7894 A25 37.23 change +2.7 %
+        P change +32.4 %
+day B     P 0.78 T 21 TCF 0.8713 pi 0.0874 NDP 0.6668 A25 31.88 change -12.0 %
+        P change +14.7 %
+exercise  P 0.99 T 11 TCF 0.6071 pi 0.0844 NDP 0.8797 A25 34.67 change -4.3 %
+        P change +45.6 %
+gauge error 0.02 MPa: start-up 3.5 %, day A 2.5 %, together 4.3 %
+gauge error 0.02 MPa: start-up 3.5 %, day B 3.0 %, together 4.6 %
+gauge error 0.02 MPa: start-up 3.5 %, exercise 2.3 %, together 4.2 %
+
+slow fouling of 1.1 % a month: 10 % lost after month 9.6 (first whole month
+      10)
+month, P with fouling, P clean: 0 0.5793 0.5793; 6 0.9842 0.9284; 12 0.6449
+      0.5793; 18 1.1076 0.9284; 24 0.7197 0.5793

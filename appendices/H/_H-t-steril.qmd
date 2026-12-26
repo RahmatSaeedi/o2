@@ -1,0 +1,10 @@
+<!-- Written by companion/appH/appH_register.py. Do not edit. -->
+
+| نام و ویرایش | عنوان ناشر | موضوع | تاریخ ویرایش و فهرست | فصل‌ها و پیوست‌ها | وضع |
+|----------------------------|------------------------|--------------------|------------------|--------------|------------|
+| [ISO 17665:2024]{.ltr} | [Sterilization of health care products, Moist heat]{.ltr} | تدوین، اعتبارسنجی و کنترل روزانه فرایند بخار | [2024-03]{.ltr}، [AFNOR]{.ltr} [-@afnor17665] | ۱۱، ۱۷، ۱۹، ۲۱، ۲۲، ۲۴، ۴۱، ۴۲ | ویرایش جاری |
+| [EN 285:2015 +A1:2021]{.ltr} | [Sterilization, Steam sterilizers, Large sterilizers]{.ltr} | دستگاه: ساخت، کارایی و آزمون استریل‌کننده بزرگ | [2021-11]{.ltr}، [BSI]{.ltr} [-@bsi285] | ۱۱، ۱۵، ۱۷، ۱۸، ۱۹، ۲۱، ۲۲، ۲۴، ۳۴، ۳۸، ۴۱، ۴۲ | ویرایش جاری |
+| [ISO 11138-3:2017]{.ltr} | [Biological indicators for moist heat sterilization processes]{.ltr} | نشانگر زیستی بخار | [2017-04]{.ltr}، [BSI]{.ltr} [-@bsi11138] | ۴۱ | ویرایش جاری |
+| [ISO 11140-1:2014]{.ltr} | [Chemical indicators, Part 1: General requirements]{.ltr} | نشانگر شیمیایی | [2014-11]{.ltr}، [DIN Media]{.ltr} [-@din11140] | هیچ | ویرایش جاری |
+| [ISO 11607-1:2019 +Amd 1:2023]{.ltr} | [Packaging for terminally sterilized medical devices, Part 1]{.ltr} | بسته‌بندی وسیله‌ای که در بسته استریل می‌شود | [2019-01]{.ltr}، [AFNOR]{.ltr} [-@afnor11607]؛ [SIS]{.ltr} [-@sis11607] | هیچ | ویرایش جاری |
+| [ISO 15883-1:2024]{.ltr} | [Washer-disinfectors, Part 1: General requirements, terms and definitions and tests]{.ltr} | دستگاه شوینده (شست‌وشو و ضدعفونی ابزار) | [2024-10]{.ltr}، [AFNOR]{.ltr} [-@afnor15883] | ۳۰ | ویرایش جاری |

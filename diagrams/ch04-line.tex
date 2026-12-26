@@ -1,0 +1,22 @@
+% Chapter 4, lesson k: the trial line with its state points, right to left.
+\input{_preamble}
+\begin{document}
+\newcommand{\Valve}[2]{\draw[cInkB, line width=0.8pt, fill=white] (#1-3mm,#2-2.5mm)--(#1+3mm,#2+2.5mm)--(#1+3mm,#2-2.5mm)--(#1-3mm,#2+2.5mm)--cycle;}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    pt/.style={circle, draw=cInk, fill=white, inner sep=1pt, minimum size=5.5mm, font=\footnotesize\bfseries}]
+  \node[blkB, minimum height=18mm] (g) at (128mm,0) {مولد بخار\\کوچک};
+  \draw[draw=c1, fill=c1!8, line width=0.9pt, rounded corners=3pt] (20mm,-12mm) rectangle (58mm,12mm);
+  \node[align=center] at (39mm,-1mm) {محفظه\\استریل‌کننده آزمایشی};
+  \draw[flow] (g.west)--(97mm,0); \draw[flow] (91mm,0)--(71mm,0); \draw[flow] (65mm,0)--(58mm,0);
+  \Valve{94mm}{0mm} \Valve{68mm}{0mm}
+  \node[note, anchor=north] at (94mm,-4mm) {شیر کاهنده\\فشار};
+  \node[note, anchor=north] at (70mm,-4mm) {شیر ورودی};
+  \node[pt] at (106mm,5mm) {1}; \node[pt] at (80mm,5mm) {2}; \node[pt] at (52mm,7mm) {3};
+  \node[pt] at (26mm,7mm) {4};
+  \draw[flow] (39mm,-12mm)--(39mm,-24mm) node[anchor=north] {آب چگالیده به تخلیه};
+  \node[pt] at (45mm,-17mm) {5};
+  \draw[flow] (20mm,0)--(9mm,0); \Valve{6mm}{0mm} \draw[flow] (3mm,0)--(-10mm,0);
+  \node[pt] at (-4mm,5mm) {6};
+  \node[note, anchor=north] at (0mm,-4mm) {بخار خروجی\\به فشار جو};
+\end{tikzpicture}}
+\end{document}

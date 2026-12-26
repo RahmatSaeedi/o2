@@ -1,0 +1,18 @@
+pressure: limit 650, u 5, k 2: 660; P(k=2) 0.977, P(1.645) 0.950
+  reading 654: P 0.788; reading 650: 0.50
+temperature: 134.242 C
+leak: u of the difference 0.0707 kPa; limit 1.184 kPa
+  6.10 to 7.30: rise 1.20; P(true <= 1.3) = 0.921
+  loads in question: daily 14, weekly 96
+  as a rate: 0.120 kPa/min; scale error of 1 %: 0.012 kPa
+before the reducing valve, kPa absolute:
+  starts every 10 min 537; every 14 min 626
+  14 min, at the lowest generator pressure, one pulse: 642
+baseline: 2 sqrt2 x 3.05 % = 8.6 %
+bypass q 0.01: doubling after 88.5 h; 8 h 1.09; 720 h 9.1
+last sample day: 70; without season 90
+ex 2: dryness 0.9832; P(0.975) 0.734
+ex 3: drain 59.0 C
+ex 5: q 0.002 doubling after 17.6 h; 24 h 2.37
+ex 6: last sample day 175
+cells: 1 % error, 60 cells: 0.45

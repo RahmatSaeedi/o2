@@ -1,0 +1,17 @@
+% Chapter 6: 10 m3/h by a valve and by a lower speed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=80mm, xmin=0, xmax=14, ymin=0, ymax=36, xlabel={دبی حجمی (متر مکعب بر ساعت)}, ylabel={هد (متر)}]
+    \addplot[s3] table[col sep=comma, x=v, y=one, restrict expr to domain={\thisrow{v}}{0:14}] {data/ch06-curves.csv};
+    \addplot[s4] table[col sep=comma, x=v, y=slow, restrict expr to domain={\thisrow{v}}{0:14}] {data/ch06-curves.csv};
+    \addplot[s2] table[col sep=comma, x=v, y=large, restrict expr to domain={\thisrow{v}}{0:14}] {data/ch06-curves.csv};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(10,22) (10,16.73)};
+    \draw[dimline, draw=c5, line width=0.9pt] (axis cs:10,17.2)--(axis cs:10,21.6);
+    \draw[cInkB, line width=0.4pt] (axis cs:10.1,20)--(axis cs:11.3,23.6) node[anchor=south, align=center] {افت هد در شیر\\$5.3$ متر};
+    \node[anchor=south west] at (axis cs:3,31.4) {سرعت کامل};
+    \node[anchor=north east] at (axis cs:5.4,24.2) {سرعت $0.914$ برابر};
+    \node[anchor=south east] at (axis cs:5.6,13.8) {لوله $52\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

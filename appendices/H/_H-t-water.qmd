@@ -1,0 +1,11 @@
+<!-- Written by companion/appH/appH_register.py. Do not edit. -->
+
+| نام و ویرایش | عنوان ناشر | موضوع | تاریخ ویرایش و فهرست | فصل‌ها و پیوست‌ها | وضع |
+|----------------------------|------------------------|--------------------|------------------|--------------|------------|
+| [ISO 23500-1:2024]{.ltr} | [Fluids for haemodialysis and related therapies, Part 1: General requirements]{.ltr} | سامانه آب و مایع دیالیز: نیازمندی‌های کلی | [2024-08]{.ltr}، [DIN Media]{.ltr} [-@din23500_1] | ۱۷، ۱۸، ۳۰، ۳۱، ۴۲ | ویرایش جاری |
+| [ISO 23500-2:2024]{.ltr} | [Part 2: Water treatment equipment for haemodialysis applications]{.ltr} | تجهیزات تصفیه آب دیالیز | [2024-07]{.ltr}، [DIN Media]{.ltr} [-@din23500_2] | ۱۷، ۱۸، ۳۰، ۳۱، ۴۲ | ویرایش جاری |
+| [ISO 23500-3:2024]{.ltr} | [Part 3: Water for haemodialysis and related therapies]{.ltr} | کیفیت آب دیالیز | [2024-04]{.ltr}، [DIN Media]{.ltr} [-@din23500_3] | ۱۶، ۱۷، ۱۸، ۳۰، ۳۱، ۴۲ | ویرایش جاری |
+| [ISO 23500-4:2024]{.ltr} | [Part 4: Concentrates for haemodialysis and related therapies]{.ltr} | کنسانتره دیالیز | [2024-04]{.ltr}، [DIN Media]{.ltr} [-@din23500_4] | ۱۷، ۱۸، ۳۰، ۳۱، ۴۲ | ویرایش جاری |
+| [ISO 23500-5:2024]{.ltr} | [Part 5: Quality of dialysis fluid for haemodialysis and related therapies]{.ltr} | کیفیت مایع دیالیز | [2024-04]{.ltr}، [DIN Media]{.ltr} [-@din23500_5] | ۱۷، ۱۸، ۳۰، ۳۱، ۴۲ | ویرایش جاری |
+| [ANSI/AAMI ST108:2023]{.ltr} | [Water for the processing of medical devices]{.ltr} | آب شست‌وشو و استریل‌سازی | [2023-08]{.ltr}، [BSI]{.ltr} [-@bsi_st108] | ۳۰ | ویرایش جاری |
+| [ASTM D4189-23]{.ltr} | [Silt Density Index (SDI) of Water]{.ltr} | آزمون اندیس چگالی سیلت | [2023-11]{.ltr}، [ASTM]{.ltr} [-@astm_d4189] | ۱۲ | ویرایش جاری |

@@ -1,0 +1,14 @@
+HOURS A YEAR WITHOUT SERVICE, one unit and group, no tank
+  sterilizer   4 of 5  one 0.015748   137.95 h   group 2.958e-03   25.91 h  
+      design 2.960e-03
+  generator    2 of 3  one 0.005964    52.25 h   group 3.941e-04    3.45 h  
+      design 3.900e-04
+  first_pass   1 of 2  one 0.009509    83.30 h   group 5.570e-04    4.88 h  
+      design 5.600e-04
+  second_pass  1 of 2  one 0.007937    69.52 h   group 4.536e-04    3.97 h  
+      design 4.500e-04
+  pretreatment 1 of 1  one 0.001332    11.66 h   group 1.332e-03   11.66 h  
+      design 1.330e-03
+  power        1 of 1  one 0.000100     0.88 h   group 9.999e-05    0.88 h  
+      design 1.000e-04
+  dialysis: pre 11.66  first 4.88  second 3.97  power 0.88  sum 21.39

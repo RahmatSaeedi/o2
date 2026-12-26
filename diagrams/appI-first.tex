@@ -1,0 +1,17 @@
+% Appendix I: ratio r of eight inputs, Herat (diagrams/data/appI-first.csv, written by companion/appI/appI_first.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=11.5cm, height=7.6cm, xbar, bar width=4.2mm, y dir=reverse, xmin=0, xmax=1.75,
+    ymin=0.4, ymax=8.6, ymajorgrids=false, xmajorgrids=true, xtick={0,0.5,1,1.5}, xlabel={نسبت \mbox{$r$}},
+    ytick={1,...,8}, yticklabel style={font=\footnotesize, text=cInk, align=right},
+    yticklabels={واحد استریل‌سازی در هر عمل, ضریب پر شدن, ایستگاه دیالیز, سیلیس, سختی, آب زمستان, آب پمپ خلأ, آب شوینده},
+    nodes near coords={\pgfmathprintnumber[fixed, precision=2]{\pgfplotspointmeta}},
+    nodes near coords style={font=\footnotesize, text=cInk}, clip=false]
+    \addplot[draw=c1, fill=c1!45] table[x=r, y=i, col sep=comma] {data/appI-first.csv};
+    \draw[sLimit] (axis cs:1,0.4)--(axis cs:1,8.6);
+    \node[note, anchor=south] at (axis cs:0.5,0.35) {آستانه درون بازه};
+    \node[note, anchor=south] at (axis cs:1.38,0.35) {آستانه بیرون بازه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

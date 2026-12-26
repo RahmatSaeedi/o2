@@ -1,0 +1,12 @@
+gauge pressure at 134 C: 0.2029 MPa; hoop 16.91, axial 8.45 MPa
+Lame, inner surface: 17.01 MPa; outer: 16.81
+strain 8.45e-05; growth of the diameter 0.0423 mm
+smallest wall for 110 MPa: 0.461 mm; spare 2.54 mm
+free growth of 1 m by 114 K: 1.82 mm; held: 365 MPa
+carbon steel, 1 m, 114 K: 1.37 mm
+lag of 40 K: 128 MPa; range with pressure 144.9 MPa
+pressure stress is 8.5 % of 200 MPa; range / pressure stress = 8.6
+proof strength 304L at 134 C: 137 MPa; pressure 12.3 % of it, thermal 93 %
+proof strength 316L at 80 C: 180 MPa
+rigid ring: factor 1.816 (numeric 1.816); axial bending 232 MPa; hoop share
+    69.7; hoop at the surface 198 MPa

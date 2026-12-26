@@ -1,0 +1,23 @@
+% Chapter 16: endotoxin offered in one treatment against the threshold dose.
+% Data: diagrams/data/ch16-endotoxin.csv (companion/ch16/ch16_exposure.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, xbar, width=100mm, height=62mm,
+             xmode=log, xmin=1000, xmax=900000,
+             xlabel={واحد اندوتوکسین در یک جلسه چهارساعته},
+             ytick=\empty, y dir=reverse, ymin=-0.75, ymax=2.8,
+             ymajorgrids=false, xmajorgrids=true, bar width=4.5mm, clip=true]
+  \addplot[fill=c2!30, draw=c2, bar shift=0pt] coordinates {(240000,0) (30000,1) (3600,2)};
+  \draw[sLimit, draw=c5] ({axis cs:1400,0}|-{rel axis cs:0,0}) -- ({axis cs:1400,0}|-{rel axis cs:0,1});
+  \node[note, anchor=south west, text=cInk, fill=white, inner sep=1pt] at (axis cs:1050,-0.30)
+       {آب استاندارد قدیمی‌تر آمریکا، \mbox{$2\ \mathrm{EU/mL}$}: \mbox{$240\,000$} واحد};
+  \node[note, anchor=south west, text=cInk, fill=white, inner sep=1pt] at (axis cs:1050,0.70)
+       {آب دیالیز، استاندارد بین‌المللی، \mbox{$0.25\ \mathrm{EU/mL}$}: \mbox{$30\,000$} واحد};
+  \node[note, anchor=south west, text=cInk, fill=white, inner sep=1pt] at (axis cs:1050,1.70)
+       {مایع دیالیز فوق‌خالص، \mbox{$0.03\ \mathrm{EU/mL}$}: \mbox{$3600$} واحد};
+  \node[note, anchor=north west, text=c5, fill=white, inner sep=1pt] at (axis cs:1550,2.32)
+       {آستانه تب‌زایی: \mbox{$1400$} واحد};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

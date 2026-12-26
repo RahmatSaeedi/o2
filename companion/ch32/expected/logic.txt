@@ -1,0 +1,23 @@
+signals 17, outputs 7, conditions 25, cases 2^17 = 131072; rules 12 first, 13
+in all
+the matrix itself breaks: no rule; couplings []
+pairs of values 544, one test covers 136
+
+forgotten conditions: 25 programs
+test set | tests | found, first rules | found, all rules
+normal run      |      1 |   0 |   0
+one bad signal  |     18 |  19 |  25
+all pairs       |     11 |   9 |  13
+all cases       | 131072 |  19 |  25
+passed the first rules in all cases: start_permit/net, washers/level_valid,
+washers/net, shift_ok/level_valid, shift_ok/net, maintenance/net
+all pairs, 30 random sets: 9 to 11 tests, found 10 to 16 of 25
+reset forgotten in two outputs: weak rule finds nothing, full rule finds
+['something restarts by itself']
+
+one condition too many: 94 programs; a safety rule finds 0; the independence
+list finds 22, not 72
+independence list: 22 pairs
+
+a program that permits nothing breaks: ['all signals good but something is
+off']

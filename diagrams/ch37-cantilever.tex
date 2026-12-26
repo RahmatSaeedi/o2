@@ -1,0 +1,28 @@
+% Chapter 37, figure cantilever: shape of the expansion leg, the point that stays, and a clamp beside the corner.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % leg of 3.5 m drawn 70 mm high; sideways 0.5 mm on paper per mm; first corner at the bottom
+  \draw[cRule, line width=1pt, densely dashed] (0,0)--(0,70mm);
+  \draw[c1, line width=2.4pt, line cap=round] (-42mm,0)--(17.8mm,0);
+  \draw[c1, line width=2.4pt, line cap=round] (-13.05mm,70mm)--(48mm,70mm);
+  \draw[c1, line width=2.4pt, line cap=round] plot[domain=0:1, samples=60] ({(17.8-30.85*(3*\x*\x-2*\x*\x*\x))*1mm},{70*\x*1mm});
+  \draw[c3, line width=1.4pt] (-2.4mm,36.2mm)--(-2.4mm,41mm) (2.4mm,36.2mm)--(2.4mm,41mm);
+  \draw[c5, line width=1.4pt] (-2.4mm,7.6mm)--(-2.4mm,12.4mm) (2.4mm,7.6mm)--(2.4mm,12.4mm);
+  \draw[-{Stealth[length=2.2mm]}, c5, line width=1pt] (15mm,10mm)--(3.6mm,10mm);
+  \node[lab, anchor=west, text=c5] at (17.5mm,11mm) {گیره نقشه: جلوی ۳۲ میلی‌متر حرکت را می‌گیرد};
+  \node[lab, anchor=west, text=c3] at (5mm,39mm) {نقطه بدون جابه‌جایی جانبی، $y=0$};
+  \draw[-{Stealth[length=2.4mm]}, c2, line width=1.1pt] (0,-6mm)--(17.8mm,-6mm);
+  \node[lab, anchor=north] at (9mm,-6.5mm) {$\delta_1=35.6\ \mathrm{mm}$};
+  \draw[-{Stealth[length=2.4mm]}, c2, line width=1.1pt] (0,76mm)--(-13.05mm,76mm);
+  \node[lab, anchor=south] at (-7mm,76.5mm) {$\delta_2=26.1\ \mathrm{mm}$};
+  \draw[dimline] (-27mm,0.8mm)--(-27mm,38.6mm); \node[lab, anchor=east] at (-28mm,20mm) {$x_0=1.93\ \mathrm m$};
+  \draw[cRule, line width=0.4pt] (-29mm,38.6mm)--(-3mm,38.6mm);
+  \draw[dimline] (-50mm,0)--(-50mm,70mm); \node[lab, anchor=east] at (-51mm,35mm) {$\ell=3.5\ \mathrm m$};
+  \draw[cRule, line width=0.4pt] (-52mm,70mm)--(-15mm,70mm) (-52mm,0)--(-43mm,0);
+  \node[lab, anchor=west] at (22mm,-1mm) {گوشه نخست}; \node[lab, anchor=north] at (30mm,68mm) {خط دوم، ۱۱ متر};
+  \node[lab, anchor=north] at (-30mm,-2mm) {خط نخست، ۱۵ متر};
+\end{tikzpicture}}
+
+\end{document}

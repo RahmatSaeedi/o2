@@ -1,0 +1,4 @@
+main DN25: steel 84.5 kg, warm-up 3.06 kg; in 10 min 18.4 kg/h, trap factor
+      1.31; same factor as DN20 in 16 min
+blocked trap: 1.15 kg, 30 min
+all lines running: DN20 4.02, main and branches DN25 4.53 kg/h

@@ -1,0 +1,18 @@
+% Chapter 8: bias and scatter of two thermometers at 134.0 C
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \draw[cRule, line width=0.6pt] (0,0)--(120mm,0);
+  \foreach \x/\l in {0/132.5,20/133.0,40/133.5,60/134.0,80/134.5,100/135.0,120/135.5}{
+    \draw[cRule] (\x mm,0)--(\x mm,-1.5mm); \node[anchor=north, font=\footnotesize, text=cMuted] at (\x mm,-2mm) {$\l$};}
+  \node[anchor=north, text=cInkB] at (60mm,-8mm) {دمای نشان‌داده (درجه سلسیوس)};
+  \draw[sLimit] (60mm,0)--(60mm,37mm); \node[anchor=south] at (60mm,37mm) {دمای واقعی $134.0$};
+  \foreach \x in {104,107.2,109.6,105.6,108}{\fill[c2] (\x mm,24mm) circle (1.1mm);}
+  \node[anchor=south] at (106mm,27mm) {دماسنج ۱};
+  \draw[dimline] (60mm,20mm)--(106.9mm,20mm); \node[anchor=north, note] at (84mm,19mm) {خطای ثابت: با کالیبراسیون تصحیح می‌شود};
+  \foreach \x in {38,52,63,71,80}{\draw[c1, line width=0.9pt, fill=white] (\x mm,9mm) circle (1.1mm);}
+  \node[anchor=east] at (34mm,9mm) {دماسنج ۲};
+  \draw[dimline] (38mm,4.5mm)--(80mm,4.5mm); \node[anchor=west, note] at (82mm,5.5mm) {پراکندگی: با میانگین کم می‌شود};
+\end{tikzpicture}}
+\end{document}

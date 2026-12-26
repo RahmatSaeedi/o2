@@ -1,0 +1,24 @@
+% Chapter 30: where a fault enters and which sampling point can see it
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={minimum width=24mm, minimum height=12mm}]
+  \node[blkA] (r) at (128mm,0) {اسمز معکوس};
+  \node[blkA] (t) at (88mm,0) {مخزن};
+  \node[blkA] (l) at (48mm,0) {لوله رفت حلقه};
+  \node[blkB] (u) at (10mm,0) {شیر مصرف};
+  \node[blkB, minimum width=17mm] (v) at (-27mm,0) {ابزار};
+  \end{scope}
+  \draw[flow, line width=1.2pt] (r)--(t) node[midway, circle, draw=c4, fill=c4!30, inner sep=1.4pt] (s1) {};
+  \draw[flow, line width=1.2pt] (t)--(l) node[midway, circle, draw=c4, fill=c4!30, inner sep=1.4pt] (s2) {};
+  \draw[flow, line width=1.2pt] (l)--(u) node[midway, circle, draw=c4, fill=c4!30, inner sep=1.4pt] (s3) {};
+  \draw[flow, line width=1.2pt] (u)--(v) node[midway, circle, draw=c4, fill=c4!30, inner sep=1.4pt] (s4) {};
+  \foreach \s/\n in {s1/۱,s2/۲,s3/۳,s4/۴} \node[below=1.5mm of \s] {\n};
+  \node[blkWarn, minimum width=26mm] (f1) at (128mm,27mm) {گذر نمک از غشا\\یا حلقه آب‌بند};
+  \node[blkWarn, minimum width=26mm] (f2) at (88mm,27mm) {زمان ماند زیاد و\\فیلتر هواکش};
+  \node[blkWarn, minimum width=26mm] (f3) at (48mm,27mm) {زیست‌لایه و\\شاخه راکد};
+  \node[blkWarn, minimum width=26mm] (f4) at (10mm,27mm) {شلنگ و\\شیر آلوده};
+  \foreach \a/\b in {f1/r,f2/t,f3/l,f4/u} \draw[flow, draw=c5] (\a)--(\b);
+  \draw[flowinfo] (118mm,-17mm) -- (-27mm,-17mm) node[midway, below, note] {نمونه هر نقطه، خرابی بخش‌های بالادست همان نقطه را نشان می‌دهد};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,32 @@
+% Chapter 9, anatomy of a line number and of an instrument tag.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{part/.style={draw=cInkB, line width=0.6pt, minimum height=11mm, minimum width=22mm, fill=cFill}}
+  \node[part, fill=c2!12] (a) at (0,0) {\babelsublr{\large ST}};
+  \node[part, fill=c1!12] (b) at (24mm,0) {\babelsublr{\large 101}};
+  \node[part, fill=c3!12] (c) at (48mm,0) {\babelsublr{\large DN40}};
+  \node[part, fill=c4!12] (d) at (72mm,0) {\babelsublr{\large C1}};
+  \node[part] (e) at (96mm,0) {\babelsublr{\large H50}};
+  \foreach \n in {a,b,c,d}{\node at ([xshift=1mm]\n.east) {-};}
+  \foreach \n/\t in {a/سیال:\\بخار, b/شماره\\یکتا, c/اندازه\\نامی, d/رده\\لوله, e/عایق:\\۵۰ میلی‌متر}{\node[lab, anchor=north] at ([yshift=-2mm]\n.south) {\t};}
+  \begin{scope}[shift={(18mm,-36mm)}]
+  \node[part, fill=c2!12] (p) at (0,0) {\babelsublr{\large P}};
+  \node[part, fill=c3!12] (s) at (24mm,0) {\babelsublr{\large S}};
+  \node[part, fill=c4!12] (l) at (48mm,0) {\babelsublr{\large L}};
+  \node[part, fill=c1!12] (n) at (72mm,0) {\babelsublr{\large 101}};
+  \foreach \n/\t in {p/کمیت:\\فشار, s/کار ابزار:\\کلید, l/حالت:\\مقدار کم, n/شماره\\حلقه}{\node[lab, anchor=north] at ([yshift=-2mm]\n.south) {\t};}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

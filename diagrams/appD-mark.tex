@@ -1,0 +1,30 @@
+% Written by companion/appD/appD_sheets.py: change the program, not this file
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{#1}}
+\newcommand{\IT}[1]{\tikz[baseline=(q.base)]\node[circle, draw=cInk, fill=white, line width=0.4pt, inner sep=0.3pt, minimum size=3.7mm, font=\scriptsize, text=cInk] (q) {\T{#1}};}
+\tikzset{lab/.style={font=\scriptsize, text=cInk, align=center, inner sep=1pt},
+  dl/.style={lab, fill=white}, big/.style={lab, font=\footnotesize\bfseries},
+  dm/.style={{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]}, line width=0.35pt, draw=cInkB}, ext/.style={draw=cInkB, line width=0.25pt}, ld/.style={draw=cInkB, line width=0.35pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.45pt}, jack/.style={draw=c2, fill=c2!30, line width=0.45pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.5pt}, door/.style={draw=c4, fill=c4!22, line width=0.5pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.5pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  red/.style={draw=c5, line width=1.3pt}, hid/.style={draw=cInkB, line width=0.4pt, dash pattern=on 2.2pt off 1.5pt},
+  axis/.style={draw=cInkB, line width=0.35pt, dash pattern=on 7pt off 2pt on 1.5pt off 2pt}, thinl/.style={draw=cInk, line width=0.5pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=4.8mm, font=\scriptsize}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\scriptsize, x=1mm, y=1mm]
+\draw[draw=c1, fill=c1!25, line width=0.5pt] (0.000,0.000) circle (28.800);
+\draw[draw=c1, fill=white, line width=0.5pt] (0.000,0.000) circle (24.000);
+\draw[draw=c1, line width=0.5pt, dash pattern=on 3pt off 2pt] (0.000,0.000) circle (26.400);
+\draw[cInk, line width=1.2pt] (20.785,-12.000)--(24.942,-14.400);
+\node[lab, anchor=east] at (20.525,-11.850) {\T{W1}};
+\draw[-{Stealth[length=2mm]}, c2, line width=1pt] (27.020,-15.600) arc[start angle=-30, end angle=-270, radius=31.200];
+\draw[axis] (0.000,0.000)--(0.000,38.400); \draw[axis, draw=c5] (0.000,0.000)--(-6.668,37.817);
+\node[lab, anchor=south west] at (0.000,39.000) {\T{N1, 0\textdegree}};
+\node[lab, anchor=south east] at (-7.499,38.578) {نشانه نادرست،\\\T{2\textdegree} پیش از جای درست};
+\node[lab, anchor=east] at (-33.600,-6.000) {متر نواری روی\\سطح بیرونی};
+\node[lab] at (0.000,-4.200) {خط‌چین: سطح میانی،\\محیط \T{3009.6}};
+\node[lab] at (0.000,-12.600) {سطح بیرونی،\\محیط \T{3034.8}};
+\node[lab] at (0.000,-38.400) {ضخامت و زاویه خطا بزرگ‌نمایی شده‌اند};
+\end{tikzpicture}}
+\end{document}

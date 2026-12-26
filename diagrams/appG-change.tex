@@ -1,0 +1,30 @@
+% Appendix G: sheets that depend on the start interval; from companion/appG/records.csv
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={blk, minimum width=26mm, minimum height=13mm, inner sep=2pt},
+    a/.style={n, draw=c2, line width=1.1pt, fill=c2!10},
+    b/.style={n, draw=c1, dashed, line width=0.9pt, fill=c1!8},
+    c/.style={n}, l/.style={->, draw=cInkB, line width=0.7pt}]
+  \node[a] (d) at (0,0) {DEC-01\\ تصمیم: $10$};
+  \node[a] (q) at (-4,3.8) {CAL-23\\ ورودی محاسبه: $10$};
+  \node[a] (r) at (-4,1.4) {REQ-05\\ نیازمندی: $10$};
+  \node[b] (k) at (-4,-1.6) {CAL-32\\ ورودی محاسبه: $14$};
+  \node[a] (i) at (-8,4.4) {IF-05\\ مرز اتصال: $10$};
+  \node[b, draw=c5, fill=c5!7, minimum width=30mm] (t) at (-8,2.5) {TR-11، بدون مدرک\\ ادعا: $14$};
+  \node[b] (x) at (-8,0.6) {CX-01، CX-02\\ آزمون: $14$};
+  \node[b] (s) at (-8,-1.6) {CTL-01\\ تنظیم: $14$};
+  \node[b] (v) at (-12.3,4.4) {CX-05\\ آزمون: $14$};
+  \node[b] (bl) at (-12.3,0.6) {BL-04\\ شرط مبنا: $14$};
+  \node[c] (f) at (-12.3,-1.2) {CX-03، CX-04\\ آزمون خرابی};
+  \node[c] (p) at (-12.3,-3) {IF-10\\ اجازه آغاز چرخه};
+  \draw[l] (d)--(q.south east); \draw[l] (d)--(r); \draw[l] (d)--(k); \draw[l] (q)--(r);
+  \draw[l] (r)--(i.south east); \draw[l] (r)--(t.east); \draw[l] (r)--(x.east); \draw[l] (r)--(s.north east);
+  \draw[l] (k)--(s); \draw[l] (s)--(x); \draw[l] (x)--(bl);
+  \draw[l] (i)--(v); \draw[l] (x.north west)--(v.south);
+  \draw[l] (s)--(f.east); \draw[l] (s)--(p.east);
+  \node[a, minimum width=8mm, minimum height=5mm] (q1) at (0.8,-3.3) {}; \node[anchor=east] at (q1.west) {عدد کهنه، بازنویسی: ۴};
+  \node[b, minimum width=8mm, minimum height=5mm] (q2) at (0.8,-4.1) {}; \node[anchor=east] at (q2.west) {عدد تازه، ارجاع به مصوب: ۷};
+  \node[c, minimum width=8mm, minimum height=5mm] (q3) at (0.8,-4.9) {}; \node[anchor=east] at (q3.west) {بدون این عدد، فقط خوانده شود: ۳};
+\end{tikzpicture}}
+\end{document}

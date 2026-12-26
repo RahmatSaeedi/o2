@@ -1,0 +1,18 @@
+calibrated class A, four wires
+  calibration certificate, 2 u         0.0500    4.5 % of u2
+  drift since calibration              0.0866   13.4 % of u2
+  transmitter 0.1 % of span            0.1155   23.7 % of u2
+  half a count of the 12-bit card      0.0176    0.6 % of u2
+  place of the sensor                  0.1732   53.4 % of u2
+  scatter of repeated readings         0.0500    4.5 % of u2
+  combined 0.237; 2 u = 0.47 C
+class B from the box, two wires
+  class B tolerance at 134 C           0.5600   54.8 % of u2
+  two wires, 0.35 to 0.65 ohm each     0.4614   37.2 % of u2
+  transmitter 0.1 % of span            0.1155    2.3 % of u2
+  half a count of the 12-bit card      0.0176    0.1 % of u2
+  place of the sensor                  0.1732    5.2 % of u2
+  scatter of repeated readings         0.0500    0.4 % of u2
+  combined 0.757; 2 u = 1.51 C
+place halved: 2 u = 0.37
+drift halved: 2 u = 0.45

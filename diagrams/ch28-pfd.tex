@@ -1,0 +1,49 @@
+% Chapter 28, lesson d: flow diagram of the running train, winter. Numbers: companion/ch28/expected/d_balance.txt, f_winter.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    val/.style={font=\footnotesize, text=cInk, align=center, inner sep=1.5pt},
+    ves/.style={draw=c1, fill=c1!9, line width=0.6pt, rounded corners=3pt, minimum width=25mm, minimum height=7mm}]
+  % right to left: softened water, mixing, pump, stage 1, stage 2
+  \node[blk, minimum width=20mm] (soft) at (150mm,0) {آب نرم};
+  \fill[cInk] (124mm,0) circle (1mm) coordinate (mix);
+  \fill[cInk] (106mm,0) circle (1mm) coordinate (suc);
+  \node[draw=cInk, line width=0.8pt, circle, minimum size=9mm, fill=white] (pump) at (92mm,0) {};
+  \draw[line width=0.8pt] (pump.60)--(pump.180)--(pump.300);
+  \node[note] at (92mm,-9mm) {پمپ فشار بالا};
+  \node[ves] (v1) at (58mm,6mm) {};
+  \node[ves] (v2) at (58mm,-6mm) {};
+  \node[ves] (v3) at (18mm,0) {};
+  \node[note] at (58mm,0) {طبقه ۱: دو لوله فشار};
+  \node[note] at (18mm,-7mm) {طبقه ۲: یک لوله فشار};
+  \draw[flow] (soft)--(mix);
+  \draw[flow] (mix)--(suc);
+  \draw[flow] (suc)--(pump);
+  \draw[flow] (pump.180)--(77mm,0)|-(v1.east);
+  \draw[flow] (77mm,0)|-(v2.east);
+  \draw[line width=0.8pt] (v1.west)-|(38mm,0);
+  \draw[line width=0.8pt] (v2.west)-|(38mm,0);
+  \draw[flow] (38mm,0)--(v3.east);
+  % concentrate out
+  \draw[line width=0.8pt] (v3.west)--(-4mm,0)--(-4mm,-27mm);
+  \fill[cInk] (-4mm,-27mm) circle (1mm);
+  \draw[flow] (-4mm,-27mm)--(-4mm,-42mm);
+  \node[val, anchor=west] at (-2mm,-37mm) {شورابه به فاضلاب\\$0.514\ \mathrm{m^3/h}$، $2349\ \mathrm{mg/L}$};
+  \draw[flow, c2] (-4mm,-27mm)--(106mm,-27mm)--(suc);
+  \node[val, anchor=south] at (50mm,-26.5mm) {جریان بازگشتی شورابه: $0.186\ \mathrm{m^3/h}$، $2349\ \mathrm{mg/L}$};
+  % permeate
+  \draw[line width=0.8pt, c3] (58mm,9.5mm)--(58mm,22mm);
+  \draw[line width=0.8pt, c3] (18mm,3.5mm)--(18mm,22mm);
+  \node[blkC] (tank) at (106mm,22mm) {مخزن تراوه};
+  \draw[flow, c3] (18mm,22mm)--(tank);
+  \node[val, anchor=south] at (50mm,22.5mm) {تراوه: $1.200\ \mathrm{m^3/h}$، $16\ \mathrm{mg/L}$};
+  \node[blkD, minimum width=20mm] (two) at (150mm,22mm) {گذر دوم};
+  \draw[flow, c3] (tank)--(two);
+  \draw[flow, c4] (two.south west)++(3mm,0)--(140mm,9mm)-|(mix);
+  \node[val, anchor=north west] at (124.5mm,9mm) {$0.298$\\$178$ (طرح)};
+  \node[val, anchor=north] at (134.5mm,-1.5mm) {$1.416$\\$829$};
+  \node[val, anchor=north] at (115mm,-1.5mm) {$1.714$\\$716$};
+  \node[val, anchor=south] at (99.5mm,2mm) {$1.900$\\$875$};
+  \node[val, anchor=north west] at (112mm,-24mm) {دو عدد کنار هر خط:\\دبی ($\mathrm{m^3/h}$) و شوری ($\mathrm{mg/L}$)};
+\end{tikzpicture}}
+\end{document}

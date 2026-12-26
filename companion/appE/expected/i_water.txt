@@ -1,0 +1,2 @@
+water pumped to 0.39 MPa: covers 0.383 L, real doors 2.648 L
+0.157 L less water per K: pressure falls 0.16 and 0.023 MPa

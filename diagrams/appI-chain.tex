@@ -1,0 +1,14 @@
+% Appendix I: silica 22 -> 26 mg/L followed through the plant, second pass standing (companion/appI/expected/a_silica.txt)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, every node/.append style={align=center}]
+  \node[blkA, minimum width=30mm, minimum height=15mm] (si) at (11.4,0) {سیلیس آب خام\\\mbox{$22\to26\ \mathrm{mg/L}$}};
+  \node[blkA, minimum width=30mm, minimum height=15mm] (y) at (6.9,0) {بازیابی مجاز\\\mbox{$0.60\to0.55$}};
+  \node[blkA, minimum width=33mm, minimum height=15mm] (f) at (2.2,0) {دبی خوراک\\\mbox{$2.00\to2.18\ \mathrm{m^3/h}$}};
+  \node[blkWarn, minimum width=38mm, minimum height=15mm] (c) at (2.2,-3) {زمان تماس کربن\\\mbox{$10.2\to9.35\ \mathrm{min}$}};
+  \node[blkB, minimum width=38mm, minimum height=15mm] (d) at (6.9,-3) {دبی دورریز\\\mbox{$0.80\to0.98\ \mathrm{m^3/h}$}};
+  \node[note] at (11.4,-3) {گذر دوم ایستاده\\تراوه \mbox{$1.2\ \mathrm{m^3/h}$}\\آب ۱۰ درجه};
+  \draw[flow] (si)--(y); \draw[flow] (y)--(f); \draw[flow] (f)--(c); \draw[flow] (y)--(d);
+  \node[note, text=c5, anchor=north] at (2.2,-3.95) {کمتر از ۱۰ دقیقه};
+\end{tikzpicture}}
+\end{document}

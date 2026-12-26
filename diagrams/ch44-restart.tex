@@ -1,0 +1,17 @@
+% Chapter 44, lesson g: from the event back to work.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=31mm, minimum height=15mm}]
+  \node[blkWarn] (a) at (120mm,0) {رویداد:\\قطع برق، بخار یا آب};
+  \node[blkA] (b) at (80mm,0)  {حالت امن:\\خودکار، بدون انسان};
+  \node[blk] (c) at (40mm,0)  {شناسایی:\\چه رخ داد و چقدر؟};
+  \node[blkD] (d) at (0,0)     {وضعیت محموله و آب:\\پذیرفته یا رد؟};
+  \node[blkA] (e) at (0,-28mm)    {شرط راه‌اندازی\\مجدد};
+  \node[blk] (f) at (40mm,-28mm) {آزمون پیش\\از کار};
+  \node[blkC] (g) at (80mm,-28mm) {کار عادی};
+  \node[blkWarn] (h) at (120mm,-28mm) {از خدمت\\خارج شود};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f); \draw[flow] (f)--node[above, note]{قبول}(g);
+  \draw[flow, draw=c5] (f.south)--++(0,-7mm)-|node[near start, below, note]{رد}(h.south);
+  \draw[flow, draw=c5, dashed] (a.south)--node[note, fill=white, inner sep=1pt]{نادرست}(g.north east);
+\end{tikzpicture}}
+\end{document}

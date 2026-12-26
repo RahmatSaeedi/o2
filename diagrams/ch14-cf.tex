@@ -1,0 +1,16 @@
+% Chapter 14, lesson a: concentration factor against recovery for a fully rejected solute.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=0, xmax=95, ymin=0, ymax=13,
+      restrict y to domain=0:13, xtick={0,25,50,75,85,92}, ytick={1,2,4,6.7,10,12.5}, yticklabels={1,2,4,6.7,10,12.5},
+      xlabel={بازیابی (درصد)}, ylabel={نسبت غلظت به غلظت خوراک}]
+    \addplot[s1] table[col sep=comma, x=Y, y=cf] {data/ch14-cf.csv};
+    \addplot[s2] table[col sep=comma, x=Y, y=mean] {data/ch14-cf.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(50,2) (75,4) (85,6.667)};
+    \node[anchor=east] at (axis cs:84,9.6) {شورابه خروجی: $1/(1-Y)$};
+    \node[anchor=north] at (axis cs:62,1.35) {میانگین مسیر};
+    \draw[cRule, line width=0.5pt] (axis cs:75,4)--(axis cs:75,0) (axis cs:85,6.667)--(axis cs:85,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

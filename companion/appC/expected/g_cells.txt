@@ -1,0 +1,6 @@
+cells  chance of at least one wrong cell (3.9 percent each, independent)
+    3  0.11
+    6  0.21
+   20  0.55
+   60  0.91
+  100  0.98

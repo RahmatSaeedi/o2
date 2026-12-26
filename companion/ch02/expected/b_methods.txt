@@ -1,0 +1,38 @@
+root r = 0.146279 m, diameter 292.6 mm, volume 0.040000 m3
+good arrangement: 150.00  145.67  146.38  146.26  146.28  146.28 mm; slope
+    -0.164
+bad arrangement:  150.0  124.4  316.9  -204.9 mm; slope -6.10
+Newton: 150.0000  146.3447  146.2792  146.2791 mm
+bisection 140.00 150.00 mid 145.00 f(mid) = -0.809 L
+bisection 145.00 150.00 mid 147.50 f(mid) = +0.782 L
+bisection 145.00 147.50 mid 146.25 f(mid) = -0.019 L
+bisection 146.25 147.50 mid 146.88 f(mid) = +0.380 L
+bisection 146.25 146.88 mid 146.56 f(mid) = +0.181 L
+bisection 146.25 146.56 mid 146.41 f(mid) = +0.081 L
+area under flow readings 800 L; left sum 810 L
+tank, use 10 L/min: lowest -22.5 L at 7.5 min, highest 245.6 L at 48.9 min,
+    span 268 L
+chlorine: k = 0.1386 1/h, tau = 7.21 h, 1.0 -> 0.01 mg/L in 33.2 h, one
+    decade 16.6 h
+after 12 h: 0.189 mg/L
+Euler, 12 h in 1 steps: -0.6636 (exact 0.1895)
+Euler, 12 h in 4 steps: 0.1164 (exact 0.1895)
+Euler, 12 h in 24 steps: 0.1783 (exact 0.1895)
+Euler, 12 h in 240 steps: 0.1884 (exact 0.1895)
+drain: speed at 0.5 m 3.13 m/s, time 2259 s, with 0.62: 3643 s = 60.7 min;
+    constant speed 1129 s
+T_sat: 250 127.41, 300 133.53, linear at 291 132.43, in ln p 132.504, exact
+    132.490
+error bound 50^2/8*|T''| = 0.097 (T'' = -3.11e-04 at 300), 0.136 (T'' =
+    -4.36e-04 at 250); real error at 275: 0.113, at 291: 0.064
+extrapolated to 400 kPa: 145.75, exact 143.61
+v_g: 250 0.7187, 300 0.6058, linear 0.6261, 1/p 0.6234, exact 0.6233
+p 100: t 99.61 hf 417.4 hfg 2257.5 hg 2674.9 vg 1.6940
+p 150: t 111.35 hf 467.1 hfg 2226.0 hg 2693.1 vg 1.1594
+p 200: t 120.21 hf 504.7 hfg 2201.6 hg 2706.2 vg 0.8857
+p 250: t 127.41 hf 535.4 hfg 2181.2 hg 2716.5 vg 0.7187
+p 300: t 133.53 hf 561.5 hfg 2163.4 hg 2724.9 vg 0.6058
+p 350: t 138.86 hf 584.3 hfg 2147.7 hg 2732.0 vg 0.5242
+p 400: t 143.61 hf 604.7 hfg 2133.3 hg 2738.1 vg 0.4624
+lethal rate 0.100 0.501 1.000 1.000 1.000 0.501 0.100; area 4.10 min; exact
+    for straight temperature 3.94 min

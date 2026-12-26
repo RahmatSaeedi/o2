@@ -1,0 +1,10 @@
+NUMBER OF UNITS, u = 0.009509, common share 0.05
+  need/n   independent only   with common share   h/a without, with
+  1 of 1   9.5087e-03         9.5087e-03             83.30    83.30
+  1 of 2   9.0416e-05         5.5700e-04              0.79     4.88
+  1 of 3   8.5974e-07         4.7617e-04              0.01     4.17
+  2 of 2   1.8927e-02         1.8452e-02            165.80   161.64
+  2 of 3   2.6953e-04         7.1865e-04              2.36     6.30
+  common part alone 4.7544e-04, 4.16 h
+  share of events 0.047 that hit both of a pair -> share of the failures of 
+      one unit 0.090; halved 0.0235 -> 0.046

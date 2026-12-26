@@ -1,0 +1,6 @@
+belief         valve  strainer  hand valve
+start        0.600  0.300  0.100
+P2 low       0.031  0.727  0.242
+seen open    0.040  0.944  0.016
+valve first 134.3; by p/c 114.5 min
+measure 10 min first 96.3 min

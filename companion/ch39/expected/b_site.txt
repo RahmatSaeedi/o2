@@ -1,0 +1,57 @@
+Chapter 39, site calculations.
+
+g network: ES EF LS LF float
+  A   0   5   0   5   0
+  B   5  13   6  14   1
+  C   5  11   5  11   0
+  D  13  23  26  36  13
+  E  11  14  11  14   0
+  F  14  18  14  18   0
+  G  18  24  30  36  12
+  H  18  30  18  30   0
+  I  18  27  23  32   5
+  J  30  36  30  36   0
+  K  27  31  32  36   5
+  L  36  39  36  39   0
+h heat: machines 4.81, branches 0.88, loads 4.74, sum 10.43 kW; air density
+    1.071 kg/m3; air flow if all in one room 4356 m3/h; service space 2376,
+    sterile side 1980 m3/h; branch 6.15 m
+i drain sleeves, centre below the first (mm): 0 38 76 114 152; to the pit 6
+    m further 272; error that removes the fall between neighbours 38
+j pipe: steel 1.30, wool 1.17, water 0.40, all 2.87 kg/m, w 28.1 N/m, I
+    12366 mm4, EI 2473 N m2, outer 106.7 mm
+  greatest span at slope 0.01: 2.76 m; span 2.0: end slope 0.0038, sag 2.4
+    mm; span 2.5: end slope 0.0074, sag 5.8 mm; span 4.0: end slope 0.0303,
+    sag 37.9 mm
+  support error allowed (mm): span 1.0: 9.5, span 1.5: 12.6, span 2.0: 12.4,
+    span 2.5: 6.5; best span 1.74 m: 13.1
+  error of EVERY support, both ways, continuous pipe of 6 spans (mm): span
+    1.0: 2.8, span 1.5: 3.9, span 2.0: 4.5, span 2.5: 4.1
+k expansion: length 15.00 m, dT 148.41 K, dL 35.6 mm; held: stress 475 MPa,
+    force 77.3 kN; force at 220 MPa 35.8 kN; leg for all 2.39 m, for half
+    1.69 m
+l cold: core 0.0788 ohm, loop 0.307 ohm; accepted when measured cold 0.350
+    ohm; bad joint cold 0.508 ohm
+l current 39.5 A; core 0.0945 ohm; loop 0.339 ohm -> 645 A, touch 61 V; bad
+    joint: loop 0.539 -> 405 A, touch 119 V; trip at 500 A; greatest loop
+    0.437 ohm; voltage drop 6.46 V (1.61 %)
+m signal: 304.2 kPa abs, range 0-400 -> 16.17 mA; read with range 0-500:
+    380.2 kPa, T_sat 141.8 C; true 134.0 C; chamber held at 304.2 shown:
+    true 243.4 kPa = 126.5 C
+n beta 2.235e-04 1/K, kappa 4.550e-10 1/Pa, pipe 1.033e-10 1/Pa, dP/dT at
+    21.5 C 314 kPa/K; at 20 C 285, at 10 C 73, at 30 C 466
+  from 22 to 21 C exact: 314 kPa
+  1 percent air at test pressure: 18.0 kPa/K, compliance ratio 16.4, share
+    at filling 0.120; 1 percent at filling becomes 0.083 percent: 133 kPa/K
+  leak that lowers the pressure by 100 kPa: 6.4 mL; with 1 percent air 111
+    mL
+  stored energy at 1 MPa gauge: water 32 J, air 158 kJ, ratio 4967
+o chloride 88 mg/L: evaporated share to 250: 0.648, to 1000: 0.912; permeate
+    about 5 mg/L to 1000: 0.995
+p oxygen: time to 19.5 percent at 10 L/min: 6.63 min; after 30 min 15.3
+    percent; to 10 percent 71 min
+q change: extra length 5.70 m, drop 56.4 -> 64.5 kPa (+8.0); condensate 1.54
+    kg/h; pocket 1 m holds 0.357 kg, full after 14 min, with half of the
+    main upstream 28 min; warm-up condensate 1.88 kg = 5.3 pockets
+r completion: 0.97^50 = 0.218; of 8 systems 1.74; 0.97 needed per item for
+    0.9 per system: 0.9979

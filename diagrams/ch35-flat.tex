@@ -1,0 +1,47 @@
+% Chapter 35: sheet 2, flat pattern of the chamber shell
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.045mm, y=0.045mm]
+  \draw[shell, fill=c1!10] (0,0) rectangle (3010,1200);
+  \draw[cInk, fill=white, line width=0.6pt] (2006,800) circle (17.0); \draw[axis] (1946,800)--(2066,800); \node[lab, anchor=west, fill=c1!10, inner sep=1.5pt] at (2068,800) {\T{N1}};
+  \draw[cInk, fill=white, line width=0.6pt] (2006,400) circle (17.0); \draw[axis] (1946,400)--(2066,400); \node[lab, anchor=west, fill=c1!10, inner sep=1.5pt] at (2068,400) {\T{N3}};
+  \draw[cInk, fill=white, line width=0.6pt] (2006,200) circle (17.0); \draw[axis] (1946,200)--(2066,200); \node[lab, anchor=west, fill=c1!10, inner sep=1.5pt] at (2068,200) {\T{N4}};
+  \draw[ext] (2006,0)--(2006,-490);
+  \draw[cInk, fill=white, line width=0.6pt] (2006,1000) circle (17.0); \draw[axis] (1946,1000)--(2066,1000); \node[lab, anchor=west, fill=c1!10, inner sep=1.5pt] at (2068,1000) {\T{N5}};
+  \draw[cInk, fill=white, line width=0.6pt] (502,160) circle (40.0); \draw[axis] (442,160)--(562,160); \node[lab, anchor=west, fill=c1!10, inner sep=1.5pt] at (564,160) {\T{N2}};
+  \draw[ext] (502,0)--(502,-190);
+  \draw[cInk, fill=white, line width=0.6pt] (1254,600) circle (17.0); \draw[axis] (1194,600)--(1314,600); \node[lab, anchor=west, fill=c1!10, inner sep=1.5pt] at (1316,600) {\T{N6}};
+  \draw[ext] (1254,0)--(1254,-340);
+
+  \draw[ext] (0,0)--(0,-680) (3010,0)--(3010,-680) (3010,0)--(3420,0) (3010,1200)--(3420,1200);
+  \draw[dm] (0,-150)--(502,-150); \node[lab] at (251,-85) {\T{502}};
+  \draw[dm] (0,-300)--(1254,-300); \node[lab] at (878,-235) {\T{1254}};
+  \draw[dm] (0,-450)--(2006,-450); \node[lab] at (1630,-385) {\T{2006}};
+  \draw[dm] (0,-630)--(3010,-630); \node[lab] at (2508,-565) {\T{3010 \textpm 2}};
+  \draw[dm] (3360,0)--(3360,1200); \node[lab, rotate=90] at (3290,600) {\T{1200 \textpm 1}};
+  \draw[cInk, line width=1.4pt] (0,0)--(0,1200) (3010,0)--(3010,1200);
+  \node[lab, anchor=south] at (0,1210) {\T{W1}}; \node[lab, anchor=south] at (3010,1210) {\T{W1}};
+  \draw[flow] (1100,1020)--(1500,1020); \node[lab, anchor=south] at (1300,1040) {جهت نورد ورق};
+  \draw[ext] (0,1000)--(-70,1000); \node[lab, anchor=east, inner sep=1.5pt] at (-70,1000) {\T{N5: 1000}};
+  \draw[ext] (0,800)--(-70,800); \node[lab, anchor=east, inner sep=1.5pt] at (-70,800) {\T{N1: 800}};
+  \draw[ext] (0,600)--(-70,600); \node[lab, anchor=east, inner sep=1.5pt] at (-70,600) {\T{N6: 600}};
+  \draw[ext] (0,400)--(-70,400); \node[lab, anchor=east, inner sep=1.5pt] at (-70,400) {\T{N3: 400}};
+  \draw[ext] (0,200)--(-70,235); \node[lab, anchor=east, inner sep=1.5pt] at (-70,235) {\T{N4: 200}};
+  \draw[ext] (0,160)--(-70,125); \node[lab, anchor=east, inner sep=1.5pt] at (-70,125) {\T{N2: 160}};
+  \node[lab, anchor=south east] at (-110,1210) {از لبه سمت بارگذاری};
+  \node[lab] at (870,300) {دید از سمت بیرون};
+  \node[lab, anchor=south] at (2560,1040) {لبه سمت استریل}; \node[lab, anchor=south] at (2560,20) {لبه سمت بارگذاری};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

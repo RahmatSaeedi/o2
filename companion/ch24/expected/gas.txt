@@ -1,0 +1,19 @@
+dissolved air, mL per 100 g of water, counted at 22 C and local pressure
+Herat   22.0 C  dry gas  88.10 kPa  0.7181 mmol/kg  1.94 mL
+Herat   80.0 C  dry gas  43.34 kPa  0.2315 mmol/kg  0.63 mL
+Herat   90.0 C  dry gas  20.57 kPa  0.1097 mmol/kg  0.30 mL
+Kabul   22.0 C  dry gas  78.93 kPa  0.6433 mmol/kg  1.94 mL
+Kabul   80.0 C  dry gas  34.17 kPa  0.1825 mmol/kg  0.55 mL
+Kabul   90.0 C  dry gas  11.40 kPa  0.0608 mmol/kg  0.18 mL
+CO2 Herat 12.4 mg/L -> 0.76 mL
+CO2 Kabul 24.0 mg/L -> 1.64 mL
+CO2 still gas over 100 g of condensate, Herat: 22 C 0.02 mL, 65 C 0.05 mL, 70 
+    C 0.06 mL
+CO2 still gas over 100 g of condensate, Kabul: 22 C 0.04 mL, 65 C 0.12 mL, 70 
+    C 0.14 mL
+Henry constants at 90 C: N2 11.94, O2 7.01 GPa
+make-up share of the feed 0.782
+limit 3.5 mL per 100 g = mole fraction 2.33e-05 in the steam
+steam of the last heating 4.552 kg brings 159 mL = 5.89 mmol
+in the chamber (88.8 mol steam): mean mole fraction 6.6e-05
+at 304.2 kPa, 134 C: 66 mL = 5.2 m of a 4 mm bore

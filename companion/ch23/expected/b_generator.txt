@@ -1,0 +1,108 @@
+Heat for 1 kg of steam
+    saturated 800 kPa   t 170.41 hf 721.0 hg 2768.3 hfg 2047.3
+    h at chi 0.99       2747.8; feed 90 C 377.0; 22 C 92.4
+    blowdown share      0.04583
+    heat per kg         2386.6 kJ; blowdown part 15.8
+    with feed at 22 C   2684.3 kJ
+    heat input          26.518 kW; electric 27.338 kW
+    fuel for two        62.39 kW
+
+Design day
+    steam 789.3  returned 179.9 (0.2279)  feed 825.5  make-up 645.6
+      blowdown 36.17 kg
+    salt in 18.09 g, salt out 18.09 g; feed TDS 21.91 mg/L
+    generator heat 523.3 kWh, tank 51.0 kWh, electric 592.1 kWh, 0.7501
+      kWh/kg
+    tank heater at 80 kg/h: 5.17 kW; all make-up 6.61 kW
+    the same with three generators: 7.76 and 9.92 kW
+
+Blowdown: limit mg/L; share with dry steam; share and solids in steam
+      (mg/kg)
+    with chi 0.99; the same with 0.97; negative = the water never reaches
+      the limit
+        200   0.1258   0.1141    2.0   0.0909    6.0
+        500   0.0458   0.0352    5.0   0.0140   15.0
+      1000   0.0223   0.0120   10.0  -0.0086   30.0
+      2000   0.0110   0.0008   20.0  -0.0195   60.0
+    salt that enters per kg of steam 21.63 mg; without blowdown the water
+      settles at 2163 (0.99) and 721 mg/L (0.97)
+    with the designed blowdown and chi 0.99 it settles at 410 mg/L; droplets
+      take 3.2 g/d
+    rise without blowdown 60.3 mg/L per day; days from feed to limit 7.9
+    time constant M/B     8.3 days
+    softened water without membranes: x = 0.547 at 2000 mg/L, impossible at
+      500
+    after 30 days without blowdown: 1831 mg/L with dry steam, 1191 with chi
+      0.99
+
+Dissolved air, mL per kg: temperature, O2, N2, sum
+    Herat  22 C  p_air  88.10 kPa    5.54  10.55  16.09
+    Herat  60 C  p_air  70.80 kPa    2.91   6.05   8.96
+    Herat  80 C  p_air  43.34 kPa    1.64   3.55   5.19
+    Herat  90 C  p_air  20.57 kPa    0.77   1.69   2.46
+    Herat  93 C  p_air  12.18 kPa    0.45   1.01   1.46
+    Herat pressure head above boiling at 90 C 2.17 m
+    Kabul  22 C  p_air  78.93 kPa    4.97   9.45  14.42
+    Kabul  60 C  p_air  61.63 kPa    2.53   5.27   7.80
+    Kabul  80 C  p_air  34.17 kPa    1.29   2.80   4.09
+    Kabul  90 C  p_air  11.40 kPa    0.43   0.94   1.36
+    Kabul  93 C  p_air   3.01 kPa    0.11   0.25   0.36
+    Kabul pressure head above boiling at 90 C 1.20 m
+
+Stored heat, two generators, 300 kg
+    800 ->   780: hf falls  4.59 kJ/kg; 0.671 kg no feed, 0.576 kg with feed
+    800 ->   729: hf falls 16.68 kJ/kg; 2.436 kg no feed, 2.097 kg with feed
+    800 ->   720: hf falls 18.90 kJ/kg; 2.760 kg no feed, 2.376 kg with feed
+    800 ->   650: hf falls 36.80 kJ/kg; 5.356 kg no feed, 4.626 kg with feed
+Lowest pressure (kPa abs), 2 and 3 generators running
+    design day         708    758
+    queue 14 min       708    758
+    queue 10 min       678    738
+    queue  9 min       602    739
+    queue  5 min      <500    668
+    two together       610    697
+    four together     <500   <500
+
+On-off control 760 to 800 kPa: load, s off, s on, switches per hour
+      2.00    1048      55    3.3
+      5.29     396      60    7.9
+    10.00     210      70   12.9
+    10.58     198      71   13.4
+    20.00     105     105   17.2
+    30.00      70     210   12.9
+    38.00      55    1048    3.3
+    stored in the band 1389 kJ; shortest period 4E/Q 210 s
+
+Protection
+    outlet closed: 63 s to 850, 123 s to 900 kPa
+    hfg at 900 kPa 2030.3; steam from 27.34 kW: 48.5 kg/h
+    rule 3.5 lb/h per kW = 1.588 kg/h per kW: 43.4 kg/h; as latent heat 2268
+      kJ/kg
+    latent heat at 101.325 kPa 2256.5
+    feed lost: 47.1 kg/h boils; 25.0 kg last 32 min
+    dry elements: 9.1 K/s
+
+Morning
+    shells 200.8 kJ/K, doors 207.3 kJ/K, time constant 13.2 h, after 7 h 88
+      C
+    heat from 1 kg 2110.6 kJ; one cold sterilizer 17.3 kg; after a night
+      4.59 kg; all metal to 134 C 8.9 kg
+    test cycle 9.74 kg; pipes 3.76 kg; hold hot for 7 h 74 kg
+    cold           total 112 kg; hours with 2: 1.61, with 3: 1.02
+    after a night  total 61 kg; hours with 2: 0.88, with 3: 0.56
+    generator from 22 C: 64 min
+
+One generator left
+    loads per hour 2.61; two: 6.15
+    loss of a hot standby 3 %: 0.82 kW, 19.7 kWh/d; three hot 59.1, counted
+      in the day 16.2
+Capacity of one generator = 1.2 x quarter-hour mean / 2
+    free window 62.96 -> 37.8 -> 40 kg/h
+    _low   48.12 -> 28.9 -> 30 kg/h
+    _mid   61.14 -> 36.7 -> 40 kg/h
+    _high  101.91 -> 61.1 -> 70 kg/h
+HTM: 50 kW = 75 kg/h; 125 kW x 15 min = 47.1 kg; stored if 50 kW go on 28.3
+      kg
+    ours: 15 min of one cycle 11.29 kg, mean 9.1 kW
+Kabul
+    gauge 709.2 -> 718.4 kPa; blowdown 0.03963; air density 0.899

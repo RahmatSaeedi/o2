@@ -1,0 +1,4 @@
+leak limit 0.13 kPa/min; 1 min after the last vacuum: y = 4.274e-04
+leak flow into 300 L: 385 mL/min at 1 atm
+3.5 mL per 100 mL condensate = 1.455e-04 mol gas 
+  in 5.551 mol water: y = 2.621e-05

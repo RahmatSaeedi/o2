@@ -1,0 +1,15 @@
+sleeve: mass 6.7 g, area 5.65 cm2, cp 500 J/(kg K)
+  h =    300 W/(m2 K): tau =    19.7 s
+  h =   5000 W/(m2 K): tau =     1.2 s
+  h =     10 W/(m2 K): tau =   592.4 s
+after 1 tau: 63.2 %
+after 2 tau: 86.5 %
+after 3 tau: 95.0 %
+after 4 tau: 98.2 %
+after 5 tau: 99.3 %
+step 25 -> 134 C, tau 20 s: within 0.5 C after 108 s
+ramp 6 C/min = 0.1 C/s, tau 20 s: lag 2.00 C; after 60 s 1.90 C
+wave of period 30 s, tau 20 s: reading has 0.232 of the amplitude
+wave of period 60 s, tau 20 s: reading has 0.431 of the amplitude
+wave of period 130 s, tau 20 s: reading has 0.719 of the amplitude
+wave of period 600 s, tau 20 s: reading has 0.979 of the amplitude

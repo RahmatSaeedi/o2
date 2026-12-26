@@ -1,0 +1,8 @@
+hfg/T = 5.3102; sv - sl = 5.3102 kJ/(kg K)
+slope at 134 C: Clausius-Clapeyron 8.8968, saturation equation 8.8963 kPa/K
+slope at 128 C 7.6981; at 100 C 3.6192 kPa/K
+with ideal gas and vl = 0: 8.5965 kPa/K
+altitude Herat: 10.57 kPa / slope = 1.19 K
+direct: 1.21 K
+heat 1 kJ from 134 C to 100 C: entropy 0.2238 J/K
+P_sat(134) from P_sat(100), constant hfg of 134: 289.3 kPa

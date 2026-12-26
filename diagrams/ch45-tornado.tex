@@ -1,0 +1,43 @@
+% Chapter 45: raw water of the design day when one input goes to its low and its high value. expected/b_sensitivity.txt, part A.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, width=118mm, height=108mm, xmin=45, xmax=63, ymin=0.3, ymax=15.7, y dir=reverse, ymajorgrids=false, xmajorgrids=true,
+  ytick={1,...,15}, yticklabel style={text=cInk, font=\footnotesize},
+  yticklabels={سیلیس آب خام, تعداد عمل در اتاق, واحد در هر عمل, آب تازه پمپ خلأ, تعداد ایستگاه دیالیز, رشد سالانه, آب نرم شوینده, نوبت دیالیز,
+    ضریب روز اوج, آبکشی پایانی, ضریب پر شدن, دمای زمستان آب, عمل اضطراری, سختی آب, فولاد هر واحد},
+  xlabel={آب خام روز طراحی، \mbox{$\mathrm{m^3/d}$}}]
+  \fill[c1!60] (axis cs:52.24,0.68) rectangle (axis cs:48.44,1.32);
+  \fill[c2!75] (axis cs:52.24,0.68) rectangle (axis cs:60.96,1.32);
+  \fill[c1!60] (axis cs:52.24,1.68) rectangle (axis cs:47.2,2.32);
+  \fill[c2!75] (axis cs:52.24,1.68) rectangle (axis cs:57.58,2.32);
+  \fill[c1!60] (axis cs:52.24,2.68) rectangle (axis cs:47.34,3.32);
+  \fill[c2!75] (axis cs:52.24,2.68) rectangle (axis cs:57.44,3.32);
+  \fill[c1!60] (axis cs:52.24,3.68) rectangle (axis cs:48.44,4.32);
+  \fill[c2!75] (axis cs:52.24,3.68) rectangle (axis cs:57.77,4.32);
+  \fill[c1!60] (axis cs:52.24,4.68) rectangle (axis cs:47.15,5.32);
+  \fill[c2!75] (axis cs:52.24,4.68) rectangle (axis cs:56.41,5.32);
+  \fill[c1!60] (axis cs:52.24,5.68) rectangle (axis cs:49.04,6.32);
+  \fill[c2!75] (axis cs:52.24,5.68) rectangle (axis cs:55.47,6.32);
+  \fill[c1!60] (axis cs:52.24,6.68) rectangle (axis cs:49.96,7.32);
+  \fill[c2!75] (axis cs:52.24,6.68) rectangle (axis cs:56.45,7.32);
+  \fill[c1!60] (axis cs:52.24,7.68) rectangle (axis cs:46.75,8.32);
+  \fill[c1!60] (axis cs:52.24,8.68) rectangle (axis cs:49.53,9.32);
+  \fill[c2!75] (axis cs:52.24,8.68) rectangle (axis cs:54.85,9.32);
+  \fill[c1!60] (axis cs:52.24,9.68) rectangle (axis cs:50.0,10.32);
+  \fill[c2!75] (axis cs:52.24,9.68) rectangle (axis cs:55.05,10.32);
+  \fill[c1!60] (axis cs:52.24,10.68) rectangle (axis cs:54.48,11.32);
+  \fill[c2!75] (axis cs:52.24,10.68) rectangle (axis cs:50.84,11.32);
+  \fill[c1!60] (axis cs:52.24,11.68) rectangle (axis cs:54.58,12.32);
+  \fill[c1!60] (axis cs:52.24,12.68) rectangle (axis cs:51.61,13.32);
+  \fill[c2!75] (axis cs:52.24,12.68) rectangle (axis cs:53.77,13.32);
+  \fill[c1!60] (axis cs:52.24,13.68) rectangle (axis cs:51.7,14.32);
+  \fill[c2!75] (axis cs:52.24,13.68) rectangle (axis cs:52.78,14.32);
+  \fill[c1!60] (axis cs:52.24,14.68) rectangle (axis cs:52.07,15.32);
+  \fill[c2!75] (axis cs:52.24,14.68) rectangle (axis cs:52.75,15.32);
+  \draw[cInk, line width=0.8pt] (axis cs:52.24,0.3)--(axis cs:52.24,15.7);
+\end{axis}
+  \node[note, anchor=west] at (68mm,14mm) {\textcolor{c1!60}{\rule{3mm}{3mm}}\ مقدار کم ورودی};
+  \node[note, anchor=west] at (68mm,8mm) {\textcolor{c2!75}{\rule{3mm}{3mm}}\ مقدار زیاد ورودی};
+\end{tikzpicture}}
+\end{document}

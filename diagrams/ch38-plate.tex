@@ -1,0 +1,21 @@
+% Chapter 38, reading of the thin plate against the limits.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=125mm, height=62mm, xmin=7.1, xmax=7.55, ymin=0, ymax=10.2, ytick=\empty, axis y line=none, clip=false, ymajorgrids=false,
+    xtick={7.1,7.2,7.3,7.4,7.5}, xlabel={ضخامت ورق (میلی‌متر)}, samples=80]
+  \addplot[draw=none, fill=c5!35, domain=7.12:7.263] {8*exp(-0.5*((x-7.31)/0.05)^2)} \closedcycle;
+  \addplot[draw=none, fill=c3!25, domain=7.263:7.48] {8*exp(-0.5*((x-7.31)/0.05)^2)} \closedcycle;
+  \addplot[s1, domain=7.12:7.48] {8*exp(-0.5*((x-7.31)/0.05)^2)};
+  \draw[c5, line width=1pt] (axis cs:7.263,0)--(axis cs:7.263,8.7); \node[lab, anchor=south] at (axis cs:7.215,8.7) {کمینه لازم،\\کمانش کشسان: $7.26$};
+  \draw[sLimit] (axis cs:7.31,0)--(axis cs:7.31,8); \node[lab, anchor=west] at (axis cs:7.315,8.1) {مقدار خوانده‌شده: $7.31$};
+  \draw[sLimit, draw=c3] (axis cs:7.363,0)--(axis cs:7.363,5.4); \node[lab, anchor=west] at (axis cs:7.367,5.3) {حد پذیرش برای $7.26$: $7.36$};
+  \draw[c5, line width=1pt, dash pattern=on 3pt off 1.5pt] (axis cs:7.381,0)--(axis cs:7.381,3.4); \node[lab, anchor=west] at (axis cs:7.386,3.0) {کمینه لازم با در نظر\\گرفتن تسلیم: $7.38$};
+  \node[lab] at (axis cs:7.155,3.3) {احتمال کمتر بودن\\از $7.26$: ۱۷ درصد}; \draw[cInkB, line width=0.4pt] (axis cs:7.185,2.3)--(axis cs:7.24,1.6);
+  \end{axis}
+
+\end{tikzpicture}}
+\end{document}

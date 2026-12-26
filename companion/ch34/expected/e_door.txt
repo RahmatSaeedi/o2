@@ -1,0 +1,17 @@
+door thickness 28.975 mm (root 0.02798); plate 30 mm; corroded 29
+S = 100 MPa: 31.00 mm; S = 120: 28.39 mm; C = 0.309: 29.41 mm
+elastic factor at the centre 3(3+nu)/32 = 0.3094; mean over a diameter 0.25
+centre stress 110.4 MPa (code form C = 0.30: 107.0); numerical 110.4
+stiffness 4.1542e+08 N mm; deflection 2.8752 mm, numerical 2.8752; slope
+    0.008680, numerical 0.008680
+at 134 C: gauge 0.21345 MPa, deflection 2.046 mm; vacuum 0.08075 MPa: 0.774 mm
+held at 525 mm: centre stress 121.0 MPa, numerical 121.0; lever for 115 MPa:
+    10.7 mm
+plate for 115 MPa held at 525 mm: 30.75 mm
+mass of a door 207.30 kg; weight 2.03 kN; two doors / shell of the chamber
+    1.60
+thickness for S = 88 MPa: 32.98 mm; stress at 27.98 mm (needed thickness,
+    eroded): 118.6 MPa
+hoop-wise stress over the centre stress at r/a = 0.5, 0.9, 1: 0.856, 0.534,
+    0.424
+spherical cap, radius 1000 mm: membrane wall 1.53 mm (E 0.85)

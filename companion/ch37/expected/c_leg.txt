@@ -1,0 +1,54 @@
+corners move 35.6 and 26.1 mm; E 200000 MPa, D 26.7 mm, design stress 103.0
+      MPa
+allowed range 1.25 Sc + 0.25 Sh = 171.5 MPa
+  cycles: f = 6 N^-0.2: 7300 -> 1.013; 14600 -> 0.882; f=1 up to 7776 cycles
+free length from the first corner to a clamp 2354 mm, from the second 2016;
+      sum 4369; leg 3500
+no clamp: length needed 3099 mm; stress 80.7 MPa, force 43 N
+best place of a clamp 1885 mm from the first corner: stress 161 MPa = 161
+free length on a run (leg grows 8.3): 1137 mm
+clamp mm | formula MPa, larger of the two sides | frame, last guides 2.1 m /
+      0.5 m from the corners; force on the clamp
+    500 |  2282.5 |   136.5 /   330.6 MPa;     534 /     866 N
+   1000 |   570.6 |    74.8 /   170.0 MPa;     128 /     201 N
+   1500 |   253.6 |    54.3 /   117.7 MPa;      43 /      63 N
+   1930 |   169.8 |    45.7 /    97.1 MPa;       3 /       2 N
+   2500 |   418.5 |    61.4 /   141.5 MPa;      70 /     123 N
+   3000 |  1673.8 |   107.5 /   264.3 MPa;     364 /     620 N
+   none |    80.7 |    45.2 /    96.6 MPa;       0 /       0 N
+still point of the leg: s = 0.5515, 1930 mm from the first corner
+  frame, guides 2100 mm from the corners: still at 1961 mm; clamp allowed
+      from 700 to 2950 mm
+    the free pipe moves 29.8 mm sideways at 500 mm
+  frame, guides 500 mm from the corners: still at 1920 mm; clamp allowed from
+      1800 to 2000 mm
+    the free pipe moves 33.2 mm sideways at 500 mm
+  hand shape at 500 mm: 32.2 mm
+  no clamp, last guides 500 mm from the corners: frame 96.6 MPa
+  no clamp, last guides 1000 mm from the corners: frame 67.8 MPa
+  no clamp, last guides 1500 mm from the corners: frame 54.7 MPa
+  no clamp, last guides 2100 mm from the corners: frame 45.2 MPa
+code number, line between the anchors: 156 (limit 208.3)
+  same, clamp at 1885 mm taken as an anchor: 307; at 500 mm 3936
+limit 208.3 is a bending stress 3 E 208.3e-6 = 125 MPa in the corner formula
+loop in a straight run of 26 m: half the move per leg: 2191 mm
+5 C on the day of assembly and 5 % on alpha: move 72.3, length 3352, stress 94
+  cause: the same without the growth of the leg: guides 500 mm 63 MPa, guides
+      2100 mm 40 MPa
+warm-up, last guides 2.1 m from the corners; rise of first run, leg, second
+      run:
+  first run hot, rest cold; clamp at 1930 mm: 49 MPa, 63 N
+  first run hot, rest cold; clamp at 500 mm: 163 MPa, 574 N
+  first run and leg hot; clamp at 1930 mm: 49 MPa, 62 N
+  first run and leg hot; clamp at 500 mm: 161 MPa, 580 N
+  free sideways movement at 1930 mm with only the first run hot: 15.1 mm
+DN25: formula 101 MPa, cold day 118; length 3466 and 3749 mm
+  frame, clamp at 1930 mm: guides 2.1 m 57 MPa, 0.5 m 121 MPa
+DN25 with a leg of 3800 mm: formula 86 MPa, cold day 100; still point 2096 mm
+      from the first corner
+  frame, clamp there, guides 2.1 m: 52 MPa, 5 N; clamp allowed from 900 to
+      3100 mm
+branch 1, 7.6 m from the anchor: moves 18.0 mm; free length DN20 1675, DN25
+      1874 mm
+bend of radius 28.6 mm, recalled factor 1.66: 46 -> 76, 97 -> 161, 136 -> 227
+      MPa

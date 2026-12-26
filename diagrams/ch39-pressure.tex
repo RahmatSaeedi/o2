@@ -1,0 +1,17 @@
+% Chapter 39: pressure of a closed pipe while it cools, full of water, with 1 percent air at the test pressure, with 1 percent at filling
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=19, xmax=22, ymin=0, ymax=1100, axis y line*=right, axis x line*=bottom,
+    xlabel={دمای لوله (درجه سلسیوس)، در حال سرد شدن به سوی چپ}, ylabel={فشار نسبی (کیلوپاسکال)}, xtick={19,19.5,20,20.5,21,21.5,22}]
+    \addplot[s2] table[col sep=comma, x=t, y=air] {data/ch39-pressure.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=full] {data/ch39-pressure.csv};
+    \addplot[s3] table[col sep=comma, x=t, y=little] {data/ch39-pressure.csv};
+    \node[font=\footnotesize, anchor=south] at (axis cs:20.0,975) {یک درصد هوا در فشار آزمون};
+    \node[font=\footnotesize, anchor=north] at (axis cs:19.75,730) {یک درصد هوا هنگام پر کردن};
+    \node[font=\footnotesize, anchor=west] at (axis cs:20.45,470) {پر از آب};
+    \fill[c1] (axis cs:21,700) circle (1.2mm);
+    \node[font=\footnotesize, anchor=west] at (axis cs:21.04,660) {صبح، \mbox{$700\ \mathrm{kPa}$}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

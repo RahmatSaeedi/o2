@@ -1,0 +1,25 @@
+ex carbon: DN40 10S I 103047 Z 4267 A 396.2 di 42.76
+  12 m, 143.6 - 20 K: 23.7 mm at 143.61 C; leg 2584 mm
+  code number with leg 2.6: 218
+  DN40 weight 48.3 N/m, full of water 62.3; 1:100 single span limit 4679 mm
+  slope 1:200, DN20: 2246 mm
+  hot water 80 C from 20, 9 m DN25: 8.64 mm, leg 1297
+  bow: guides 1.5 m DN20 20.9 K; DN40 2 m 40.1 K
+  purge 12 m DN40 17.2 L to 50 ppm at 12 L/min: 12.3 min
+  loop 100 L: air 1.1 MPa... E = 85.1 kJ at 0.66 MPa gauge
+  water 0.9 MPa: 18.4 J
+  sample 4 of 20, 2 bad: 0.632; 1 bad: 0.80; n for 90 %: 14
+  skid 4.2 x 1.0: 2.19 m; 2.6 x 1.0 1.63
+  panel at the other end: xg 1.651, lugs 1736 / 1599 N
+  with 80 kg water: mass 420, zg 0.956, tip 25.2 deg
+  kabul gauge 718 kPa, herat 709
+  flush 34.8 mm loop at 1.18 m/s ratio 1.2: 1.29 m/s, 4.43 m3/h
+  DN40 long-run limit 8104 mm
+  corner distance of ex 1: 12.28 m, growth on it 24.3 mm
+  wall 2.87: I 15473, ratio 1.25
+  PVC-U 3 m, 16 K: leg 223 mm; steel DN25 387
+  runs 20 and 5 m: s 0.713, 2.50 m; both 59.4 mm; 78 MPa
+  after 4 min n 2.79: 12868 ppm
+  pump shut off 1.45 MPa read on the wrong range: 0.93 MPa; 0.4 K is 0.14 MPa
+  revised pump shut off 1.72 MPa read on the wrong range: 1.10 MPa; stop at
+      1.55

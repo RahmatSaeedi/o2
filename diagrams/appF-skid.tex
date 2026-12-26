@@ -1,0 +1,33 @@
+% Appendix F: general arrangement of one first-pass train: elevation above, plan below, with title block. Dimensions from chapter 37.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, p/.style={draw=cInkB, fill=white, line width=0.7pt},
+  noz/.style={circle, draw=c4, line width=0.8pt, fill=white, minimum size=5mm, inner sep=0pt, font=\scriptsize}}
+\newcommand{\D}[1]{\babelsublr{$#1$}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=30mm, y=30mm]
+  % elevation, front view
+  \draw[cInk, line width=1.1pt] (-0.2,0)--(3.6,0); \draw[cInk, line width=1pt] (0,0.05) rectangle (3.4,1.6); \draw[cInk, line width=1pt] (0,0.15)--(3.4,0.15);
+  \foreach \z/\n in {1.09/C,1.25/B,1.41/A}{\draw[draw=c1, fill=c1!15, line width=0.8pt] (0.123,\z-0.055) rectangle (3.277,\z+0.055); \node[lab] at (1.9,\z) {\T{V-3301\n}};}
+  \draw[p] (0.12,1.0) rectangle (0.5,1.56); \node[lab] at (0.31,1.28) {تابلو}; \draw[p] (0.32,0.15) rectangle (0.58,0.62); \node[lab] at (0.45,0.38) {\babelsublr{\footnotesize\shortstack{P-\\3301}}}; \draw[p] (0.84,0.42) rectangle (1.06,0.96); \node[lab] at (0.95,0.69) {\babelsublr{\footnotesize\shortstack{F-\\3301}}};
+  \draw[p, dashed] (1.3,0.45) rectangle (3.2,0.92); \node[lab] at (2.25,0.76) {شیرها و ابزارها:\\\T{FCV-3304}\,، \T{FT-3304}\,، \T{XV-3306}\,، \T{XV-3307}};
+  \draw[c5, line width=0.8pt] (1.321,0.887) circle (1.6mm); \draw[c5] (1.321-0.09,0.887)--(1.321+0.09,0.887) (1.321,0.887-0.09)--(1.321,0.887+0.09); \draw[c5, line width=0.6pt] (1.321,0.887)--(1.321,0.32)--(1.45,0.32); \node[lab, anchor=west] at (1.45,0.3) {مرکز ثقل: \D{x=1.32}، \D{z=0.89\ \mathrm m}};
+  \draw[dimline] (3.55,0)--(3.55,1.6); \node[lab, anchor=west] at (3.57,0.8) {\D{1.60}}; \draw[dimline] (-0.12,0)--(-0.12,1.25); \draw[cRule] (-0.16,1.25)--(0.12,1.25); \node[lab, anchor=east] at (-0.14,0.62) {\D{1.25}};
+  \foreach \x/\z/\n in {0/0.69/1,3.4/0.55/2,3.4/0.85/3,3.4/0.3/4,0/0.3/5}{\node[noz] at (\x,\z) {\babelsublr{N\n}};}
+  \node[lab, anchor=south] at (1.7,1.63) {نما از روبه‌رو};
+  % plan
+  \begin{scope}[shift={(0,-1.75)}]
+    \fill[c3!14] (-1.32,0) rectangle (0,0.9); \draw[c3, densely dashed] (-1.32,0) rectangle (0,0.9); \fill[c3!14] (3.4,0) rectangle (4.72,0.9); \draw[c3, densely dashed] (3.4,0) rectangle (4.72,0.9);
+    \draw[cInk, line width=1.1pt] (0,0) rectangle (3.4,0.9); \draw[draw=c1, fill=c1!15] (0.123,0.62) rectangle (3.277,0.73); \node[lab] at (1.9,0.52) {سه لوله فشار روی هم};
+    \draw[p] (0.12,0.05) rectangle (0.5,0.3); \node[lab] at (0.31,0.175) {تابلو}; \draw[p] (0.2,0.35) rectangle (0.7,0.57); \node[lab] at (0.45,0.46) {\T{P-3301}}; \draw[p] (0.79,0.08) rectangle (1.11,0.32); \node[lab] at (0.95,0.2) {\T{F-3301}};
+    \node[lab] at (-0.66,0.45) {جای ورود\\المان}; \node[lab] at (4.06,0.45) {جای خروج\\المان}; \node[lab] at (2.4,0.2) {شیرها و ابزارها};
+    \draw[dimline] (0,-0.13)--(3.4,-0.13); \node[lab, anchor=north] at (1.7,-0.15) {\D{3.40}}; \draw[dimline] (-1.32,-0.13)--(0,-0.13); \node[lab, anchor=north] at (-0.66,-0.15) {\D{1.316}}; \draw[dimline] (3.4,-0.13)--(4.72,-0.13); \node[lab, anchor=north] at (4.06,-0.15) {\D{1.316}};
+    \draw[dimline] (4.82,0)--(4.82,0.9); \node[lab, anchor=west] at (4.84,0.45) {\D{0.90}}; \node[lab, anchor=south] at (1.7,0.93) {نمای افقی};
+  \end{scope}
+  % title block
+  \begin{scope}[shift={(1.9,-2.75)}]
+    \draw[cInk, line width=0.9pt] (0,0) rectangle (2.82,0.6); \draw[cInk] (0,0.3)--(2.82,0.3) (1.1,0)--(1.1,0.6) (1.9,0)--(1.9,0.3);
+    \node[lab] at (1.96,0.45) {چیدمان کلی یک رشته گذر نخست}; \node[lab] at (0.55,0.45) {\T{GA-3300}}; \node[lab] at (2.36,0.15) {ابعاد به متر}; \node[lab] at (1.5,0.15) {بازنگری \T{A}}; \node[lab, text=c5] at (0.55,0.15) {آموزشی؛ آزاد نشده};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

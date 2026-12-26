@@ -1,0 +1,19 @@
+% Chapter 20: arrivals and starts, cumulative
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=80mm, xmin=7, xmax=24.2, ymin=0, ymax=390, xtick={7,9,...,23}, ytick={0,100,200,300},
+     xlabel={ساعت روز}, ylabel={تعداد واحد از آغاز روز}]
+    \addplot[s1] table[col sep=comma, x=h, y=arrived] {data/ch20-arrivals.csv};
+    \addplot[s2, solid] table[col sep=comma, x=h, y=started] {data/ch20-starts.csv};
+    \draw[dimline, draw=cInk] (axis cs:17.95,258.4)--(axis cs:17.95,295.9);
+    \draw[cInkB, line width=0.4pt] (axis cs:18.05,275)--(axis cs:19.4,232);
+    \node[note, anchor=north] at (axis cs:20.3,232) {فاصله عمودی: تعداد واحد در صف};
+    \draw[dimline, draw=cInk] (axis cs:15.05,200)--(axis cs:15.85,200);
+    \draw[cInkB, line width=0.4pt] (axis cs:15.45,196)--(axis cs:16.6,140);
+    \node[note, anchor=north] at (axis cs:17.4,140) {فاصله افقی: زمان انتظار};
+    \node[anchor=south east, text=cInk] at (axis cs:15.6,225) {واحدهای رسیده};
+    \node[anchor=north west, text=cInk] at (axis cs:19.9,300) {واحدهای بارگیری‌شده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

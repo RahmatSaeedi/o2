@@ -1,0 +1,10 @@
+mu 0.2957 per mm; through 8 mm 0.0939
+pore 1 mm: 0.256
+gap 0.02 x 3 mm: along the beam 0.588; tilted 30 deg path 0.040 mm, 0.0118
+geometric blur 2 mm source, 8 mm to film, 700 mm: 0.023 mm
+seams 16217 mm; chamber 7219 mm = 48.1 pieces of 150 mm
+two spots of 150 mm: 1.85 % of all seams
+one flaw of 10 mm in W1, one film: 0.133
+bad share 0.02: two pieces find it with 0.040; 95 % needs 149 pieces
+bad share 0.05: two pieces find it with 0.098; 95 % needs 59 pieces
+bad share 0.10: two pieces find it with 0.190; 95 % needs 29 pieces

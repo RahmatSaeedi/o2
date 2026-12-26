@@ -1,0 +1,23 @@
+% Chapter 8: from the platinum wire to the screen
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=25mm, minimum height=14mm}}
+  \node[blkA,b] (a) at (126mm,0) {سیم پلاتین\\در محل اندازه‌گیری};
+  \node[blk,b] (b) at (84mm,0) {فرستنده};
+  \node[blk,b] (c) at (42mm,0) {کارت ورودی\\کنترل‌کننده};
+  \node[blkC,b] (d) at (0,0) {عدد روی\\نمایشگر};
+  \draw[flow] (a)--(b) node[midway, above, font=\scriptsize] {$151.33\,\Omega$};
+  \draw[flow] (b)--(c) node[midway, above, font=\scriptsize] {$14.72\,\mathrm{mA}$};
+  \draw[flow] (c)--(d) node[midway, above, font=\footnotesize] {$3015$};
+  \node[note, anchor=north] at (126mm,-9mm) {رواداری، رانش،\\محل، تأخیر};
+  \node[note, anchor=north] at (105mm,-18mm) {مقاومت سیم رابط};
+  \draw[cRule, line width=0.4pt] (105mm,-18mm)--(105mm,-2mm);
+  \node[note, anchor=north] at (84mm,-9mm) {خطای تبدیل};
+  \node[note, anchor=north] at (63mm,-18mm) {نویز، قطع سیم};
+  \draw[cRule, line width=0.4pt] (63mm,-18mm)--(63mm,-2mm);
+  \node[note, anchor=north] at (42mm,-9mm) {گرد شدن\\به عدد صحیح};
+  \node[note, anchor=north] at (0,-9mm) {$134.0$ درجه};
+\end{tikzpicture}}
+\end{document}

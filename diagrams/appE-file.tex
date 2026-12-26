@@ -1,0 +1,24 @@
+% Appendix E: which number links which paper in the file of seam W1
+\input{_preamble}
+\newcommand{\Tf}[1]{\babelsublr{\footnotesize #1}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=40mm, minimum height=14mm}}
+  \node[blkA,b,minimum height=20mm] (w) at (62mm,0) {\textbf{ثبت پاس‌های درز}\\\Tf{W1}};
+  \node[blk,b] (map) at (124mm,0) {نقشه شماره جوش‌ها\\و فهرست درزها};
+  \node[blkB,b] (wps) at (124mm,28mm) {دستورالعمل جوشکاری\\\Tf{WPS-01}};
+  \node[blkB,b] (pqr) at (62mm,28mm) {گزارش صلاحیت\\\Tf{PQR-A}};
+  \node[blkD,b] (wel) at (0mm,28mm) {صلاحیت جوشکار\\\Tf{J-01}};
+  \node[blkD,b] (mat) at (0mm,0) {گواهی ورق و سیم};
+  \node[blkC,b] (ndt) at (124mm,-28mm) {گزارش آزمون‌ها\\و فیلم‌ها};
+  \node[blkWarn,b] (ncr) at (62mm,-28mm) {گزارش عدم انطباق\\و تعمیر};
+  \draw[flow] (map)--(w) node[midway, above, note] {شماره\\درز};
+  \draw[flow] (pqr)--(wps) node[midway, above, note] {شماره\\گزارش};
+  \draw[flow] (wps.south west)--(w.north east) ; \node[note] at (101mm,11.5mm) {شماره و بازنگری};
+  \draw[flow] (wel.south east)--(w.north west) ; \node[note] at (23mm,11.5mm) {نشان جوشکار};
+  \draw[flow] (mat)--(w) node[midway, above, note] {شماره\\ذوب};
+  \draw[flow] (w.south east)--(ndt.north west) ; \node[note] at (107mm,-10.8mm) {شماره درز و جای پاس};
+  \draw[flow] (ndt)--(ncr) node[midway, above, note] {شماره\\فیلم};
+  \draw[flow] (ncr)--(w) node[midway, left, note] {شماره گزارش};
+\end{tikzpicture}}
+\end{document}

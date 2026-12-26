@@ -1,0 +1,26 @@
+% Appendix F: process flow diagram of the whole plant; stream numbers belong to the stream table. Right to left.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, b/.style={blkA, minimum width=25mm, minimum height=14mm, align=center, font=\small},
+  h/.style={b, draw=c2, fill=c2!10}, w/.style={draw=c1, line width=1.1pt, -{Stealth[length=2.3mm]}}, s/.style={w, draw=c2}, p/.style={w, draw=c3},
+  dr/.style={w, draw=cInkB, dash pattern=on 4pt off 2pt}}
+\newcommand{\N}[2]{\node[diamond, draw=cInk, line width=0.6pt, fill=white, inner sep=0.4mm, minimum size=7mm, font=\footnotesize] at (#1) {#2};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[b] (pre) at (150mm,0) {پیش‌تصفیه\\فیلتر، سختی‌گیر};
+  \node[b] (one) at (100mm,0) {کربن و\\گذر نخست}; \node[b, draw=c3, fill=c3!10] (tank) at (52mm,0) {دو مخزن تراوه};
+  \node[b] (two) at (4mm,0) {گذر دوم}; \node[b, draw=c3, fill=c3!10] (dia) at (4mm,-40mm) {حلقه دیالیز\\۲۴ ایستگاه};
+  \node[h] (rin) at (34mm,-40mm) {حلقه آبکشی}; \node[h] (feed) at (62mm,-40mm) {مخزن آب\\تغذیه};
+  \node[h] (gen) at (104mm,-40mm) {مولدهای بخار}; \node[h] (stz) at (150mm,-40mm) {استریل‌کننده‌ها\\و شوینده‌ها};
+  \draw[w] (181mm,0)--(pre); \N{173mm,0}{۱} \node[lab, anchor=south] at (177mm,5mm) {آب خام};
+  \draw[dr] ([xshift=-6mm]pre.north)--++(0,16mm); \N{144mm,15mm}{۲} \draw[dr] ([xshift=6mm]pre.north)--++(0,16mm); \N{156mm,15mm}{۳} \node[lab] at (150mm,27mm) {فاضلاب};
+  \draw[w] (pre)--(one); \N{132mm,0}{۴} \N{118.5mm,0}{۶} \draw[w] (125mm,0)--(125mm,-20mm)--(145mm,-20mm)--(145mm,-33mm); \fill[c1] (125mm,0) circle (0.8mm); \N{135mm,-20mm}{۵}
+  \draw[p] (one)--(tank); \N{76mm,0}{۹} \draw[dr] ([xshift=6mm]one.north)--++(0,16mm); \N{106mm,15mm}{۸} \node[lab] at (106mm,27mm) {فاضلاب};
+  \draw[p] (tank)--(two); \N{28mm,0}{۱۳} \draw[w] (two.north)--(4mm,18mm)--(94mm,18mm)--(94mm,7mm); \N{50mm,18mm}{۷}
+  \draw[p] (two)--(dia); \N{4mm,-20mm}{۱۴}
+  \draw[p] ([xshift=-10mm]tank.south)--(42mm,-33mm); \N{42mm,-20mm}{۱۰} \draw[p] ([xshift=10mm]tank.south)--(62mm,-33mm); \N{62mm,-20mm}{۱۱}
+  \draw[dr] (tank.south)--(52mm,-15mm); \N{52mm,-19mm}{۱۲} \node[lab] at (52mm,-27mm) {نمونه و نشت};
+  \draw[w] (feed)--(gen); \N{83mm,-40mm}{۱۵} \draw[s] (gen)--(stz); \N{126mm,-40mm}{۱۶}
+  \draw[w] ([xshift=-6mm]stz.south)--(144mm,-59mm)--(62mm,-59mm)--(feed.south); \N{120mm,-59mm}{۱۷}
+  \draw[dr] (gen.north)--(104mm,-18mm); \N{104mm,-24mm}{۱۸} \node[lab, anchor=south] at (104mm,-18mm) {آب زیرآب‌زنی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,33 @@
+% Chapter 18: boundary
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\tikzset{blk/.append style={minimum width=27mm, minimum height=14mm, font=\footnotesize},
+  num/.style={circle, draw=cInk, solid, fill=white, inner sep=0.8pt, font=\scriptsize\bfseries, minimum size=5mm}}
+\node[blkA] (w) at (0,0) {پیش‌تصفیه و\\اسمز معکوس};
+\node[blkA] (t) at (-48mm,0) {مخزن و حلقه‌ها};
+\node[blkA] (d) at (-98mm,0) {دستگاه‌های\\دیالیز};
+\node[blk] (h) at (-48mm,33mm) {دستگاه‌های شوینده};
+\node[blkB] (g) at (-48mm,-36mm) {مولد بخار و\\شبکه بخار};
+\node[blkB] (s) at (-98mm,-36mm) {استریل‌کننده‌ها};
+\node[blk] (u) at (0,-36mm) {برق و تهویه\\بیمارستان};
+\node[blk, minimum width=138mm, minimum height=9mm] (f) at (-42mm,-62mm) {فاضلاب بیمارستان};
+\draw[boundary] (17mm,12mm)--(17mm,-24mm)--(-24mm,-24mm)--(-24mm,-50mm)--(-115mm,-50mm)--(-115mm,-13mm)--(-68mm,-13mm)--(-68mm,12mm)--cycle;
+\node[note, anchor=south east] at (-70mm,13mm) {کادر خط‌چین:\\محدوده کار طرح};
+\draw[flow] (36mm,3mm)--([yshift=3mm]w.east) node[num, pos=.45] {1};
+\draw[flow] (w)--(t) node[num, midway] {2};
+\draw[flow] (t)--(d) node[num, midway] {3};
+\draw[flow] (t)--(g) node[num, pos=.24] {4};
+\draw[flow] (g)--(s) node[num, midway] {5};
+\draw[flow] ([xshift=-8mm]w.south)--(-8mm,-18mm)--(-90mm,-18mm)--([xshift=8mm]s.north) node[num, pos=0, xshift=20mm] {6};
+\draw[flow] (s.south)--(-98mm,-57.5mm) node[num, pos=.25] {7};
+\draw[flow] (g.south)--(-48mm,-57.5mm) node[num, pos=.25] {8};
+\draw[flow] (u)--(g) node[num, pos=.4] {9};
+\draw[flowinfo] ([yshift=-3.5mm]s.east)--([yshift=-3.5mm]g.west) node[num, midway, yshift=-4mm] {10};
+\draw[flow] ([yshift=-3mm]w.east)--(23mm,-3mm)--(23mm,-57.5mm) node[num, pos=.35] {11};
+\draw[flow] (t.north)--(h.south) node[num, pos=.5] {12};
+\draw[flow] (w.north)--(0,33mm)--(h.east) node[num, pos=.45] {12};
+\draw[flow] ([xshift=6mm]u.north)--([xshift=6mm]w.south) node[num, pos=.3] {13};
+\end{tikzpicture}}
+\end{document}

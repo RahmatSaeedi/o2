@@ -1,0 +1,30 @@
+% Chapter 35: the chain of dimensions at the rim
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.72mm, y=0.72mm, shift={(0,-500)}]
+\draw[ring] (0,475)--(-75,475)--(-75,483)--(-60,483)--(-60,523)--(-75,523)--(-75,527)--(-60,527)--(-60,560)--(28,560)--(28,530)--(0,530)--(0,506.25)--(-16,506.25)--(-16,493.75)--(0,493.75)--cycle; \draw[ring] (61,530) rectangle (90,560);
+  \draw[gask] (-12,494) rectangle (1.6,506);
+  \draw[door] (1.6,440) rectangle (31,525); \draw[door, fill=c4!38] (62,465) rectangle (81,525); \draw[lbar] (31,440) rectangle (61,558);
+  \draw[shell] (-105,475) rectangle (-75,483); \draw[jack] (-105,523) rectangle (-75,527);
+  \draw[-{Stealth[length=2.6mm]}, draw=c1, line width=1.4pt] (-40,455)--(-4,455); \node[lab, anchor=east] at (-42,455) {فشار بخار};
+  \draw[ext] (0,530)--(0,590) (61,560)--(61,590); \draw[dm] (0,584)--(61,584); \node[lab, anchor=south] at (30,584) {$L_1$};
+  \draw[ext] (31,525)--(31,576); \draw[dm] (1.6,571)--(31,571); \node[lab, anchor=south] at (16,571) {$t_d$}; \draw[dm] (31,571)--(61,571); \node[lab, anchor=south] at (46,571) {$b$};
+  \draw[ld] (0.8,515)--(-28,590); \node[lab, anchor=south] at (-34,590) {شکاف $g$ در محل واشر};
+  \draw[ld] (-6,500)--(-26,500); \node[lab, anchor=east, inner sep=1.5pt] at (-26,500) {واشر};
+  \node[lab, anchor=west] at (94,545) {حلقه انتهایی}; \node[lab, anchor=west] at (84,495) {حلقه راهنما}; \draw[ld] (46,446)--(70,440); \node[lab, anchor=west] at (70,439) {زبانه قفل};
+  \draw[ld] (16,446)--(16,430); \node[lab, anchor=north] at (16,430) {در};
+  \draw[c5, line width=1.4pt] (61,532)--(61,558); \draw[ld] (61,540)--(100,575); \node[lab, anchor=west] at (100,576) {سطح تکیه زبانه};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

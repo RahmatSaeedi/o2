@@ -1,0 +1,21 @@
+% Chapter 45: 40000 possible values of the design-day workload, inputs independent or all together. Data: ch45_sensitivity.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, width=125mm, height=72mm, xmin=200, xmax=630, ymin=0, ymax=12.5,
+  xlabel={واحد استریل‌سازی در روز طراحی}, ylabel={درصد نمونه‌ها در هر بازه ۱۰ واحدی}, xtick={200,250,...,600}]
+  \addplot[s1, const plot, fill=c1!18] table[col sep=comma, x=u, y=percent] {data/ch45-units-free.csv} \closedcycle;
+  \addplot[s2, const plot] table[col sep=comma, x=u, y=percent] {data/ch45-units-tied.csv};
+  \draw[sLimit] (axis cs:371.6,0)--(axis cs:371.6,11.3);
+  \draw[sLimit] (axis cs:464.5,0)--(axis cs:464.5,8.3);
+  \node[anchor=south, text=cInk] at (axis cs:371.6,11.2) {ظرفیت ۴ دستگاه};
+  \node[anchor=south, text=cInk] at (axis cs:475,8.2) {ظرفیت ۵ دستگاه};
+  \node[anchor=east, text=cInk] at (axis cs:322,8.5) {ورودی‌ها مستقل};
+  \node[anchor=west, text=cInk] at (axis cs:480,3.2) {همه ورودی‌ها با هم};
+  \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(215.2,0) (610.7,0)};
+  \node[anchor=south west, text=cInk] at (axis cs:203,2.6) {حالت کم};
+  \draw[cInkB, line width=0.4pt] (axis cs:215.2,2.6)--(axis cs:215.2,0.5);
+  \node[anchor=south, text=cInk] at (axis cs:600,0.5) {حالت زیاد};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+area 0.78540 m2; design force 235.62 kN = 24.0 t; at 134 C 167.64 kN
+per bar 19.635 kN
+one bar lost: shares from the lost bar on: 0.00 1.69 0.79 1.02 0.99 1.00 1.00
+three side by side lost: 0.00 0.00 3.61 0.00 0.92 0.99 0.97 0.99
+one lost, bar with seat 5e5, 1e5 N/mm: 1.68, 1.63
+equal                               19.63 kN: shear  15.6, bending  62.5,
+    combined  68.1 MPa
+one lost, half to each neighbour    29.45 kN: shear  23.4, bending  93.8,
+    combined 102.2 MPa
+one lost, plate on 11 supports      33.22 kN: shear  26.4, bending 105.7,
+    combined 115.2 MPa
+the same at 134 C                   23.64 kN: shear  18.8, bending  75.2,
+    combined  82.0 MPa
+three lost, half to each side       49.09 kN: shear  39.1, bending 156.3,
+    combined 170.3 MPa
+three lost, plate on 9 supports     70.80 kN: shear  56.3, bending 225.4,
+    combined 245.6 MPa
+only four of twelve carry           58.90 kN: shear  46.9, bending 187.5,
+    combined 204.3 MPa

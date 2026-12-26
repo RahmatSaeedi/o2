@@ -1,0 +1,20 @@
+% Chapter 19, lesson c: the control volume of one admission.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInk, line width=1pt, fill=c2!7, rounded corners=2pt] (0,0) rectangle (78mm,40mm);
+  \draw[boundary] (-3mm,-3mm) rectangle (81mm,43mm);
+  \draw[flow, draw=c2, line width=1.4pt] (112mm,32mm)--(78mm,32mm);
+  \node[anchor=south west] at (83mm,33mm) {$m_s$ با آنتالپی $h_e$};
+  \node[align=center] at (55mm,31mm) {بخاری که در فضا می‌ماند\\$m_f$};
+  \draw[cInkB, line width=0.6pt, fill=cFill] (8mm,8mm) rectangle (36mm,22mm);
+  \draw[boundary] (5mm,5mm) rectangle (39.5mm,25mm);
+  \node[align=center] at (22mm,15mm) {محموله و درها};
+  \foreach \x in {11,16,21,26,31} {\fill[c1] (\x mm,22.8mm) circle (0.7mm);}
+  \fill[c1] (37mm,11mm) circle (0.7mm); \fill[c1] (37mm,15mm) circle (0.7mm); \fill[c1] (37mm,19mm) circle (0.7mm);
+  \draw[flow, draw=c5] (52mm,20mm)--(40.5mm,16mm); \node[anchor=west] at (52mm,20mm) {گرمای $Q$};
+  \draw[flow, draw=c1, line width=1.4pt] (55mm,0)--(55mm,-16mm);
+  \node[anchor=west] at (57mm,-11mm) {آب چگالیده $m_c$ با آنتالپی $h_l$};
+  \node[anchor=north east, text=cInkB] at (52mm,-4mm) {مرز حجم کنترل: فقط فضای بخار};
+\end{tikzpicture}}
+\end{document}

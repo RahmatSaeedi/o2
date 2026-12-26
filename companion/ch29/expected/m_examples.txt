@@ -1,0 +1,32 @@
+example 1: 0.8444 kW hydraulic, /0.45 = 1.877 kW, /2.4 = 0.782 kWh/m3; head
+    97.1 m; Kv drain 0.2412
+example 2: TCF ratio 18/10 1.3405
+set in winter with new membranes: kv out 1.047, drain 0.1688; summer
+    permeate 1.615, recovery 0.7772, wall 108.6
+drain 0.35: recovery 0.774, silica at the wall in winter 110.8 of 86.8
+drain 0.47: recovery 0.719, silica at the wall in winter 87.3 of 86.8
+drain 0.49: recovery 0.710, silica at the wall in winter 84.5 of 86.8
+drain at the winter limit 0.72108: 0.464 m3/h; Kabul 0.62967: 0.706
+exercise leak: 0.2 mm2 at 0.70 MPa: 0.0162 m3/h; into 0.80 m3/h of 12 mg/L
+    from 1500: 41.5
+recovery 0.85: {'permeate and drain': 0.003606244584051393, 'drain and
+    feed': 0.004242640687119287, 'permeate and feed': 0.024041630560342617}
+recovery allowed at 15.0: solubility 96.2, 0.748; summer at 0.79 waste 0.319
+    against 0.514
+0.75 in summer: drain 0.400 m3/h, saved 1.96 m3/d; wall 96.8
+booster lost, 0.05: 14.1 m; 1.25 x 1.15 = 1.44 m
+18 C, 1.2 m3/h: feed pressure 0.9234, concentrate 0.8720, head 73.9 m, speed
+    0.8267, 2398 rpm, head read at 2.30 m3/h: 108.1 m
+0.75 in summer with recycle 0.30: pressure 0.7577, permeate 33.4 mg/L, last
+    0.700
+spring by hand: net 0.760, mean 0.899, feed 0.925, density 998.7
+full speed heads: 2.2: 109.4, 2.3: 108.1, 2.4: 106.7, 2.289156626506024:
+    108.2; x 0.83^2 = 74.5 m
+per m3 of pump water 0.587
+exercise 1: 700 W, 1458 W, 0.694 kWh/m3; exercise 2: kv 0.10
+exercise 6: area 0.03237 m2, 48.5 kN; exercise 7: 39 kPa
+exercise 8: 195 L; exercise 9: P_sat 2.65 kPa, density 997.9, 8.07 m
+Kabul air against Herat: 0.94 m
+cases with one more input 131072
+speed gain: slope m -0.113, first term 2.18, second -0.30, sum 1.88, / 1.019
+    = 1.84

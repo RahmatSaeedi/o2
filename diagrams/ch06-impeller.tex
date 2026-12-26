@@ -1,0 +1,22 @@
+% Chapter 6: impeller and the two components of the velocity at the rim
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt, fill=cFill] (0,0) circle (30mm);
+  \draw[cInkB, line width=0.8pt, fill=c1!18] (0,0) circle (9mm);
+  \foreach \a in {0,60,...,300}{\draw[cInkB, line width=1.6pt, rotate=\a] (9mm,0) .. controls (17mm,1mm) and (24mm,7mm) .. (27.2mm,12.6mm);}
+  \node[align=center, font=\footnotesize] at (0,0) {ورود\\آب};
+  \draw[flow, line width=1pt] (-36mm,8mm) arc[start angle=167, end angle=130, radius=37mm];
+  \node[anchor=east, align=center] at (-36mm,14mm) {چرخش\\$\omega$};
+  \begin{scope}[rotate=8]
+  \draw[flow, draw=c1, line width=1.2pt] (30mm,0)--(43mm,0);
+  \draw[flow, draw=c4, line width=1.2pt] (30mm,0)--(30mm,-26mm);
+  \draw[flow, draw=c2, line width=1.2pt] (30mm,0)--(43mm,-15mm);
+  \draw[cRule, line width=0.6pt] (43mm,0)--(43mm,-15mm) (30mm,-15mm)--(43mm,-15mm);
+  \fill[cInk] (30mm,0) circle (0.8mm);
+  \end{scope}
+  \node[anchor=west] at (43.5mm,6.5mm) {$u_r$: رو به بیرون، متناسب با دبی};
+  \node[anchor=west] at (46mm,-9mm) {سرعت آب، با مؤلفه مماسی $u_\theta$};
+  \node[anchor=west] at (36mm,-24mm) {$u_{\mathrm{rim}}=\omega r_2$: سرعت لبه پروانه};
+\end{tikzpicture}}
+\end{document}

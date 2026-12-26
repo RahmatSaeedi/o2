@@ -1,0 +1,14 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \def\u{9mm} \def\dn{0mm}
+  \draw[flow, draw=cInkB] (0,-5mm) -- (128mm,-5mm) node[right, text=cInk] {زمان};
+  \draw[line width=1.1pt, color=c1] (0,\u) -- (30mm,\u) -- (30mm,\dn) -- (37mm,\dn) -- (37mm,\u) -- (83mm,\u) -- (83mm,\dn) -- (87mm,\dn) -- (87mm,\u) -- (110mm,\u) -- (110mm,\dn) -- (119mm,\dn) -- (119mm,\u) -- (125mm,\u);
+  \fill[c5!25] (30mm,\dn) rectangle (37mm,\u); \fill[c5!25] (83mm,\dn) rectangle (87mm,\u); \fill[c5!25] (110mm,\dn) rectangle (119mm,\u);
+  \node[anchor=east] at (-2mm,\u) {سالم}; \node[anchor=east] at (-2mm,\dn) {در تعمیر};
+  \draw[dimline] (37mm,14mm) -- (83mm,14mm); \node at (60mm,18mm) {یک زمان کار، میانگین $t_u$};
+  \draw[dimline] (110mm,14mm) -- (119mm,14mm); \node at (114mm,18mm) {میانگین $t_r$};
+
+\end{tikzpicture}}
+\end{document}

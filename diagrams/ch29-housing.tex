@@ -1,0 +1,29 @@
+% Chapter 29: cut through one housing with three elements; feed enters at the right
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \draw[cInkB, line width=0.6pt, fill=c4!22] (0,14mm) rectangle (144mm,17mm) (0,-17mm) rectangle (144mm,-14mm);
+  \foreach \x in {4,136}{\draw[cInkB, line width=0.7pt, fill=cInkB!35] (\x mm,-13.6mm) rectangle (\x mm+5mm,13.6mm);}
+  \foreach \y in {14,-15.6}{\draw[cInk, line width=0.6pt, fill=c5!50] (2mm,\y mm) rectangle (4mm,\y mm+1.6mm) (141mm,\y mm) rectangle (143mm,\y mm+1.6mm);}
+  \foreach \x in {6.5,138.5}{\fill[cInk] (\x mm,12.9mm) circle (0.75mm) (\x mm,-12.9mm) circle (0.75mm);}
+  \foreach \x in {20,58,96}{
+    \draw[cInkB, line width=0.6pt, fill=c1!12] (\x mm,-12mm) rectangle (\x mm+35mm,12mm);
+    \draw[cInkB, line width=0.5pt, fill=white] (\x mm,-2.2mm) rectangle (\x mm+35mm,2.2mm);
+    \draw[c2, line width=1.5pt] (\x mm+33mm,12mm)--(\x mm+35.4mm,13.9mm) (\x mm+33mm,-12mm)--(\x mm+35.4mm,-13.9mm);}
+  \foreach \x in {54,92}{\draw[cInk, line width=0.6pt, fill=c3!45] (\x mm,-1.7mm) rectangle (\x mm+5mm,1.7mm);
+    \foreach \d in {0.7,4.3}{\fill[cInk] (\x mm+\d mm,1.9mm) circle (0.45mm) (\x mm+\d mm,-1.9mm) circle (0.45mm);}}
+  \draw[cInk, line width=0.6pt, fill=c3!45] (0,-1.7mm) rectangle (23mm,1.7mm) (128mm,-1.7mm) rectangle (137mm,1.7mm);
+  \draw[cInkB, line width=0.7pt, fill=c4!55] (12mm,-11mm) rectangle (19mm,-4mm) (12mm,4mm) rectangle (19mm,11mm);
+  \draw[cInkB, line width=0.6pt, fill=white] (132mm,2.1mm) rectangle (133.6mm,6mm) (132mm,-6mm) rectangle (133.6mm,-2.1mm);
+  \draw[flow, draw=c1, line width=1.2pt] (134.5mm,27mm)--(134.5mm,13mm); \node[anchor=south] at (134.5mm,27mm) {خوراک};
+  \draw[flow, draw=c2, line width=1.2pt] (10.5mm,13mm)--(10.5mm,27mm); \node[anchor=south] at (10.5mm,27mm) {شورابه};
+  \draw[flow, draw=c3, line width=1.2pt] (0,0)--(-9mm,0); \node[anchor=east] at (-9mm,0) {تراوه};
+  \draw[flow, draw=c1] (124mm,8mm)--(102mm,8mm); \draw[flow, draw=c1] (86mm,8mm)--(64mm,8mm); \draw[flow, draw=c1] (48mm,8mm)--(26mm,8mm);
+  \draw[cInkB, line width=0.4pt] (92.7mm,12.9mm)--(92.7mm,21mm) node[anchor=south] {آب‌بند شورابه};
+  \draw[cInkB, line width=0.4pt] (56.5mm,1mm)--(56.5mm,21mm) node[anchor=south] {رابط تراوه با حلقه آب‌بند};
+  \draw[cInkB, line width=0.4pt] (15.5mm,-8mm)--(24mm,-22mm) node[anchor=north] {حلقه رانش};
+  \draw[cInkB, line width=0.4pt] (132.8mm,-5mm)--(118mm,-22mm) node[anchor=north] {فاصله‌گذار};
+  \draw[cInkB, line width=0.4pt] (142mm,-15mm)--(142mm,-22mm) node[anchor=north] {حلقه نگه‌دارنده};
+  \draw[cInkB, line width=0.4pt] (70mm,-15.5mm)--(70mm,-22mm) node[anchor=north] {بدنه از الیاف شیشه و رزین};
+\end{tikzpicture}}
+\end{document}

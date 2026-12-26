@@ -1,0 +1,17 @@
+ex1 DN40 400 kg/h 700 kPa 60 m: vg 0.27276 G 77.23 u 21.07 Re 2.284e+05 f
+    0.02123
+  Darcy 24.21 P2 675.3 u2 21.79 F 14.884 B 190.93
+  DN32: u 28.65 P2 644.0
+ex2 Kabul gauge 709.2 -> absolute 790.8 kPa; end main 731.3, valve 719.7, u
+    start 25.12
+  supply 400 abs = 309.25 gauge; same gauge in Kabul 390.83 abs, 142.78 C
+ex3 165.0 C, 24 m: 55.7 mm; leg 4.01 m; loop of two legs 2.84 m
+x1 DN25 at 57.06 kg/h, 800: 6.23 m/s
+x2 X 0.12 -> 0.1282
+x4 leak hole 2 mm at 780 kPa, Cd 0.8: 10.3 kg/h; G 1133
+x5 DN25 at 165.0 C in 20 C: 20 mm 45.0, 50 mm 28.2 W/m
+x6 5 loaded jackets: dryness of 8.2 kg/h 0.745
+x7 largest flow DN20, 20 m, 800: 518; 40 m 379; ratio 1.367
+x8 730 -> 330 kPa, 0.97: 0.9877; u in DN32 20.8 m/s
+x9 carbon steel: 46.3 mm against 61.7
+x6 with five jackets fed: 10.32 kg/h enter

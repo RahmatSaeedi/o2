@@ -1,0 +1,14 @@
+% Chapter 15, lesson c: half-width of the 95 % interval against the number of operations counted.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, height=62mm, xmin=0, xmax=1000, ymin=0, ymax=0.8, ytick={0,0.2,0.4,0.6,0.8},
+      xlabel={تعداد عمل‌های شمرده‌شده}, ylabel={نصف پهنای بازه (واحد بر عمل)}]
+    \addplot[s1, restrict x to domain=14:1000] table[col sep=comma, x=n, y=half] {data/ch15-count.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(66,0.3619)(138,0.2503)(858,0.1004)};
+    \node[anchor=west] at (axis cs:85,0.40) {یک روز};
+    \node[anchor=west] at (axis cs:155,0.275) {دو روز};
+    \node[anchor=south] at (axis cs:858,0.12) {دو هفته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

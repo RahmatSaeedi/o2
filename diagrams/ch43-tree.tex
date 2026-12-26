@@ -1,0 +1,30 @@
+% Chapter 43: fault tree of a wet load
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=13mm},
+    gate/.style={draw=cInkB, line width=0.6pt, fill=white, rounded corners=5pt, minimum width=11mm, minimum height=6mm, font=\footnotesize\bfseries}]
+  \node[blkWarn, minimum width=44mm] (t) at (64mm,0) {محموله تر};
+  \node[gate] (g0) at (64mm,-14mm) {یا};
+  \node[blkA] (a) at (122mm,-32mm) {آب مایع همراه بخار};
+  \node[blkA] (b) at (64mm,-32mm) {خشک کردن ناقص};
+  \node[blkA] (c) at (14mm,-32mm) {آب دور از\\قطعه داغ مانده};
+  \draw[line width=0.6pt] (t)--(g0); \draw[line width=0.6pt] (g0.south)--++(0,-3mm)-|(a.north); \draw[line width=0.6pt] (g0)--(b); \draw[line width=0.6pt] (g0.south)--++(0,-3mm)-|(c.north);
+  \node[gate] (g1) at (122mm,-46mm) {یا};
+  \node[gate] (g2) at (64mm,-46mm) {یا};
+  \node[gate] (g3) at (14mm,-46mm) {یا};
+  \draw[line width=0.6pt] (a)--(g1); \draw[line width=0.6pt] (b)--(g2); \draw[line width=0.6pt] (c)--(g3);
+  \node[blk, minimum width=22mm] (a3) at (145mm,-64mm) {همراه رفتن\\آب مولد};
+  \node[blk, minimum width=22mm] (a4) at (122mm,-64mm) {نوسان شدید\\فشار خط};
+  \node[gate] (g4) at (99mm,-64mm) {و};
+  \node[blk, minimum width=25mm] (a1) at (113mm,-84mm) {تله انشعاب\\بسته است};
+  \node[blk, minimum width=25mm] (a2) at (84mm,-84mm) {توقف طولانی بدون\\چرخه گرم‌کننده};
+  \node[blk, minimum width=22mm] (b1) at (78mm,-64mm) {فشار خشک کردن\\بسیار زیاد};
+  \node[blk, minimum width=22mm] (b2) at (51mm,-64mm) {زمان خشک\\کردن کوتاه};
+  \node[blk, minimum width=22mm] (c1) at (26mm,-64mm) {چیدمان یا\\پوشش نامناسب};
+  \node[blk, minimum width=22mm] (c2) at (2mm,-64mm) {دهانه تخلیه\\محفظه گرفته};
+  \foreach \n in {a3,a4,g4}{\draw[line width=0.6pt] (g1.south)--++(0,-4mm)-|(\n.north);}
+  \foreach \n in {a1,a2}{\draw[line width=0.6pt] (g4.south)--++(0,-5mm)-|(\n.north);}
+  \draw[line width=0.6pt] (g2.south)--++(0,-4mm)-|(b1.north); \draw[line width=0.6pt] (g2.south)--++(0,-4mm)-|(b2.north);
+  \draw[line width=0.6pt] (g3.south)--++(0,-4mm)-|(c1.north); \draw[line width=0.6pt] (g3.south)--++(0,-4mm)-|(c2.north);
+\end{tikzpicture}}
+\end{document}

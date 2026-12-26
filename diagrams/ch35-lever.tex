@@ -1,0 +1,35 @@
+% Chapter 35: stress in the door plate against the lever of the bars
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.42mm,y=0.42mm]
+  \draw[door] (-10,0) rectangle (130,8);
+  \foreach \x in {0,14,...,84} {\draw[-{Stealth[length=1.6mm]}, draw=c1, line width=0.6pt] (\x-6,-22)--(\x-6,-2);}
+  \node[lab] at (30,-30) {فشار بخار};
+  \draw[-{Stealth[length=2.2mm]}, draw=c5, line width=1.2pt] (130,44)--(130,9); \node[lab] at (120,52) {نیروی زبانه‌ها};
+  \draw[ext] (85,-2)--(85,-48) (130,-2)--(130,-48); \draw[dm] (85,-44)--(130,-44); \node[lab, anchor=north] at (107,-46) {بازوی $\ell$};
+  \draw[axis] (-10,-20)--(-10,40); \node[lab, anchor=south] at (-10,40) {محور در};
+  \node[lab] at (62,18) {ورق در};
+\end{scope}
+\begin{axis}[bookplot, at={(76mm,-27mm)}, anchor=south west, width=86mm, height=64mm, xmin=0, xmax=60, ymin=0, ymax=160,
+  xlabel={بازوی زبانه‌ها $\ell$ (میلی‌متر)}, ylabel={تنش بیشینه ورق (\babelsublr{MPa})}]
+  \addplot[s2] table[x=lever, y=bare, col sep=comma]{data/ch35-door.csv};
+  \addplot[s1] table[x=lever, y=ring, col sep=comma]{data/ch35-door.csv};
+  \addplot[sLimit] coordinates {(0,115) (60,115)};
+  \addplot[only marks, mark=*, mark size=1.8pt, cInk] coordinates {(45,134.4) (45,84.4)};
+  \node[lab, anchor=south east] at (axis cs:36,133) {ورق بدون حلقه راهنما};
+  \node[lab, anchor=north west] at (axis cs:6,72) {ورق با حلقه راهنما};
+  \node[lab, anchor=north east] at (axis cs:60,113) {تنش مجاز \T{115}};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

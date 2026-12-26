@@ -1,0 +1,9 @@
+kJ/kg: steam 2738.1, boiler water 604.7, makeup 84.3, returned 398.3
+t_sat 143.6 C, latent 2133.3, steam above makeup 2653.8
+steam from water balance 3.450 t (u 0.038)
+El-Ql 9144; blowdown 104.1; returned 251.2 MJ
+steam from electricity  3.501 t (u 0.041); difference 0.051, ratio 0.9
+feed water mixture: 153.1 kJ/kg
+feed temperature about 36.4 C
+chloride in boiler water 42.75 g/m3, ratio 14.25
+no return: extra energy 70 kWh/day

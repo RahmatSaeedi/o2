@@ -1,0 +1,23 @@
+% Chapter 38, occupied time of offer A, sheet and project basis.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{scope}[x=1.35mm, y=1mm]
+  \newcommand{\seg}[5]{\fill[#4] (#1,#3) rectangle (#2,#3+9); \draw[cInkB, line width=0.4pt] (#1,#3) rectangle (#2,#3+9); \node[lab] at ({(#1+#2)/2},#3+4.5) {#5};}
+  \seg{0}{44}{40}{c1!20}{چرخه با محفظه خالی: ۴۴}
+  \seg{0}{44}{22}{c1!20}{۴۴} \seg{44}{58}{22}{c2!28}{۱۴+} \seg{58}{60}{22}{c4!35}{} \seg{60}{70}{22}{c3!25}{۱۰+}
+  \seg{0}{46}{4}{c1!20}{چرخه با محموله پروژه: ۴۶} \seg{46}{56}{4}{c3!25}{۱۰+}
+  \draw[sLimit, draw=c5, line width=1pt] (56.67,-2)--(56.67,54);
+  \node[lab, anchor=south] at (56.67,54) {حد زمان اشغال برای چهار دستگاه در حال کار: $56.7$};
+  \node[note, anchor=south] at (48.5,31.2) {خشک کردن}; \node[note, anchor=south] at (65.5,31.2) {گرم کردن: ۲+};
+  \node[note, anchor=north] at (65.5,21.5) {تخلیه و بارگیری};
+  \node[lab, anchor=east] at (-2,44.5) {الف، زمان چرخه در برگه}; \node[lab, anchor=east] at (-2,26.5) {الف، زمان اشغال، مبنای پروژه}; \node[lab, anchor=east] at (-2,8.5) {ب، زمان اشغال، مبنای پروژه};
+  \draw[cRule] (0,-2)--(74,-2); \foreach \x in {0,10,...,70} {\draw[cRule] (\x,-2)--(\x,-3.2); \node[font=\footnotesize, text=cMuted, anchor=north] at (\x,-3) {$\x$};}
+  \node[lab, anchor=north] at (37,-8) {زمان (دقیقه)};
+  \end{scope}
+
+\end{tikzpicture}}
+\end{document}

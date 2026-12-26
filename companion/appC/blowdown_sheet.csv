@@ -1,0 +1,10 @@
+quantity,symbol,value,unit,origin
+steam of one day,S,789.3,kg/d,design: steam_design_day
+dissolved solids of the feed water,cf,21.91,mg/L,design: feed_water_tds
+limit in the generator water,cb,500,mg/L,design: generator_water_tds_limit (assumed)
+blowdown share,x,=C3/(C4-C3),-,x = cf/(cb - cf)
+blowdown,B,=C5*C2,kg/d,B = x S
+salt in with the feed,,=(C2+C6)*C3,mg/d,1 kg is taken as 1 L
+salt out with the blowdown,,=C6*C4,mg/d,steam carries no salt
+CHECK salt in = salt out,,"=IF(ABS(C7-C8)<0.000001*C8,1,0)",1 = yes,balance closes
+CHECK 0 < cf < cb,,"=IF(AND(C3>0,C3<C4),1,0)",1 = yes,the formula has meaning

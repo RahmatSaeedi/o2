@@ -1,0 +1,14 @@
+% Chapter 3: heating of a chamber
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInkB, line width=2.6pt, rounded corners=3pt, fill=c2!7] (0,0) rectangle (52mm,34mm);
+  \draw[boundary] (-5mm,-5mm) rectangle (57mm,39mm);
+  \foreach \x in {10,24,38}{\fill[cInkB!55] (\x mm,8mm) rectangle (\x mm+7mm,20mm);}
+  \node at (26mm,27mm) {بخار مانده $m_v$}; \node[note] at (26mm,4mm) {محموله $M_2$};
+  \draw[flow] (84mm,28mm)--(53mm,28mm) node[pos=.35, above] {بخار ورودی $m_{in},\ h_{in}$};
+  \draw[flow] (0,3mm)--(-26mm,3mm) node[pos=.75, above, align=center] {آب چگالیده\\$m_k,\ h_l$};
+  \draw[flow, draw=c5] (26mm,34mm)--(26mm,48mm) node[pos=.9, right] {هدررفت گرما $Q_{\mathrm{loss}}$};
+  \draw[cInkB, line width=.4pt] (52mm,12mm)--(63mm,12mm) node[anchor=west] {بدنه فلزی $M_1$};
+\end{tikzpicture}}
+\end{document}

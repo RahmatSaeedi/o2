@@ -1,0 +1,897 @@
+en,fa,abbr,notes,first_chapter
+sterilization,استریل‌سازی,,,1
+sterilizer,استریل‌کننده,,also called autoclave (اتوکلاو),1
+sterile-service department,بخش استریل مرکزی,CSSD,,1
+sterilizer load,محموله,,not «بار»,1
+pack,بسته,,,1
+reverse osmosis,اسمز معکوس,RO,,1
+dialysis,دیالیز,,,1
+uncertainty,عدم قطعیت,,,2
+control volume,حجم کنترل,,,3
+steady state,حالت پایا,,,3
+saturated steam,بخار اشباع,,,4
+superheated steam,بخار فوق‌گرم,,,4
+wet steam,بخار مرطوب,,,4
+dryness fraction,کسر خشکی,,symbol chi,4
+latent heat of vaporization,گرمای نهان تبخیر,,,4
+specific enthalpy,آنتالپی ویژه,,,4
+absolute pressure,فشار مطلق,,,4
+gauge pressure,فشار نسبی,,,4
+partial pressure,فشار جزئی,,,4
+thermal conductivity,رسانندگی گرمایی,,,5
+heat-transfer coefficient,ضریب انتقال گرما,,,5
+insulation,عایق,,,5
+friction factor,ضریب اصطکاک,,Darcy,6
+head,هد,,,6
+net positive suction head,هد مثبت خالص مکش,NPSH,,6
+cavitation,کاواک‌زایی,,,6
+stainless steel,فولاد زنگ‌نزن,,,7
+pitting,خوردگی حفره‌ای,,,7
+fatigue,خستگی,,,7
+sensor,حسگر,,,8
+calibration,کالیبراسیون,,,8
+interlock,قفل ایمنی,,,8
+piping and instrumentation diagram,نقشه لوله‌کشی و ابزار دقیق,P&ID,,9
+spore,هاگ,,not «اسپور»,10
+bioburden,بار میکروبی,,,10
+decimal reduction time,زمان کاهش ده‌دهی,,symbol D_T,10
+lethality,کشندگی,,,10
+survivor curve,منحنی بقا,,,10
+biological indicator,نشانگر زیستی,,,10
+air removal,تخلیه هوا,,from the chamber,11
+vacuum pulse,تپ خلأ,,,11
+non-condensable gas,گاز چگالش‌ناپذیر,,,11
+hardness,سختی,,,12
+electrical conductivity,رسانایی الکتریکی,,,12
+alkalinity,قلیاییت,,,12
+membrane,غشا,,,13
+osmotic pressure,فشار اسمزی,,,13
+water flux,شار آب,,,13
+permeate,تراوه,,,13
+concentrate,شورابه,,brine side of the membrane,13
+salt rejection,پس‌زنی نمک,,,13
+recovery,بازیابی,,not «بازده»,14
+concentration polarization,قطبش غلظت,,,14
+scaling,رسوب‌گذاری,,,14
+fouling,گرفتگی,,,14
+endotoxin,اندوتوکسین,,,16
+design basis,مبنای طراحی,,,17
+chamber,محفظه,,,19
+steam jacket,ژاکت بخار,,,19
+exposure phase,مرحله تماس,,the holding time at temperature,19
+vacuum pump,پمپ خلأ,,,21
+steam generator,مولد بخار,,,23
+blowdown,زیرآب‌زنی,,,23
+deaeration,هوازدایی,,feed water only,23
+condensate,آب چگالیده,,not «کندانس»,26
+steam trap,تله بخار,,,26
+flash steam,بخار ناگهانی,,,26
+water hammer,ضربه قوچ,,,26
+softener,سختی‌گیر,,,27
+activated carbon,کربن فعال,,,27
+distribution loop,حلقه توزیع,,,30
+dead leg,شاخه راکد,,,30
+biofilm,زیست‌لایه,,,30
+redundancy,افزونگی,,,33
+availability,دسترس‌پذیری,,,33
+common-cause failure,خرابی با علت مشترک,,,33
+allowable stress,تنش مجاز,,,34
+weld procedure specification,دستورالعمل جوشکاری,WPS,,36
+inspection and test plan,برنامه بازرسی و آزمون,ITP,,38
+commissioning,راه‌اندازی,,,40
+qualification,صلاحیت‌سنجی,,,41
+validation,اعتبارسنجی,,,10
+maintenance,نگه‌داری,,not «نگهداری» and not «سرویس»; the holding time of a cycle is زمان نگه‌داری در دما where both meanings are near,42
+pressure,فشار,,,4
+atmospheric pressure,فشار جو,,,4
+differential pressure,اختلاف فشار,,,4
+vacuum,خلأ,,pressure below atmospheric,4
+phase,فاز,,,4
+saturation temperature,دمای اشباع,,,4
+saturation pressure,فشار اشباع,,,4
+subcooled water,آب مادون سرد,,,4
+specific volume,حجم ویژه,,,4
+density,چگالی,,,4
+interpolation,درون‌یابی,,,2
+entropy,آنتروپی,,,4
+throttling,اختناق,,pressure drop without work or heat,4
+compressibility factor,ضریب تراکم‌پذیری,,symbol Z,4
+engineering drawing,نقشه مهندسی,,,9
+process flow diagram,نمودار جریان فرایند,PFD,,9
+general arrangement drawing,نقشه چیدمان کلی,GA,,9
+plan view,نمای افقی,,,9
+section view,نمای برش,,,9
+drawing scale,مقیاس نقشه,,,9
+isometric drawing,نقشه ایزومتریک,,,9
+elevation,تراز ارتفاعی,EL,height above a named reference level,9
+legend,راهنمای نشانه‌ها,,,9
+tag,شناسه,,of equipment; an instrument or a valve,9
+line number,شماره خط,,,9
+line list,فهرست خط‌ها,,,9
+nozzle,نازل,,connection stub of a vessel,9
+drip leg,جیب آب چگالیده,,,9
+isolation valve,شیر جداکننده,,,9
+cut length,طول برش لوله,,,9
+centre-to-end length,طول مرکز تا انتها,,of a pipe fitting,9
+field allowance,اضافه طول کارگاهی,,,9
+tolerance,رواداری,,,9
+wiring diagram,نقشه سیم‌بندی,,,9
+control schematic,نمودار مدار فرمان,,,9
+revision,بازنگری,,of a document,9
+revision cloud,ابر بازنگری,,,9
+document register,فهرست مدارک,,,9
+submittal,مدرک ارسالی,,document sent by the vendor for review,9
+interface,مرز اتصال,,where the scopes of two parties meet,9
+field markup,نشانه‌گذاری کارگاهی,,also called redline,9
+as-built drawing,نقشه چون‌ساخت,,,9
+cleaning,پاک‌سازی,,removal of soil before sterilization,10
+disinfection,گندزدایی,,less lethal than sterilization,10
+vegetative cell,یاخته رویشی,,the growing form; not a spore,10
+z-value,مقدار z,,in degrees C,10
+F0 value,زمان معادل,F0,equivalent minutes at 121.1 C with z = 10,10
+lethal rate,نرخ کشندگی,,symbol L,10
+sterility assurance level,سطح اطمینان استریل بودن,SAL,,10
+chemical indicator,نشانگر شیمیایی,,,10
+physical monitoring,پایش فیزیکی,,records of temperature; pressure and time,10
+moist heat,گرمای مرطوب,,heat with condensing steam or liquid water,10
+continuity equation,معادله پیوستگی,,,6
+volumetric flow rate,دبی حجمی,,symbol V-dot,6
+mass flow rate,دبی جرمی,,symbol m-dot,6
+Bernoulli equation,معادله برنولی,,,6
+pressure head,هد فشار,,P/(rho g),6
+velocity head,هد سرعت,,u2/(2g),6
+elevation head,هد ارتفاع,,symbol Z; lower-case z is the z-value,6
+head loss,افت هد,,symbol H_L,6
+viscosity,گرانروی,,also called ویسکوزیته,6
+shear stress,تنش برشی,,symbol tau,6
+laminar flow,جریان آرام,,,6
+turbulent flow,جریان آشفته,,,6
+Reynolds number,عدد رینولدز,Re,,6
+roughness,زبری,,symbol epsilon; mean height,6
+local loss,افت موضعی,,also called minor loss,6
+loss coefficient,ضریب افت موضعی,,symbol K,6
+valve flow coefficient,ضریب دبی شیر,Kv,water flow in m3/h at 100 kPa,6
+impeller,پروانه,,of a pump,6
+hydraulic power,توان هیدرولیکی,,,6
+pump efficiency,بازده پمپ,,symbol eta,6
+best efficiency point,نقطه بیشترین بازده,BEP,,6
+pump curve,منحنی پمپ,,,6
+system curve,منحنی سامانه,,head needed by the line at each flow,6
+static head,هد ایستایی,,the part of the system head that does not depend on flow,6
+operating point,نقطه کار,,,6
+affinity laws,قانون‌های تشابه,,of a pump,6
+closed system,سامانه بسته,,no mass crosses the boundary,3
+open system,سامانه باز,,mass crosses the boundary,3
+accumulation,انباشت,,change of the stored amount in the control volume,3
+transient state,حالت گذرا,,opposite of steady state,3
+component balance,موازنه جزء,,balance of one substance such as chloride,3
+tracer,ردیاب,,substance used to follow a flow,3
+recycle flow,جریان بازگشتی,,,3
+mean residence time,زمان ماند میانگین,,symbol tau,3
+internal energy,انرژی درونی,,,3
+heat,گرما,,,3
+work,کار,,,3
+first law of thermodynamics,قانون اول ترمودینامیک,,,3
+flow work,کار جریان,,pressure times specific volume,3
+enthalpy,آنتالپی,,,3
+steady-flow energy equation,معادله انرژی جریان پایا,,,3
+data reconciliation,سازگارسازی داده‌ها,,,3
+gross error,خطای فاحش,,,3
+residual,باقی‌مانده موازنه,,,3
+accuracy,درستی اندازه‌گیری,,closeness to the true value; not «دقت»,8
+resolution,تفکیک‌پذیری,,,8
+repeatability,تکرارپذیری,,,8
+drift,رانش,,,8
+metrological traceability,ردیابی‌پذیری,,to a national or international standard,8
+adjustment,تنظیم,,,8
+platinum resistance thermometer,دماسنج مقاومتی پلاتینی,Pt100,,8
+transmitter,فرستنده,,turns the sensor value into a standard signal,8
+live zero,صفر زنده,,4 mA stands for the low end,8
+response time,زمان پاسخ,,,8
+orifice plate,صفحه روزنه‌دار,,,8
+cell constant,ثابت سلول,,conductivity cell,8
+set-point,مقدار مطلوب,,,8
+on-off control,کنترل روشن و خاموش,,,8
+dead band,ناحیه بی‌اثر,,,8
+feedback control,کنترل بازخوردی,,,8
+feedforward,پیش‌خور,,,8
+proportional control,کنترل تناسبی,,,8
+integral action,عمل انتگرالی,,,8
+derivative action,عمل مشتقی,,,8
+integral windup,انباشت انتگرال,,,8
+effective delay,تأخیر مؤثر,,,8
+permissive,شرط اجازه,,,8
+trip,قطع ایمنی,,,8
+cause-and-effect matrix,ماتریس علت و معلول,,,8
+sequence state,حالت ترتیب,,one step of the control sequence,8
+protection system,سامانه حفاظت,,,8
+fail-safe,ایمن در خرابی,,,8
+proof test,آزمون کارکرد حفاظت,,,8
+alarm,هشدار,,,8
+timestamp,مهر زمانی,,,8
+dimension (of a quantity),بُعد,,M L T Theta,2
+time constant,ثابت زمانی,,symbol tau,2
+linear interpolation,درون‌یابی خطی,,,
+extrapolation,برون‌یابی,,,2
+trapezoidal rule,قاعده ذوزنقه,,,2
+least squares,کمترین مربعات,,,
+residual (of a fit),باقی‌مانده,,measured minus fitted value,
+sensitivity coefficient,ضریب حساسیت,,,2
+standard uncertainty,عدم قطعیت استاندارد,,symbol u_c,2
+partial derivative,مشتق جزئی,,,2
+Newton's method,روش نیوتن,,,2
+bisection,دوبخشی,,,2
+fixed-point iteration,تکرار ساده,,,2
+Euler method,روش اویلر,,,2
+Poisson distribution,توزیع پواسون,,,
+heat conduction,رسانش گرما,,,5
+heat flux,شار گرما,,symbol q; W/m2,5
+thermal resistance,مقاومت گرمایی,,,5
+contact resistance,مقاومت تماسی,,,5
+convection,همرفت,,,5
+free convection,همرفت طبیعی,,,5
+forced convection,همرفت اجباری,,,5
+overall heat-transfer coefficient,ضریب کلی انتقال گرما,,symbol U,5
+thermal radiation,تابش گرمایی,,,5
+emittance,گسیلندگی,,,5
+critical radius of insulation,شعاع بحرانی عایق,,,5
+film condensation,چگالش لایه‌ای,,,5
+dropwise condensation,چگالش قطره‌ای,,,5
+Biot number,عدد بیو,Bi,,5
+Fourier number,عدد فوریه,Fo,,5
+Nusselt number,عدد ناسلت,Nu,,5
+Rayleigh number,عدد ریلی,Ra,,5
+thermal diffusivity,پخشندگی گرمایی,,symbol a,5
+membrane element,المان غشایی,,spiral-wound element,14
+feed spacer,توری خوراک,,,14
+pressure vessel,لوله فشار,,housing of RO elements; not the sterilizer chamber,14
+stage,طبقه,,concentrate of one stage feeds the next,14
+staging ratio,نسبت طبقه‌ها,,,14
+array,آرایش,,for example 2:1,14
+concentration factor,ضریب تغلیظ,,concentrate over feed concentration,12
+concentration polarization factor,ضریب قطبش غلظت,,symbol beta,14
+mass-transfer coefficient,ضریب انتقال جرم,,,14
+net driving pressure,فشار محرک خالص,NDP,,13
+antiscalant,بازدارنده رسوب,,,14
+compaction,فشردگی غشا,,,14
+normalization,هم‌شرط‌سازی,,comparison at the same reference condition,14
+projection,پیش‌بینی عملکرد,,element-by-element calculation,14
+unit,یکا,,,2
+base unit,یکای اصلی,,of the SI,2
+derived unit,یکای فرعی,,of the SI,2
+prefix,پیشوند,,of a unit,2
+dimensional homogeneity,همگنی ابعادی,,,2
+dimensionless quantity,کمیت بی‌بعد,,,2
+concentration,غلظت,,,2
+power function,تابع توانی,,y = C x^n,2
+exponential function,تابع نمایی,,,2
+logarithm,لگاریتم,,,2
+decade,دهه,,a factor of ten,2
+ill-conditioned,بدوضع,,of a set of equations,2
+iteration,حل تکراری,,,2
+convergence,همگرایی,,,2
+differential equation,معادله دیفرانسیل,,,2
+error,خطا,,not known; differs from uncertainty,2
+significant figure,رقم بامعنا,,,2
+combined standard uncertainty,عدم قطعیت استاندارد مرکب,,symbol u_c,2
+expanded uncertainty,عدم قطعیت گسترده,,symbol U with its coverage factor,2
+coverage factor,ضریب پوشش,,symbol k_c,2
+calculation sheet,برگه محاسبه,,,2
+corrosion,خوردگی,,,7
+corrosion rate,نرخ خوردگی,,loss of thickness per time,7
+Faraday's law,قانون فاراده,,,7
+passive film,لایه غیرفعال,,,7
+passivity,غیرفعال بودن,,of a metal,7
+carbon steel,فولاد کربنی,,,7
+austenitic stainless steel,فولاد زنگ‌نزن آستنیتی,,304 and 316 families,7
+duplex stainless steel,فولاد زنگ‌نزن دوفازی,,,7
+pitting resistance equivalent number,عدد مقاومت به خوردگی حفره‌ای,PREN,,7
+pit stability product,حاصل‌ضرب پایداری حفره,,current density times depth,7
+crevice corrosion,خوردگی شکافی,,,7
+galvanic corrosion,خوردگی گالوانیک,,,7
+erosion corrosion,خوردگی سایشی,,,7
+stress corrosion cracking,ترک‌خوردگی تنشی,SCC,,7
+stress,تنش,,symbol sigma,7
+strain,کرنش,,,7
+Young's modulus,مدول یانگ,,symbol E_Y,7
+proof strength,تنش تسلیم قراردادی,Rp0.2,0.2 % permanent strain,7
+hoop stress,تنش محیطی,,in a cylinder,7
+axial stress,تنش محوری,,in a cylinder,7
+thermal expansion coefficient,ضریب انبساط گرمایی,,,7
+thermal stress,تنش گرمایی,,,7
+stress concentration factor,ضریب تمرکز تنش,,symbol K_t,7
+finite element method,روش اجزای محدود,FEM,,7
+stress range,دامنه تغییر تنش,,largest minus smallest stress in a cycle,7
+detail class,رده جزئیات جوش,,fatigue design curve of a welded detail,7
+crack growth,رشد ترک,,,7
+sensitization,حساس‌شدگی,,chromium loss beside grain boundaries,7
+heat-affected zone,ناحیه متأثر از گرما,HAZ,,7
+heat tint,رنگ گرمایی جوش,,oxide layer beside a weld,7
+residual stress,تنش پسماند,,,7
+elastomer,الاستومر,,,7
+gasket,واشر آب‌بندی,,,7
+compression set,تغییر شکل ماندگار فشاری,,,7
+activation energy,انرژی فعال‌سازی,,,7
+hygienic design,طراحی بهداشتی,,,7
+surface roughness,زبری سطح,Ra,,7
+material certificate,گواهی مواد,,EN 10204,7
+heat number,شماره ذوب,,,7
+nondestructive examination,آزمون غیرمخرب,NDE,,7
+failure mode,حالت خرابی,,,7
+ion balance,موازنه بار یون‌ها,,sum of cations against sum of anions in meq/L,12
+milliequivalent,میلی‌اکی‌والان,meq,amount times charge number,12
+total dissolved solids,کل مواد حل‌شده,TDS,,12
+activity,فعالیت,,effective concentration of an ion,12
+ionic strength,قدرت یونی,,symbol I,12
+bicarbonate,بی‌کربنات,,,12
+solubility product,حاصل‌ضرب انحلال‌پذیری,,symbol K_sp,12
+saturation index,اندیس اشباع,SI,log10 of ion activity product over solubility product,12
+calcite,کلسیت,,crystal form of calcium carbonate,12
+silica,سیلیس,,dissolved SiO2 is silicic acid,12
+colloid,کلوئید,,,12
+turbidity,کدورت,,,12
+silt density index,اندیس چگالی سیلت,SDI,plugging rate of a 0.45 um filter,12
+free chlorine,کلر آزاد,,HOCl and OCl-,12
+chloramine,کلرامین,,,12
+holding time,زمان مجاز نگه‌داری نمونه,,from sampling to analysis,12
+osmosis,اسمز,,,13
+semipermeable membrane,غشای نیمه‌تراوا,,,13
+chemical potential,پتانسیل شیمیایی,,symbol mu_w,13
+osmotic coefficient,ضریب اسمزی,,symbol phi,13
+molality,مولالیته,,mol per kg of water,13
+solution-diffusion model,مدل انحلال و نفوذ,,,13
+active layer,لایه فعال,,the polyamide layer of the membrane,13
+water permeability,تراوایی آب,,symbol A_w,13
+salt flux,شار نمک,,,13
+salt permeability,تراوایی نمک,,symbol B_s,13
+temperature correction factor,ضریب تصحیح دما,TCF,,13
+residual air,هوای باقی‌مانده,,,11
+diffusion,پخش,,«نفوذ» only in the name of the solution-diffusion model; elsewhere نفوذ is penetration,11
+diffusion coefficient,ضریب پخش,,symbol D,11
+gravity displacement,جابه‌جایی گرانشی,,air removal method,11
+prevacuum,پیش‌خلأ,,air removal method,11
+steam-flush pressure-pulse,تپ بخار بالاتر از فشار جو,SFPP,air removal above atmospheric pressure; the cycle is چرخه تپ بخار بالاتر از فشار جو,11
+air leakage test,آزمون نشت هوا,,,11
+steam penetration,نفوذ بخار,,,11
+porosity,تخلخل,,,11
+tortuosity,پیچاپیچی,,,11
+air permeance,گذردهی هوا,,of a wrapping,11
+cold spot,نقطه سرد,,the place of a load or a chamber that stays coldest,5
+lumen,مجرای باریک,,of an instrument,11
+equilibration time,زمان تعادل,,,10
+Bowie-Dick test,آزمون بووی و دیک,,,11
+air detector,آشکارساز هوا,,,11
+sensible heat,گرمای محسوس,,,5
+standard atmosphere,جو استاندارد,,,4
+Dalton's law,قانون دالتون,,,4
+Clapeyron equation,رابطه کلاپیرون,,,4
+Gibbs function,تابع گیبس,,,4
+dry saturated steam,بخار اشباع خشک,,,4
+degree of superheat,درجه فوق‌گرمی,,in kelvin,4
+sterilization unit,واحد استریل‌سازی,StU,volume 30 x 30 x 60 cm = 54 L; measure of the workload,1
+system,سامانه,,,1
+system boundary,مرز سامانه,,,1
+capacity,ظرفیت,,,1
+bottleneck,گلوگاه,,component with the smallest limit,1
+duty,کاری,,role of a unit that is needed for the work of the day: دستگاه کاری; رشته کاری; not «فعال» and not «در مدار»,1
+standby,ذخیره,,role of an installed unit that is not counted in the capacity: دستگاه ذخیره; not «یدکی» (that is a spare part),1
+life cycle,چرخه عمر,,,1
+requirement,نیازمندی,,what the system must do; measurable,1
+change control,کنترل تغییر,,,1
+reference design,طراحی مرجع,,,1
+detailed design,طراحی تفصیلی,,,1
+steam main,خط اصلی بخار,,pipe from the generators to the branches; not «لوله اصلی»,25
+branch line,انشعاب,,from the main to one sterilizer,25
+steam manifold,کلکتور بخار,,wide drained end of a main from which branches leave,25
+nominal size,اندازه نامی,DN,a name not a measured diameter,25
+mass flux,شار جرمی,,mass flow divided by area; symbol G,25
+choked flow,جریان خفه,,,25
+critical pressure ratio,نسبت فشار بحرانی,,downstream over upstream pressure at which flow stops growing,25
+speed of sound,سرعت صوت,,,25
+pressure reducing valve,شیر کاهنده فشار,PRV,,25
+discharge coefficient,ضریب تخلیه,,real flow over ideal flow,25
+safety valve,شیر اطمینان,,,25
+steam separator,جداکننده قطره,,,24
+warm-up valve,شیر گرم کردن,,small valve beside a large one for the cold start,25
+expansion leg,بازوی انبساط,,pipe at right angles that bends when the long run expands,25
+anchor,تکیه‌گاه ثابت,,support that allows no movement,25
+guide,تکیه‌گاه راهنما,,support that allows movement along the pipe only,25
+second moment of area,گشتاور دوم سطح,,symbol I_p for a pipe,25
+hazard,خطر,,source of possible harm,44
+risk,ریسک,,frequency of harm combined with its severity,44
+hierarchy of controls,سلسله‌مراتب کنترل خطر,,,44
+layer of protection,لایه حفاظت,,,44
+residual pressure,فشار باقی‌مانده,,pressure left in the chamber when the door is released,44
+lockout and tagout,قفل‌گذاری و برچسب‌زنی,LOTO,,44
+bypass (of a protection),کنارگذاری حفاظت,,protection switched off for a time,44
+backlog,کار عقب‌افتاده,,loads that wait after a stop,44
+safe state,حالت امن,,,44
+restart condition,شرط راه‌اندازی مجدد,,,44
+base consumption,مصرف پایه,,energy of a day with no load,44
+specific energy consumption,مصرف ویژه انرژی,,,44
+life-cycle cost,هزینه چرخه عمر,LCC,,44
+present value,ارزش فعلی,,,44
+discount rate,نرخ تنزیل,,,44
+present worth factor,ضریب ارزش فعلی,,sum of the discount factors; F_pw in chapter 18; Phi_n in chapter 44,18
+break-even value,مقدار سربه‌سر,,,44
+validated state,وضعیت اعتبارسنجی‌شده,,,44
+management of change,مدیریت تغییر,MOC,,44
+replacement in kind,جایگزینی هم‌ارز,,,44
+obsolescence,منسوخ شدن,,,44
+last-time buy,آخرین خرید,,,44
+economic life,عمر اقتصادی,,,44
+decommissioning,برچیدن,,,44
+register,دفتر ثبت,,,44
+performance dashboard,داشبورد عملکرد,,,44
+liquid-ring vacuum pump,پمپ خلأ حلقه‌مایع,,also water-ring pump,21
+ring water,آب حلقه,,water that forms and seals the ring of the pump; also seal water,21
+suction flow,دبی مکش,,volume per time at the suction pressure,21
+ultimate pressure,فشار نهایی پمپ,,lowest pressure at zero gas flow,21
+condenser,چگالنده,,,21
+approach temperature,اختلاف دمای پایانی,,between the hot side and the cooling water that leaves,21
+leak rate,آهنگ نشت,,pressure rise per minute at a stated volume,21
+check valve,شیر یک‌طرفه,,,21
+strainer,صافی توری,,holds back coarse debris; short form صافی only after the full name in the same lesson; a filter is «فیلتر»,21
+actuator,عملگر,,moves a valve,21
+sterile air filter,فیلتر هوای استریل,,on the air inlet of the chamber,21
+air gap,فاصله هوایی,,free fall between an outlet and the drain,21
+backflow,جریان برگشتی,,,21
+tundish,قیف تخلیه,,open receiver below an air gap,21
+impulse line,لوله رابط ابزار,,between a process tap and a pressure instrument,21
+water pocket,جیب آب,,water held in a low point of a pipe,21
+double block and bleed,دو شیر بسته با تخلیه میانی,,,21
+fabrication drawing,نقشه ساخت,,,35
+lower deviation,انحراف پایینی,,lower limit minus nominal size,35
+machining allowance,اضافه ماشین‌کاری,,,35
+datum,مبنای اندازه‌گیری,,on a drawing,35
+interface drawing,نقشه مرزهای اتصال,,,35
+nozzle schedule,جدول نازل‌ها,,,35
+flat pattern,نقشه گسترده,,of a rolled plate,35
+neutral surface,سطح خنثی,,no strain in bending,35
+edge misalignment,ناهم‌ترازی لبه‌ها,,at a butt weld,35
+out-of-roundness,ناگردی,,,35
+end ring,حلقه انتهایی,,ring that joins chamber; jacket and door,35
+locking bar,زبانه قفل,,of a sterilizer door,34
+guide ring,حلقه راهنما,,carries the locking bars on the door,35
+butt weld,جوش لب‌به‌لب,,,35
+fillet weld,جوش گوشه,,,35
+weld throat,گلوی جوش,,,35
+welding symbol,نماد جوش,,,35
+weld map,نقشه شماره جوش‌ها,,,35
+weld shrinkage,جمع‌شدگی جوش,,,35
+hold point,نقطه توقف,,,38
+opening reinforcement,تقویت پیرامون سوراخ,,,35
+tolerance chain,زنجیره رواداری,,,35
+guard band,نوار اطمینان,,between tolerance limit and acceptance limit,35
+acceptance limit,حد پذیرش,,,35
+bill of materials,فهرست قطعات و مواد,BOM,,35
+acceptance criterion,معیار پذیرش,,,17
+percentile,صدک,,,17
+technical regulation,مقررات فنی,,,17
+standard,استاندارد,,,17
+design case,حالت طراحی,,,17
+design margin,حاشیه طراحی,,,17
+design life,عمر طراحی,,,17
+traceability matrix,ماتریس ردیابی,,of requirements (نیازمندی) to design and test,17
+open item,مورد باز,,,17
+installation qualification,صلاحیت‌سنجی نصب,IQ,,41
+operational qualification,صلاحیت‌سنجی عملیاتی,OQ,,41
+performance qualification,صلاحیت‌سنجی عملکردی,PQ,,41
+process validation,اعتبارسنجی فرایند,,,41
+validation protocol,پروتکل اعتبارسنجی,,criteria approved before the test,41
+deviation (from a protocol),انحراف از پروتکل,,not the statistical deviation,41
+statistical tolerance limit,حد رواداری آماری,,limit for a stated share of a population with a stated confidence,41
+confidence level,سطح اطمینان,,of a statistical statement; not SAL,41
+loading condition,آرایش محموله,,what is loaded and where,41
+requalification,صلاحیت‌سنجی دوباره,,,41
+control chart,نمودار کنترل,,,41
+operating mode,حالت کاری,,of one unit; not of the whole plant,32
+central controller,کنترل‌کننده مرکزی,,supervises the units,32
+local controller,کنترل‌کننده محلی,,of one unit,32
+start interval,فاصله آغاز,,shortest time between two starts of a cycle,32
+start permit,اجازه آغاز,,given by the central controller to one sterilizer,32
+watchdog timer,زمان‌سنج نگهبان,,acts when messages stop arriving,32
+committed water,آب تعهدشده,,water needed until the last running task ends,32
+manual reset,بازنشانی دستی,,needed after a trip before a restart,32
+critical path,مسیر بحرانی,,longest chain of tasks that need one another,32
+sequence diagram,نمودار ترتیب پیام‌ها,,shows messages between units in time,32
+input/output list,فهرست ورودی و خروجی,I/O list,,32
+control narrative,شرح کنترل,,document that says in words what the control does,32
+mutation testing,آزمون با خطای عمدی,,a condition is removed on purpose to test the test,32
+loading factor,ضریب پر شدن,,filled share of the places in the chamber; symbol eta_f; also called filling fraction,15
+occupied time,زمان اشغال,,cycle plus unloading and loading,20
+practical capacity,ظرفیت عملی,,loads per machine and day,20
+utilization,ضریب بهره‌برداری,,busy time over working time; symbol psi,20
+sterilizer fleet,ناوگان استریل‌کننده,,,20
+cycle schedule,برنامه چرخه‌ها,,,20
+queue,صف,,,15
+Little's law,قانون لیتل,,,15
+N+1 arrangement,آرایش یک ذخیره,N+1,,20
+pass-through sterilizer,استریل‌کننده دودر,,doors on two sides of a wall,20
+sensitivity analysis,تحلیل حساسیت,,,20
+second pass,گذر دوم,,reverse osmosis of the permeate of the first pass,31
+salt passage,نسبت عبور نمک,,permeate over feed concentration,31
+total chlorine,کلر کل,,free chlorine plus chloramines,31
+direct feed,تغذیه مستقیم,,loop fed straight from the last purification step,31
+permeate back pressure,فشار سوی تراوه,,,31
+divert valve,شیر انحراف,,sends rejected water to the drain,31
+A0 value,مقدار A0,A0,equivalent seconds at 80 C with z = 10 K,31
+action level,سطح اقدام,,below the limit; triggers a correction,31
+empty-bed contact time,زمان تماس بستر خالی,EBCT,,27
+colony-forming unit,واحد تشکیل کلنی,CFU,,31
+carry-over,همراه‌بری قطره,,water droplets that leave the generator with the steam,24
+priming,پرتاب آب مولد,,bursts of boiler water carried into the steam,24
+water slug,توده آب,,water collected in a pipe and swept along at once,24
+separator efficiency,بازده جداکننده,,share of the arriving water that is removed; symbol eta_s,24
+dryness value,عدد خشکی,,result of the flask test; symbol chi_m,24
+superheat test,آزمون فوق‌گرمی,,expansion of a steam sample to the atmosphere,24
+pitot tube,لوله پیتو,,in the steam pipe; for sampling,24
+expansion tube,لوله انبساط,,insulated tube at atmospheric pressure,24
+sampling point,نقطه نمونه‌برداری,,,24
+multimedia filter,فیلتر چندلایه,,,27
+bed porosity,تخلخل بستر,,,27
+backwash,شست‌وشوی معکوس,,,27
+fluidization,سیال شدن بستر,,,27
+bed expansion,انبساط بستر,,,27
+ion exchange,تبادل یون,,,27
+ion-exchange resin,رزین تبادل یون,,,27
+selectivity coefficient,ضریب گزینش‌پذیری,,,27
+working capacity,ظرفیت کاری,,,27
+breakthrough,گذر از بستر,,the removed substance appears at the outlet; not the breakpoint of chlorine,27
+regeneration,احیا,,,27
+bed volume,حجم بستر,BV,,27
+brine,آب‌نمک,,strong NaCl solution; not «شورابه» (concentrate),27
+hardness leakage,نشت سختی,,,27
+bypass,مسیر کنارگذر,,,27
+channelling,کانالی شدن جریان,,,27
+metering pump,پمپ تزریق,,,27
+sodium metabisulfite,متابی‌سولفیت سدیم,SMBS,,27
+oxidation-reduction potential,پتانسیل اکسایش و کاهش,ORP,,27
+cartridge filter,فیلتر کارتریج,,,27
+design pressure,فشار طراحی,,,34
+design temperature,دمای طراحی,,,34
+safety factor,ضریب ایمنی,,,34
+joint efficiency,ضریب اتصال جوش,,symbol E,34
+corrosion allowance,اضافه ضخامت خوردگی,,symbol c_a,34
+buckling,کمانش,,,34
+collapse pressure,فشار فروریزش,,,34
+stiffening ring,حلقه تقویت,,,34
+bending moment,گشتاور خمشی,,,34
+bending stress,تنش خمشی,,,34
+flexural rigidity,سختی خمشی,,,34
+Poisson's ratio,ضریب پواسون,,symbol nu,34
+quick-actuating closure,بست بازشوی سریع,,,34
+pressure-activated gasket,واشر فشارفعال,,,34
+safety catch,ضامن ایمنی,,,34
+reinforcement pad,ورق تقویت,,,34
+fatigue damage sum,جمع آسیب خستگی,,Miner's rule,34
+reference measurement point,نقطه اندازه‌گیری مرجع,,where the control temperature is measured,22
+sterilization temperature band,بازه دمای استریل‌سازی,,134 to 137 C for example,22
+exposure holding time,زمان نگه‌داری,,unbroken time at temperature after equilibration; where maintenance is near write زمان نگه‌داری در دما,22
+cycle abort,توقف چرخه,,automatic change to the safe state,22
+stage time limit,مهلت مرحله,,also called timeout,22
+instrument schedule,فهرست ابزار دقیق,,,22
+independent monitoring system,سامانه پایش مستقل,,separate sensors and clock,22
+cycle recipe,دستور چرخه,,named and versioned set of cycle settings,22
+cycle record,رکورد چرخه,,,22
+audit trail,ردپای تغییر,,who; what; when and why,22
+access permission,دسترسی مجاز,,,22
+backup,نسخه پشتیبان,,,22
+load release,آزادسازی محموله,,,22
+storage tank,مخزن ذخیره,,,30
+balancing volume,حجم تعادل,,covers the daily difference between use and production,30
+reserve volume,حجم ذخیره,,carries the users while production is off,30
+usable volume,حجم قابل برداشت,,of a tank,30
+point of use,نقطه مصرف,,,30
+vent filter,فیلتر هواکش,,on a tank of pure water,30
+back-pressure valve,شیر نگه‌دارنده فشار,,holds the pressure before the valve,30
+total viable count,شمار باکتری زنده,TVC,colonies in a stated volume,30
+thermal penetration depth,عمق نفوذ گرما,,in a dead leg; from the axis of the loop,30
+symptom,نشانه,,what is seen; not yet the cause,43
+root cause,علت ریشه‌ای,,the cause whose removal stops the return of the fault,43
+likelihood ratio,نسبت درست‌نمایی,,chance of a result under one cause over its chance under another,43
+fault tree,درخت خطا,,,43
+minimal cut set,مجموعه برش کمینه,,set of events that is enough for the top event and of which no member can be left out,43
+permeate-tube probing,نمونه‌گیری درون لوله تراوه,,,29
+controlled test,آزمون کنترل‌شده,,one change at a time; reversible,43
+conditioning phase,آماده‌سازی محموله,,phase of the cycle: air removal and warming by pulses,19
+exhaust phase,تخلیه بخار,,phase of the cycle,19
+drying phase,خشک کردن,,phase of the cycle,19
+demand profile,نمودار مصرف لحظه‌ای,,demand of one utility against time,19
+superposition,برهم‌نهی,,sum of shifted demand profiles,19
+gas tungsten arc welding,جوشکاری تیگ,TIG,GTAW; tungsten electrode and argon,36
+electric arc,قوس الکتریکی,,,36
+filler metal,فلز پرکننده,,wire or rod,36
+weld pool,حوضچه جوش,,,36
+weld pass,پاس جوش,,one run of the torch along the seam,36
+root pass,پاس ریشه,,first pass; closes the root gap,36
+groove,شیار جوش,,of a weld; «پخ» is only the bevelled edge of one plate,36
+root gap,درز ریشه,,not «شکاف ریشه»,9
+weld reinforcement,گرده جوش,,metal above the plate surface,36
+arc energy,انرژی قوس بر واحد طول,,V I / u without arc efficiency,36
+heat input,گرمای ورودی جوش,,arc efficiency x V I / u,36
+arc efficiency,بازده قوس,,,36
+melting efficiency,بازده ذوب,,,36
+dilution,سهم فلز پایه در جوش,,mass share of melted plate in the weld,36
+interpass temperature,دمای بین پاس‌ها,,,36
+delta ferrite,فریت دلتا,,,36
+ferrite number,عدد فریت,FN,,36
+chromium equivalent,کروم معادل,Cr_eq,WRC-1992,36
+nickel equivalent,نیکل معادل,Ni_eq,WRC-1992,36
+hot cracking,ترک گرم,,solidification cracking,36
+back purging,گازدهی پشت جوش,,argon on the root side,36
+pickling,اسیدشویی,,removes oxide and the chromium-poor layer,36
+passivation treatment,غیرفعال‌سازی,,oxidising acid; removes free iron,36
+springback,برگشت فنری,,,36
+angular distortion,تغییر شکل زاویه‌ای,,,36
+tack weld,خال‌جوش,,,36
+lack of penetration,نفوذ ناقص,,root left open,36
+lack of fusion,ذوب ناقص,,unmelted wall or bead,36
+preliminary weld procedure specification,پیش‌نویس دستورالعمل جوشکاری,pWPS,,36
+procedure qualification record,گزارش صلاحیت دستورالعمل جوشکاری,PQR,,36
+essential variable,متغیر اساسی,,a change needs a new qualification,36
+test coupon,قطعه آزمون جوش,,,36
+bend test,آزمون خمش,,,36
+radiographic examination,پرتونگاری,RT,,36
+spot radiography,پرتونگاری نقطه‌ای,,,36
+liquid penetrant examination,آزمون مایع نافذ,PT,,36
+ultrasonic examination,آزمون فراصوت,UT,,36
+hydrostatic test,آزمون فشار با آب,,with water; not «آزمون آب» (that is a test of the water) and not «آزمون هیدرواستاتیک»,34
+design verification,راستی‌آزمایی طراحی,,the design against its requirements; not validation,45
+relative sensitivity,حساسیت نسبی,,percent change of the output per percent change of the input,45
+one-at-a-time variation,تغییر یک‌به‌یک,OAT,,45
+Monte Carlo sampling,نمونه‌گیری مونت‌کارلو,,,2
+triangular distribution,توزیع مثلثی,,,45
+risk register,دفتر ریسک,,,45
+motor derating,کاهش توان مجاز موتور,,for altitude and room temperature,45
+anchor bolt,پیچ مهار,,holds a machine to the concrete floor,39
+shim,لایی تنظیم,,thin steel sheet under a foot,39
+grout,ملات زیر پایه,,,39
+lashing strap,تسمه مهار,,holds a load on a truck,39
+sling,تسمه بالابر,,lifts a load,39
+float,زمان شناور,,delay a task can take without moving the end date,39
+site readiness,آمادگی محل,,,39
+pipe sleeve,غلاف لوله,,,39
+protective conductor,رسانای حفاظتی,PE,,39
+earth fault loop impedance,امپدانس حلقه اتصال زمین,,,39
+touch voltage,ولتاژ تماس,,,39
+loop check,آزمون حلقه سیگنال,,from the sensor to the display; not the distribution loop,39
+line blind,صفحه مسدودکننده,,plate between two flanges,39
+test pack,پرونده آزمون خط,,,39
+line flushing,شست‌وشوی خط,,cleaning of a new pipe by fast water,39
+permit to work,پروانه کار,,,39
+punch list,فهرست کارهای باقی‌مانده,,,39
+turnover dossier,پرونده تحویل,,,39
+hemodialysis,دیالیز خونی,,blood is cleaned outside the body,16
+dialysate,دیالیزات,,the fluid on the other side of the dialyser membrane,16
+dialyser,دیالیزور,,the exchanger of a dialysis machine,16
+dialysis water,آب دیالیز,,water that meets the limits for making dialysate,16
+dialysis fluid,مایع دیالیز,,dialysate as it reaches the dialyser,16
+ultrapure dialysis fluid,مایع دیالیز فوق‌خالص,,below 0.1 CFU/mL and 0.03 EU/mL,16
+pyrogenic reaction,واکنش تب‌زا,,fever and chills during a treatment,16
+endotoxin unit,واحد اندوتوکسین,EU,measured with the LAL test,16
+ultrafiltrable fraction,کسر صافش‌پذیر,,share of a solute in plasma that is not bound to protein,16
+clearance,کلیرانس,,volume of blood fully cleared of a solute per unit time,16
+workload,بار کاری,,units reaching the sterilizers in a day; not «محموله»,15
+planning allowance,حاشیه برنامه‌ریزی,,a decision; not a measured value,15
+peak-day factor,ضریب روز اوج,,limit passed on a few days a year over the mean day,15
+emergency reserve,ذخیره اضطراری,,,15
+design day,روز طراحی,,peak day of the design year with the reserve,15
+arrival profile,الگوی ورود روزانه,,share of the day's units in each hour,15
+turnaround time,زمان گردش,,from use to ready again,15
+two-phase flow,جریان دوفازی,,,26
+void fraction,کسر حجمی بخار,,share of the pipe section filled by vapour,26
+slip ratio,نسبت لغزش,,vapour velocity over liquid velocity,26
+stratified flow,جریان لایه‌ای,,water on the bottom and steam above; not laminar flow,26
+slug flow,جریان توده‌ای,,,26
+annular flow,جریان حلقوی,,,26
+running load,بار کار,,condensate while the line is hot,26
+warm-up load,بار گرم کردن,,condensate while the line is heated,26
+float trap,تله شناوری,,,26
+thermostatic trap,تله ترموستاتی,,opens when the water is colder than the steam,26
+thermodynamic trap,تله ترمودینامیکی,,disc trap; closes by the speed of flash steam,26
+back pressure,فشار پشت تله,,pressure at the outlet of a trap or valve,26
+condensate receiver,مخزن جمع‌آوری آب چگالیده,,,26
+pressure wave speed,سرعت موج فشار,,speed of sound in the water of a pipe,26
+condensation-induced water hammer,ضربه قوچ چگالشی,,a steam pocket collapses in cold water,26
+vacuum breaker,شیر خلأشکن,,lets air in when the pressure falls below atmospheric,21
+reliability,قابلیت اطمینان,,probability to work without failure for a given time,33
+failure rate,آهنگ خرابی,,symbol lambda,33
+mean time between failures,میانگین زمان میان دو خرابی,MTBF,here the mean up time t_u; repair not included,18
+mean time to repair,میانگین زمان تعمیر,MTTR,from failure to return to service; symbol t_r,18
+unavailability,دسترس‌ناپذیری,,symbol q,33
+reliability block diagram,نمودار بلوکی قابلیت اطمینان,,,33
+hidden failure,خرابی پنهان,,,33
+spare part,قطعه یدکی,,,33
+cover time,زمان پوشش,,time a tank can supply after production stops; some documents call it reserve time (زمان ذخیره),18
+failure mode and effects analysis,تحلیل حالت‌های خرابی و اثرها,FMEA,,33
+mitigations register,فهرست اقدام‌ها,,,33
+feed water,آب تغذیه,,water that enters a steam generator,23
+make-up water,آب جبرانی,,fresh water that replaces lost water,23
+hot well,مخزن آب تغذیه,,vented hot tank before the generator,23
+steam demand curve,منحنی مصرف بخار,,,23
+moving mean,میانگین متحرک,,,23
+steam reserve,ذخیره بخار,,steam from stored heat when the pressure falls,23
+Henry's law,قانون هنری,,,23
+turndown ratio,نسبت کاهش تولید,,highest / lowest steady output,23
+high-pressure limit switch,کلید حد فشار,,,23
+low-water cut-off,قطع در سطح کم آب,,,23
+system architecture,آرایش سامانه,,parts with their number and links; «آرایش» alone is the membrane array,18
+single point of failure,نقطه خرابی منفرد,,a part whose failure alone stops the service,18
+header,کلکتور,,common pipe of parallel units,18
+buffer,ذخیره میانی,,store between production and use,18
+common-cause fraction,کسر علت مشترک,,symbol gamma in this book; beta elsewhere,18
+central steam supply,بخار مرکزی,,,18
+steam-to-steam generator,بخار با گرمای بخار,,,18
+dedicated steam generator,مولد بخار اختصاصی,,,18
+interface register,فهرست مرزهای اتصال,,,18
+interface sheet,برگه مرز اتصال,,,18
+boundary diagram,نمودار مرز,,,18
+decision matrix,ماتریس تصمیم,,,18
+dominated option,گزینه مغلوب,,,18
+pre-commissioning,پیش‌راه‌اندازی,,checks before the equipment runs,40
+functional test,آزمون عملکردی,,one unit alone; not performance qualification,40
+integrated systems test,آزمون یکپارچه,,connected units together,40
+routine monitoring,پایش روزمره,,,40
+insulation resistance test,آزمون مقاومت عایقی,,,40
+valve line-up,فهرست وضع آغازین شیرها,,,40
+baseline,مقدار مبنا,,first healthy value with its conditions,40
+test stop limit,حد توقف آزمون,,,40
+deficiency,نقص,,,40
+issues log,فهرست نقص‌ها,,,40
+authorization to proceed,اجازه ادامه,,,40
+commissioning matrix,ماتریس راه‌اندازی,,,40
+control limit,حد کنترل,,,42
+mean moving range,میانگین دامنه متحرک,MR,,42
+prediction band,نوار پیش‌بینی,,for one new reading,42
+Weibull distribution,توزیع وایبول,,,42
+condition-based maintenance,نگه‌داری بر پایه وضعیت,,,42
+preventive maintenance,نگه‌داری پیشگیرانه,,at fixed intervals,42
+corrective maintenance,تعمیر پس از خرابی,,,42
+as found,پیش از تنظیم,,calibration error before adjustment,42
+as left,پس از تنظیم,,calibration error after adjustment,42
+in question,مورد تردید,,loads after the last accepted result,42
+maintenance window,بازه نگه‌داری,,,42
+lead time,زمان تحویل,,from order to delivery,42
+reorder point,نقطه سفارش,,,42
+escalation path,مسیر ارجاع,,,42
+competency,شایستگی,,,42
+train,رشته,,one complete RO unit: pump; housings and membranes,28
+pass,گذر,,once through a complete membrane unit,28
+first pass,گذر نخست,,,28
+design flux,شار طراحی,,,28
+performance envelope,گستره عملکرد,,all conditions in which a unit must work,28
+technical specification,مشخصات فنی,,document with technical requirements and their proof,38
+data sheet,برگه داده,,form with the values of one equipment item in a purchase; columns of buyer and vendor; the sheet a maker prints for a product is «برگه مشخصات»,38
+functional specification,مشخصات کارکردی,,what the equipment does,38
+performance specification,مشخصات عملکردی,,numbers for the function,38
+terminal point,نقطه تحویل,,where the scope of one party ends,38
+deviation (in an offer),انحراف از مشخصات,,declared by the vendor before the contract,38
+performance guarantee,تضمین عملکرد,,,38
+liquidated damages,جبران تعیین‌شده,,sum agreed in advance,38
+technical query,پرسش فنی,TQ,,38
+approved configuration,پیکربندی مصوب,,set of approved revisions,38
+mandatory requirement,نیازمندی الزامی,,pass or fail; earns no points,38
+witness point,نقطه حضور,,,38
+conformity assessment,ارزیابی انطباق,,,38
+notified body,نهاد اعلام‌شده,,EU term,38
+nonconformity,عدم انطباق,,,38
+concession,پذیرش ارفاقی,,written permission to use a nonconforming item,38
+correction (quality),اصلاح,,removes the defect of the item,38
+corrective action,اقدام اصلاحی,,removes the cause,38
+material traceability,ردیابی مواد,,part to heat number to certificate and back,38
+manufacturing data book,پرونده ساخت,,,38
+factory acceptance test,آزمون پذیرش کارخانه,FAT,,38
+high-pressure pump,پمپ فشار بالا,,feeds the RO membranes,29
+multistage pump,پمپ چندطبقه,,several impellers in series,29
+variable-speed drive,مبدل سرعت,VSD,changes the frequency of the motor supply,29
+flush valve,شیر آب‌شویی,,large valve parallel to the drain valve; open in filling and flushing,29
+flushing,آب‌شویی,,low-pressure rinse of the feed side of RO,29
+end closure,درپوش انتهایی,,of an RO pressure vessel,29
+thrust ring,حلقه رانش,,holds the elements at the concentrate end,29
+brine seal,آب‌بند شورابه,,lip ring round an RO element,29
+element spacer ring,فاصله‌گذار,,fills the free length at the feed end of the vessel; makers call it shim,29
+interconnector,رابط تراوه,,joins the permeate tubes of two elements,29
+O-ring,حلقه آب‌بند,,round section,29
+clean-in-place,شست‌وشوی شیمیایی درجا,CIP,,29
+spool piece,قطعه لوله برداشتنی,,removable pipe; visible separation,29
+pipe class,رده لوله,,one set of pipe; fittings; valves and rules for one service,37
+spool,قطعه پیش‌ساخته,,part of a pipeline welded and inspected in the shop,37
+pneumatic test,آزمون فشار با هوا,,stores far more energy than a water test,37
+expansion loop,حلقه انبساط,,U in a straight pipe; not the distribution loop,37
+pipe support,تکیه‌گاه لوله,,carries weight; sliding unless it is an anchor,37
+reinstatement,بازگرداندن خط به حالت کار,,after a pressure test,37
+skid,واحد سوارشده روی چارچوب,,built and tested in the factory and moved as one piece,37
+centre of gravity,مرکز ثقل,,symbol x_G,37
+mean,میانگین,,,
+standard deviation,انحراف معیار,,,
+normal distribution,توزیع نرمال,,,
+globe valve,شیر بشقابی,,not a ball valve,6
+gate valve,شیر کشویی,,,6
+transition region,ناحیه گذار,,between laminar and turbulent flow; about Re 2300 to 4000,6
+Moody diagram,نمودار مودی,,Darcy friction factor against Reynolds number,6
+equivalent length,طول معادل,,of a fitting; straight pipe with the same head loss,6
+friction velocity,سرعت اصطکاکی,,square root of wall shear stress over density,6
+heater,گرم‌کن,,electric; feeds heat to a generator or a flow,2
+ion pair,جفت‌یون,,two opposite ions that stay together in solution,12
+undersaturated,زیر اشباع,,saturation index below zero,12
+supersaturated,فوق اشباع,,saturation index above zero,12
+filter cake,کیک فیلتر,,,12
+modified fouling index,اندیس گرفتگی اصلاح‌شده,MFI,slope of t/V against V,12
+breakpoint,نقطه شکست,,chlorine to nitrogen 7.6 by weight,12
+carbonate hardness,سختی کربناتی,,,12
+heat loss,هدررفت گرما,,heat that leaves a warm surface to the surroundings; not «اتلاف»,3
+chi-square distribution,توزیع مربع کای,,sum of squares of independent standard normal errors,3
+lumped-capacitance model,مدل دمای یکنواخت,,one temperature for the whole body,5
+buoyancy force,نیروی شناوری,,force from a density difference; not بالابر,5
+Prandtl number,عدد پرانتل,Pr,,5
+washer-disinfector,دستگاه شوینده,,washes and disinfects instruments; short form in the text: شوینده,30
+log reduction,کاهش لگاریتمی,,,10
+overkill,روش افزون‌کشی,,approach that assumes a million resistant spores,10
+tailing,دنباله,,survivor curve,10
+shoulder,شانه,,survivor curve,10
+fill pass,پاس پرکننده,,run that fills the groove after the root pass,36
+back pass,پاس پشت,,run on the root side after grinding to sound metal,36
+prescriptive specification,مشخصات تجویزی,,fixes the material or the way of building,38
+thermowell,غلاف نصب,,closed tube welded into a wall; holds a sensor,8
+digital filter,فیلتر عددی,,program that smooths readings and adds delay,8
+controller tuning,تنظیم کنترل‌کننده,,choice of Kc tau_I and tau_D,8
+lifting lug,گوشواره بالابر,,plate with a hole welded to a frame for the shackle of a sling,37
+closure spool,قطعه تنظیم طول,,sent with extra length and cut on site after measuring,37
+cold spring,پیش‌کشیدن سرد,,pipe made short and pulled in the cold state,37
+mole fraction,کسر مولی,,moles of one component over all moles,4
+saturated liquid,مایع اشباع,,,4
+reversible,برگشت‌پذیر,,,4
+convex,محدب,,,4
+nominal suction flow,دبی اسمی,,suction flow approached far above the ultimate pressure; from the curve of the maker,21
+break tank,مخزن واسط,,open tank filled through an air gap; protects the supply,21
+earth fault,اتصال زمین,,a live conductor touches the earthed body; a fault and not the wanted connection to earth,39
+three-moment equation,معادله سه‌گشتاور,,bending moments over the supports of a continuous beam,39
+warm-up cycle,چرخه گرم‌کننده,,empty cycle before the first load of the day,43
+drag force,نیروی پسا,,force of a stream on a body in the direction of the stream,24
+drying capacity,ظرفیت خشک شدن,,greatest mass of water a hot load can evaporate with its own heat; symbol m_d,24
+welding-neck flange,فلنج گلودار,,,9
+loop number,شماره حلقه,,last part of an instrument tag,9
+relay contact,کنتاکت رله,,,9
+pressure recorder,ثبات فشار,PR,,9
+statistical tolerance of a chain,حد آماری رواداری,,root sum of squares; not a bound,9
+reference document of a value,مدرک مرجع,,the one document in which a value is set,9
+retaining ring,حلقه نگه‌دارنده,,in the groove of the vessel; holds the end closure,29
+section modulus,اساس مقطع,,bending moment over largest stress,34
+girth weld,جوش محیطی,,weld around the chamber,34
+live steam,بخار زنده,,steam that passed a trap without condensing,26
+wavy flow,جریان موجی,,,26
+fill steam,بخار پرکننده,,steam that stays in the chamber space and raises its pressure; symbol m_f,19
+evaporation-to-condensation ratio,نسبت تبخیر به چگالش,,water that an object evaporates with its own heat over water that condensed on it; symbol psi,19
+bilinear interpolation,درون‌یابی دوطرفه,,between two rows and two columns,
+backing strip,تسمه پشت,,behind a butt weld made from one side,35
+qualification range,گستره صلاحیت,,seams that one coupon covers,
+welder qualification,صلاحیت جوشکار,,test of the person; not of the procedure,36
+welding position,وضعیت جوشکاری,,flat; horizontal; vertical; overhead,36
+standards register,دفتر استانداردها,,list of the texts of a project with edition; date seen and status,
+edition,ویرایش,,with its year,
+withdrawn edition,ویرایش منسوخ,,the publisher has replaced or withdrawn it,
+amendment,اصلاحیه,,a change published separately; edition keeps its year,
+national adoption,پذیرش ملی,,e.g. BS EN ISO; same text with a national date,
+consolidated text,متن تلفیقی,,law with its later changes written in,
+standby mode,آماده‌به‌کار,,operating mode: warm or circulating and ready to start; the role is «ذخیره»,32
+product data sheet,برگه مشخصات,,the sheet a maker prints for a product; the form of a purchase is «برگه داده»,2
+carbon dioxide,دی‌اکسید کربن,CO2,not «کربن دی‌اکسید»,12
+conductivity meter,رسانایی‌سنج,,the instrument; its measuring part alone is حسگر رسانایی,8
+filter,فیلتر,,holds back fine particles or bacteria; a strainer is «صافی توری»,
+concentrate drain valve,شیر دورریز,,throttles the concentrate that goes to the drain and sets the recovery of an RO unit,29
+guide slot,شیار راهنما,,in the guide ring; a locking bar slides in it,35
+feeler gauge,تیغه فاصله‌سنج,,,35
+utility,تأسیسات جانبی,,steam; water; electricity and compressed air that a machine receives,
+title block,کادر عنوان,,part of a drawing sheet with number; title; revision and signatures,
+scale bar,نوار مقیاس,,grows and shrinks with the drawing,
+virtual environment,محیط مجازی,,folder with its own Python packages,
+barometer,بارومتر,,shows the absolute pressure of the atmosphere; not فشارسنج,4
+metastable state,حالت شبه‌پایدار,,e.g. steam colder than its saturation temperature; not ناپایدار,
+random seed,دانه عدد تصادفی,,first number from which a series of random numbers is made,
+modulating valve,شیر تنظیم‌پذیر,,opening changes continuously; not only open or closed,21
+specific heat capacity,ظرفیت گرمایی ویژه,,symbol c_p; per kilogram,2
+dialysis station,ایستگاه دیالیز,,bed and machine and water valve of one patient; short form ایستگاه,16
+final rinse,آبکشی,,last rinse of instruments with permeate; one word without ZWNJ,1
+sterilizer carriage,گاری,,carries the load into the chamber and stays there during the cycle,19
+work instruction,دستور کار,,written steps of one task; two words without ZWNJ,25

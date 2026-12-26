@@ -1,0 +1,40 @@
+% Chapter 35: assembly order with hold points
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\tikzset{st/.style={blk, minimum width=33mm, minimum height=15mm, font=\footnotesize}, hold/.style={st, draw=c5, fill=c5!10, line width=1pt}}
+  \node[st] (s0) at (148mm,0mm) {۱. نورد ورق،\\جوش طولی \T{W1}};
+  \node[hold] (s1) at (111mm,0mm) {۲. پرتونگاری \T{W1}،\\ناگردی و ضخامت};
+  \node[st] (s2) at (74mm,0mm) {۳. جوش دو حلقه\\\T{W2, W3}};
+  \node[st] (s3) at (37mm,0mm) {۴. سوراخ و گلوی\\نازل‌ها \T{W8--W13}};
+  \node[hold] (s4) at (0mm,0mm) {۵. بازرسی درزها، آزمون\\فشار با آب، درپوش موقت};
+  \node[st] (s5) at (0mm,-26mm) {۶. ژاکت، نازل‌ها، ورق واسط\\\T{W4--W7, W14--W23,}\\\T{W26, W27}};
+  \node[hold] (s6) at (37mm,-26mm) {۷. آزمون ژاکت با آب:\\الف) محفظه باز\\ب) محفظه در خلأ};
+  \node[st] (s7) at (74mm,-26mm) {۸. تراشیدن سطح‌های\\حلقه‌های انتهایی};
+  \node[hold] (s8) at (111mm,-26mm) {۹. اندازه‌گیری سطح‌ها\\و ناگردی نهایی};
+  \node[st] (s9) at (148mm,-26mm) {۱۰. پرداخت، ضخامت\\نهایی، سوار کردن درها};
+  \draw[flow] (s0)--(s1);
+  \draw[flow] (s1)--(s2);
+  \draw[flow] (s2)--(s3);
+  \draw[flow] (s3)--(s4);
+  \draw[flow] (s4)--(s5);
+  \draw[flow] (s5)--(s6);
+  \draw[flow] (s6)--(s7);
+  \draw[flow] (s7)--(s8);
+  \draw[flow] (s8)--(s9);
+  \node[st, dashed] (d) at (111mm,-52mm) {ساخت درها، جدا:\\جوش \T{W24, W25}،\\سپس تراشیدن};
+  \node[hold] (s10) at (148mm,-52mm) {۱۱. آزمون فشار با\\درهای اصلی، تماس\\زبانه‌ها، نشت واشر};
+  \draw[flow] (s9)--(s10); \draw[flow] (d.north east)--(s9.south west);
+  \node[hold, minimum width=8mm, minimum height=5mm] (h) at (78mm,-52mm) {}; \node[lab, anchor=east] at (72mm,-52mm) {نقطه توقف: ادامه کار\\پیش از پذیرش مجاز نیست};
+\end{tikzpicture}}
+\end{document}

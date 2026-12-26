@@ -1,0 +1,17 @@
+% Appendix A: label of the old pump and the same three values in SI
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, rounded corners=3pt, fill=cFill] (0,0) rectangle (50mm,46mm);
+  \node[font=\small\bfseries] at (25mm,40mm) {برچسب پمپ};
+  \foreach \y/\n/\u in {29/150/psi, 19/10/gpm, 9/140/{^\circ F}}{
+    \node[anchor=east] at (24mm,\y mm) {$\n$};
+    \node[anchor=west] at (26mm,\y mm) {$\mathrm{\u}$};
+    \draw[flow] (52mm,\y mm)--(74mm,\y mm);}
+  \draw[c1, line width=0.8pt, rounded corners=3pt, fill=c1!7] (76mm,0) rectangle (138mm,46mm);
+  \node[font=\small\bfseries] at (107mm,40mm) {همان کمیت‌ها در \mbox{$\mathrm{SI}$}};
+  \node at (107mm,29mm) {$1034\ \mathrm{kPa}$};
+  \node at (107mm,19mm) {$2.27$ یا $2.73\ \mathrm{m^3/h}$ ؟};
+  \node at (107mm,9mm) {$60\ \mathrm{^\circ C}$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,9 @@
+<!-- Written by companion/appH/appH_register.py. Do not edit. -->
+
+| نام و ویرایش | عنوان ناشر | موضوع | تاریخ ویرایش و فهرست | فصل‌ها و پیوست‌ها | وضع |
+|----------------------------|------------------------|--------------------|------------------|--------------|------------|
+| [ASME BPVC VIII-1:2025]{.ltr} | [Rules for Construction of Pressure Vessels, Division 1]{.ltr} | طراحی و ساخت مخزن تحت فشار | [2025-07]{.ltr}، [AFNOR]{.ltr} [-@afnor_asme8] | ۱۷، ۳۴، پیوست [E]{.ltr} | ویرایش جاری |
+| [EN 13445-3:2026]{.ltr} | [Unfired pressure vessels, Part 3: Design]{.ltr} | مخزن تحت فشاری که با شعله گرم نمی‌شود: طراحی | [2026-07]{.ltr}، [Standard Norge]{.ltr} [-@sn13445] | ۳۴ | ویرایش جاری |
+| [ASME B31.1-2026]{.ltr} | [Power Piping]{.ltr} | لوله‌کشی بخار نیروگاه و مولد بخار | [2026]{.ltr}، [ASME]{.ltr} [-@asme_b311] | ۳۷، پیوست [E]{.ltr} | ویرایش جاری |
+| [ASME B31.3-2024]{.ltr} | [Process Piping]{.ltr} | لوله‌کشی فرایندی | [2024]{.ltr}، [ASME]{.ltr} [-@asme_b313] | ۳۴، ۳۷ | ویرایش جاری |
+| [EN 13480-1:2024]{.ltr} | [Metallic industrial piping, Part 1: General]{.ltr} | لوله‌کشی صنعتی فلزی | [2024-12]{.ltr}، [DIN Media]{.ltr} [-@din13480] | ۳۷ | ویرایش جاری |

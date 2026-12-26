@@ -1,0 +1,53 @@
+% Chapter 35: sheet 4, door from outside and section through one bar
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.075mm, y=0.075mm]
+  \draw[door] (0,0) circle (525); \draw[door, fill=c4!38] (0,0) circle (525); \draw[door, fill=c4!12] (0,0) circle (465);
+  \draw[lbar, rotate=0] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=30] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=60] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=90] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=120] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=150] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=180] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=210] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=240] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=270] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=300] (160,-20) rectangle (558,20);
+  \draw[lbar, rotate=330] (160,-20) rectangle (558,20);
+  \draw[draw=c4, fill=white, line width=0.5pt] (0,0) circle (150); \node[lab, anchor=west] (hub) at (470,-500) {محرک زبانه‌ها}; \draw[ld] (hub.west)--(75,-75);
+  \draw[c5, line width=0.6pt, dash pattern=on 3pt off 2pt] (0,0) circle (500);
+  \draw[axis] (-620,0)--(620,0); \draw[axis] (0,-620)--(0,620);
+  \draw[ext] (-525,0)--(-525,-720) (525,0)--(525,-720); \draw[dm] (-525,-690)--(525,-690);
+  \node[lab, fill=white, inner sep=1pt] at (0,-690) {\T{\O\ 1050 \textpm 0.5}};
+  \draw[dm] ({465*cos(105)},{465*sin(105)})--({465*cos(285)},{465*sin(285)}); \node[lab, fill=white, inner sep=1pt] at (-40,70) {\T{\O\ 930}};
+  \node[lab, anchor=west] (x) at (560,470) {\T{12 $\times$ 30\textdegree}}; \draw[ld] (x.west)--({555*cos(30)},{555*sin(30)});
+\end{scope}
+\begin{scope}[shift={(82mm,-22mm)}, x=0.55mm, y=0.55mm]
+  \begin{scope}[shift={(0,-440)}]
+  \draw[door] (1,430) rectangle (31,525); \draw[door, fill=c4!38] (62,465) rectangle (81,525); \draw[lbar] (31,430) rectangle (61,558);
+  \draw[c5, line width=1.5pt] (1,480)--(1,525);
+  \draw[ext] (1,525)--(1,588) (31,525)--(31,588) (61,558)--(61,575) (81,525)--(81,588);
+  \draw[dm] (1,583)--(31,583); \node[lab, anchor=south] at (12,583) {\T{30 \textpm 0.1}};
+  \draw[dm] (31,570)--(61,570); \node[lab, anchor=south] at (46,570) {\T{30 \textpm 0.1}};
+  \draw[dm] (31,583)--(81,583); \node[lab, anchor=south] at (62,583) {\T{50}};
+  \draw[ext] (81,465)--(108,465) (81,525)--(108,525); \draw[dm] (102,465)--(102,525); \node[lab, anchor=west, inner sep=1.5pt] at (103,495) {\T{60}};
+  \draw[ext] (31,430)--(31,406) (62,465)--(62,406); \draw[dm] (31,409)--(62,409); \node[lab, anchor=north] at (46,404) {بلندی شیار \T{31 +0/--0.2}};
+  \draw[ld] (71,470)--(90,448); \node[lab, anchor=west] at (90,446) {حلقه راهنما};
+  \draw[ld] (46,440)--(66,430); \node[lab, anchor=west] at (66,428) {زبانه \T{40 $\times$ 30}};
+  \draw[ld] (1,500)--(-14,512); \node[lab, anchor=east] at (-14,514) {تختی \T{0.2}\\زبری \T{Ra 0.8}};
+  \end{scope}
+\end{scope}
+\end{tikzpicture}}
+\end{document}

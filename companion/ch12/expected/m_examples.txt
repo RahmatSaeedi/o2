@@ -1,0 +1,20 @@
+example 1, meq/L: Ca 2.997 Mg 1.199 HCO3 3.597 SO4 0.999 Cl 1.001 NO3 0.200
+    Na by difference 1.601 = 36.8 mg/L
+  mg/L Ca 60.1 Mg 14.6 HCO3 219.5 SO4 48.0 Cl 35.5 NO3 12.4 Na 36.8
+  ideal 652, corrected 539, I 0.00840, log g1 -0.0414 log g2 -0.1658 factor
+    0.826
+  pHs 7.325, SI at 7.6 +0.28
+  terms Ca 178.3 Mg 63.5 HCO3 159.4 SO4 80.3 Cl 76.4 NO3 14.3 Na 80.0
+example 2: alkalinity 1.00 meq/L all to OH: 44.0 mg CO2 per kg, 22.4 mL at 0
+    C; half (to CO3) 11.2 mL; 2.5 meq/L 110 mg/kg, 56 mL
+  2.5 meq/L with 0.50 mmol/L of dissolved CO2: 132 mg/kg, 67 mL
+example 3: combined 0.90 mg/L Cl2 = 12.7 umol/L; N 0.178 mg/L; exposure 0.30
+    mg/L: 667 to 3333 h = 28 to 139 d; pH 7.9 HOCl 0.10 mg/L
+exercise 1: 24.3 mg/L Mg = 2.00 meq/L = 100 mg/L CaCO3
+exercise 2: 12.97 7.00 29.9 %; Ca as CaCO3 = 80.1 mg/L: 6.98 7.00 -0.1 %
+exercise 3: NaCl 5 mg/L = 0.0856 mmol/L: 10.8 uS/cm, factor 0.979
+exercise 5: CO2 22 mg/L 0.500, HCO3 122 mg/L 1.999 mmol/L: pH 6.95
+exercise 7: 10 C 86.5; n = 2.88, share 65 %; 25 C n = 3.89, share 74 %
+exercise 8: 5.0 4.0 4.0
+exercise 9: pH 8.5 HOCl 11 %, pH 6.5 93 %; 0.2 mg/L 208 d, 42 d
+H+ activity at pH 6.8 1.585e-07; CO2 of 1.599 mmol/L

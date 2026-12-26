@@ -1,0 +1,21 @@
+% Chapter 12, lesson e: hardness against alkalinity, all as mg/L CaCO3 (expected/e_hardness.txt)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[draw=white, line width=0.8pt, fill=c1!45] (0.00mm,18mm) rectangle (68.91mm,29mm);
+  \node at (34.45mm,23.5mm) {$\mathrm{Ca^{2+}}$: $230$};
+  \draw[draw=white, line width=0.8pt, fill=c1!22] (68.91mm,18mm) rectangle (110.91mm,29mm);
+  \node at (89.91mm,23.5mm) {$\mathrm{Mg^{2+}}$: $140$};
+  \draw[draw=white, line width=0.8pt, fill=c2!40] (0.00mm,0mm) rectangle (76.77mm,11mm);
+  \node at (38.38mm,5.5mm) {$\mathrm{HCO_3^-}$: $256$};
+  \draw[draw=white, line width=0.8pt, fill=cMuted!25] (76.77mm,0mm) rectangle (110.91mm,11mm);
+  \node at (93.84mm,5.5mm) {آنیون‌های دیگر: $114$};
+  \node[anchor=east] at (-2mm,23.5mm) {سختی کل};
+  \node[anchor=east] at (-2mm,5.5mm) {آنیون‌ها، تا همان مقدار};
+  \draw[sLimit] (68.9mm,-3mm)--(68.9mm,34mm);
+  \draw[sLimit, draw=c2] (76.8mm,-3mm)--(76.8mm,34mm);
+  \draw[dimline] (0,-6mm)--(76.8mm,-6mm) node[midway, below] {سختی کربناتی};
+  \draw[dimline] (76.8mm,-6mm)--(110.9mm,-6mm) node[midway, below] {سختی غیرکربناتی};
+  \draw[dimline] (0,36mm)--(68.9mm,36mm) node[midway, above] {بیشترین رسوب ممکن $\mathrm{CaCO_3}$};
+\end{tikzpicture}}
+\end{document}

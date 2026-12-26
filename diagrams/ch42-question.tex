@@ -1,0 +1,19 @@
+% Chapter 42: loads between the last good and the first bad result (time runs right to left)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c5!12] (2.0,-0.42) rectangle (10.2,0.42);
+  \draw[-{Stealth[length=2.4mm]}, line width=0.8pt, draw=cInk] (12.6,0) -- (0,0);
+  \foreach \x in {11.9,11.1} \draw[fill=c3!25, draw=c3] (\x-0.18,-0.2) rectangle (\x+0.18,0.2);
+  \foreach \x in {9.5,8.7,7.9,7.1,6.3,5.5,4.7,3.9,3.1} \draw[fill=white, draw=cInk] (\x-0.18,-0.2) rectangle (\x+0.18,0.2);
+  \draw[line width=1.4pt, draw=c3] (10.2,-0.7) -- (10.2,0.8);
+  \draw[line width=1.4pt, draw=c5] (2.0,-0.7) -- (2.0,0.8);
+  \draw[densely dashed, line width=1pt, draw=cInkB] (5.1,-0.7) -- (5.1,0.8);
+  \node[anchor=south, align=center] at (10.2,0.85) {آخرین نتیجه\\پذیرفته};
+  \node[anchor=south, align=center] at (2.0,0.85) {نخستین نتیجه\\خارج از حد};
+  \node[anchor=south, align=center, text=cInkB] at (5.1,0.85) {آغاز خرابی\\(زمان آن معلوم نیست)};
+  \draw[dimline] (10.2,-0.95) -- (2.0,-0.95);
+  \node[anchor=north, align=center] at (6.1,-1.0) {محموله‌های مورد تردید:\\همه محموله‌های میان دو آزمون};
+  \node[anchor=north, note] at (0.6,-0.1) {زمان};
+\end{tikzpicture}}
+\end{document}

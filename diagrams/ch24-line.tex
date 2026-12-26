@@ -1,0 +1,18 @@
+% Chapter 24, lesson c: water share at the end of the main against flow (companion/ch24)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=74mm, xmode=log, xmin=5, xmax=200, ymin=0, ymax=42, xtick={5,10,20,50,100,150}, xticklabels={5,10,20,50,100,150},
+      ytick={0,5,10,20,30,40}, xlabel={دبی بخار در خط اصلی (کیلوگرم بر ساعت)}, ylabel={آب در هر $100$ کیلوگرم (کیلوگرم)}]
+    \addplot[s1] table[col sep=comma, x=flow, y=water] {data/ch24-line.csv};
+    \addplot[s3] table[col sep=comma, x=flow, y=sep] {data/ch24-line.csv};
+    \draw[sLimit] (axis cs:5,5)--(axis cs:160,5); \node[anchor=south west, note] at (axis cs:5.2,5.1) {حد خشکی $0.95$};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(8.205,25.48) (46.43,5.33) (147.99,2.36)};
+    \node[anchor=west, align=left] at (axis cs:8.6,27) {فقط ژاکت‌ها};
+    \node[anchor=south west] at (axis cs:46.5,7) {میانگین};
+    \draw[cRule] (axis cs:148,3)--(axis cs:148,8.5); \node[anchor=south] at (axis cs:148,8.3) {بیشینه};
+    \node[anchor=west] at (axis cs:15,16.5) {بدون جداکننده};
+    \node[anchor=west] at (axis cs:11,2.9) {پس از جداکننده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

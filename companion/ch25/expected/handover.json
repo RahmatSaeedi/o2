@@ -1,0 +1,90 @@
+{
+  "pressure_before_valve_peak_minute": {
+    "value": 729.71,
+    "unit": "kPa abs",
+    "note": "steam pressure before the reducing valve of the farthest sterilizer, peak minute, main DN20, 800 kPa at the generator",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "pressure_before_valve_peak_minute_main_dn25": {
+    "value": 777.58,
+    "unit": "kPa abs",
+    "note": "the same with main and branches DN25 (accepted in the revised design)",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "pressure_before_valve_lowest_design_day_dn20": {
+    "value": 638.34,
+    "unit": "kPa abs",
+    "note": "lowest pressure before the farthest valve on the design day, half minute of 203 kg/h, three generators, main and branches DN20",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "pressure_before_valve_lowest_design_day_dn25": {
+    "value": 729.34,
+    "unit": "kPa abs",
+    "note": "the same with main and branches DN25 (accepted in the revised design); the guide asks for 729 in Herat",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "main_velocity_at_end_peak_minute": {
+    "value": 26.713,
+    "unit": "m/s",
+    "note": "velocity at the end of the DN20 main, peak minute",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "main_largest_flow_dn20": {
+    "value": 378.84,
+    "unit": "kg/h",
+    "note": "largest flow a DN20 main of 40 m can pass from 800 kPa",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "line_condensate_to_jacket_steam_ratio": {
+    "value": 0.6119,
+    "unit": "",
+    "note": "condensate of all lines / steam to the four hot jackets when no load runs",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "pipe_free_expansion_per_metre": {
+    "value": 2.3746,
+    "unit": "mm/m",
+    "note": "free expansion of the steel main from room temperature to 170.4 C",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "main_expansion_leg_length": {
+    "value": 3.1432,
+    "unit": "m",
+    "note": "offset leg needed for the two straight runs of the invented route, 100 MPa",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "reducing_valve_full_open_flow": {
+    "value": 269.78,
+    "unit": "kg/h",
+    "note": "steam through the failed-open reducing valve (9.5 mm, coefficient 0.8) from 900 kPa abs, the setting of the generator safety valve; duty of the safety valve after it",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "low_pressure_line_nominal_size_mm": {
+    "value": 32.0,
+    "unit": "mm",
+    "note": "nominal size of the line after the reducing valve at 25 m/s",
+    "tag": "computed",
+    "source": "companion/ch25/ch25_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

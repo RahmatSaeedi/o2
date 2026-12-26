@@ -1,0 +1,30 @@
+% Chapter 1: system boundary and the interfaces
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={blk, minimum width=31mm, minimum height=14mm, font=\footnotesize},
+           bi/.style={blkA, minimum width=31mm, minimum height=14mm, font=\footnotesize},
+           n/.style={circle, draw=cInk, fill=white, line width=.5pt, inner sep=.8pt, minimum size=4.6mm, font=\scriptsize, text=cInk}}
+  \node[bi] (ro) at (104mm,0) {پیش‌تصفیه و\\اسمز معکوس};
+  \node[bi] (gn) at (52mm,0) {خدمات بخار};
+  \node[bi] (st) at (0,0) {استریل‌کننده‌ها};
+  \node[bi] (dl) at (104mm,-32mm) {گذر دوم و\\حلقه دیالیز};
+  \node[b]  (cs) at (0,-32mm) {کارکنان بخش استریل\\و دستگاه شست‌وشو};
+  \draw[boundary, line width=.9pt] (-19mm,-12mm)--(-19mm,15mm)--(123mm,15mm)--(123mm,-43mm)--(85mm,-43mm)--(85mm,-12mm)--cycle;
+  \node[note, anchor=north] at (57mm,-19mm) {مرز سامانه این کتاب};
+  \node[b] (wt) at (104mm,32mm) {چاه و شبکه آب};
+  \node[b] (pw) at (52mm,32mm) {برق بیمارستان};
+  \node[b] (dr) at (0,32mm) {فاضلاب و تهویه};
+  \node[b] (du) at (52mm,-55mm) {بخش دیالیز};
+  \draw[flow] (wt)--(ro) node[n, pos=.3] {$1$};
+  \draw[flow] (pw)--(gn) node[n, pos=.3] {$2$};
+  \draw[flow] (st)--(dr) node[n, pos=.7] {$3$};
+  \draw[flow] ([xshift=-9mm]ro.north)--++(0,4mm)-|([xshift=9mm]st.north) node[n, pos=.27] {$10$};
+  \draw[flow] (ro)--(gn) node[n, midway] {$4$};
+  \draw[flow] (gn)--(st) node[n, midway] {$5$};
+  \draw[{Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}, line width=.8pt, draw=cInk] (ro)--(dl) node[n, midway] {$6$};
+  \draw[flow] (dl.south)|-(du.east) node[n, pos=.7] {$7$};
+  \draw[flow] ([xshift=-8mm]ro.south)--++(0,-9mm)-|($(cs.east)+(12mm,0)$)--(cs.east) node[n, pos=.4] {$8$};
+  \draw[{Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}, line width=.8pt, draw=cInk] (cs)--(st) node[n, midway] {$9$};
+\end{tikzpicture}}
+\end{document}

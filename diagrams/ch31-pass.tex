@@ -1,0 +1,19 @@
+% Chapter 31, lesson d: the second pass with its flows (m3/h).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, hsg/.style={draw=c1, fill=c1!9, line width=0.6pt, rounded corners=3mm, minimum width=30mm, minimum height=7mm}]
+  \node[blk, minimum width=17mm] (pump) at (108mm,0) {پمپ};
+  \draw[flow] (130mm,0)--(pump.east); \node[note, anchor=south] at (124mm,0.5mm) {از مخزن\\$1.82$};
+  \node[hsg] (h1) at (72mm,6mm) {۳ المان}; \node[hsg] (h2) at (72mm,-6mm) {۳ المان};
+  \node[hsg] (h3) at (28mm,0) {۳ المان};
+  \draw[flow] (pump.west)--(93mm,0)--(93mm,6mm)--(h1.east); \draw[flow] (93mm,0)--(93mm,-6mm)--(h2.east);
+  \node[note, anchor=south] at (96.2mm,0.3mm) {$2.25$};
+  \draw[line width=0.8pt] (h1.west)--(51mm,6mm)--(51mm,-6mm)--(h2.west); \draw[flow] (51mm,0)--(h3.east);
+  \draw[flow, dashed] (h3.west)--(4mm,0)--(4mm,-18mm)--(118mm,-18mm)--(118mm,-0.4mm);
+  \node[note, anchor=south] at (70mm,-18mm) {بازگشت بخشی از شورابه: $0.43$};
+  \draw[flow, dashed] (4mm,-18mm)--(4mm,-27mm); \node[note, anchor=west] at (5mm,-25mm) {به خوراک گذر نخست: $0.27$};
+  \draw[draw=c3, line width=1pt] (h1.north)--++(0,6mm) coordinate(a); \draw[draw=c3, line width=1pt] (h2.south)--++(0,-3mm)--(54mm,-12.5mm)--(54mm,15.5mm);
+  \draw[flow, draw=c3, line width=1pt] (a)--(28mm,15.5mm)--(-2mm,15.5mm); \draw[draw=c3, line width=1pt] (h3.north)--(28mm,15.5mm);
+  \node[note, anchor=south] at (24mm,16mm) {تراوه به حلقه: $1.55$};
+\end{tikzpicture}}
+\end{document}

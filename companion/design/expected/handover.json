@@ -1,0 +1,4405 @@
+{
+  "site_elevation": {
+    "value": 920.0,
+    "unit": "m",
+    "note": "elevation of the site",
+    "tag": "document",
+    "source": "data/constants.yml, elevation of the city",
+    "retrieved": "2026-12-25"
+  },
+  "atmospheric_pressure": {
+    "value": 90.75,
+    "unit": "kPa",
+    "note": "absolute atmospheric pressure at the site",
+    "tag": "computed",
+    "source": "companion/design: standard-atmosphere formula with the elevation",
+    "retrieved": "2026-12-25"
+  },
+  "room_temperature": {
+    "value": 22.0,
+    "unit": "C",
+    "note": "indoor air of plant room and sterile service",
+    "tag": "assumed",
+    "source": "teaching assumption: normal ventilated room",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_temperature_winter": {
+    "value": 10.0,
+    "unit": "C",
+    "note": "coldest feed water",
+    "tag": "assumed",
+    "source": "teaching assumption: well water cooled in tanks and pipes in winter",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_temperature_summer": {
+    "value": 26.0,
+    "unit": "C",
+    "note": "warmest feed water",
+    "tag": "assumed",
+    "source": "teaching assumption: well water warmed in roof or yard tanks",
+    "retrieved": "2026-12-25"
+  },
+  "raw_calcium": {
+    "value": 58.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: calcium",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_magnesium": {
+    "value": 30.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: magnesium",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_sodium": {
+    "value": 124.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: sodium",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_potassium": {
+    "value": 4.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: potassium",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_bicarbonate": {
+    "value": 305.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: bicarbonate",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_sulfate": {
+    "value": 145.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: sulfate",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_chloride": {
+    "value": 88.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: chloride",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_nitrate": {
+    "value": 18.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: nitrate",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_fluoride": {
+    "value": 0.5,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: fluoride",
+    "tag": "assumed",
+    "source": "teaching assumption: sodium-bicarbonate type, as a search summary says of the Herat aquifer (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_silica": {
+    "value": 22.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: silica as SiO2",
+    "tag": "assumed",
+    "source": "teaching assumption: usual range of groundwater from alluvial basins",
+    "retrieved": "2026-12-25"
+  },
+  "raw_ph": {
+    "value": 7.6,
+    "unit": "",
+    "note": "ILLUSTRATIVE well water: pH at 25 C",
+    "tag": "assumed",
+    "source": "teaching assumption: usual for bicarbonate water",
+    "retrieved": "2026-12-25"
+  },
+  "raw_free_chlorine": {
+    "value": 0.5,
+    "unit": "mg/L",
+    "note": "free chlorine after disinfection of the hospital supply",
+    "tag": "assumed",
+    "source": "teaching assumption: reason for the carbon filter",
+    "retrieved": "2026-12-25"
+  },
+  "raw_silt_density_index": {
+    "value": 5.0,
+    "unit": "%/min",
+    "note": "SDI(15 min) before the filters",
+    "tag": "assumed",
+    "source": "teaching assumption: clean well with some fines",
+    "retrieved": "2026-12-25"
+  },
+  "raw_cation_charge": {
+    "value": 10.859,
+    "unit": "meq/L",
+    "note": "sum of cation charges",
+    "tag": "computed",
+    "source": "companion/design: sum of concentration / molar mass x charge",
+    "retrieved": "2026-12-25"
+  },
+  "raw_anion_charge": {
+    "value": 10.816,
+    "unit": "meq/L",
+    "note": "sum of anion charges",
+    "tag": "computed",
+    "source": "companion/design: sum of concentration / molar mass x charge",
+    "retrieved": "2026-12-25"
+  },
+  "raw_charge_balance_error": {
+    "value": 0.19656,
+    "unit": "%",
+    "note": "error of the charge balance",
+    "tag": "computed",
+    "source": "companion/design: 100 x (cations - anions) / (cations + anions)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_hardness": {
+    "value": 268.38,
+    "unit": "mg/L as CaCO3",
+    "note": "total hardness",
+    "tag": "computed",
+    "source": "companion/design: 100.087 x (Ca / 40.078 + Mg / 24.305)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_alkalinity": {
+    "value": 250.13,
+    "unit": "mg/L as CaCO3",
+    "note": "alkalinity",
+    "tag": "computed",
+    "source": "companion/design: bicarbonate x 50.04 / 61.017",
+    "retrieved": "2026-12-25"
+  },
+  "raw_tds": {
+    "value": 794.5,
+    "unit": "mg/L",
+    "note": "dissolved solids: sum of all ions and silica",
+    "tag": "computed",
+    "source": "companion/design: sum of the analysis, bicarbonate counted as itself",
+    "retrieved": "2026-12-25"
+  },
+  "raw_conductivity": {
+    "value": 987.2,
+    "unit": "uS/cm",
+    "note": "estimated conductivity at 25 C",
+    "tag": "computed",
+    "source": "companion/design: sum of limiting ion conductivities x ionic-strength correction",
+    "retrieved": "2026-12-25"
+  },
+  "osmotic_coefficient": {
+    "value": 0.95,
+    "unit": "",
+    "note": "osmotic coefficient of dilute natural water",
+    "tag": "assumed",
+    "source": "teaching assumption: near 1 for dilute solutions",
+    "retrieved": "2026-12-25"
+  },
+  "raw_osmotic_pressure": {
+    "value": 0.042038,
+    "unit": "MPa",
+    "note": "osmotic pressure of raw water at 25 C",
+    "tag": "computed",
+    "source": "companion/design: osmotic coefficient x R x T x total mol/m3",
+    "retrieved": "2026-12-25"
+  },
+  "raw_carbon_dioxide": {
+    "value": 12.371,
+    "unit": "mg/L",
+    "note": "dissolved CO2, which passes the first membrane",
+    "tag": "computed",
+    "source": "companion/design: bicarbonate (mmol/L) x 10^(6.35 - pH) x 44.01",
+    "retrieved": "2026-12-25"
+  },
+  "raw_langelier_index": {
+    "value": 0.18359,
+    "unit": "",
+    "note": "Langelier index of raw water at 25 C",
+    "tag": "computed",
+    "source": "companion/design: pH - saturation pH (short formula)",
+    "retrieved": "2026-12-25"
+  },
+  "hospital_beds": {
+    "value": 800,
+    "unit": "beds",
+    "note": "size of the fictional hospital",
+    "tag": "assumed",
+    "source": "teaching assumption: the author's case",
+    "retrieved": "2026-12-25"
+  },
+  "bed_occupancy": {
+    "value": 0.85,
+    "unit": "",
+    "note": "share of beds in use",
+    "tag": "assumed",
+    "source": "teaching assumption: busy public hospital",
+    "retrieved": "2026-12-25"
+  },
+  "elective_rooms": {
+    "value": 14,
+    "unit": "rooms",
+    "note": "operating rooms with a daytime list",
+    "tag": "assumed",
+    "source": "teaching assumption: about one room for 57 beds",
+    "retrieved": "2026-12-25"
+  },
+  "emergency_rooms": {
+    "value": 2,
+    "unit": "rooms",
+    "note": "operating rooms kept for emergencies",
+    "tag": "assumed",
+    "source": "teaching assumption: open day and night",
+    "retrieved": "2026-12-25"
+  },
+  "elective_cases_per_room": {
+    "value": 4.0,
+    "unit": "cases/(room d)",
+    "note": "operations in one elective room in a working day",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "emergency_cases_per_day": {
+    "value": 10.0,
+    "unit": "cases/d",
+    "note": "emergency operations",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_case": {
+    "value": 2.5,
+    "unit": "units/case",
+    "note": "steam-sterilized units per operation (one unit = 30 x 30 x 60 cm, 54 L)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "ward_units_per_occupied_bed": {
+    "value": 0.05,
+    "unit": "units/(bed d)",
+    "note": "dressing sets of the wards",
+    "tag": "assumed",
+    "source": "teaching assumption: one unit a day for 20 patients",
+    "retrieved": "2026-12-25"
+  },
+  "other_units_per_day": {
+    "value": 20.0,
+    "unit": "units/d",
+    "note": "delivery rooms, clinics, dental, dialysis unit",
+    "tag": "assumed",
+    "source": "teaching assumption: round value",
+    "retrieved": "2026-12-25"
+  },
+  "sterilization_unit_volume": {
+    "value": 54.0,
+    "unit": "L",
+    "note": "volume of one sterilization unit",
+    "tag": "assumed",
+    "source": "teaching assumption: 0.3 x 0.3 x 0.6 m, by definition",
+    "retrieved": "2026-12-25"
+  },
+  "workload_growth_rate": {
+    "value": 0.02,
+    "unit": "1/a",
+    "note": "yearly growth of the units",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "workload_growth_years": {
+    "value": 10,
+    "unit": "a",
+    "note": "years of growth that the design carries",
+    "tag": "assumed",
+    "source": "teaching assumption: half of the design life",
+    "retrieved": "2026-12-25"
+  },
+  "peak_day_factor": {
+    "value": 1.25,
+    "unit": "",
+    "note": "busiest usual day / mean day",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "emergency_reserve_fraction": {
+    "value": 0.1,
+    "unit": "",
+    "note": "extra units for a mass-casualty day",
+    "tag": "assumed",
+    "source": "teaching assumption: disaster plan, round value",
+    "retrieved": "2026-12-25"
+  },
+  "cases_per_day": {
+    "value": 66.0,
+    "unit": "cases/d",
+    "note": "all operations of a working day",
+    "tag": "computed",
+    "source": "companion/design: elective rooms x cases per room + emergency cases",
+    "retrieved": "2026-12-25"
+  },
+  "units_surgery_per_day": {
+    "value": 165.0,
+    "unit": "units/d",
+    "note": "units from operations",
+    "tag": "computed",
+    "source": "companion/design: cases x units per case",
+    "retrieved": "2026-12-25"
+  },
+  "units_wards_per_day": {
+    "value": 34.0,
+    "unit": "units/d",
+    "note": "units from the wards",
+    "tag": "computed",
+    "source": "companion/design: beds x occupancy x units per occupied bed",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_day": {
+    "value": 219.0,
+    "unit": "units/d",
+    "note": "units of a mean working day, today",
+    "tag": "computed",
+    "source": "companion/design: surgery + wards + other",
+    "retrieved": "2026-12-25"
+  },
+  "workload_growth_factor": {
+    "value": 1.219,
+    "unit": "",
+    "note": "growth until the design year",
+    "tag": "computed",
+    "source": "companion/design: (1 + growth rate) ^ years",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_day_design_year": {
+    "value": 266.96,
+    "unit": "units/d",
+    "note": "units of a mean day in the design year",
+    "tag": "computed",
+    "source": "companion/design: units today x growth factor",
+    "retrieved": "2026-12-25"
+  },
+  "units_peak_day": {
+    "value": 333.7,
+    "unit": "units/d",
+    "note": "units of the peak day in the design year",
+    "tag": "computed",
+    "source": "companion/design: units today x growth x peak-day factor",
+    "retrieved": "2026-12-25"
+  },
+  "units_design_day": {
+    "value": 367.07,
+    "unit": "units/d",
+    "note": "DESIGN DAY: peak day with emergency reserve",
+    "tag": "computed",
+    "source": "companion/design: peak day x (1 + reserve)",
+    "retrieved": "2026-12-25"
+  },
+  "arrival_profile": {
+    "value": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.02,
+      0.03,
+      0.05,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.1,
+      0.1,
+      0.09,
+      0.08,
+      0.07,
+      0.05,
+      0.03,
+      0.02,
+      0.02,
+      0
+    ],
+    "unit": "",
+    "note": "share of the day's units ready for sterilization in each hour 0..23",
+    "tag": "assumed",
+    "source": "teaching assumption: late-morning to afternoon hump after the operating lists",
+    "retrieved": "2026-12-25"
+  },
+  "working_days_per_year": {
+    "value": 350,
+    "unit": "d/a",
+    "note": "days of sterilizer operation in a year",
+    "tag": "assumed",
+    "source": "teaching assumption: reduced work on holidays",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_stations": {
+    "value": 24,
+    "unit": "stations",
+    "note": "dialysis places",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_shifts_design": {
+    "value": 3,
+    "unit": "shifts/d",
+    "note": "shifts of the design day",
+    "tag": "assumed",
+    "source": "teaching assumption: two shifts today, three in the design year",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_shifts_today": {
+    "value": 2,
+    "unit": "shifts/d",
+    "note": "shifts at opening",
+    "tag": "assumed",
+    "source": "teaching assumption: usual start",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_treatment_time": {
+    "value": 4.0,
+    "unit": "h",
+    "note": "time of one treatment used for the water balance (not a prescription)",
+    "tag": "assumed",
+    "source": "teaching assumption: commonly quoted session",
+    "retrieved": "2026-12-25"
+  },
+  "dialysate_flow": {
+    "value": 500.0,
+    "unit": "mL/min",
+    "note": "dialysate flow of one machine; taken as all water",
+    "tag": "assumed",
+    "source": "teaching assumption: standard flow; the few percent of concentrate are ignored, safe side",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_rinse_per_treatment": {
+    "value": 20.0,
+    "unit": "L",
+    "note": "water to rinse and disinfect one machine between treatments",
+    "tag": "assumed",
+    "source": "teaching assumption: round value",
+    "retrieved": "2026-12-25"
+  },
+  "dialysate_per_treatment": {
+    "value": 120.0,
+    "unit": "L",
+    "note": "dialysate of one treatment",
+    "tag": "computed",
+    "source": "companion/design: flow x 60 min/h x treatment time",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_water_per_treatment": {
+    "value": 140.0,
+    "unit": "L",
+    "note": "water of one treatment with rinse",
+    "tag": "computed",
+    "source": "companion/design: dialysate + rinse",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_treatments_design_day": {
+    "value": 72,
+    "unit": "1/d",
+    "note": "treatments of the design day",
+    "tag": "computed",
+    "source": "companion/design: stations x shifts",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_water_design_day": {
+    "value": 10.08,
+    "unit": "m3/d",
+    "note": "water used by dialysis on the design day",
+    "tag": "computed",
+    "source": "companion/design: treatments x water per treatment",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_water_today": {
+    "value": 6.72,
+    "unit": "m3/d",
+    "note": "water used by dialysis at opening",
+    "tag": "computed",
+    "source": "companion/design: stations x shifts today x water per treatment",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_station_flow_total": {
+    "value": 0.72,
+    "unit": "m3/h",
+    "note": "all stations running together",
+    "tag": "computed",
+    "source": "companion/design: stations x dialysate flow",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_shift_starts": {
+    "value": [
+      6,
+      11,
+      16
+    ],
+    "unit": "h",
+    "note": "hour of the day at which each shift starts",
+    "tag": "assumed",
+    "source": "teaching assumption: four hours of treatment and one hour to change over",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_hourly_profile": {
+    "value": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.72,
+      0.72,
+      0.72,
+      0.72,
+      0.48,
+      0.72,
+      0.72,
+      0.72,
+      0.72,
+      0.48,
+      0.72,
+      0.72,
+      0.72,
+      0.72,
+      0.48,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit": "m3/h",
+    "note": "water drawn by the stations in each hour 0..23",
+    "tag": "computed",
+    "source": "companion/design: stations x flow in treatment hours, rinse in the change-over hour",
+    "retrieved": "2026-12-25"
+  },
+  "exposure_temperature": {
+    "value": 134.0,
+    "unit": "C",
+    "note": "temperature of the sterilizing phase",
+    "tag": "assumed",
+    "source": "teaching assumption: usual cycle for wrapped instruments",
+    "retrieved": "2026-12-25"
+  },
+  "exposure_pressure": {
+    "value": 304.2,
+    "unit": "kPa abs",
+    "note": "saturation pressure at 134 C",
+    "tag": "computed",
+    "source": "companion/design: steam tables",
+    "retrieved": "2026-12-25"
+  },
+  "exposure_pressure_gauge": {
+    "value": 213.45,
+    "unit": "kPa gauge",
+    "note": "what a gauge shows at 134 C at the site",
+    "tag": "computed",
+    "source": "companion/design: saturation pressure - atmospheric pressure",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_units": {
+    "value": 8,
+    "unit": "units",
+    "note": "units in one full load: 2 wide x 2 high x 2 deep",
+    "tag": "assumed",
+    "source": "teaching assumption: common large size",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_inside_diameter": {
+    "value": 950.0,
+    "unit": "mm",
+    "note": "inside diameter of the round chamber",
+    "tag": "assumed",
+    "source": "teaching assumption: the 600 x 600 mm load needs 849 mm; 50 mm clearance on each side",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_inside_length": {
+    "value": 1350.0,
+    "unit": "mm",
+    "note": "inside length between the doors",
+    "tag": "assumed",
+    "source": "teaching assumption: load 1200 mm and 75 mm clearance at each end",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_load_diagonal": {
+    "value": 848.53,
+    "unit": "mm",
+    "note": "diagonal of the square load section",
+    "tag": "computed",
+    "source": "companion/design: 600 x square root of 2",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_volume": {
+    "value": 0.95691,
+    "unit": "m3",
+    "note": "inside volume of the chamber",
+    "tag": "computed",
+    "source": "companion/design: pi/4 x diameter^2 x length",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_volume_rectangular_alternative": {
+    "value": 0.58806,
+    "unit": "m3",
+    "note": "volume of a 660 x 660 mm box of the same length, for comparison",
+    "tag": "computed",
+    "source": "companion/design: width x height x length",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_volume_use": {
+    "value": 0.45145,
+    "unit": "",
+    "note": "share of the chamber filled by the units",
+    "tag": "computed",
+    "source": "companion/design: units x 0.054 m3 / chamber volume",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_design_pressure": {
+    "value": 0.3,
+    "unit": "MPa gauge",
+    "note": "design inside pressure of chamber and of jacket",
+    "tag": "assumed",
+    "source": "teaching assumption: about 40 percent above the operating gauge pressure at 134 C",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_design_temperature": {
+    "value": 150.0,
+    "unit": "C",
+    "note": "design metal temperature",
+    "tag": "assumed",
+    "source": "teaching assumption: above the saturation temperature at the design pressure",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_design_external_pressure": {
+    "value": 0.40132,
+    "unit": "MPa",
+    "note": "outside over inside pressure: jacket at design pressure, full vacuum inside, sea-level atmosphere",
+    "tag": "computed",
+    "source": "companion/design: jacket design pressure + standard atmosphere",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_material": {
+    "value": "316L",
+    "unit": "",
+    "note": "stainless steel of chamber, jacket and doors",
+    "tag": "assumed",
+    "source": "teaching assumption: low carbon, weldable, more resistant to chloride than 304L",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_allowable_stress": {
+    "value": 115.0,
+    "unit": "MPa",
+    "note": "allowable stress of 316L at 150 C",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled value; TO BE CONFIRMED in the current code tables",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_joint_efficiency": {
+    "value": 0.85,
+    "unit": "",
+    "note": "efficiency of the butt welds",
+    "tag": "assumed",
+    "source": "teaching assumption: spot radiography; confirm with the code",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_corrosion_allowance": {
+    "value": 1.0,
+    "unit": "mm",
+    "note": "metal kept for corrosion and polishing",
+    "tag": "assumed",
+    "source": "teaching assumption: clean steam on stainless steel, teaching value",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_elastic_modulus": {
+    "value": 186000.0,
+    "unit": "MPa",
+    "note": "elastic modulus of 316L at 150 C",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_buckling_safety_factor": {
+    "value": 3.0,
+    "unit": "",
+    "note": "collapse pressure / allowed outside pressure",
+    "tag": "assumed",
+    "source": "teaching assumption: usual code factor, recalled",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_internal_pressure": {
+    "value": 1.4636,
+    "unit": "mm",
+    "note": "wall needed for inside pressure, without corrosion allowance",
+    "tag": "computed",
+    "source": "companion/design: P R / (S E - 0.6 P), corroded radius",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_external_pressure": {
+    "value": 6.2631,
+    "unit": "mm",
+    "note": "wall needed against buckling, without corrosion allowance",
+    "tag": "computed",
+    "source": "companion/design: thickness at which collapse pressure / safety factor = outside design pressure",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_required": {
+    "value": 7.2631,
+    "unit": "mm",
+    "note": "required wall with corrosion allowance",
+    "tag": "computed",
+    "source": "companion/design: larger of the two walls + corrosion allowance",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_nominal": {
+    "value": 8.0,
+    "unit": "mm",
+    "note": "chosen plate of the chamber",
+    "tag": "computed",
+    "source": "companion/design: next standard plate",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_allowed_external_pressure": {
+    "value": 0.52959,
+    "unit": "MPa",
+    "note": "outside pressure allowed for the chosen corroded wall",
+    "tag": "computed",
+    "source": "companion/design: collapse pressure / safety factor",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_hoop_stress": {
+    "value": 20.55,
+    "unit": "MPa",
+    "note": "hoop stress at design pressure, corroded wall",
+    "tag": "computed",
+    "source": "companion/design: P x mean radius / corroded wall",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_gap": {
+    "value": 40.0,
+    "unit": "mm",
+    "note": "steam space between chamber and jacket",
+    "tag": "assumed",
+    "source": "teaching assumption: room for steam and condensate",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_inside_diameter": {
+    "value": 1046.0,
+    "unit": "mm",
+    "note": "inside diameter of the jacket",
+    "tag": "computed",
+    "source": "companion/design: chamber outside diameter + 2 gaps",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_wall_required": {
+    "value": 2.6112,
+    "unit": "mm",
+    "note": "required wall of the jacket",
+    "tag": "computed",
+    "source": "companion/design: P R / (S E - 0.6 P) + corrosion allowance",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_wall_nominal": {
+    "value": 4.0,
+    "unit": "mm",
+    "note": "chosen plate of the jacket",
+    "tag": "computed",
+    "source": "companion/design: next standard plate, then one step more for nozzles and supports",
+    "retrieved": "2026-12-25"
+  },
+  "door_gasket_diameter": {
+    "value": 1000.0,
+    "unit": "mm",
+    "note": "diameter on which the door gasket seals",
+    "tag": "assumed",
+    "source": "teaching assumption: 25 mm outside the bore on each side",
+    "retrieved": "2026-12-25"
+  },
+  "door_plate_factor": {
+    "value": 0.3,
+    "unit": "",
+    "note": "edge factor C of a flat round door",
+    "tag": "assumed",
+    "source": "teaching assumption: simply supported plate; confirm with the code",
+    "retrieved": "2026-12-25"
+  },
+  "door_thickness_required": {
+    "value": 28.975,
+    "unit": "mm",
+    "note": "required flat door plate",
+    "tag": "computed",
+    "source": "companion/design: gasket diameter x root(C P / S) + corrosion allowance",
+    "retrieved": "2026-12-25"
+  },
+  "door_thickness_nominal": {
+    "value": 30.0,
+    "unit": "mm",
+    "note": "chosen door plate",
+    "tag": "computed",
+    "source": "companion/design: next standard plate",
+    "retrieved": "2026-12-25"
+  },
+  "door_deflection": {
+    "value": 2.8752,
+    "unit": "mm",
+    "note": "deflection at the centre at design pressure, corroded plate",
+    "tag": "computed",
+    "source": "companion/design: (5+nu)/(64(1+nu)) x P a^4 / plate stiffness",
+    "retrieved": "2026-12-25"
+  },
+  "door_load_design": {
+    "value": 235.62,
+    "unit": "kN",
+    "note": "force that pushes one door open at design pressure",
+    "tag": "computed",
+    "source": "companion/design: design pressure x area inside the gasket",
+    "retrieved": "2026-12-25"
+  },
+  "door_load_operating": {
+    "value": 167.64,
+    "unit": "kN",
+    "note": "force on one door at 134 C",
+    "tag": "computed",
+    "source": "companion/design: operating gauge pressure x area inside the gasket",
+    "retrieved": "2026-12-25"
+  },
+  "door_locking_bars": {
+    "value": 12,
+    "unit": "bars",
+    "note": "radial bars that hold one door",
+    "tag": "assumed",
+    "source": "teaching assumption: evenly around the rim",
+    "retrieved": "2026-12-25"
+  },
+  "door_load_per_bar": {
+    "value": 19.635,
+    "unit": "kN",
+    "note": "design force on one bar, if shared equally",
+    "tag": "computed",
+    "source": "companion/design: door force / number of bars",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_doors": {
+    "value": 2,
+    "unit": "doors",
+    "note": "pass-through sterilizer: clean side and sterile side",
+    "tag": "assumed",
+    "source": "teaching assumption: wall between the two rooms",
+    "retrieved": "2026-12-25"
+  },
+  "steel_density": {
+    "value": 7980.0,
+    "unit": "kg/m3",
+    "note": "density of 316L",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_shell_mass": {
+    "value": 259.38,
+    "unit": "kg",
+    "note": "mass of the chamber cylinder",
+    "tag": "computed",
+    "source": "companion/design: density x mean circumference x wall x length",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_shell_mass": {
+    "value": 142.15,
+    "unit": "kg",
+    "note": "mass of the jacket cylinder",
+    "tag": "computed",
+    "source": "companion/design: density x mean circumference x wall x length",
+    "retrieved": "2026-12-25"
+  },
+  "door_mass": {
+    "value": 207.3,
+    "unit": "kg",
+    "note": "mass of one door plate",
+    "tag": "computed",
+    "source": "companion/design: density x area (gasket diameter + 50 mm) x thickness",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_test_pressure": {
+    "value": 0.39,
+    "unit": "MPa gauge",
+    "note": "water test pressure of chamber and jacket",
+    "tag": "computed",
+    "source": "companion/design: 1.3 x design pressure (rule recalled; confirm with the code)",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_design_life": {
+    "value": 20,
+    "unit": "a",
+    "note": "design life",
+    "tag": "assumed",
+    "source": "teaching assumption: usual planning value",
+    "retrieved": "2026-12-25"
+  },
+  "exposure_time": {
+    "value": 4.0,
+    "unit": "min",
+    "note": "time at 134 C. CDC gives 4 min at 132 C (prevacuum, wrapped); 134 C here is our assumption",
+    "tag": "assumed",
+    "source": "teaching assumption: same time at a slightly higher temperature",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pulses": {
+    "value": 3,
+    "unit": "",
+    "note": "vacuum and steam pulses before heating",
+    "tag": "assumed",
+    "source": "teaching assumption: usual prevacuum pattern",
+    "retrieved": "2026-12-25"
+  },
+  "pulse_low_pressure": {
+    "value": 10.0,
+    "unit": "kPa abs",
+    "note": "end of every evacuation",
+    "tag": "assumed",
+    "source": "teaching assumption: reached by a liquid-ring pump",
+    "retrieved": "2026-12-25"
+  },
+  "pulse_high_pressure": {
+    "value": 150.0,
+    "unit": "kPa abs",
+    "note": "end of every steam pulse",
+    "tag": "assumed",
+    "source": "teaching assumption: above atmosphere, below exposure",
+    "retrieved": "2026-12-25"
+  },
+  "evacuation_time": {
+    "value": 2.5,
+    "unit": "min",
+    "note": "one evacuation of a pulse",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "pulse_time": {
+    "value": 1.5,
+    "unit": "min",
+    "note": "one steam pulse",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "heating_time": {
+    "value": 5.0,
+    "unit": "min",
+    "note": "heating to 134 C after the pulses",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "exhaust_time": {
+    "value": 3.0,
+    "unit": "min",
+    "note": "release of steam to 10 kPa abs",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "drying_time": {
+    "value": 20.0,
+    "unit": "min",
+    "note": "drying under vacuum",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "air_time": {
+    "value": 2.0,
+    "unit": "min",
+    "note": "filtered air back to atmosphere",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "loading_time": {
+    "value": 10.0,
+    "unit": "min",
+    "note": "unloading, loading and closing doors",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching pattern of a wrapped-instrument cycle",
+    "retrieved": "2026-12-25"
+  },
+  "cycle_time": {
+    "value": 46.0,
+    "unit": "min",
+    "note": "door closed to door open",
+    "tag": "computed",
+    "source": "companion/design: sum of all phases",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_occupied_time": {
+    "value": 56.0,
+    "unit": "min",
+    "note": "time one load occupies a sterilizer",
+    "tag": "computed",
+    "source": "companion/design: cycle time + loading time",
+    "retrieved": "2026-12-25"
+  },
+  "ideal_air_dilution": {
+    "value": 0.0002963,
+    "unit": "",
+    "note": "air left / air at start, if mixing were perfect",
+    "tag": "computed",
+    "source": "companion/design: (low / high pressure) ^ pulses, first drop counted from high pressure",
+    "retrieved": "2026-12-25"
+  },
+  "load_steel_per_unit": {
+    "value": 6.0,
+    "unit": "kg/unit",
+    "note": "instruments and trays in one unit",
+    "tag": "assumed",
+    "source": "teaching assumption: mean set; heaviest sets in the high case",
+    "retrieved": "2026-12-25"
+  },
+  "load_textile_per_unit": {
+    "value": 1.0,
+    "unit": "kg/unit",
+    "note": "wrapping and textile in one unit",
+    "tag": "assumed",
+    "source": "teaching assumption: round value",
+    "retrieved": "2026-12-25"
+  },
+  "load_carriage_mass": {
+    "value": 30.0,
+    "unit": "kg",
+    "note": "steel carriage that goes in with the load",
+    "tag": "assumed",
+    "source": "teaching assumption: round value",
+    "retrieved": "2026-12-25"
+  },
+  "steel_heat_capacity": {
+    "value": 0.5,
+    "unit": "kJ/(kg K)",
+    "note": "stainless steel",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled",
+    "retrieved": "2026-12-25"
+  },
+  "textile_heat_capacity": {
+    "value": 1.4,
+    "unit": "kJ/(kg K)",
+    "note": "dry textile and paper",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled",
+    "retrieved": "2026-12-25"
+  },
+  "load_mass": {
+    "value": 86.0,
+    "unit": "kg",
+    "note": "full load with carriage",
+    "tag": "computed",
+    "source": "companion/design: units x (steel + textile) + carriage",
+    "retrieved": "2026-12-25"
+  },
+  "load_heat_capacity": {
+    "value": 50.2,
+    "unit": "kJ/K",
+    "note": "heat to warm the load by 1 K",
+    "tag": "computed",
+    "source": "companion/design: sum of mass x heat capacity",
+    "retrieved": "2026-12-25"
+  },
+  "door_heat_capacity": {
+    "value": 207.3,
+    "unit": "kJ/K",
+    "note": "heat to warm the two doors by 1 K",
+    "tag": "computed",
+    "source": "companion/design: 2 x door mass x heat capacity",
+    "retrieved": "2026-12-25"
+  },
+  "door_start_temperature": {
+    "value": 90.0,
+    "unit": "C",
+    "note": "doors at the start: cooled while open",
+    "tag": "assumed",
+    "source": "teaching assumption: between room and jacket temperature",
+    "retrieved": "2026-12-25"
+  },
+  "pulse_approach_fraction": {
+    "value": 0.7,
+    "unit": "",
+    "note": "share of the gap to the steam temperature that the load closes in one pulse",
+    "tag": "assumed",
+    "source": "teaching assumption: 90 s is short for wrapped sets",
+    "retrieved": "2026-12-25"
+  },
+  "retained_condensate_fraction": {
+    "value": 0.2,
+    "unit": "",
+    "note": "share of the condensate that stays on the load and boils off under vacuum",
+    "tag": "assumed",
+    "source": "teaching assumption: the rest runs to the drain",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_supply_pressure": {
+    "value": 400.0,
+    "unit": "kPa abs",
+    "note": "steam at the sterilizer after the reducing valve",
+    "tag": "assumed",
+    "source": "teaching assumption: about 100 kPa above the chamber",
+    "retrieved": "2026-12-25"
+  },
+  "supply_dryness": {
+    "value": 0.97,
+    "unit": "",
+    "note": "dryness fraction at the sterilizer",
+    "tag": "assumed",
+    "source": "teaching assumption: the minimum that CDC names (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "supply_enthalpy": {
+    "value": 2674.1,
+    "unit": "kJ/kg",
+    "note": "enthalpy of the steam at the sterilizer",
+    "tag": "computed",
+    "source": "companion/design: wet steam at the supply pressure and dryness",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pulse_masses": {
+    "value": [
+      3.5357,
+      1.9491,
+      1.2491
+    ],
+    "unit": "kg",
+    "note": "steam of each vacuum pulse",
+    "tag": "computed",
+    "source": "companion/design: energy balance of each admission",
+    "retrieved": "2026-12-25"
+  },
+  "load_temperature_after_admissions": {
+    "value": [
+      84.545,
+      101.87,
+      107.89,
+      134.0
+    ],
+    "unit": "C",
+    "note": "mean load temperature after each pulse and after heating",
+    "tag": "computed",
+    "source": "companion/design: approach fraction of the gap to saturation; cooling by re-boiling between pulses",
+    "retrieved": "2026-12-25"
+  },
+  "steam_heating_mass": {
+    "value": 4.552,
+    "unit": "kg",
+    "note": "steam to heat from the last vacuum to 134 C",
+    "tag": "computed",
+    "source": "companion/design: energy balance",
+    "retrieved": "2026-12-25"
+  },
+  "heat_to_load_and_doors": {
+    "value": 16726.0,
+    "unit": "kJ",
+    "note": "heat given to load and doors in all admissions (re-warming counted)",
+    "tag": "computed",
+    "source": "companion/design: sum of heat capacity x temperature rise",
+    "retrieved": "2026-12-25"
+  },
+  "steam_fill_mass": {
+    "value": 3.8156,
+    "unit": "kg",
+    "note": "part of the steam that only fills the space",
+    "tag": "computed",
+    "source": "companion/design: volume x density difference, all admissions",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_condensate_per_cycle": {
+    "value": 7.4702,
+    "unit": "kg",
+    "note": "steam condensed in the chamber in one cycle",
+    "tag": "computed",
+    "source": "companion/design: energy balance",
+    "retrieved": "2026-12-25"
+  },
+  "outside_film_coefficient": {
+    "value": 10.0,
+    "unit": "W/(m2 K)",
+    "note": "air film and radiation outside insulation",
+    "tag": "assumed",
+    "source": "teaching assumption: usual still-air value",
+    "retrieved": "2026-12-25"
+  },
+  "insulation_conductivity": {
+    "value": 0.045,
+    "unit": "W/(m K)",
+    "note": "mineral wool",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_insulation_thickness": {
+    "value": 50.0,
+    "unit": "mm",
+    "note": "insulation around the jacket",
+    "tag": "assumed",
+    "source": "teaching assumption: usual thickness",
+    "retrieved": "2026-12-25"
+  },
+  "door_loss_coefficient": {
+    "value": 3.0,
+    "unit": "W/(m2 K)",
+    "note": "overall heat-transfer coefficient of a door",
+    "tag": "assumed",
+    "source": "teaching assumption: thin cover panel",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_heat_loss": {
+    "value": 0.96207,
+    "unit": "kW",
+    "note": "heat lost to the room by one hot sterilizer",
+    "tag": "computed",
+    "source": "companion/design: cylinder wall with insulation + two doors",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_steam_flow": {
+    "value": 1.641,
+    "unit": "kg/h",
+    "note": "steady steam of one hot jacket",
+    "tag": "computed",
+    "source": "companion/design: heat loss / (supply enthalpy - condensate enthalpy)",
+    "retrieved": "2026-12-25"
+  },
+  "steam_exposure_mass": {
+    "value": 0.1094,
+    "unit": "kg",
+    "note": "steam used while holding 134 C (losses only)",
+    "tag": "computed",
+    "source": "companion/design: loss flow x exposure time; already contained in the jacket steam",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_cycle_chamber": {
+    "value": 11.286,
+    "unit": "kg",
+    "note": "steam to the chamber in one cycle",
+    "tag": "computed",
+    "source": "companion/design: pulses + heating",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_cycle": {
+    "value": 12.817,
+    "unit": "kg",
+    "note": "all steam of one cycle, jacket included",
+    "tag": "computed",
+    "source": "companion/design: chamber steam + jacket flow x occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_unit": {
+    "value": 1.6022,
+    "unit": "kg/unit",
+    "note": "steam for one unit, full load",
+    "tag": "computed",
+    "source": "companion/design: steam per cycle / units",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_flow_sterilizer": {
+    "value": 143.07,
+    "unit": "kg/h",
+    "note": "highest flow to one sterilizer, averaged over one phase",
+    "tag": "computed",
+    "source": "companion/design: largest phase steam / its time + jacket",
+    "retrieved": "2026-12-25"
+  },
+  "steam_mean_flow_sterilizer": {
+    "value": 13.733,
+    "unit": "kg/h",
+    "note": "mean flow of one busy sterilizer",
+    "tag": "computed",
+    "source": "companion/design: steam per cycle / occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_time_per_cycle": {
+    "value": 30.5,
+    "unit": "min",
+    "note": "time the vacuum pump runs in one cycle",
+    "tag": "computed",
+    "source": "companion/design: evacuations + exhaust + drying",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_capacity_needed": {
+    "value": 50.652,
+    "unit": "m3/h",
+    "note": "suction volume flow for the first evacuation",
+    "tag": "computed",
+    "source": "companion/design: volume x ln(atmosphere / low pressure) / time",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_fresh_water": {
+    "value": 5.0,
+    "unit": "L/min",
+    "note": "fresh softened water to the liquid-ring pump",
+    "tag": "assumed",
+    "source": "teaching assumption: most of the seal water is recirculated",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_power": {
+    "value": 3.0,
+    "unit": "kW",
+    "note": "electric power of the vacuum pump",
+    "tag": "assumed",
+    "source": "teaching assumption: usual for about 60 m3/h",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_water_per_cycle": {
+    "value": 152.5,
+    "unit": "L",
+    "note": "seal water of one cycle",
+    "tag": "computed",
+    "source": "companion/design: fresh water flow x running time",
+    "retrieved": "2026-12-25"
+  },
+  "drain_temperature_limit": {
+    "value": 60.0,
+    "unit": "C",
+    "note": "hottest water allowed to the drain",
+    "tag": "assumed",
+    "source": "teaching assumption: usual limit for plastic drains",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_exhaust_steam_per_cycle": {
+    "value": 5.3096,
+    "unit": "kg",
+    "note": "steam and re-boiled condensate that leave as vapour",
+    "tag": "computed",
+    "source": "companion/design: fill steam + retained condensate",
+    "retrieved": "2026-12-25"
+  },
+  "exhaust_cooling_water_per_cycle": {
+    "value": 100.17,
+    "unit": "L",
+    "note": "water to condense exhaust and cool drains",
+    "tag": "computed",
+    "source": "companion/design: heat above the drain limit / (4.186 x warming of the water), summer",
+    "retrieved": "2026-12-25"
+  },
+  "soft_water_per_cycle": {
+    "value": 252.67,
+    "unit": "L",
+    "note": "softened water of one cycle",
+    "tag": "computed",
+    "source": "companion/design: seal water + cooling water",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_per_cycle": {
+    "value": 1.9083,
+    "unit": "kWh",
+    "note": "vacuum pump and controls in one cycle",
+    "tag": "computed",
+    "source": "companion/design: pump power x running time + 0.5 kW x cycle time",
+    "retrieved": "2026-12-25"
+  },
+  "load_fill_fraction": {
+    "value": 0.85,
+    "unit": "",
+    "note": "mean filling of a load",
+    "tag": "assumed",
+    "source": "teaching assumption: sets do not pack perfectly",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_day_start": {
+    "value": 7,
+    "unit": "h",
+    "note": "hour of the first load",
+    "tag": "assumed",
+    "source": "teaching assumption: two shifts",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_day_end": {
+    "value": 23,
+    "unit": "h",
+    "note": "hour at which the second shift ends",
+    "tag": "assumed",
+    "source": "teaching assumption: two shifts",
+    "retrieved": "2026-12-25"
+  },
+  "daily_test_time": {
+    "value": 1.0,
+    "unit": "h",
+    "note": "warm-up, air-removal test and leak test of each sterilizer before the first load",
+    "tag": "assumed",
+    "source": "teaching assumption: done before the loads of the day",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_time_efficiency": {
+    "value": 0.85,
+    "unit": "",
+    "note": "share of the working time that can really be used",
+    "tag": "assumed",
+    "source": "teaching assumption: waiting for loads and people",
+    "retrieved": "2026-12-25"
+  },
+  "start_interval": {
+    "value": 10,
+    "unit": "min",
+    "note": "shortest time between two starts",
+    "tag": "assumed",
+    "source": "teaching assumption: one loading crew; also smooths the steam",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_cycle": {
+    "value": 6.8,
+    "unit": "units",
+    "note": "units in a mean load",
+    "tag": "computed",
+    "source": "companion/design: chamber units x filling",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_design_day": {
+    "value": 54,
+    "unit": "1/d",
+    "note": "loads of the design day",
+    "tag": "computed",
+    "source": "companion/design: units of the design day / units per load, rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_today": {
+    "value": 32.206,
+    "unit": "1/d",
+    "note": "mean loads of a day at opening",
+    "tag": "computed",
+    "source": "companion/design: units per day / units per load",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_design_year_mean": {
+    "value": 39.259,
+    "unit": "1/d",
+    "note": "mean loads of a day in the design year",
+    "tag": "computed",
+    "source": "companion/design: units per day in the design year / units per load",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_per_sterilizer_day": {
+    "value": 13.661,
+    "unit": "1/d",
+    "note": "loads one sterilizer can do in a day",
+    "tag": "computed",
+    "source": "companion/design: (working time - tests) x efficiency / occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_duty": {
+    "value": 4,
+    "unit": "",
+    "note": "sterilizers needed on the design day",
+    "tag": "computed",
+    "source": "companion/design: loads / loads per sterilizer, rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_standby": {
+    "value": 1,
+    "unit": "",
+    "note": "extra sterilizer for failure and maintenance",
+    "tag": "assumed",
+    "source": "teaching assumption: one failure must not stop surgery",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_total": {
+    "value": 5,
+    "unit": "",
+    "note": "sterilizers installed",
+    "tag": "computed",
+    "source": "companion/design: duty + standby",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_utilisation_design_day": {
+    "value": 0.84,
+    "unit": "",
+    "note": "busy time / working time of the duty machines",
+    "tag": "computed",
+    "source": "companion/design: loads x occupied time / (duty machines x working time after tests)",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_utilisation_today": {
+    "value": 0.40078,
+    "unit": "",
+    "note": "the same for all machines at opening",
+    "tag": "computed",
+    "source": "companion/design: loads today x occupied time / (all machines x working time)",
+    "retrieved": "2026-12-25"
+  },
+  "schedule_start_minutes": {
+    "value": [
+      480,
+      514,
+      546,
+      568,
+      591,
+      609,
+      625,
+      641,
+      657,
+      671,
+      685,
+      699,
+      713,
+      727,
+      741,
+      755,
+      769,
+      783,
+      797,
+      811,
+      825,
+      839,
+      853,
+      867,
+      881,
+      895,
+      909,
+      923,
+      937,
+      951,
+      965,
+      979,
+      993,
+      1007,
+      1021,
+      1035,
+      1049,
+      1063,
+      1077,
+      1091,
+      1105,
+      1119,
+      1133,
+      1147,
+      1161,
+      1175,
+      1189,
+      1203,
+      1217,
+      1231,
+      1245,
+      1269,
+      1325,
+      1379
+    ],
+    "unit": "min",
+    "note": "start (loading) of every load of the design day, minutes after midnight",
+    "tag": "computed",
+    "source": "companion/design: minute-by-minute schedule: start when a full load waits and a machine is free",
+    "retrieved": "2026-12-25"
+  },
+  "schedule_starts_per_hour": {
+    "value": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      1,
+      2,
+      0
+    ],
+    "unit": "1/h",
+    "note": "loads started in each hour 0..23",
+    "tag": "computed",
+    "source": "companion/design: count of the schedule",
+    "retrieved": "2026-12-25"
+  },
+  "schedule_largest_queue": {
+    "value": 37.458,
+    "unit": "units",
+    "note": "largest number of units waiting",
+    "tag": "computed",
+    "source": "companion/design: maximum of the schedule",
+    "retrieved": "2026-12-25"
+  },
+  "schedule_last_load_end": {
+    "value": 23.917,
+    "unit": "h",
+    "note": "hour at which the last load is out",
+    "tag": "computed",
+    "source": "companion/design: last start + occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "schedule_most_running": {
+    "value": 4,
+    "unit": "",
+    "note": "most sterilizers occupied together",
+    "tag": "computed",
+    "source": "companion/design: maximum of the schedule",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_life_cycles": {
+    "value": 54962.0,
+    "unit": "cycles",
+    "note": "full pressure cycles of one chamber in its life",
+    "tag": "computed",
+    "source": "companion/design: mean cycles per day in the design year / sterilizers x days x years",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_life_pressure_swings": {
+    "value": 219850.0,
+    "unit": "swings",
+    "note": "all pressure swings in the life",
+    "tag": "computed",
+    "source": "companion/design: cycles x (1 + vacuum pulses)",
+    "retrieved": "2026-12-25"
+  },
+  "final_rinse_per_unit": {
+    "value": 10.0,
+    "unit": "L/unit",
+    "note": "permeate for the final rinse of one unit in the washers",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "manual_rinse_water": {
+    "value": 0.5,
+    "unit": "m3/d",
+    "note": "permeate at the sinks",
+    "tag": "assumed",
+    "source": "teaching assumption: round value",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_water_design_day": {
+    "value": 4.1707,
+    "unit": "m3/d",
+    "note": "permeate for rinsing on the design day",
+    "tag": "computed",
+    "source": "companion/design: units x rinse per unit + sinks",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_hourly_profile": {
+    "value": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.073414,
+      0.14137,
+      0.21478,
+      0.2882,
+      0.32491,
+      0.36161,
+      0.39832,
+      0.39832,
+      0.39832,
+      0.36161,
+      0.32491,
+      0.2882,
+      0.21478,
+      0.14137,
+      0.10466,
+      0.10466,
+      0.03125,
+      0.0
+    ],
+    "unit": "m3/h",
+    "note": "rinse water in each hour 0..23",
+    "tag": "computed",
+    "source": "companion/design: units arriving one hour later x rinse per unit + sinks",
+    "retrieved": "2026-12-25"
+  },
+  "small_pump_efficiency": {
+    "value": 0.45,
+    "unit": "",
+    "note": "pump x motor efficiency of small pumps",
+    "tag": "assumed",
+    "source": "teaching assumption: usual for 1 to 5 m3/h",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_peak_draw": {
+    "value": 2.0,
+    "unit": "m3/h",
+    "note": "largest short draw of the rinse loop",
+    "tag": "assumed",
+    "source": "teaching assumption: two washers filling at 1 m3/h each",
+    "retrieved": "2026-12-25"
+  },
+  "loop_minimum_velocity": {
+    "value": 0.6,
+    "unit": "m/s",
+    "note": "lowest velocity in the return line",
+    "tag": "assumed",
+    "source": "teaching assumption: turbulent, limits biofilm; recalled guide value",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_length": {
+    "value": 120.0,
+    "unit": "m",
+    "note": "rinse loop out and back, fittings included",
+    "tag": "assumed",
+    "source": "teaching assumption: same building",
+    "retrieved": "2026-12-25"
+  },
+  "loop_end_pressure": {
+    "value": 200.0,
+    "unit": "kPa gauge",
+    "note": "pressure kept at the last user",
+    "tag": "assumed",
+    "source": "teaching assumption: washers and dialysis machines need it",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_length": {
+    "value": 160.0,
+    "unit": "m",
+    "note": "dialysis loop out and back, fittings included",
+    "tag": "assumed",
+    "source": "teaching assumption: 24 stations in two rooms",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_temperature_winter": {
+    "value": 15.0,
+    "unit": "C",
+    "note": "permeate in the tanks and loops in winter",
+    "tag": "assumed",
+    "source": "teaching assumption: tanks stand in a heated room",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_flow": {
+    "value": 4.0545,
+    "unit": "m3/h",
+    "note": "supply flow of the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: largest draw + return flow",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_return_flow": {
+    "value": 2.0545,
+    "unit": "m3/h",
+    "note": "return flow of the rinse loop at the largest draw",
+    "tag": "computed",
+    "source": "companion/design: minimum velocity x area",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_inside_diameter": {
+    "value": 34.8,
+    "unit": "mm",
+    "note": "tube of the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: smallest tube with supply velocity below 1.5 m/s",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_velocity": {
+    "value": 1.1841,
+    "unit": "m/s",
+    "note": "supply velocity of the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: flow / area",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_friction": {
+    "value": 54.295,
+    "unit": "kPa",
+    "note": "friction of the rinse loop with supply flow all along (safe side)",
+    "tag": "computed",
+    "source": "companion/design: Darcy, smooth tube, cold water",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_pump_head": {
+    "value": 25.983,
+    "unit": "m",
+    "note": "head for the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: (friction + pressure kept at the end) / (density x g)",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_volume": {
+    "value": 114.14,
+    "unit": "L",
+    "note": "water in the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: area x length",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_loop_pump_power": {
+    "value": 0.63644,
+    "unit": "kW",
+    "note": "electric power of the pump of the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: flow x density x g x head / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_flow": {
+    "value": 1.5486,
+    "unit": "m3/h",
+    "note": "supply flow of the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: largest draw + return flow",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_return_flow": {
+    "value": 0.82857,
+    "unit": "m3/h",
+    "note": "return flow of the dialysis loop at the largest draw",
+    "tag": "computed",
+    "source": "companion/design: minimum velocity x area",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_inside_diameter": {
+    "value": 22.1,
+    "unit": "mm",
+    "note": "tube of the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: smallest tube with supply velocity below 1.5 m/s",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_velocity": {
+    "value": 1.1214,
+    "unit": "m/s",
+    "note": "supply velocity of the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: flow / area",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_friction": {
+    "value": 115.62,
+    "unit": "kPa",
+    "note": "friction of the dialysis loop with supply flow all along (safe side)",
+    "tag": "computed",
+    "source": "companion/design: Darcy, smooth tube, cold water",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_pump_head": {
+    "value": 32.248,
+    "unit": "m",
+    "note": "head for the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: (friction + pressure kept at the end) / (density x g)",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_volume": {
+    "value": 61.375,
+    "unit": "L",
+    "note": "water in the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: area x length",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_loop_pump_power": {
+    "value": 0.3017,
+    "unit": "kW",
+    "note": "electric power of the pump of the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: flow x density x g x head / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "generator_pressure": {
+    "value": 800.0,
+    "unit": "kPa abs",
+    "note": "steam pressure in the generator",
+    "tag": "assumed",
+    "source": "teaching assumption: room for pipe loss and reducing valve; small pipes",
+    "retrieved": "2026-12-25"
+  },
+  "generator_steam_temperature": {
+    "value": 170.41,
+    "unit": "C",
+    "note": "saturation temperature in the generator",
+    "tag": "computed",
+    "source": "companion/design: steam tables",
+    "retrieved": "2026-12-25"
+  },
+  "generator_type": {
+    "value": "electric",
+    "unit": "",
+    "note": "electrically heated stainless steel generators fed with RO permeate",
+    "tag": "assumed",
+    "source": "teaching assumption: clean, compact, no flue; power does not fall with altitude",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_minute": {
+    "value": 147.99,
+    "unit": "kg/h",
+    "note": "highest minute of the design-day schedule, chambers and jackets",
+    "tag": "computed",
+    "source": "companion/design: sum of all sterilizers minute by minute",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_quarter_hour": {
+    "value": 61.136,
+    "unit": "kg/h",
+    "note": "highest 15-minute mean",
+    "tag": "computed",
+    "source": "companion/design: moving mean of the minute series",
+    "retrieved": "2026-12-25"
+  },
+  "steam_hourly_profile": {
+    "value": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      6.564,
+      28.225,
+      30.046,
+      45.906,
+      52.124,
+      55.271,
+      57.064,
+      53.656,
+      53.867,
+      56.527,
+      54.714,
+      53.423,
+      55.271,
+      57.064,
+      25.6,
+      17.85,
+      17.85
+    ],
+    "unit": "kg/h",
+    "note": "mean steam flow to the sterilizers in each hour",
+    "tag": "computed",
+    "source": "companion/design: hour means of the minute series",
+    "retrieved": "2026-12-25"
+  },
+  "steam_sum_of_peaks": {
+    "value": 572.27,
+    "unit": "kg/h",
+    "note": "if all duty sterilizers peaked together",
+    "tag": "computed",
+    "source": "companion/design: duty number x peak of one",
+    "retrieved": "2026-12-25"
+  },
+  "generator_margin": {
+    "value": 1.2,
+    "unit": "",
+    "note": "capacity / highest quarter-hour demand",
+    "tag": "assumed",
+    "source": "teaching assumption: line losses, wet steam, ageing",
+    "retrieved": "2026-12-25"
+  },
+  "generators_duty": {
+    "value": 2,
+    "unit": "",
+    "note": "generators that together carry the peak",
+    "tag": "assumed",
+    "source": "teaching assumption: easy maintenance",
+    "retrieved": "2026-12-25"
+  },
+  "generators_standby": {
+    "value": 1,
+    "unit": "",
+    "note": "spare generator",
+    "tag": "assumed",
+    "source": "teaching assumption: one failure must not stop surgery",
+    "retrieved": "2026-12-25"
+  },
+  "generator_capacity": {
+    "value": 40,
+    "unit": "kg/h",
+    "note": "capacity of one generator",
+    "tag": "computed",
+    "source": "companion/design: quarter-hour peak x margin / duty number, rounded up to 10",
+    "retrieved": "2026-12-25"
+  },
+  "steam_velocity_limit": {
+    "value": 25.0,
+    "unit": "m/s",
+    "note": "highest velocity in steam pipes",
+    "tag": "assumed",
+    "source": "teaching assumption: usual rule for saturated steam: noise and erosion",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_length": {
+    "value": 40.0,
+    "unit": "m",
+    "note": "generator to sterile service, with 30 percent for fittings",
+    "tag": "assumed",
+    "source": "teaching assumption: plant room on the same floor",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_length": {
+    "value": 8.0,
+    "unit": "m",
+    "note": "main to one sterilizer, fittings included",
+    "tag": "assumed",
+    "source": "teaching assumption: short branch",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_insulation": {
+    "value": 40.0,
+    "unit": "mm",
+    "note": "mineral wool on steam pipes",
+    "tag": "assumed",
+    "source": "teaching assumption: usual thickness",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_nominal_size": {
+    "value": "DN20",
+    "unit": "",
+    "note": "pipe size of the main",
+    "tag": "computed",
+    "source": "companion/design: smallest pipe below the velocity limit",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_inside_diameter": {
+    "value": 22.5,
+    "unit": "mm",
+    "note": "inside diameter of the main",
+    "tag": "computed",
+    "source": "companion/design: pipe table, schedule 10S (recalled)",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_flow": {
+    "value": 147.99,
+    "unit": "kg/h",
+    "note": "design flow of the main",
+    "tag": "computed",
+    "source": "companion/design: highest minute of the schedule (generators + flash reserve)",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_velocity": {
+    "value": 24.847,
+    "unit": "m/s",
+    "note": "velocity in the main",
+    "tag": "computed",
+    "source": "companion/design: mass flow x specific volume / area",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_pressure_drop": {
+    "value": 56.417,
+    "unit": "kPa",
+    "note": "pressure drop of the main",
+    "tag": "computed",
+    "source": "companion/design: Darcy: f x L/d x density x velocity^2 / 2, density constant",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_heat_loss_per_metre": {
+    "value": 28.552,
+    "unit": "W/m",
+    "note": "heat loss of the insulated main",
+    "tag": "computed",
+    "source": "companion/design: temperature difference / (insulation + outside film resistance)",
+    "retrieved": "2026-12-25"
+  },
+  "steam_main_warm_up_condensate": {
+    "value": 1.8777,
+    "unit": "kg",
+    "note": "steam condensed to warm one cold main",
+    "tag": "computed",
+    "source": "companion/design: pipe mass x heat capacity x temperature rise / latent heat",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_nominal_size": {
+    "value": "DN20",
+    "unit": "",
+    "note": "pipe size of the branch",
+    "tag": "computed",
+    "source": "companion/design: smallest pipe below the velocity limit",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_inside_diameter": {
+    "value": 22.5,
+    "unit": "mm",
+    "note": "inside diameter of the branch",
+    "tag": "computed",
+    "source": "companion/design: pipe table, schedule 10S (recalled)",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_flow": {
+    "value": 143.07,
+    "unit": "kg/h",
+    "note": "design flow of the branch",
+    "tag": "computed",
+    "source": "companion/design: peak flow of one sterilizer",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_velocity": {
+    "value": 24.021,
+    "unit": "m/s",
+    "note": "velocity in the branch",
+    "tag": "computed",
+    "source": "companion/design: mass flow x specific volume / area",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_pressure_drop": {
+    "value": 10.561,
+    "unit": "kPa",
+    "note": "pressure drop of the branch",
+    "tag": "computed",
+    "source": "companion/design: Darcy: f x L/d x density x velocity^2 / 2, density constant",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_heat_loss_per_metre": {
+    "value": 28.552,
+    "unit": "W/m",
+    "note": "heat loss of the insulated branch",
+    "tag": "computed",
+    "source": "companion/design: temperature difference / (insulation + outside film resistance)",
+    "retrieved": "2026-12-25"
+  },
+  "steam_branch_warm_up_condensate": {
+    "value": 0.37555,
+    "unit": "kg",
+    "note": "steam condensed to warm one cold branch",
+    "tag": "computed",
+    "source": "companion/design: pipe mass x heat capacity x temperature rise / latent heat",
+    "retrieved": "2026-12-25"
+  },
+  "steam_line_condensate": {
+    "value": 4.0165,
+    "unit": "kg/h",
+    "note": "condensate formed in the main and all branches by heat loss",
+    "tag": "computed",
+    "source": "companion/design: heat loss / latent heat",
+    "retrieved": "2026-12-25"
+  },
+  "steam_design_day": {
+    "value": 789.3,
+    "unit": "kg/d",
+    "note": "steam produced on the design day",
+    "tag": "computed",
+    "source": "companion/design: sum of the minute series + line condensate x hot hours",
+    "retrieved": "2026-12-25"
+  },
+  "steam_mean_hot_hours": {
+    "value": 46.43,
+    "unit": "kg/h",
+    "note": "mean steam flow in the hot hours",
+    "tag": "computed",
+    "source": "companion/design: steam of the day / hot hours",
+    "retrieved": "2026-12-25"
+  },
+  "steam_all_running_mean": {
+    "value": 72.681,
+    "unit": "kg/h",
+    "note": "mean flow if all installed sterilizers run without a break; must stay below the duty capacity",
+    "tag": "computed",
+    "source": "companion/design: installed number x mean flow + line condensate",
+    "retrieved": "2026-12-25"
+  },
+  "generator_water_tds_limit": {
+    "value": 500.0,
+    "unit": "mg/L",
+    "note": "dissolved solids allowed in the generator water",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching limit against foaming and carry-over; the maker's limit rules",
+    "retrieved": "2026-12-25"
+  },
+  "condensate_return_fraction": {
+    "value": 0.22788,
+    "unit": "",
+    "note": "share of the steam that returns as clean condensate (jackets and lines only)",
+    "tag": "computed",
+    "source": "companion/design: (jacket + line steam) / steam of the day; chamber condensate goes to the drain",
+    "retrieved": "2026-12-25"
+  },
+  "blowdown_fraction": {
+    "value": 0.045827,
+    "unit": "",
+    "note": "blowdown / steam",
+    "tag": "computed",
+    "source": "companion/design: feed TDS / (limit - feed TDS), never below 0.02",
+    "retrieved": "2026-12-25"
+  },
+  "feed_water_tds": {
+    "value": 21.91,
+    "unit": "mg/L",
+    "note": "dissolved solids of the generator feed",
+    "tag": "computed",
+    "source": "companion/design: permeate TDS x make-up share",
+    "retrieved": "2026-12-25"
+  },
+  "feed_water_design_day": {
+    "value": 825.47,
+    "unit": "kg/d",
+    "note": "water into the generators",
+    "tag": "computed",
+    "source": "companion/design: steam x (1 + blowdown fraction)",
+    "retrieved": "2026-12-25"
+  },
+  "makeup_water_design_day": {
+    "value": 645.61,
+    "unit": "kg/d",
+    "note": "fresh permeate for steam",
+    "tag": "computed",
+    "source": "companion/design: feed water - returned condensate",
+    "retrieved": "2026-12-25"
+  },
+  "blowdown_design_day": {
+    "value": 36.172,
+    "unit": "kg/d",
+    "note": "blowdown water",
+    "tag": "computed",
+    "source": "companion/design: blowdown fraction x steam",
+    "retrieved": "2026-12-25"
+  },
+  "feed_tank_temperature": {
+    "value": 90.0,
+    "unit": "C",
+    "note": "feed tank, open to the air, heated to drive out gas",
+    "tag": "assumed",
+    "source": "teaching assumption: below boiling at the site",
+    "retrieved": "2026-12-25"
+  },
+  "water_boiling_temperature": {
+    "value": 96.915,
+    "unit": "C",
+    "note": "boiling point of water at the site",
+    "tag": "computed",
+    "source": "companion/design: steam tables at atmospheric pressure",
+    "retrieved": "2026-12-25"
+  },
+  "generator_heat_per_kg": {
+    "value": 2386.6,
+    "unit": "kJ/kg",
+    "note": "heat into the generator per kg of steam (dryness 0.99)",
+    "tag": "computed",
+    "source": "companion/design: steam enthalpy - feed enthalpy + blowdown share x (hot water - feed enthalpy)",
+    "retrieved": "2026-12-25"
+  },
+  "generator_heat_input": {
+    "value": 26.518,
+    "unit": "kW",
+    "note": "heat input of one generator at capacity",
+    "tag": "computed",
+    "source": "companion/design: capacity x heat per kg / 3600",
+    "retrieved": "2026-12-25"
+  },
+  "generator_electric_efficiency": {
+    "value": 0.97,
+    "unit": "",
+    "note": "heat to water / electric energy",
+    "tag": "assumed",
+    "source": "teaching assumption: only shell losses",
+    "retrieved": "2026-12-25"
+  },
+  "generator_electric_power": {
+    "value": 27.338,
+    "unit": "kW",
+    "note": "electric power of one generator",
+    "tag": "computed",
+    "source": "companion/design: heat input / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "generator_total_running_power": {
+    "value": 54.676,
+    "unit": "kW",
+    "note": "power of the duty generators at full capacity",
+    "tag": "computed",
+    "source": "companion/design: duty number x power",
+    "retrieved": "2026-12-25"
+  },
+  "fuel_boiler_efficiency": {
+    "value": 0.85,
+    "unit": "",
+    "note": "efficiency of the fuel-fired alternative",
+    "tag": "assumed",
+    "source": "teaching assumption: small boiler, lower heating value",
+    "retrieved": "2026-12-25"
+  },
+  "fuel_alternative_heat": {
+    "value": 62.395,
+    "unit": "kW",
+    "note": "fuel heat of a fired alternative of the same duty",
+    "tag": "computed",
+    "source": "companion/design: heat input / boiler efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "feed_tank_heat_design_day": {
+    "value": 51.041,
+    "unit": "kWh/d",
+    "note": "heat to warm the make-up to the feed-tank temperature",
+    "tag": "computed",
+    "source": "companion/design: make-up x (feed enthalpy - enthalpy at room temperature); returned condensate enters at feed temperature",
+    "retrieved": "2026-12-25"
+  },
+  "steam_electric_energy_design_day": {
+    "value": 592.07,
+    "unit": "kWh/d",
+    "note": "electric energy for steam on the design day",
+    "tag": "computed",
+    "source": "companion/design: (generator heat + feed-tank heat) / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "steam_electric_energy_per_kg": {
+    "value": 0.75011,
+    "unit": "kWh/kg",
+    "note": "electric energy for 1 kg of steam",
+    "tag": "computed",
+    "source": "companion/design: energy / steam",
+    "retrieved": "2026-12-25"
+  },
+  "generator_water_content": {
+    "value": 150.0,
+    "unit": "kg",
+    "note": "water in one generator",
+    "tag": "assumed",
+    "source": "teaching assumption: about one hour of steam",
+    "retrieved": "2026-12-25"
+  },
+  "generator_pressure_low": {
+    "value": 650.0,
+    "unit": "kPa abs",
+    "note": "lowest pressure accepted in a short peak",
+    "tag": "assumed",
+    "source": "teaching assumption: still 250 kPa above the sterilizer supply",
+    "retrieved": "2026-12-25"
+  },
+  "generator_flash_reserve": {
+    "value": 5.3561,
+    "unit": "kg",
+    "note": "steam that the duty generators give when the pressure falls",
+    "tag": "computed",
+    "source": "companion/design: water content x fall of liquid enthalpy / latent heat",
+    "retrieved": "2026-12-25"
+  },
+  "generator_flash_needed": {
+    "value": 2.1321,
+    "unit": "kg",
+    "note": "largest shortage above the capacity in the schedule",
+    "tag": "computed",
+    "source": "companion/design: running sum of demand - capacity",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_element_area": {
+    "value": 7.2,
+    "unit": "m2",
+    "note": "active area of one 4040 element",
+    "tag": "document",
+    "source": "lenntech.com/replacement/filmtec-bw30-4040.htm, BW30-4040, opened 2026-12-25",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_test_flow": {
+    "value": 9.1,
+    "unit": "m3/d",
+    "note": "permeate of one element in the maker's test",
+    "tag": "document",
+    "source": "lenntech.com/replacement/filmtec-bw30-4040.htm, BW30-4040, opened 2026-12-25",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_test_rejection": {
+    "value": 0.995,
+    "unit": "",
+    "note": "salt rejection in the maker's test (2000 mg/L NaCl, 1.55 MPa, 25 C, recovery 0.15)",
+    "tag": "document",
+    "source": "lenntech.com/replacement/filmtec-bw30-4040.htm, BW30-4040, opened 2026-12-25",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_water_permeability": {
+    "value": 38.697,
+    "unit": "L/(m2 h MPa)",
+    "note": "A_w at 25 C, new",
+    "tag": "computed",
+    "source": "companion/design: test flux / (test pressure - osmotic difference at the wall)",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_salt_permeability": {
+    "value": 0.21972,
+    "unit": "L/(m2 h)",
+    "note": "B_s at 25 C, new",
+    "tag": "computed",
+    "source": "companion/design: test flux x permeate salt / (wall salt - permeate salt)",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_water_ageing": {
+    "value": 0.8,
+    "unit": "",
+    "note": "A_w after years of use / new",
+    "tag": "assumed",
+    "source": "teaching assumption: slow fouling; design at the end of life",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_salt_ageing": {
+    "value": 1.5,
+    "unit": "",
+    "note": "B_s after years of use / new",
+    "tag": "assumed",
+    "source": "teaching assumption: slow damage; design at the end of life",
+    "retrieved": "2026-12-25"
+  },
+  "softener_leakage": {
+    "value": 5.0,
+    "unit": "mg/L as CaCO3",
+    "note": "hardness left after the softener",
+    "tag": "assumed",
+    "source": "teaching assumption: well-run co-flow softener",
+    "retrieved": "2026-12-25"
+  },
+  "softened_tds": {
+    "value": 829.14,
+    "unit": "mg/L",
+    "note": "dissolved solids of softened water",
+    "tag": "computed",
+    "source": "companion/design: raw water with Ca and Mg replaced by the same charge of Na",
+    "retrieved": "2026-12-25"
+  },
+  "softened_osmotic_pressure": {
+    "value": 0.048235,
+    "unit": "MPa",
+    "note": "osmotic pressure of softened water at 25 C",
+    "tag": "computed",
+    "source": "companion/design: as for raw water",
+    "retrieved": "2026-12-25"
+  },
+  "silica_solubility_winter": {
+    "value": 86.762,
+    "unit": "mg/L",
+    "note": "solubility of amorphous silica at the winter temperature",
+    "tag": "computed",
+    "source": "companion/design: 10^(4.52 - 731/T)",
+    "retrieved": "2026-12-25"
+  },
+  "design_polarisation_factor": {
+    "value": 1.1,
+    "unit": "",
+    "note": "concentration at the wall / in the stream for the silica check",
+    "tag": "assumed",
+    "source": "teaching assumption: element recovery near 0.14",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recovery_limit": {
+    "value": 0.72108,
+    "unit": "",
+    "note": "highest recovery without silica scale in winter",
+    "tag": "computed",
+    "source": "companion/design: 1 - polarisation x feed silica / solubility",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recovery": {
+    "value": 0.7,
+    "unit": "",
+    "note": "design recovery of the first pass",
+    "tag": "computed",
+    "source": "companion/design: limit rounded down to 0.05",
+    "retrieved": "2026-12-25"
+  },
+  "concentrate_silica": {
+    "value": 73.333,
+    "unit": "mg/L",
+    "note": "silica in the concentrate",
+    "tag": "computed",
+    "source": "companion/design: feed silica / (1 - recovery)",
+    "retrieved": "2026-12-25"
+  },
+  "concentrate_langelier_without_softener": {
+    "value": 1.6999,
+    "unit": "",
+    "note": "Langelier index of the concentrate if the water were NOT softened",
+    "tag": "computed",
+    "source": "companion/design: ions / (1 - recovery); pH + log10 of the concentration factor (CO2 constant)",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_recovery": {
+    "value": 0.85,
+    "unit": "",
+    "note": "recovery of the second pass",
+    "tag": "assumed",
+    "source": "teaching assumption: very clean feed, no scaling",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_design_flux": {
+    "value": 25.0,
+    "unit": "L/(m2 h)",
+    "note": "mean flux of the second pass",
+    "tag": "assumed",
+    "source": "teaching assumption: clean feed allows more than the first pass; kept low to limit pressure",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_permeate_flow": {
+    "value": 1.55,
+    "unit": "m3/h",
+    "note": "permeate of one second-pass unit = supply flow of the dialysis loop",
+    "tag": "computed",
+    "source": "companion/design: loop flow rounded up to 0.05",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_elements": {
+    "value": 9,
+    "unit": "",
+    "note": "elements in one second-pass unit",
+    "tag": "computed",
+    "source": "companion/design: flow / flux / element area, rounded up to a multiple of 3",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_array": {
+    "value": [
+      2,
+      1
+    ],
+    "unit": "housings",
+    "note": "housings in stage 1 and stage 2 of the second pass",
+    "tag": "computed",
+    "source": "companion/design: two to one, or one to one below 9 elements",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_units": {
+    "value": 2,
+    "unit": "",
+    "note": "second-pass units: one duty, one standby",
+    "tag": "assumed",
+    "source": "teaching assumption: dialysis must not wait for a repair",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_run_profile": {
+    "value": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.25,
+      0.25
+    ],
+    "unit": "",
+    "note": "share of each hour in which the second pass runs",
+    "tag": "computed",
+    "source": "companion/design: assumed: all day 5 to 22 h, a quarter of the time at night",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_design_day": {
+    "value": 5.1287,
+    "unit": "m3/d",
+    "note": "second-pass concentrate, returned to the first-pass feed",
+    "tag": "computed",
+    "source": "companion/design: permeate x (1/recovery - 1) x running hours",
+    "retrieved": "2026-12-25"
+  },
+  "makeup_hourly_profile": {
+    "value": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0058774,
+      0.025273,
+      0.026903,
+      0.041105,
+      0.046672,
+      0.04949,
+      0.051095,
+      0.048044,
+      0.048232,
+      0.050615,
+      0.048991,
+      0.047835,
+      0.04949,
+      0.051095,
+      0.022922,
+      0.015983,
+      0.015983
+    ],
+    "unit": "m3/h",
+    "note": "permeate for the steam generators in each hour",
+    "tag": "computed",
+    "source": "companion/design: steam profile scaled to the day's make-up",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_loss_fraction": {
+    "value": 0.03,
+    "unit": "",
+    "note": "flushing, sampling and leaks of the permeate system",
+    "tag": "assumed",
+    "source": "teaching assumption: round value",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_hourly_demand": {
+    "value": [
+      0.070434,
+      0.070434,
+      0.070434,
+      0.070434,
+      0.070434,
+      0.28174,
+      1.099,
+      1.175,
+      1.2706,
+      1.3479,
+      1.1531,
+      1.4439,
+      1.4846,
+      1.4862,
+      1.4831,
+      1.1983,
+      1.4101,
+      1.3706,
+      1.2938,
+      1.2199,
+      0.93657,
+      0.41315,
+      0.11908,
+      0.086896
+    ],
+    "unit": "m3/h",
+    "note": "net draw from the permeate tank in each hour",
+    "tag": "computed",
+    "source": "companion/design: (make-up + rinse + dialysis draw + second-pass concentrate) x (1 + losses)",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_design_day": {
+    "value": 20.626,
+    "unit": "m3/d",
+    "note": "first-pass permeate of the design day",
+    "tag": "computed",
+    "source": "companion/design: sum of the hourly demand",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_run_hours": {
+    "value": 18.0,
+    "unit": "h/d",
+    "note": "running hours of one train on the design day",
+    "tag": "assumed",
+    "source": "teaching assumption: six hours for flushing, regeneration, cleaning, catching up",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_flow": {
+    "value": 1.2,
+    "unit": "m3/h",
+    "note": "permeate of ONE train; one train alone carries the design day",
+    "tag": "computed",
+    "source": "companion/design: permeate of the day / running hours, rounded up to 0.1",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_trains": {
+    "value": 2,
+    "unit": "",
+    "note": "equal trains; one runs, the other is standby, they change every day",
+    "tag": "assumed",
+    "source": "teaching assumption: one failure must not stop the hospital",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_design_flux": {
+    "value": 20.0,
+    "unit": "L/(m2 h)",
+    "note": "mean flux of the first pass",
+    "tag": "assumed",
+    "source": "teaching assumption: softened and filtered well water",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_area_needed": {
+    "value": 60.0,
+    "unit": "m2",
+    "note": "membrane area of one train",
+    "tag": "computed",
+    "source": "companion/design: permeate / flux",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_elements": {
+    "value": 9,
+    "unit": "",
+    "note": "elements in one train",
+    "tag": "computed",
+    "source": "companion/design: area / element area, rounded up to a multiple of 3",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_array": {
+    "value": [
+      2,
+      1
+    ],
+    "unit": "housings",
+    "note": "housings in stage 1 and stage 2",
+    "tag": "computed",
+    "source": "companion/design: two to one keeps the velocity up",
+    "retrieved": "2026-12-25"
+  },
+  "elements_per_housing": {
+    "value": 3,
+    "unit": "",
+    "note": "elements in one housing of the first pass",
+    "tag": "computed",
+    "source": "companion/design: elements / 3 housings",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_mean_flux": {
+    "value": 18.519,
+    "unit": "L/(m2 h)",
+    "note": "real mean flux",
+    "tag": "computed",
+    "source": "companion/design: permeate / installed area",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_flow": {
+    "value": 1.7143,
+    "unit": "m3/h",
+    "note": "feed of one train without internal recycle",
+    "tag": "computed",
+    "source": "companion/design: permeate / recovery",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_concentrate_flow": {
+    "value": 0.51429,
+    "unit": "m3/h",
+    "note": "concentrate to the drain",
+    "tag": "computed",
+    "source": "companion/design: feed - permeate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recycle_flow": {
+    "value": 0.18571,
+    "unit": "m3/h",
+    "note": "concentrate sent back to the pump suction",
+    "tag": "computed",
+    "source": "companion/design: 0.70 m3/h needed in the last housing - concentrate to the drain",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pump_flow": {
+    "value": 1.9,
+    "unit": "m3/h",
+    "note": "flow of the high-pressure pump",
+    "tag": "computed",
+    "source": "companion/design: feed + recycle",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_tds": {
+    "value": 875.43,
+    "unit": "mg/L",
+    "note": "dissolved solids at the first element (softened + second-pass concentrate + recycle)",
+    "tag": "computed",
+    "source": "companion/design: salt balance at the pump suction",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_winter": {
+    "value": 1.1837,
+    "unit": "MPa gauge",
+    "note": "feed pressure, winter, aged membranes",
+    "tag": "computed",
+    "source": "companion/design: element-by-element flux law solved for the permeate flow",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_summer": {
+    "value": 0.74058,
+    "unit": "MPa gauge",
+    "note": "feed pressure, summer, aged membranes",
+    "tag": "computed",
+    "source": "companion/design: the same at summer temperature",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pressure_drop": {
+    "value": 0.051714,
+    "unit": "MPa",
+    "note": "pressure drop feed to concentrate",
+    "tag": "computed",
+    "source": "companion/design: sum over the elements",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_flux_first_element": {
+    "value": 19.341,
+    "unit": "L/(m2 h)",
+    "note": "flux of the first element, winter",
+    "tag": "computed",
+    "source": "companion/design: flux law",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_flux_last_element": {
+    "value": 17.147,
+    "unit": "L/(m2 h)",
+    "note": "flux of the last element, winter",
+    "tag": "computed",
+    "source": "companion/design: flux law",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_tds": {
+    "value": 28.014,
+    "unit": "mg/L",
+    "note": "permeate salinity, summer (worst), aged membranes",
+    "tag": "computed",
+    "source": "companion/design: salt flux law, mixed over all elements",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_tds_winter": {
+    "value": 16.011,
+    "unit": "mg/L",
+    "note": "permeate salinity, winter",
+    "tag": "computed",
+    "source": "companion/design: the same at winter temperature",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_concentrate_tds": {
+    "value": 2348.7,
+    "unit": "mg/L",
+    "note": "dissolved solids of the concentrate",
+    "tag": "computed",
+    "source": "companion/design: salt balance",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_rejection_system": {
+    "value": 0.96087,
+    "unit": "",
+    "note": "salt rejection of the train, summer",
+    "tag": "computed",
+    "source": "companion/design: 1 - permeate / fresh feed salinity",
+    "retrieved": "2026-12-25"
+  },
+  "pump_suction_pressure": {
+    "value": 0.2,
+    "unit": "MPa gauge",
+    "note": "pressure before the high-pressure pump",
+    "tag": "assumed",
+    "source": "teaching assumption: from the booster pump after the filters",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pump_efficiency": {
+    "value": 0.5,
+    "unit": "",
+    "note": "pump x motor efficiency",
+    "tag": "assumed",
+    "source": "teaching assumption: small multistage pump",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pump_power": {
+    "value": 1.0383,
+    "unit": "kW",
+    "note": "electric power of the high-pressure pump, winter",
+    "tag": "computed",
+    "source": "companion/design: flow x pressure rise / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_specific_energy": {
+    "value": 0.86529,
+    "unit": "kWh/m3",
+    "note": "energy of the high-pressure pump per m3 of permeate, winter",
+    "tag": "computed",
+    "source": "companion/design: power / permeate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_run_hours_design_day": {
+    "value": 17.188,
+    "unit": "h/d",
+    "note": "real running hours of the duty train",
+    "tag": "computed",
+    "source": "companion/design: permeate of the day / train capacity",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_feed_flow": {
+    "value": 1.8235,
+    "unit": "m3/h",
+    "note": "feed of the second pass from the permeate tank",
+    "tag": "computed",
+    "source": "companion/design: permeate / recovery",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_recycle_flow": {
+    "value": 0.42647,
+    "unit": "m3/h",
+    "note": "internal recycle of the second pass",
+    "tag": "computed",
+    "source": "companion/design: 0.70 m3/h in the last housing - concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_feed_pressure_winter": {
+    "value": 1.4441,
+    "unit": "MPa gauge",
+    "note": "feed pressure, winter, with the loop pressure behind the membrane",
+    "tag": "computed",
+    "source": "companion/design: flux law",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_permeate_tds": {
+    "value": 1.5213,
+    "unit": "mg/L",
+    "note": "salinity of dialysis water, summer, by calculation only (CO2 not counted)",
+    "tag": "computed",
+    "source": "companion/design: salt flux law",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_tds": {
+    "value": 178.14,
+    "unit": "mg/L",
+    "note": "second-pass concentrate, cleaner than raw water",
+    "tag": "computed",
+    "source": "companion/design: salt balance",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_pump_power": {
+    "value": 1.8051,
+    "unit": "kW",
+    "note": "electric power of the second-pass pump, winter",
+    "tag": "computed",
+    "source": "companion/design: flow x pressure / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "tank_deficit_profile": {
+    "value": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.070595,
+      0.21849,
+      0.17161,
+      0.41548,
+      0.70006,
+      0.98629,
+      1.2694,
+      1.2677,
+      1.4778,
+      1.6484,
+      1.7423,
+      1.7622,
+      1.4987,
+      0.71189,
+      0.0,
+      0.0
+    ],
+    "unit": "m3",
+    "note": "water missing from a full tank at the end of each hour, one train running",
+    "tag": "computed",
+    "source": "companion/design: deficit + demand - permeate, never below zero",
+    "retrieved": "2026-12-25"
+  },
+  "tank_balancing_volume": {
+    "value": 1.7622,
+    "unit": "m3",
+    "note": "volume needed to follow the daily curve",
+    "tag": "computed",
+    "source": "companion/design: largest deficit of the hourly balance",
+    "retrieved": "2026-12-25"
+  },
+  "tank_reserve_hours": {
+    "value": 4.0,
+    "unit": "h",
+    "note": "time the tank must carry the hospital with no train running",
+    "tag": "assumed",
+    "source": "teaching assumption: one dialysis treatment; time to change trains",
+    "retrieved": "2026-12-25"
+  },
+  "tank_reserve_volume": {
+    "value": 5.8978,
+    "unit": "m3",
+    "note": "reserve at the busiest hours",
+    "tag": "computed",
+    "source": "companion/design: largest demand of the reserve hours",
+    "retrieved": "2026-12-25"
+  },
+  "tank_usable_fraction": {
+    "value": 0.85,
+    "unit": "",
+    "note": "usable / nominal volume",
+    "tag": "assumed",
+    "source": "teaching assumption: suction level and air space",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_volume": {
+    "value": 10.0,
+    "unit": "m3",
+    "note": "nominal volume, in two equal tanks",
+    "tag": "computed",
+    "source": "companion/design: (balancing + reserve) / usable fraction, rounded up to 1 m3",
+    "retrieved": "2026-12-25"
+  },
+  "tank_turnover_time": {
+    "value": 9.8906,
+    "unit": "h",
+    "note": "mean time water stays in the tanks",
+    "tag": "computed",
+    "source": "companion/design: usable volume / demand of the day",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_to_ro_design_day": {
+    "value": 24.337,
+    "unit": "m3/d",
+    "note": "softened water to the RO on the design day",
+    "tag": "computed",
+    "source": "companion/design: permeate / recovery - returned second-pass concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_concentrate_design_day": {
+    "value": 8.8396,
+    "unit": "m3/d",
+    "note": "concentrate to the drain on the design day",
+    "tag": "computed",
+    "source": "companion/design: feed - permeate",
+    "retrieved": "2026-12-25"
+  },
+  "washer_soft_water_per_unit": {
+    "value": 25.0,
+    "unit": "L/unit",
+    "note": "softened water for pre-rinse and washing of one unit",
+    "tag": "assumed",
+    "source": "teaching assumption: round value; final rinse is permeate",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_process_design_day": {
+    "value": 22.821,
+    "unit": "m3/d",
+    "note": "softened water for vacuum pumps, exhaust cooling and washers",
+    "tag": "computed",
+    "source": "companion/design: loads x water per cycle + units x washing water",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_design_day": {
+    "value": 47.157,
+    "unit": "m3/d",
+    "note": "all softened water",
+    "tag": "computed",
+    "source": "companion/design: to RO + process",
+    "retrieved": "2026-12-25"
+  },
+  "hardness_load_design_day": {
+    "value": 12.656,
+    "unit": "kg CaCO3/d",
+    "note": "hardness taken out in a day",
+    "tag": "computed",
+    "source": "companion/design: volume x hardness",
+    "retrieved": "2026-12-25"
+  },
+  "resin_working_capacity": {
+    "value": 50.0,
+    "unit": "g CaCO3/L",
+    "note": "hardness taken by 1 L of resin between regenerations",
+    "tag": "assumed",
+    "source": "teaching assumption: 1.0 eq/L, usual for moderate salt",
+    "retrieved": "2026-12-25"
+  },
+  "softener_resin_volume": {
+    "value": 300,
+    "unit": "L",
+    "note": "resin in one vessel; two vessels change over",
+    "tag": "computed",
+    "source": "companion/design: daily hardness / capacity, rounded up to 50 L: one regeneration a day",
+    "retrieved": "2026-12-25"
+  },
+  "softener_regenerations_design_day": {
+    "value": 0.84375,
+    "unit": "1/d",
+    "note": "regenerations on the design day",
+    "tag": "computed",
+    "source": "companion/design: hardness of the day / capacity of one vessel",
+    "retrieved": "2026-12-25"
+  },
+  "salt_per_litre_resin": {
+    "value": 0.12,
+    "unit": "kg/L",
+    "note": "salt for one regeneration of 1 L of resin",
+    "tag": "assumed",
+    "source": "teaching assumption: usual moderate dose",
+    "retrieved": "2026-12-25"
+  },
+  "softener_salt_design_day": {
+    "value": 30.375,
+    "unit": "kg/d",
+    "note": "salt on the design day",
+    "tag": "computed",
+    "source": "companion/design: resin litres regenerated x dose",
+    "retrieved": "2026-12-25"
+  },
+  "softener_waste_design_day": {
+    "value": 1.7719,
+    "unit": "m3/d",
+    "note": "waste brine and rinse water",
+    "tag": "computed",
+    "source": "companion/design: regenerated resin volume x 7 bed volumes (assumed)",
+    "retrieved": "2026-12-25"
+  },
+  "process_water_peak_factor": {
+    "value": 2.5,
+    "unit": "",
+    "note": "peak / mean flow of the softened process water in the working day",
+    "tag": "assumed",
+    "source": "teaching assumption: loads and washers overlap",
+    "retrieved": "2026-12-25"
+  },
+  "filter_design_flow": {
+    "value": 5.28,
+    "unit": "m3/h",
+    "note": "design flow of filter and softener",
+    "tag": "computed",
+    "source": "companion/design: feed of one train + process water / 16 h x peak factor",
+    "retrieved": "2026-12-25"
+  },
+  "filter_velocity": {
+    "value": 10.0,
+    "unit": "m/h",
+    "note": "velocity through the multimedia filter",
+    "tag": "assumed",
+    "source": "teaching assumption: usual 8 to 12",
+    "retrieved": "2026-12-25"
+  },
+  "filter_diameter": {
+    "value": 0.85,
+    "unit": "m",
+    "note": "diameter of the filter",
+    "tag": "computed",
+    "source": "companion/design: root(4 x flow / velocity / pi), rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "filter_backwash_design_day": {
+    "value": 3.3101,
+    "unit": "m3/d",
+    "note": "one backwash a day",
+    "tag": "computed",
+    "source": "companion/design: area x 35 m/h x 10 min (assumed)",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time": {
+    "value": 10.0,
+    "unit": "min",
+    "note": "empty-bed contact time of both carbon beds together",
+    "tag": "assumed",
+    "source": "teaching assumption: recalled guidance for dialysis water where chloramine is possible",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_volume_total": {
+    "value": 290,
+    "unit": "L",
+    "note": "carbon in two equal beds in series",
+    "tag": "computed",
+    "source": "companion/design: feed of one train x contact time",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_real": {
+    "value": 10.15,
+    "unit": "min",
+    "note": "contact time with the installed carbon",
+    "tag": "computed",
+    "source": "companion/design: carbon volume / feed of one train",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day": {
+    "value": 52.239,
+    "unit": "m3/d",
+    "note": "raw water for the whole plant on the design day",
+    "tag": "computed",
+    "source": "companion/design: softened water + brine and rinse + backwash",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_per_unit_of_permeate": {
+    "value": 1.5704,
+    "unit": "",
+    "note": "softened water per m3 of permeate used",
+    "tag": "computed",
+    "source": "companion/design: softened water to RO / (permeate - second-pass concentrate)",
+    "retrieved": "2026-12-25"
+  },
+  "common_cause_fraction": {
+    "value": 0.05,
+    "unit": "",
+    "note": "share of the failures that stop all equal units together",
+    "tag": "assumed",
+    "source": "teaching assumption: usual teaching value of the beta-factor model",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_mtbf": {
+    "value": 1500.0,
+    "unit": "h",
+    "note": "mean time between failures: sterilizer",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching value, to be replaced by records",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_mttr": {
+    "value": 24.0,
+    "unit": "h",
+    "note": "mean time to repair: sterilizer",
+    "tag": "assumed",
+    "source": "teaching assumption: spare parts at hand; days if they must be imported",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_group_availability": {
+    "value": 0.99704,
+    "unit": "",
+    "note": "availability of the group: at least 4 of 5 work",
+    "tag": "computed",
+    "source": "companion/design: binomial sum of independent failures and a common-cause share",
+    "retrieved": "2026-12-25"
+  },
+  "generator_mtbf": {
+    "value": 4000.0,
+    "unit": "h",
+    "note": "mean time between failures: steam generator",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching value, to be replaced by records",
+    "retrieved": "2026-12-25"
+  },
+  "generator_mttr": {
+    "value": 24.0,
+    "unit": "h",
+    "note": "mean time to repair: steam generator",
+    "tag": "assumed",
+    "source": "teaching assumption: spare parts at hand; days if they must be imported",
+    "retrieved": "2026-12-25"
+  },
+  "generator_group_availability": {
+    "value": 0.99961,
+    "unit": "",
+    "note": "availability of the group: at least 2 of 3 work",
+    "tag": "computed",
+    "source": "companion/design: binomial sum of independent failures and a common-cause share",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_mtbf": {
+    "value": 2500.0,
+    "unit": "h",
+    "note": "mean time between failures: first-pass RO train",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching value, to be replaced by records",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_mttr": {
+    "value": 24.0,
+    "unit": "h",
+    "note": "mean time to repair: first-pass RO train",
+    "tag": "assumed",
+    "source": "teaching assumption: spare parts at hand; days if they must be imported",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_group_availability": {
+    "value": 0.99944,
+    "unit": "",
+    "note": "availability of the group: at least 1 of 2 work",
+    "tag": "computed",
+    "source": "companion/design: binomial sum of independent failures and a common-cause share",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_mtbf": {
+    "value": 3000.0,
+    "unit": "h",
+    "note": "mean time between failures: second-pass unit",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching value, to be replaced by records",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_mttr": {
+    "value": 24.0,
+    "unit": "h",
+    "note": "mean time to repair: second-pass unit",
+    "tag": "assumed",
+    "source": "teaching assumption: spare parts at hand; days if they must be imported",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_group_availability": {
+    "value": 0.99955,
+    "unit": "",
+    "note": "availability of the group: at least 1 of 2 work",
+    "tag": "computed",
+    "source": "companion/design: binomial sum of independent failures and a common-cause share",
+    "retrieved": "2026-12-25"
+  },
+  "pretreatment_mtbf": {
+    "value": 6000.0,
+    "unit": "h",
+    "note": "mean time between failures: filter, softener and carbon (single line)",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching value, to be replaced by records",
+    "retrieved": "2026-12-25"
+  },
+  "pretreatment_mttr": {
+    "value": 8.0,
+    "unit": "h",
+    "note": "mean time to repair: filter, softener and carbon (single line)",
+    "tag": "assumed",
+    "source": "teaching assumption: spare parts at hand; days if they must be imported",
+    "retrieved": "2026-12-25"
+  },
+  "pretreatment_group_availability": {
+    "value": 0.99867,
+    "unit": "",
+    "note": "availability of the group: at least 1 of 1 work",
+    "tag": "computed",
+    "source": "companion/design: binomial sum of independent failures and a common-cause share",
+    "retrieved": "2026-12-25"
+  },
+  "power_mtbf": {
+    "value": 500.0,
+    "unit": "h",
+    "note": "mean time between failures: power after generator start (grid + diesel set)",
+    "tag": "assumed",
+    "source": "teaching assumption: teaching value, to be replaced by records",
+    "retrieved": "2026-12-25"
+  },
+  "power_mttr": {
+    "value": 0.05,
+    "unit": "h",
+    "note": "mean time to repair: power after generator start (grid + diesel set)",
+    "tag": "assumed",
+    "source": "teaching assumption: spare parts at hand; days if they must be imported",
+    "retrieved": "2026-12-25"
+  },
+  "power_group_availability": {
+    "value": 0.9999,
+    "unit": "",
+    "note": "availability of the group: at least 1 of 1 work",
+    "tag": "computed",
+    "source": "companion/design: binomial sum of independent failures and a common-cause share",
+    "retrieved": "2026-12-25"
+  },
+  "sterile_service_availability": {
+    "value": 0.99467,
+    "unit": "",
+    "note": "all duty sterilizers with steam, water and power; tank reserve not credited",
+    "tag": "computed",
+    "source": "companion/design: product of the groups in series",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_water_availability": {
+    "value": 0.99756,
+    "unit": "",
+    "note": "dialysis water; tank reserve not credited",
+    "tag": "computed",
+    "source": "companion/design: product of the groups in series",
+    "retrieved": "2026-12-25"
+  },
+  "mean_to_design_day_ratio": {
+    "value": 0.72727,
+    "unit": "",
+    "note": "mean day of the design year / design day",
+    "tag": "computed",
+    "source": "companion/design: units per day / units of the design day; used for steam, water and power",
+    "retrieved": "2026-12-25"
+  },
+  "water_plant_energy_design_day": {
+    "value": 66.968,
+    "unit": "kWh/d",
+    "note": "electric energy of both passes and of the rinse loop",
+    "tag": "computed",
+    "source": "companion/design: power x running hours, winter",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_design_day": {
+    "value": 762.09,
+    "unit": "kWh/d",
+    "note": "electric energy of the design day",
+    "tag": "computed",
+    "source": "companion/design: steam + water plant + vacuum pumps and controls",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_per_year": {
+    "value": 193990.0,
+    "unit": "kWh/a",
+    "note": "electric energy of the design year",
+    "tag": "computed",
+    "source": "companion/design: design day x mean ratio x working days",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_per_year": {
+    "value": 13297.0,
+    "unit": "m3/a",
+    "note": "raw water of the design year",
+    "tag": "computed",
+    "source": "companion/design: design day x mean ratio x working days",
+    "retrieved": "2026-12-25"
+  },
+  "salt_per_year": {
+    "value": 7731.8,
+    "unit": "kg/a",
+    "note": "softener salt of the design year",
+    "tag": "computed",
+    "source": "companion/design: design day x mean ratio x working days",
+    "retrieved": "2026-12-25"
+  },
+  "electricity_price": {
+    "value": 0.1,
+    "unit": "USD/kWh",
+    "note": "electricity, grid and diesel mixed",
+    "tag": "assumed",
+    "source": "teaching assumption: ILLUSTRATIVE; prices change",
+    "retrieved": "2026-12-25"
+  },
+  "water_price": {
+    "value": 0.5,
+    "unit": "USD/m3",
+    "note": "raw water and drain",
+    "tag": "assumed",
+    "source": "teaching assumption: ILLUSTRATIVE",
+    "retrieved": "2026-12-25"
+  },
+  "salt_price": {
+    "value": 0.25,
+    "unit": "USD/kg",
+    "note": "softener salt",
+    "tag": "assumed",
+    "source": "teaching assumption: ILLUSTRATIVE",
+    "retrieved": "2026-12-25"
+  },
+  "investment_cost": {
+    "value": 900000.0,
+    "unit": "USD",
+    "note": "sterilizers, steam and water plant installed",
+    "tag": "assumed",
+    "source": "teaching assumption: ILLUSTRATIVE round value, no quotation",
+    "retrieved": "2026-12-25"
+  },
+  "maintenance_cost_fraction": {
+    "value": 0.05,
+    "unit": "1/a",
+    "note": "yearly maintenance / investment",
+    "tag": "assumed",
+    "source": "teaching assumption: ILLUSTRATIVE",
+    "retrieved": "2026-12-25"
+  },
+  "discount_rate": {
+    "value": 0.08,
+    "unit": "1/a",
+    "note": "real discount rate",
+    "tag": "assumed",
+    "source": "teaching assumption: ILLUSTRATIVE",
+    "retrieved": "2026-12-25"
+  },
+  "running_cost_per_year": {
+    "value": 72980.0,
+    "unit": "USD/a",
+    "note": "energy, water, salt, maintenance; no wages",
+    "tag": "computed",
+    "source": "companion/design: sum of quantity x price + maintenance share x investment",
+    "retrieved": "2026-12-25"
+  },
+  "present_worth_factor": {
+    "value": 9.8181,
+    "unit": "a",
+    "note": "present worth of 1 USD a year over the design life",
+    "tag": "computed",
+    "source": "companion/design: (1 - (1 + i)^-n) / i",
+    "retrieved": "2026-12-25"
+  },
+  "life_cycle_cost": {
+    "value": 1616500.0,
+    "unit": "USD",
+    "note": "investment + present worth of the running cost",
+    "tag": "computed",
+    "source": "companion/design: investment + factor x yearly cost",
+    "retrieved": "2026-12-25"
+  },
+  "steam_cost_per_unit": {
+    "value": 0.1613,
+    "unit": "USD/unit",
+    "note": "electricity for steam of one unit",
+    "tag": "computed",
+    "source": "companion/design: steam energy / units x price",
+    "retrieved": "2026-12-25"
+  },
+  "elective_cases_per_room_low": {
+    "value": 3.0,
+    "unit": "cases/(room d)",
+    "note": "operations in one elective room in a working day (low demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_case_low": {
+    "value": 2.0,
+    "unit": "units/case",
+    "note": "steam-sterilized units per operation (one unit = 30 x 30 x 60 cm, 54 L) (low demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_day_low": {
+    "value": 154.0,
+    "unit": "units/d",
+    "note": "units of a mean working day, today (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: surgery + wards + other",
+    "retrieved": "2026-12-25"
+  },
+  "units_design_day_low": {
+    "value": 215.19,
+    "unit": "units/d",
+    "note": "DESIGN DAY: peak day with emergency reserve (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: peak day x (1 + reserve)",
+    "retrieved": "2026-12-25"
+  },
+  "load_steel_per_unit_low": {
+    "value": 4.0,
+    "unit": "kg/unit",
+    "note": "instruments and trays in one unit (low demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: mean set; heaviest sets in the high case",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_cycle_low": {
+    "value": 12.332,
+    "unit": "kg",
+    "note": "all steam of one cycle, jacket included (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: chamber steam + jacket flow x occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_design_day_low": {
+    "value": 32,
+    "unit": "1/d",
+    "note": "loads of the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: units of the design day / units per load, rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_duty_low": {
+    "value": 3,
+    "unit": "",
+    "note": "sterilizers needed on the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: loads / loads per sterilizer, rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_total_low": {
+    "value": 4,
+    "unit": "",
+    "note": "sterilizers installed (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: duty + standby",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_quarter_hour_low": {
+    "value": 48.123,
+    "unit": "kg/h",
+    "note": "highest 15-minute mean (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: moving mean of the minute series",
+    "retrieved": "2026-12-25"
+  },
+  "generator_capacity_low": {
+    "value": 30,
+    "unit": "kg/h",
+    "note": "capacity of one generator (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: quarter-hour peak x margin / duty number, rounded up to 10",
+    "retrieved": "2026-12-25"
+  },
+  "steam_design_day_low": {
+    "value": 490.74,
+    "unit": "kg/d",
+    "note": "steam produced on the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: sum of the minute series + line condensate x hot hours",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_stations_low": {
+    "value": 18,
+    "unit": "stations",
+    "note": "dialysis places (low demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_water_design_day_low": {
+    "value": 5.04,
+    "unit": "m3/d",
+    "note": "water used by dialysis on the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: treatments x water per treatment",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_design_day_low": {
+    "value": 10.828,
+    "unit": "m3/d",
+    "note": "first-pass permeate of the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: sum of the hourly demand",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_flow_low": {
+    "value": 0.7,
+    "unit": "m3/h",
+    "note": "permeate of ONE train; one train alone carries the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: permeate of the day / running hours, rounded up to 0.1",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_elements_low": {
+    "value": 6,
+    "unit": "",
+    "note": "elements in one train (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: area / element area, rounded up to a multiple of 3",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_volume_low": {
+    "value": 7.0,
+    "unit": "m3",
+    "note": "nominal volume, in two equal tanks (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: (balancing + reserve) / usable fraction, rounded up to 1 m3",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day_low": {
+    "value": 28.449,
+    "unit": "m3/d",
+    "note": "raw water for the whole plant on the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: softened water + brine and rinse + backwash",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_design_day_low": {
+    "value": 480.71,
+    "unit": "kWh/d",
+    "note": "electric energy of the design day (low demand case)",
+    "tag": "computed",
+    "source": "companion/design: steam + water plant + vacuum pumps and controls",
+    "retrieved": "2026-12-25"
+  },
+  "elective_cases_per_room_high": {
+    "value": 5.0,
+    "unit": "cases/(room d)",
+    "note": "operations in one elective room in a working day (high demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_case_high": {
+    "value": 3.0,
+    "unit": "units/case",
+    "note": "steam-sterilized units per operation (one unit = 30 x 30 x 60 cm, 54 L) (high demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "units_per_day_high": {
+    "value": 306.0,
+    "unit": "units/d",
+    "note": "units of a mean working day, today (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: surgery + wards + other",
+    "retrieved": "2026-12-25"
+  },
+  "units_design_day_high": {
+    "value": 610.69,
+    "unit": "units/d",
+    "note": "DESIGN DAY: peak day with emergency reserve (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: peak day x (1 + reserve)",
+    "retrieved": "2026-12-25"
+  },
+  "load_steel_per_unit_high": {
+    "value": 12.0,
+    "unit": "kg/unit",
+    "note": "instruments and trays in one unit (high demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: mean set; heaviest sets in the high case",
+    "retrieved": "2026-12-25"
+  },
+  "steam_per_cycle_high": {
+    "value": 14.275,
+    "unit": "kg",
+    "note": "all steam of one cycle, jacket included (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: chamber steam + jacket flow x occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_design_day_high": {
+    "value": 90,
+    "unit": "1/d",
+    "note": "loads of the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: units of the design day / units per load, rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_duty_high": {
+    "value": 7,
+    "unit": "",
+    "note": "sterilizers needed on the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: loads / loads per sterilizer, rounded up",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizers_total_high": {
+    "value": 8,
+    "unit": "",
+    "note": "sterilizers installed (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: duty + standby",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_quarter_hour_high": {
+    "value": 101.91,
+    "unit": "kg/h",
+    "note": "highest 15-minute mean (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: moving mean of the minute series",
+    "retrieved": "2026-12-25"
+  },
+  "generator_capacity_high": {
+    "value": 70,
+    "unit": "kg/h",
+    "note": "capacity of one generator (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: quarter-hour peak x margin / duty number, rounded up to 10",
+    "retrieved": "2026-12-25"
+  },
+  "steam_design_day_high": {
+    "value": 1448.0,
+    "unit": "kg/d",
+    "note": "steam produced on the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: sum of the minute series + line condensate x hot hours",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_stations_high": {
+    "value": 30,
+    "unit": "stations",
+    "note": "dialysis places (high demand case)",
+    "tag": "assumed",
+    "source": "teaching assumption: low / expected / high band for sensitivity",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_water_design_day_high": {
+    "value": 12.6,
+    "unit": "m3/d",
+    "note": "water used by dialysis on the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: treatments x water per treatment",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_design_day_high": {
+    "value": 30.134,
+    "unit": "m3/d",
+    "note": "first-pass permeate of the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: sum of the hourly demand",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_flow_high": {
+    "value": 1.7,
+    "unit": "m3/h",
+    "note": "permeate of ONE train; one train alone carries the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: permeate of the day / running hours, rounded up to 0.1",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_elements_high": {
+    "value": 12,
+    "unit": "",
+    "note": "elements in one train (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: area / element area, rounded up to a multiple of 3",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_volume_high": {
+    "value": 16.0,
+    "unit": "m3",
+    "note": "nominal volume, in two equal tanks (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: (balancing + reserve) / usable fraction, rounded up to 1 m3",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day_high": {
+    "value": 83.777,
+    "unit": "m3/d",
+    "note": "raw water for the whole plant on the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: softened water + brine and rinse + backwash",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_design_day_high": {
+    "value": 1332.9,
+    "unit": "kWh/d",
+    "note": "electric energy of the design day (high demand case)",
+    "tag": "computed",
+    "source": "companion/design: steam + water plant + vacuum pumps and controls",
+    "retrieved": "2026-12-25"
+  },
+  "site_elevation_kabul": {
+    "value": 1791.0,
+    "unit": "m",
+    "note": "elevation of the site (Kabul)",
+    "tag": "document",
+    "source": "data/constants.yml, elevation of the city",
+    "retrieved": "2026-12-25"
+  },
+  "atmospheric_pressure_kabul": {
+    "value": 81.58,
+    "unit": "kPa",
+    "note": "absolute atmospheric pressure at the site (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: standard-atmosphere formula with the elevation",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_temperature_winter_kabul": {
+    "value": 8.0,
+    "unit": "C",
+    "note": "coldest feed water (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: well water cooled in tanks and pipes in winter",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_temperature_summer_kabul": {
+    "value": 22.0,
+    "unit": "C",
+    "note": "warmest feed water (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: well water warmed in roof or yard tanks",
+    "retrieved": "2026-12-25"
+  },
+  "raw_calcium_kabul": {
+    "value": 90.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: calcium (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_magnesium_kabul": {
+    "value": 62.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: magnesium (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_sodium_kabul": {
+    "value": 78.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: sodium (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_potassium_kabul": {
+    "value": 6.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: potassium (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_bicarbonate_kabul": {
+    "value": 470.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: bicarbonate (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_sulfate_kabul": {
+    "value": 115.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: sulfate (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_nitrate_kabul": {
+    "value": 32.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: nitrate (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: Mg-(Ca,Na)-HCO3 type, as a search summary says of the lower Kabul basin (paper not opened)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_silica_kabul": {
+    "value": 28.0,
+    "unit": "mg/L",
+    "note": "ILLUSTRATIVE well water: silica as SiO2 (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: usual range of groundwater from alluvial basins",
+    "retrieved": "2026-12-25"
+  },
+  "raw_ph_kabul": {
+    "value": 7.5,
+    "unit": "",
+    "note": "ILLUSTRATIVE well water: pH at 25 C (Kabul)",
+    "tag": "assumed",
+    "source": "teaching assumption: usual for bicarbonate water",
+    "retrieved": "2026-12-25"
+  },
+  "raw_cation_charge_kabul": {
+    "value": 13.139,
+    "unit": "meq/L",
+    "note": "sum of cation charges (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: sum of concentration / molar mass x charge",
+    "retrieved": "2026-12-25"
+  },
+  "raw_anion_charge_kabul": {
+    "value": 13.122,
+    "unit": "meq/L",
+    "note": "sum of anion charges (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: sum of concentration / molar mass x charge",
+    "retrieved": "2026-12-25"
+  },
+  "raw_charge_balance_error_kabul": {
+    "value": 0.067137,
+    "unit": "%",
+    "note": "error of the charge balance (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: 100 x (cations - anions) / (cations + anions)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_hardness_kabul": {
+    "value": 480.07,
+    "unit": "mg/L as CaCO3",
+    "note": "total hardness (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: 100.087 x (Ca / 40.078 + Mg / 24.305)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_alkalinity_kabul": {
+    "value": 385.45,
+    "unit": "mg/L as CaCO3",
+    "note": "alkalinity (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: bicarbonate x 50.04 / 61.017",
+    "retrieved": "2026-12-25"
+  },
+  "raw_tds_kabul": {
+    "value": 969.5,
+    "unit": "mg/L",
+    "note": "dissolved solids: sum of all ions and silica (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: sum of the analysis, bicarbonate counted as itself",
+    "retrieved": "2026-12-25"
+  },
+  "raw_conductivity_kabul": {
+    "value": 1134.4,
+    "unit": "uS/cm",
+    "note": "estimated conductivity at 25 C (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: sum of limiting ion conductivities x ionic-strength correction",
+    "retrieved": "2026-12-25"
+  },
+  "raw_osmotic_pressure_kabul": {
+    "value": 0.048827,
+    "unit": "MPa",
+    "note": "osmotic pressure of raw water at 25 C (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: osmotic coefficient x R x T x total mol/m3",
+    "retrieved": "2026-12-25"
+  },
+  "raw_carbon_dioxide_kabul": {
+    "value": 23.999,
+    "unit": "mg/L",
+    "note": "dissolved CO2, which passes the first membrane (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: bicarbonate (mmol/L) x 10^(6.35 - pH) x 44.01",
+    "retrieved": "2026-12-25"
+  },
+  "raw_langelier_index_kabul": {
+    "value": 0.45356,
+    "unit": "",
+    "note": "Langelier index of raw water at 25 C (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: pH - saturation pH (short formula)",
+    "retrieved": "2026-12-25"
+  },
+  "exposure_pressure_gauge_kabul": {
+    "value": 222.62,
+    "unit": "kPa gauge",
+    "note": "what a gauge shows at 134 C at the site (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: saturation pressure - atmospheric pressure",
+    "retrieved": "2026-12-25"
+  },
+  "door_load_operating_kabul": {
+    "value": 174.84,
+    "unit": "kN",
+    "note": "force on one door at 134 C (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: operating gauge pressure x area inside the gasket",
+    "retrieved": "2026-12-25"
+  },
+  "vacuum_pump_capacity_needed_kabul": {
+    "value": 48.205,
+    "unit": "m3/h",
+    "note": "suction volume flow for the first evacuation (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: volume x ln(atmosphere / low pressure) / time",
+    "retrieved": "2026-12-25"
+  },
+  "exhaust_cooling_water_per_cycle_kabul": {
+    "value": 89.624,
+    "unit": "L",
+    "note": "water to condense exhaust and cool drains (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: heat above the drain limit / (4.186 x warming of the water), summer",
+    "retrieved": "2026-12-25"
+  },
+  "soft_water_per_cycle_kabul": {
+    "value": 242.12,
+    "unit": "L",
+    "note": "softened water of one cycle (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: seal water + cooling water",
+    "retrieved": "2026-12-25"
+  },
+  "blowdown_fraction_kabul": {
+    "value": 0.039625,
+    "unit": "",
+    "note": "blowdown / steam (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: feed TDS / (limit - feed TDS), never below 0.02",
+    "retrieved": "2026-12-25"
+  },
+  "feed_water_tds_kabul": {
+    "value": 19.058,
+    "unit": "mg/L",
+    "note": "dissolved solids of the generator feed (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: permeate TDS x make-up share",
+    "retrieved": "2026-12-25"
+  },
+  "blowdown_design_day_kabul": {
+    "value": 31.276,
+    "unit": "kg/d",
+    "note": "blowdown water (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: blowdown fraction x steam",
+    "retrieved": "2026-12-25"
+  },
+  "water_boiling_temperature_kabul": {
+    "value": 94.013,
+    "unit": "C",
+    "note": "boiling point of water at the site (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: steam tables at atmospheric pressure",
+    "retrieved": "2026-12-25"
+  },
+  "softened_tds_kabul": {
+    "value": 1037.3,
+    "unit": "mg/L",
+    "note": "dissolved solids of softened water (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: raw water with Ca and Mg replaced by the same charge of Na",
+    "retrieved": "2026-12-25"
+  },
+  "softened_osmotic_pressure_kabul": {
+    "value": 0.060005,
+    "unit": "MPa",
+    "note": "osmotic pressure of softened water at 25 C (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: as for raw water",
+    "retrieved": "2026-12-25"
+  },
+  "silica_solubility_winter_kabul": {
+    "value": 83.17,
+    "unit": "mg/L",
+    "note": "solubility of amorphous silica at the winter temperature (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: 10^(4.52 - 731/T)",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recovery_limit_kabul": {
+    "value": 0.62967,
+    "unit": "",
+    "note": "highest recovery without silica scale in winter (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: 1 - polarisation x feed silica / solubility",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recovery_kabul": {
+    "value": 0.6,
+    "unit": "",
+    "note": "design recovery of the first pass (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: limit rounded down to 0.05",
+    "retrieved": "2026-12-25"
+  },
+  "concentrate_silica_kabul": {
+    "value": 70.0,
+    "unit": "mg/L",
+    "note": "silica in the concentrate (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: feed silica / (1 - recovery)",
+    "retrieved": "2026-12-25"
+  },
+  "concentrate_langelier_without_softener_kabul": {
+    "value": 1.6076,
+    "unit": "",
+    "note": "Langelier index of the concentrate if the water were NOT softened (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: ions / (1 - recovery); pH + log10 of the concentration factor (CO2 constant)",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_flow_kabul": {
+    "value": 2.0,
+    "unit": "m3/h",
+    "note": "feed of one train without internal recycle (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: permeate / recovery",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_concentrate_flow_kabul": {
+    "value": 0.8,
+    "unit": "m3/h",
+    "note": "concentrate to the drain (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: feed - permeate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recycle_flow_kabul": {
+    "value": 0.0,
+    "unit": "m3/h",
+    "note": "concentrate sent back to the pump suction (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: 0.70 m3/h needed in the last housing - concentrate to the drain",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pump_flow_kabul": {
+    "value": 2.0,
+    "unit": "m3/h",
+    "note": "flow of the high-pressure pump (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: feed + recycle",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_tds_kabul": {
+    "value": 905.83,
+    "unit": "mg/L",
+    "note": "dissolved solids at the first element (softened + second-pass concentrate + recycle) (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: salt balance at the pump suction",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_winter_kabul": {
+    "value": 1.2658,
+    "unit": "MPa gauge",
+    "note": "feed pressure, winter, aged membranes (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: element-by-element flux law solved for the permeate flow",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_summer_kabul": {
+    "value": 0.82475,
+    "unit": "MPa gauge",
+    "note": "feed pressure, summer, aged membranes (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: the same at summer temperature",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pressure_drop_kabul": {
+    "value": 0.060184,
+    "unit": "MPa",
+    "note": "pressure drop feed to concentrate (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: sum over the elements",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_tds_kabul": {
+    "value": 24.408,
+    "unit": "mg/L",
+    "note": "permeate salinity, summer (worst), aged membranes (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: salt flux law, mixed over all elements",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_tds_winter_kabul": {
+    "value": 14.71,
+    "unit": "mg/L",
+    "note": "permeate salinity, winter (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: the same at winter temperature",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_concentrate_tds_kabul": {
+    "value": 2242.5,
+    "unit": "mg/L",
+    "note": "dissolved solids of the concentrate (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: salt balance",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_rejection_system_kabul": {
+    "value": 0.97305,
+    "unit": "",
+    "note": "salt rejection of the train, summer (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: 1 - permeate / fresh feed salinity",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pump_power_kabul": {
+    "value": 1.1843,
+    "unit": "kW",
+    "note": "electric power of the high-pressure pump, winter (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: flow x pressure rise / efficiency",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_specific_energy_kabul": {
+    "value": 0.98688,
+    "unit": "kWh/m3",
+    "note": "energy of the high-pressure pump per m3 of permeate, winter (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: power / permeate",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_permeate_tds_kabul": {
+    "value": 1.1668,
+    "unit": "mg/L",
+    "note": "salinity of dialysis water, summer, by calculation only (CO2 not counted) (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: salt flux law",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_tds_kabul": {
+    "value": 156.11,
+    "unit": "mg/L",
+    "note": "second-pass concentrate, cleaner than raw water (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: salt balance",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_to_ro_design_day_kabul": {
+    "value": 29.239,
+    "unit": "m3/d",
+    "note": "softened water to the RO on the design day (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: permeate / recovery - returned second-pass concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_concentrate_design_day_kabul": {
+    "value": 13.747,
+    "unit": "m3/d",
+    "note": "concentrate to the drain on the design day (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: feed - permeate",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_process_design_day_kabul": {
+    "value": 22.251,
+    "unit": "m3/d",
+    "note": "softened water for vacuum pumps, exhaust cooling and washers (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: loads x water per cycle + units x washing water",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_design_day_kabul": {
+    "value": 51.491,
+    "unit": "m3/d",
+    "note": "all softened water (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: to RO + process",
+    "retrieved": "2026-12-25"
+  },
+  "hardness_load_design_day_kabul": {
+    "value": 24.719,
+    "unit": "kg CaCO3/d",
+    "note": "hardness taken out in a day (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: volume x hardness",
+    "retrieved": "2026-12-25"
+  },
+  "softener_regenerations_design_day_kabul": {
+    "value": 1.6479,
+    "unit": "1/d",
+    "note": "regenerations on the design day (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: hardness of the day / capacity of one vessel",
+    "retrieved": "2026-12-25"
+  },
+  "softener_salt_design_day_kabul": {
+    "value": 59.326,
+    "unit": "kg/d",
+    "note": "salt on the design day (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: resin litres regenerated x dose",
+    "retrieved": "2026-12-25"
+  },
+  "softener_waste_design_day_kabul": {
+    "value": 3.4607,
+    "unit": "m3/d",
+    "note": "waste brine and rinse water (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: regenerated resin volume x 7 bed volumes (assumed)",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_real_kabul": {
+    "value": 8.7,
+    "unit": "min",
+    "note": "contact time with the installed carbon (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: carbon volume / feed of one train",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day_kabul": {
+    "value": 58.261,
+    "unit": "m3/d",
+    "note": "raw water for the whole plant on the design day (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: softened water + brine and rinse + backwash",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_per_unit_of_permeate_kabul": {
+    "value": 1.8874,
+    "unit": "",
+    "note": "softened water per m3 of permeate used (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: softened water to RO / (permeate - second-pass concentrate)",
+    "retrieved": "2026-12-25"
+  },
+  "water_plant_energy_design_day_kabul": {
+    "value": 69.463,
+    "unit": "kWh/d",
+    "note": "electric energy of both passes and of the rinse loop (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: power x running hours, winter",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_per_year_kabul": {
+    "value": 14830.0,
+    "unit": "m3/a",
+    "note": "raw water of the design year (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: design day x mean ratio x working days",
+    "retrieved": "2026-12-25"
+  },
+  "salt_per_year_kabul": {
+    "value": 15101.0,
+    "unit": "kg/a",
+    "note": "softener salt of the design year (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: design day x mean ratio x working days",
+    "retrieved": "2026-12-25"
+  },
+  "running_cost_per_year_kabul": {
+    "value": 75630.0,
+    "unit": "USD/a",
+    "note": "energy, water, salt, maintenance; no wages (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: sum of quantity x price + maintenance share x investment",
+    "retrieved": "2026-12-25"
+  },
+  "life_cycle_cost_kabul": {
+    "value": 1642500.0,
+    "unit": "USD",
+    "note": "investment + present worth of the running cost (Kabul)",
+    "tag": "computed",
+    "source": "companion/design: investment + factor x yearly cost",
+    "retrieved": "2026-12-25"
+  }
+}

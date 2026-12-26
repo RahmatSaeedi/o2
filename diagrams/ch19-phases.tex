@@ -1,0 +1,26 @@
+% Chapter 19, lesson a: pressure and temperatures of one cycle. Data: companion/ch19/ch19_profile.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, name=p, width=140mm, height=62mm, xmin=0, xmax=46, ymin=0, ymax=350,
+      xtick={0,4,8,12,17,21,24,44,46}, xticklabels={,,,,,,,,}, ytick={10,90.75,150,304.2}, yticklabels={10,91,150,304},
+      ylabel={فشار مطلق ($\mathrm{kPa}$)}]
+    \addplot[s1] table[col sep=comma, x=t, y=p] {data/ch19-pressure.csv};
+    \draw[cRule, line width=0.4pt] (axis cs:12,0)--(axis cs:12,345) (axis cs:17,0)--(axis cs:17,345)
+      (axis cs:21,0)--(axis cs:21,345) (axis cs:24,0)--(axis cs:24,345) (axis cs:44,0)--(axis cs:44,345);
+    \node[anchor=south] at (axis cs:6,330) {آماده‌سازی};
+    \node[anchor=south] at (axis cs:14.5,330) {گرم کردن};
+    \node[anchor=south] at (axis cs:19,330) {تماس};
+    \node[anchor=south] at (axis cs:22.5,352) {تخلیه بخار};
+    \node[anchor=south] at (axis cs:34,330) {خشک کردن};
+    \node[anchor=south] at (axis cs:45.6,350) {ورود هوا};
+  \end{axis}
+  \begin{axis}[bookplot, at={(p.below south west)}, anchor=above north west, yshift=-2mm, width=140mm, height=48mm, xmin=0, xmax=46,
+      ymin=0, ymax=145, xtick={0,4,8,12,17,21,24,44,46}, ytick={22,85,108,134},
+      xlabel={زمان از بسته شدن در (دقیقه)}, ylabel={دما ($^\circ\mathrm{C}$)}]
+    \addplot[s2] table[col sep=comma, x=t, y=T] {data/ch19-load.csv};
+    \node[anchor=west] at (axis cs:22.5,120) {میانگین دمای محموله};
+    \draw[cInkB, line width=0.4pt] (axis cs:22.3,120)--(axis cs:16,122);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

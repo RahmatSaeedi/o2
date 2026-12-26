@@ -1,0 +1,21 @@
+allowed outside pressure of the wall for inside pressure (1.464 mm): 0.01061
+    MPa
+collapse of that wall 0.0318 MPa; long tube 7 mm 0.1555 MPa
+3 mm plate, corroded 2 mm: collapse 0.0695 MPa
+3 mm plate, new: collapse 0.1922 MPa
+wall against buckling 6.2631 mm; required 7.2631; plate 8 mm; corroded 7; Do
+    966
+t/Do 0.007246; ^2.5 4.4699e-06; L/Do 1.3975; correction 0.0383; lobes 4.73
+collapse 7 mm: 1.5888 MPa; /3 = 0.52959; continuous rule 1.5442; ratio to long
+    tube 10.2
+lobe by lobe: 1.6387 MPa with 5 lobes
+stress at collapse 109.6 MPa; slenderness 129.4, limit 156.5; with yielding
+    98.7 MPa -> 1.4303 MPa, /3 = 0.4768
+with a yield stress of 131 MPa: 1.3314 MPa, /3 = 0.4438
+two-term sum of the derivation at d = 959, n = 4, 5, 6: 1.876, 1.594, 1.998
+NASA factor 0.75: 1.1916 MPa; /3 = 0.3972; /1.5 = 0.7944; real margin over
+    0.4013: 2.97
+E 190 GPa instead of 186: 0.5410 MPa
+1 stiffening ring(s): wall 4.700 mm, with allowance 5.700, plate 6
+2 stiffening ring(s): wall 3.965 mm, with allowance 4.965, plate 5
+twice the length: allowed 0.2611 MPa; 6 mm plate (5 corroded): 0.2288 MPa

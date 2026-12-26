@@ -1,0 +1,20 @@
+% Chapter 42: control chart of the leak rate
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=132mm, height=72mm, xmin=0, xmax=52, ymin=0, ymax=0.145,
+      xtick={0,10,20,30,40,50}, ytick={0,0.03,0.06,0.09,0.12}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={روز}, ylabel={آهنگ نشت (کیلوپاسکال بر دقیقه)}]
+    \addplot[s5, domain=0:51, samples=2] {0.13};
+    \addplot[sLimit, domain=0:51, samples=2] {0.0575};
+    \addplot[sLimit, domain=0:51, samples=2] {0.0269};
+    \addplot[color=cInkB, line width=0.5pt, domain=0:51, samples=2] {0.0422};
+    \addplot[color=c1, mark=*, mark size=1.3pt, line width=0.5pt] table[col sep=comma, x=day, y=rate] {data/ch42-leak.csv};
+    \node[anchor=south west] at (axis cs:1,0.131) {حد پذیرش آزمون};
+    \node[anchor=south west, note] at (axis cs:1,0.0585) {حد بالای نمودار کنترل};
+    \node[anchor=north west, note] at (axis cs:1,0.026) {حد پایین نمودار کنترل};
+    \draw[flow] (axis cs:37,0.095) -- (axis cs:37,0.0635);
+    \node[anchor=south, align=center] at (axis cs:35,0.095) {روز ۳۷: نخستین نقطه\\بیرون از حد بالا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

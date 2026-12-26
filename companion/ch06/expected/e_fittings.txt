@@ -1,0 +1,14 @@
+35 mm at 6 m3/h: f 0.0307, u2/2g 0.1530 m, dynamic pressure 1498 Pa
+  8 elbows: L/d 240, K 7.36, loss 1.13 m
+  2 gate valves: L/d 20, K 0.61, loss 0.09 m
+  check valve: L/d 100, K 3.07, loss 0.47 m
+  entrance and exit: K 1.5, loss 0.23 m
+  fittings 1.92 m, pipe 10.72 m, together 12.64, with lift 24.64
+  fittings as length 12.6 m; all K 12.54
+  globe valve L/d 400: K 12.3, 1.88 m; 75 % open gate L/d 35, 25 % open L/d
+      900: K 27.6, 4.22 m
+expansion 35 to 52 mm: K 0.299, loss 0.0458 m; pressure recovery ideal
+      0.1216, real 0.0758
+Kv constant 0.039986 (d in mm)
+  globe valve, K 12.3: Kv 14.0; dp at 6 m3/h 18.4 kPa
+  control valve Kv 10 at 6 m3/h: 35.9 kPa = 3.67 m

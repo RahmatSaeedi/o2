@@ -1,0 +1,16 @@
+% Chapter 26, lesson b: share of saturated water that turns into vapour when it falls to the pressure of the site.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=66mm, xmin=0, xmax=1020, ymin=0, ymax=18,
+      xtick={0,200,400,600,800,1000}, ytick={0,4,8,12,16},
+      xlabel={فشار مطلق پیش از تله ($\mathrm{kPa}$)}, ylabel={درصد جرم آب که بخار می‌شود}]
+    \addplot[s1] table[col sep=comma, x=p, y=x] {data/ch26-flash.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(304.2,6.95) (800,13.91)};
+    \node[anchor=north west] at (axis cs:310,6.8) {ژاکت: ۷ درصد};
+    \node[anchor=north west] at (axis cs:805,13.6) {خط اصلی: ۱۴ درصد};
+    \draw[sLimit] (axis cs:90.75,0)--(axis cs:90.75,15);
+    \node[anchor=south, text=cInkB] at (axis cs:140,15.2) {فشار جو هرات};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

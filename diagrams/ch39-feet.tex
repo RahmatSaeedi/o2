@@ -1,0 +1,26 @@
+% Chapter 39: four feet seen from above, and the force of each pair against the gap
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=86mm, height=62mm, xmin=0, xmax=1.25, ymin=0, ymax=11,
+    xlabel={گودی زیر پایه ۱، \mbox{$\delta$} (میلی‌متر)}, ylabel={نیروی یک پایه (کیلونیوتن)},
+    xtick={0,0.25,0.5,0.75,1.0,1.25}]
+    \addplot[s2] table[col sep=comma, x=gap, y=high] {data/ch39-gap.csv};
+    \addplot[s1] table[col sep=comma, x=gap, y=low] {data/ch39-gap.csv};
+    \node[anchor=south east, font=\footnotesize] at (axis cs:0.62,7.9) {پایه‌های ۲ و ۴};
+    \node[anchor=north east, font=\footnotesize] at (axis cs:0.55,2.0) {پایه‌های ۱ و ۳};
+    \draw[sLimit] (axis cs:0.94,0)--(axis cs:0.94,9.4);
+    \node[anchor=south, font=\footnotesize] at (axis cs:1.05,9.5) {\mbox{$W/2$}};
+    \node[anchor=west, font=\footnotesize, inner sep=1pt] at (axis cs:0.02,6.3) {\mbox{$W/4$}};
+  \end{axis}
+  \begin{scope}[shift={(104mm,6mm)}]
+    \draw[draw=cInkB, line width=1pt, fill=cFill] (0,0) rectangle (34mm,24mm);
+    \draw[dashed, draw=c2, line width=0.8pt] (0,0)--(34mm,24mm);
+    \draw[densely dotted, draw=c1, line width=0.9pt] (34mm,0)--(0,24mm);
+    \foreach \x/\y/\n/\c in {34/0/1/c1, 34/24/2/c2, 0/24/3/c1, 0/0/4/c2}
+      \node[circle, draw=\c, fill=white, line width=1pt, inner sep=1.4pt] at (\x mm,\y mm) {$\n$};
+    \node[note, anchor=south] at (17mm,28mm) {شاسی از بالا};
+    \node[note, anchor=north] at (28mm,-4mm) {کف زیر پایه ۱\\پایین‌تر است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

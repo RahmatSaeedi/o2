@@ -1,0 +1,30 @@
+% Chapter 13, lesson c: profiles across the active layer (schematic, not to scale). Feed on the right.
+\input{_preamble}
+\begin{document}
+\newcommand{\rowbox}[3]{% y, label, content
+  \fill[c1!7] (76mm,#1) rectangle (112mm,#1+17mm);
+  \fill[c3!14] (40mm,#1) rectangle (76mm,#1+17mm);
+  \fill[c1!3] (4mm,#1) rectangle (40mm,#1+17mm);
+  \draw[cRule] (4mm,#1)--(112mm,#1);
+  \node[anchor=west, align=right, text=cInk] at (114mm,#1+9mm) {#2};}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \rowbox{66mm}{فشار}{}
+  \rowbox{44mm}{پتانسیل\\شیمیایی آب}{}
+  \rowbox{22mm}{غلظت آب\\درون غشا}{}
+  \rowbox{0mm}{غلظت نمک}{}
+  \draw[c4, line width=1.4pt] (112mm,80mm)--(40mm,80mm)--(40mm,69mm)--(4mm,69mm);
+  \draw[cInk, line width=1.4pt] (112mm,58mm)--(76mm,58mm)--(40mm,47mm)--(4mm,47mm);
+  \draw[c1, line width=1.4pt] (76mm,35mm)--(40mm,28mm);
+  \draw[c2, line width=1.4pt] (112mm,14mm)--(76mm,14mm);
+  \draw[c2, line width=1.4pt] (76mm,7mm)--(40mm,1.2mm);
+  \draw[c2, line width=1.4pt] (40mm,2.4mm)--(4mm,2.4mm);
+  \foreach \x in {40,76} \draw[c3!60!black, line width=0.7pt] (\x mm,-2mm)--(\x mm,86mm);
+  \node at (94mm,90mm) {خوراک}; \node at (58mm,90mm) {لایه فعال}; \node at (22mm,90mm) {تراوه};
+  \node[text=cInkB] at (94mm,76.6mm) {$P_f$}; \node[text=cInkB] at (22mm,72mm) {$P_p$};
+  \node[text=cInkB] at (94mm,10.5mm) {$c_f$}; \node[text=cInkB] at (22mm,5.8mm) {$c_p$};
+  \draw[flow, draw=c1, line width=1.3pt] (72mm,-8mm)--(44mm,-8mm);
+  \node[anchor=west] at (74mm,-8mm) {آب و اندکی نمک};
+  \draw[dimline] (40mm,85mm)--(76mm,85mm);
+  \node[text=cInkB, fill=white, inner sep=0.8pt] at (58mm,85mm) {$\ell$};
+\end{tikzpicture}}
+\end{document}

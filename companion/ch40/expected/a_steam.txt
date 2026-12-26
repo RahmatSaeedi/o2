@@ -1,0 +1,68 @@
+h0 721.02  h_steam 2747.8  h_feed 377.0  diff 2370.8 kJ/kg
+Q one generator 26.34 kW; h at 650 kPa 684.22
+allowed shortage, 2 generators 4.66 kg, 1 generator 2.33 kg
+K main 4.122, K branch 0.826 kPa2/(kg/h)2
+
+case              gen  low kPa  t min  flow  wanted  short  pulse  below at
+one alone           2    739.2    4.0   152     152   1.80   1.50  -
+every 14 min        2    724.4   18.0   207     207   2.26   1.50  -
+every 14, empty     2    758.8   18.0   161     161   1.21   1.50  -
+every 10 min        2    693.8   18.0   207     207   3.22   1.50  -
+together            2    432.3   28.4   339     576  13.18   3.70  3.83
+together, 3 gen     3    526.9   19.5   339     576  13.72   3.08  4.97
+two together        2    619.6   17.1   293     293   5.70   1.62  3.92
+every 14, 1 gen     1    408.6   62.7   183     207   7.15   7.70  3.75
+every 10, 1 gen     1    408.4   49.9   207     285   7.15   9.80  3.75
+
+hand: one alone: 739.2 kPa
+hand: every 14 min: 724.4 kPa
+hand: every 10 min: 693.8 kPa
+every 10 min, feed valve shut during the shortage: 719.2 kPa
+together, feed valve shut during the shortage: 448.6 kPa
+one sterilizer on one generator: 547.1 kPa, shortage 4.18 kg
+together: below 650 kPa for 31.9 min
+most flow of the main from 800 kPa: 335 kg/h
+most flow of the main from 694 kPa: 272 kg/h
+most flow of the main from 650 kPa: 244 kg/h
+velocity in the main at 207 kg/h: 34.7 m/s
+  at 694 kPa 39.7, at 552 kPa 49.3 m/s
+every 14 min, minute 16.98: 765 kPa, 207 kg/h, main start 36.2, end 42.9 m/s
+    (640 kPa)
+lowest pressure before the last reducing valve, every 14 min: 626 kPa
+lowest pressure before the last reducing valve, every 10 min: 541 kPa
+lowest pressure before the last reducing valve, together: 400 kPa
+power cut of 10 min: 740 kPa, 780 again after 1.0 min
+floor by hand, together: 432 kPa; 3 generators 469 kPa
+one generator, first pulse alone: 622 kPa
+three generators, every 14 min: 771 kPa; one lost at the worst minute (0.0):
+    724 kPa
+two generators, one cycle, one lost at the worst minute (0.0): 547 kPa
+four cycles until minute 17: 47.7 kg; 3 generators make 29.0, store 7.0 kg
+spacing min, lowest kPa, shortage kg
+    0    432.3   13.18  peak 339
+    1    432.2   13.18  peak 293
+    2    432.5   13.17  peak 230
+    3    433.3   13.13  peak 230
+    4    437.1   12.96  peak 280
+    5    457.3   12.05  peak 285
+    6    486.7   10.78  peak 207
+    7    520.1    9.41  peak 207
+    8    553.7    8.10  peak 202
+    9    615.7    5.84  peak 207
+   10    693.8    3.22  peak 207
+   11    695.5    3.17  peak 207
+   12    695.5    3.17  peak 207
+   13    695.5    3.17  peak 207
+   14    724.4    2.26  peak 207
+   15    739.2    1.80  peak 152
+   16    739.2    1.80  peak 152
+   17    739.2    1.80  peak 152
+   18    739.2    1.80  peak 152
+   19    739.2    1.80  peak 152
+   20    739.2    1.80  peak 152
+
+admissions, full 3.536 1.949 1.249 4.552  sum 11.29
+admissions, empty 2.538 1.509 1.055 4.046  sum 9.15
+metal of one sterilizer 816 kg, heat 45.7 MJ, steam 21.7 kg
+steam to warm main and branches 3.38 kg
+one cold generator to 800 kPa: 60 min; four sterilizers: 67 min more

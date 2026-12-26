@@ -1,0 +1,26 @@
+% Chapter 45, map: the question each lesson adds. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=29mm, minimum height=14mm}]
+  \node[blk]  (a) at (132mm,0) {فهرست تجهیزات\\هرات};
+  \node[blkA] (b) at (99mm,0)  {زنجیره آب};
+  \node[blkA] (c) at (66mm,0)  {موازنه در\\مرز سامانه};
+  \node[blkA] (d) at (33mm,0)  {موازنه بخار\\و انرژی};
+  \node[blkA] (e) at (0,0)     {حالت‌های کاری\\حساب‌نشده};
+  \node[blkB] (f) at (0,-24mm)    {حاشیه هر\\دستگاه};
+  \node[blkB] (g) at (33mm,-24mm) {تغییر\\یک‌به‌یک};
+  \node[blkB] (h) at (66mm,-24mm) {همه ورودی‌ها\\با هم};
+  \node[blkC] (i) at (99mm,-24mm) {ارتفاع کابل};
+  \node[blkC] (j) at (132mm,-24mm){آب کابل};
+  \node[blkD] (k) at (132mm,-48mm){داده‌های لازم\\از محل};
+  \node[blkD] (l) at (99mm,-48mm){برگه بازبینی و\\دفتر ریسک};
+  \node[blkD] (m) at (66mm,-48mm){سفارش برای\\کابل};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+  \draw[flow] (j)--(k); \draw[flow] (k)--(l); \draw[flow] (l)--(m);
+  \node[note, anchor=east] at (47mm,-41mm) {\textcolor{c1}{\rule{3mm}{3mm}}\ آیا محاسبه درست است؟};
+  \node[note, anchor=east] at (47mm,-46.5mm) {\textcolor{c2}{\rule{3mm}{3mm}}\ اگر فرض‌ها تغییر کنند؟};
+  \node[note, anchor=east] at (47mm,-52mm) {\textcolor{c3}{\rule{3mm}{3mm}}\ اگر محل تغییر کند؟};
+  \node[note, anchor=east] at (47mm,-57.5mm) {\textcolor{c4}{\rule{3mm}{3mm}}\ پیش از سفارش چه لازم است؟};
+\end{tikzpicture}}
+\end{document}

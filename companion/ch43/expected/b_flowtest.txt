@@ -1,0 +1,16 @@
+chamber kPa   P1    P2 (strainer)   P3    P2 (valve fault) = P1
+     10     796.1     126.6      96.6
+    150     796.1     180.5     163.4
+    250     796.1     268.6     257.9
+    304     796.1     319.6     310.7
+critical flux at 796 kPa 1156 kg/(m2 s) at ratio 0.577; hole 3.31 mm
+open share of the pipe area 0.0216
+ratio 0.70: exact 0.960, ellipse 0.957
+ratio 0.80: exact 0.857, ellipse 0.850
+ratio 0.90: exact 0.655, ellipse 0.646
+ratio 0.95: exact 0.480, ellipse 0.472
+trial P3 155: flow 21.0
+trial P3 160: flow 29.6
+trial P3 163.4: flow 34.2
+trial P3 170: flow 41.6
+reducing valve: ratio 0.905 psi 0.631; line loss 3.9 kPa

@@ -1,0 +1,15 @@
+states 13, inputs 17: cases 1703936 = 13 x 2^17
+broken rules, our program: 0; supplier's program: 0
+our first version: old rules 0; with the rule about the other door 126976
+ours: 2000 histories, 983 with a dip, passed 1017, passed with a broken
+    holding time 0; stopped although 240 s would follow 6
+supplier: 2000 histories, 983 with a dip, passed 2000, passed with a broken
+    holding time 977; stopped although 240 s would follow 0
+normal cycle: ready lock evacuate pulse evacuate pulse evacuate pulse heat
+    hold exhaust down dry air passed ready
+evacuation with 60 m3/h: first 2.11 min, later 2.59 min
+later evacuation with the needed 50.652 m3/h: 3.07 min; for 2.5 min 62.2 m3/h
+time limit 3.5 min: pump may fall to 44.4 m3/h = 74 % of 60
+revised pump 80 m3/h: later evacuation 1.94 min (constant suction); same least
+    suction = 56 % of it
+cost of one failed cycle: 12.817 kg steam, 46.0 min

@@ -1,0 +1,119 @@
+<!-- Written by companion/appI/appI_tables.py. Do not edit. -->
+
+| کمیت و نام آن در برنامه | مقدار | برچسب | منبع |
+|:-------------------------------------|:---------------------------------|:--------|:----------------------|
+| ثابت گاز `gas_constant` | $8.31446\ \mathrm{J/(mol\,K)}$ | محاسبه | تعریف یکاها |
+| شتاب گرانش استاندارد `standard_gravity` | $9.80665\ \mathrm{m/s^2}$ | فرض | از حافظه یا انتخاب |
+| ثابت استفان و بولتزمن `stefan_boltzmann_constant` | $5.67037\times10^{-8}\ \mathrm{W/(m^2\,K^4)}$ | محاسبه | تعریف یکاها |
+| ثابت فاراده `faraday_constant` | $96\,485\ \mathrm{C/mol}$ | محاسبه | تعریف یکاها |
+| جرم مولی آب `molar_mass_water` | $18.0153\ \mathrm{g/mol}$ | فرض | از حافظه یا انتخاب |
+| جرم مولی هوای خشک `molar_mass_dry_air` | $28.9644\ \mathrm{g/mol}$ | سند | [[@ussa1976]]{.ltr} |
+| جرم مولی نمک طعام `molar_mass_sodium_chloride` | $58.44\ \mathrm{g/mol}$ | فرض | از حافظه یا انتخاب |
+| فشار جو استاندارد در سطح دریا `standard_atmosphere_pressure` | $101.325\ \mathrm{kPa}$ | سند | [[@ussa1976]]{.ltr} |
+| دمای جو استاندارد در سطح دریا `standard_atmosphere_` `\newline{}`{=latex}`<br/>`{=html} `temperature` | $288.15\ \mathrm{K}$ | سند | [[@ussa1976]]{.ltr} |
+| آهنگ کاهش دما با ارتفاع `standard_atmosphere_lapse_rate` | $0.0065\ \mathrm{K/m}$ | سند | [[@ussa1976]]{.ltr} |
+| ارتفاع شهر هرات `elevation_herat` | $920\ \mathrm{m}$ | سند | ویکی‌پدیا، منبع دست دوم |
+| ارتفاع شهر کابل `elevation_kabul` | $1791\ \mathrm{m}$ | سند | ویکی‌پدیا، منبع دست دوم |
+
+: ثابت‌ها: ثابت‌های عمومی و محل {#tbl-app-i-const1}
+
+| کمیت و نام آن در برنامه | مقدار | برچسب | منبع |
+|:-------------------------------------|:---------------------------------|:--------|:----------------------|
+| دمای مبنای زمان معادل `lethality_reference_` `\newline{}`{=latex}`<br/>`{=html} `temperature` | $121.1\ \mathrm{^\circ C}$ | سند | [[@shtm2010part5]]{.ltr} |
+| مقدار [z]{.ltr} در تعریف زمان معادل `lethality_reference_z_value` | $10\ \mathrm{^\circ C}$ | سند | [[@shtm2010part5]]{.ltr} |
+| زمان کاهش ده‌دهی هاگ مثال‌ها `teaching_spore_d_value_121_1` | $1.5\ \mathrm{min}$ | فرض | از حافظه یا انتخاب |
+| کوتاه‌ترین تماس در ۱۳۲ درجه، پیش‌خلأ `cdc_wrapped_132_time` | $4\ \mathrm{min}$ | سند | [[@cdc2008steam]]{.ltr} |
+| کوتاه‌ترین تماس در ۱۲۱ درجه، جابه‌جایی گرانشی `cdc_wrapped_121_time` | $30\ \mathrm{min}$ | سند | [[@cdc2008steam]]{.ltr} |
+| کمترین کسر خشکی بخار `cdc_dryness_fraction_min` | ۰٫۹۷ | سند | [[@cdc2008steam]]{.ltr} |
+| حد گاز چگالش‌ناپذیر بخار: حجم گاز در ۱۰۰ میلی‌لیتر آب چگالیده `steam_ncg_limit_ml_per_100ml` | ۳٫۵ میلی‌لیتر | سند | [[@htm0101c]]{.ltr} |
+| حد افزایش فشار در ۱۰ دقیقه آزمون نشت `leak_test_limit_10min` | $1.3\ \mathrm{kPa}$ | سند | [[@shtm0101c]]{.ltr} |
+| حد کاهش دما در مرکز بسته آزمون `test_pack_temperature_limit` | $2\ \mathrm{K}$ | سند | [[@htm0101c]]{.ltr} |
+| جرم بسته آزمون `test_pack_mass` | $7\ \mathrm{kg}$ | سند | [[@shtm0101c]]{.ltr} |
+| حجم بسته آزمون `test_pack_volume` | $0.0165\ \mathrm{m^3}$ | سند | [[@shtm0101c]]{.ltr} |
+| بلندترین زمان تعادل، تا ۸۰۰ لیتر `equilibration_time_small_` `\newline{}`{=latex}`<br/>`{=html} `chamber` | $15\ \mathrm{s}$ | سند | [[@shtm0101c]]{.ltr} |
+| ضریب $A$ در رابطه پخش بخار آب در هوا، $PD=AT^{s}$، با [atm]{.ltr}، [cm2/s]{.ltr} و کلوین `diffusivity_water_air_` `\newline{}`{=latex}`<br/>`{=html} `coefficient` | $1.87\times10^{-6}$ | سند | [[@marrero1972]]{.ltr} |
+| نمای $s$ در همان رابطه `diffusivity_water_air_exponent` | ۲٫۰۷۲ | سند | [[@marrero1972]]{.ltr} |
+| ضریب خطی دماسنج پلاتینی `pt100_coefficient_a` | $0.0039083\ \mathrm{1/^\circ C}$ | سند | [[@ti_rtd]]{.ltr} |
+| ضریب درجه دوم همان دماسنج `pt100_coefficient_b` | $-5.775\times10^{-7}\ \mathrm{1/(^\circ C)^2}$ | سند | [[@ti_rtd]]{.ltr} |
+
+: ثابت‌ها: استریل‌سازی و بخار {#tbl-app-i-const2}
+
+| کمیت و نام آن در برنامه | مقدار | برچسب | منبع |
+|:-------------------------------------|:---------------------------------|:--------|:----------------------|
+| چگالی فولاد ۳۰۴ `stainless_304_density` | $8000\ \mathrm{kg/m^3}$ | سند | [[@lienhard2024]]{.ltr} |
+| رسانندگی گرمایی فولاد ۳۰۴ `stainless_304_conductivity` | $15\ \mathrm{W/(m\,K)}$ | سند | [[@lienhard2024]]{.ltr} |
+| ظرفیت گرمایی ویژه فولاد ۳۰۴ `stainless_304_heat_capacity` | $470\ \mathrm{J/(kg\,K)}$ | سند | [[@nist304]]{.ltr} |
+| چگالی فولاد [304L]{.ltr} `density_steel_304l` | $7900\ \mathrm{kg/m^3}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| چگالی فولاد [316L]{.ltr} در ۳۰۰ کلوین `density_316l_300k` | $7954\ \mathrm{kg/m^3}$ | سند | [[@anl7555]]{.ltr} |
+| مدول یانگ فولاد [304L]{.ltr} و [316L]{.ltr} `youngs_modulus_austenitic_` `\newline{}`{=latex}`<br/>`{=html} `steel` | $200\ \mathrm{GPa}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| مدول یانگ فولاد کربنی `youngs_modulus_carbon_steel` | $210\ \mathrm{GPa}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| ضریب انبساط فولاد [304L]{.ltr} و [316L]{.ltr}، تا ۱۰۰ درجه `thermal_expansion_austenitic_` `\newline{}`{=latex}`<br/>`{=html} `steel` | $1.6\times10^{-5}\ \mathrm{1/K}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| ضریب انبساط فولاد آستنیتی، تا ۵۰۰ درجه `thermal_expansion_austenitic_` `\newline{}`{=latex}`<br/>`{=html} `steel_to_500c` | $1.76\times10^{-5}\ \mathrm{1/K}$ | سند | [[@imoa2020]]{.ltr} |
+| ضریب انبساط فولاد کربنی `thermal_expansion_carbon_steel` | $1.2\times10^{-5}\ \mathrm{1/K}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| کمترین تنش تسلیم قراردادی [304L]{.ltr} `proof_strength_304l_en` | $200\ \mathrm{MPa}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| همان برای [316L]{.ltr}، استاندارد اروپا `proof_strength_316l_en` | $220\ \mathrm{MPa}$ | سند | [[@outokumpu_grades]]{.ltr} |
+| همان برای [316L]{.ltr}، راهنمای دیگر `proof_strength_316l_minimum` | $170\ \mathrm{MPa}$ | سند | [[@imoa2020]]{.ltr} |
+| رسانندگی میانگین [316L]{.ltr} تا ذوب `mean_thermal_conductivity_` `\newline{}`{=latex}`<br/>`{=html} `316l_to_melting` | $24.96\ \mathrm{W/(m\,K)}$ | سند | [[@anl7555]]{.ltr} |
+| ظرفیت گرمایی میانگین [316L]{.ltr} تا ذوب `mean_heat_capacity_316l_to_` `\newline{}`{=latex}`<br/>`{=html} `melting` | $592\ \mathrm{J/(kg\,K)}$ | سند | [[@anl7555]]{.ltr} |
+| گرمای لازم تا ذوب کامل [316L]{.ltr} `enthalpy_of_molten_316l` | $1\,097\,000\ \mathrm{J/kg}$ | سند | [[@anl7555]]{.ltr} |
+| دمای ذوب [316L]{.ltr} `melting_temperature_316l` | $1700\ \mathrm{K}$ | سند | [[@anl7555]]{.ltr} |
+| بازده قوس جوشکاری تیگ `arc_efficiency_gtaw` | ۰٫۷۷ | سند | [[@stenbacka2013]]{.ltr} |
+| ضریب تضعیف جرمی آهن در ۱۰۰ کیلوالکترون‌ولت `mass_attenuation_iron_100kev` | $0.3717\ \mathrm{cm^2/g}$ | سند | [[@nist_xray]]{.ltr} |
+| راهنمای کلرید برای ۳۰۴، آب سرد `chloride_guide_304_cold_water` | $200\ \mathrm{mg/L}$ | سند | [[@ign42502]]{.ltr} |
+| راهنمای کلرید برای ۳۱۶، آب سرد `chloride_guide_316_cold_water` | $1000\ \mathrm{mg/L}$ | سند | [[@ign42502]]{.ltr} |
+| راهنمای محافظه‌کارانه کلرید برای ۳۰۴ `chloride_conservative_304` | $50\ \mathrm{mg/L}$ | سند | [[@ign42502]]{.ltr} |
+| راهنمای محافظه‌کارانه کلرید برای ۳۱۶ `chloride_conservative_316` | $250\ \mathrm{mg/L}$ | سند | [[@ign42502]]{.ltr} |
+| چگالی پلاستیک [PEEK]{.ltr} `peek_density` | $1310\ \mathrm{kg/m^3}$ | سند | [[@smithspeek2023]]{.ltr} |
+| رسانندگی گرمایی [PEEK]{.ltr} `peek_conductivity` | $0.25\ \mathrm{W/(m\,K)}$ | سند | [[@smithspeek2023]]{.ltr} |
+| ظرفیت گرمایی ویژه [PEEK]{.ltr} `peek_heat_capacity` | $1340\ \mathrm{J/(kg\,K)}$ | سند | [[@smithspeek2023]]{.ltr} |
+| رسانندگی پشم سنگ در ۵۰ درجه `stone_wool_conductivity_50C` | $0.04\ \mathrm{W/(m\,K)}$ | سند | [[@rockwool2018]]{.ltr} |
+| رسانندگی پشم سنگ در ۱۰۰ درجه `stone_wool_conductivity_100C` | $0.046\ \mathrm{W/(m\,K)}$ | سند | [[@rockwool2018]]{.ltr} |
+| رسانندگی پشم سنگ در ۱۵۰ درجه `stone_wool_conductivity_150C` | $0.053\ \mathrm{W/(m\,K)}$ | سند | [[@rockwool2018]]{.ltr} |
+| رسانایی تماسی فولاد با فولاد `stainless_contact_conductance` | $3000\ \mathrm{W/(m^2\,K)}$ | سند | [[@lienhard2024]]{.ltr} |
+| گسیلندگی فولاد صیقلی `emittance_stainless_polished` | ۰٫۱۲ | سند | [[@lienhard2024]]{.ltr} |
+| گسیلندگی رنگ سفید `emittance_white_paint` | ۰٫۹۳ | سند | [[@lienhard2024]]{.ltr} |
+| رسانندگی گرمایی رشته پنبه `cotton_fibre_conductivity_dry` | $0.045\ \mathrm{W/(m\,K)}$ | فرض | [[@angelotti2024]]{.ltr} |
+| ظرفیت گرمایی ویژه پنبه `cotton_heat_capacity` | $1300\ \mathrm{J/(kg\,K)}$ | فرض | از حافظه یا انتخاب |
+| همان، بر حسب کیلوژول `heat_capacity_cotton_dry` | $1.3\ \mathrm{kJ/(kg\,K)}$ | فرض | از حافظه یا انتخاب |
+| چگالی رشته پنبه `density_cotton_fibre` | $1520\ \mathrm{kg/m^3}$ | فرض | از حافظه یا انتخاب |
+
+: ثابت‌ها: مواد و گرما {#tbl-app-i-const3}
+
+| کمیت و نام آن در برنامه | مقدار | برچسب | منبع |
+|:-------------------------------------|:---------------------------------|:--------|:----------------------|
+| تراوه المان [BW30-400]{.ltr} در آزمون سازنده `bw30_test_permeate_flow` | $40\ \mathrm{m^3/d}$ | سند | [[@bw30400_2020]]{.ltr} |
+| سطح فعال همان المان `bw30_active_area` | $37\ \mathrm{m^2}$ | سند | [[@bw30400_2020]]{.ltr} |
+| فشار خوراک همان آزمون، نسبی `bw30_test_pressure` | $1.55\ \mathrm{MPa}$ | سند | [[@bw30400_2020]]{.ltr} |
+| نمک خوراک همان آزمون `bw30_test_feed_nacl` | $2\ \mathrm{g/L}$ | سند | [[@bw30400_2020]]{.ltr} |
+| بازیابی همان آزمون `bw30_test_recovery` | ۰٫۱۵ | سند | [[@bw30400_2020]]{.ltr} |
+| پس‌زنی نمک همان آزمون `bw30_salt_rejection` | ۰٫۹۹۵ | سند | [[@bw30400_2020]]{.ltr} |
+| ثابت ضریب تصحیح دما، بالای ۲۵ درجه `filmtec_tcf_above_25c` | $2640\ \mathrm{K}$ | سند | [[@filmtec2009]]{.ltr} |
+| ثابت ضریب تصحیح دما، زیر ۲۵ درجه `filmtec_tcf_below_25c` | $3020\ \mathrm{K}$ | سند | [[@filmtec2009]]{.ltr} |
+| نسبت تراوایی نمک، ۳۰ به ۵ درجه `salt_permeability_ratio_5_to_` `\newline{}`{=latex}`<br/>`{=html} `30c` | ۴٫۰۶ | سند | [[@an2023]]{.ltr} |
+| نسبت تراوایی آب، ۳۰ به ۵ درجه `water_permeability_ratio_5_to_` `\newline{}`{=latex}`<br/>`{=html} `30c` | ۲٫۶۲ | سند | [[@an2023]]{.ltr} |
+| حد آلومینیم در آب دیالیز `dialysis_water_aluminium_limit` | $0.01\ \mathrm{mg/L}$ | سند | [[@ukkidney2016water]]{.ltr} |
+| حد کلر کل در آب دیالیز `dialysis_water_total_chlorine_` `\newline{}`{=latex}`<br/>`{=html} `limit` | $0.1\ \mathrm{mg/L}$ | سند | [[@ukkidney2016water]]{.ltr} |
+| حد باکتری در آب دیالیز `dialysis_water_bacteria_limit` | $100\ \mathrm{CFU/mL}$ | سند | [[@ukkidney2016water]]{.ltr} |
+| حد اندوتوکسین در آب دیالیز `dialysis_water_endotoxin_limit` | $0.25\ \mathrm{EU/mL}$ | سند | [[@ukkidney2016water]]{.ltr} |
+| آستانه تب‌زایی، به صورت آهنگ `endotoxin_threshold_dose` | $5\ \mathrm{EU/(kg\,h)}$ | سند | [[@fda_endotoxin]]{.ltr} |
+
+: ثابت‌ها: غشا و آب {#tbl-app-i-const4}
+
+| کمیت و نام آن در برنامه | مقدار | برچسب | منبع |
+|:-------------------------------------|:---------------------------------|:--------|:----------------------|
+| حجم استریل‌کننده برای هر عمل `planning_chamber_volume_per_` `\newline{}`{=latex}`<br/>`{=html} `case` | ۰٫۰۶۵ متر مکعب | سند | [[@shpn13]]{.ltr} |
+| حجم استریل‌کننده برای هر تخت در هفته `planning_chamber_volume_per_` `\newline{}`{=latex}`<br/>`{=html} `bed_week` | ۰٫۰۱ متر مکعب | سند | [[@shpn13]]{.ltr} |
+| کار بسته‌بندی برای هر عمل `planning_pack_hours_per_case` | ۱ ساعت | سند | [[@shpn13]]{.ltr} |
+| کار بسته‌بندی برای هر تخت در هفته `planning_pack_hours_per_bed_` `\newline{}`{=latex}`<br/>`{=html} `week` | ۰٫۱ ساعت | سند | [[@shpn13]]{.ltr} |
+| ضریب بهره‌برداری میز بسته‌بندی `planning_workstation_use` | ۰٫۸۵ | سند | [[@shpn13]]{.ltr} |
+| ضریب پر شدن در مثال همان راهنما `planning_chamber_filling` | ۰٫۵ | سند | [[@shpn13]]{.ltr} |
+| سینی در هفته، یک بیمارستان هلندی `dutch_hospital_trays_per_week` | ۱۷۷۱ سینی در هفته | داده | [[@bos2026]]{.ltr} |
+| چرخه در هفته، همان بیمارستان `dutch_hospital_sterilizer_` `\newline{}`{=latex}`<br/>`{=html} `cycles_per_week` | ۹۹٫۷۹ چرخه در هفته | داده | [[@bos2026]]{.ltr} |
+| تعداد تخت همان بیمارستان `dutch_hospital_beds` | ۵۰۰ | سند | [[@bos2026]]{.ltr} |
+| موجودی سینی همان بیمارستان `dutch_hospital_tray_stock` | ۲۹۲۵ سینی | سند | [[@bos2026]]{.ltr} |
+| سینی در هر استریل‌کننده همان بیمارستان `dutch_hospital_trays_per_` `\newline{}`{=latex}`<br/>`{=html} `chamber` | ۳۰ سینی | سند | [[@bos2026]]{.ltr} |
+| سهم عمل‌های لغوشده در همان روز `same_day_cancellation_share` | ۰٫۰۲۸۸ | داده | [[@spratt2018]]{.ltr} |
+| افزونی پذیرش دوشنبه نسبت به میانگین هفته `elective_admission_monday_` `\newline{}`{=latex}`<br/>`{=html} `excess_seven_day_mean` | ۰٫۲ | سند | [[@heslin2024]]{.ltr} |
+| افزونی پرکارترین روز نسبت به میانگین پنج روز `elective_admission_highest_` `\newline{}`{=latex}`<br/>`{=html} `day_excess_five_day_mean` | ۰٫۱۳ | سند | [[@heslin2024]]{.ltr} |
+
+: ثابت‌ها: بار کاری {#tbl-app-i-const5}

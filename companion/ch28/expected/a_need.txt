@@ -1,0 +1,11 @@
+permeate of the design day, m3/d
+  generators             0.6456
+  rinse                  4.1707
+  dialysis              10.0800
+  second_concentrate     5.1287
+  losses                 0.6008
+  total                 20.6258
+  elements by the data sheet: 2.267
+  mean over 24 h 0.8594, highest hour 1.4862 m3/h
+  steam share 3.13 %
+  dialysis with its concentrate 73.7 %

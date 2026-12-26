@@ -1,0 +1,25 @@
+mean properties: k 24.96 W/(m K), c 592 J/(kg K), rho c 4.709 MJ/(m3 K), a
+    5.30 mm2/s, melt 8.726 J/mm3
+arc power 1800 W, into the plate 1386 W; per mm 1.200 kJ, net 0.924 kJ
+limits: thick plate 1/e = 0.368 -> 39.0 mm2; thin plate 0.484 -> 51.2 mm2
+speed  60 mm/min: arc 1.800 kJ/mm, melted 29.8 mm2, melting efficiency 0.188
+speed  75 mm/min: arc 1.440 kJ/mm, melted 24.0 mm2, melting efficiency 0.189
+speed  90 mm/min: arc 1.200 kJ/mm, melted 20.4 mm2, melting efficiency 0.193
+speed 100 mm/min: arc 1.080 kJ/mm, melted 18.5 mm2, melting efficiency 0.194
+speed 110 mm/min: arc 0.982 kJ/mm, melted 17.4 mm2, melting efficiency 0.200
+speed 120 mm/min: arc 0.900 kJ/mm, melted 16.3 mm2, melting efficiency 0.205
+speed 140 mm/min: arc 0.771 kJ/mm, melted 14.5 mm2, melting efficiency 0.212
+speed 160 mm/min: arc 0.675 kJ/mm, melted 13.2 mm2, melting efficiency 0.222
+speed 200 mm/min: arc 0.540 kJ/mm, melted 11.3 mm2, melting efficiency 0.236
+needed melted area 14.50 mm2
+slowest 72.0, fastest 139.3 mm/min
+fastest with arc efficiency 0.70: 114.0; 0.84: 165.4
+fastest with melting efficiency 0.16: 105.2; with 0.16 and arc 0.70: 95.6
+four fill passes: 12.69 mm2 each, fastest 103, weak arc 84, both errors 76
+published test 78 A 15 V 500 mm/min 4 mm: model 0.255 against about 0.16,
+    ratio 1.60
+melted area divided by that ratio: 15.0 at 75, 12.8 at 90 mm/min
+point 3.5 mm beside, 1.4 mm behind: rise 1677 alone, 1805 with two mirrors,
+    1812 all; molten needs 1778 K
+point 4.0 mm beside, 1.8 mm behind: rise 1397 alone, 1529 with two mirrors,
+    1537 all; molten needs 1778 K

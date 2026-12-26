@@ -1,0 +1,20 @@
+% Chapter 27, lesson g: saturation index of calcite in the concentrate against hardness of the RO feed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=74mm, xmode=log, xmin=1, xmax=300, ymin=-1.2, ymax=1.8,
+      xtick={1,2,5,10,20,50,100,268}, xticklabels={1,2,5,10,20,50,100,268}, ytick={-1,-0.5,0,0.5,1,1.5},
+      xlabel={سختی خوراک غشا (میلی‌گرم در لیتر کربنات کلسیم)}, ylabel={اندیس اشباع کلسیت در شورابه}]
+    \draw[sLimit] (axis cs:1,0)--(axis cs:300,0);
+    \addplot[s1] table[col sep=comma, x=h, y=herat] {data/ch27-index.csv};
+    \addplot[s2] table[col sep=comma, x=h, y=kabul] {data/ch27-index.csv};
+    \draw[cRule, line width=0.6pt] (axis cs:5,-1.2)--(axis cs:5,-0.11);
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(5,-0.113) (6.5,0)};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(13,0)};
+    \node[anchor=south east] at (axis cs:70,1.05) {هرات، بازیابی ۷۰ درصد};
+    \node[anchor=north west] at (axis cs:70,0.62) {کابل، بازیابی ۶۰ درصد};
+    \node[anchor=south west, text=cInkB] at (axis cs:1.05,0.02) {اشباع};
+    \node[anchor=west] at (axis cs:5.4,-0.85) {نشت طراحی: ۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

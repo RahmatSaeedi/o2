@@ -1,0 +1,18 @@
+% Chapter 4, lesson f: wet steam, dryness 0.97 at 134 C: share of the water in mass, in volume, in latent heat.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cInkB, line width=0.8pt, fill=c1!10, rounded corners=2pt] (0,0) rectangle (40mm,40mm);
+    \foreach \x/\y in {6/8,14/30,22/13,31/34,9/21,27/24,35/9,18/37,33/18,12/4,24/5,4/34,20/22}{\fill[c4] (\x mm,\y mm) circle (0.7mm);}
+    \node[anchor=north, align=center] at (20mm,-1mm) {بخار مرطوب: بخار اشباع\\و قطره‌های مایع اشباع};
+  \end{scope}
+  \begin{scope}[shift={(66mm,0)}]
+    \foreach \y/\w/\lab/\num in {28/2.1/{سهم آب از جرم}/{$3\ \%$}, 6/0.12/{سهم آب از حجم}/{$0.0056\ \%$}}{
+      \draw[draw=c1, fill=c1!10, line width=0.6pt] (0,\y mm) rectangle (70mm,\y mm+8mm);
+      \fill[c4] (0,\y mm) rectangle (\w mm,\y mm+8mm);
+      \node[anchor=south east] at (70mm,\y mm+8.3mm) {\lab: \num};
+    }
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

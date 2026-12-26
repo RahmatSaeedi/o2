@@ -1,0 +1,20 @@
+% Chapter 5, lesson g: temperature in the centre of the two rods, logarithmic time axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=78mm, xmode=log, xmin=0.05, xmax=40, ymin=0, ymax=150,
+      xtick={0.1,1.07,10,23.8}, xticklabels={0.1,1.07,10,23.8}, minor tick style={draw=none}, ytick={20,60,100,133},
+      xlabel={زمان پس از ورود بخار (دقیقه، محور لگاریتمی)}, ylabel={دما (درجه سلسیوس)}]
+    \addplot[sLimit] coordinates {(0.05,133) (40,133)};
+    \addplot[s1] table[col sep=comma, x=min, y=centre] {data/ch05-rod-steel.csv};
+    \addplot[s2] table[col sep=comma, x=min, y=centre] {data/ch05-rod-PEEK.csv};
+    \addplot[s4] table[col sep=comma, x=min, y=surface] {data/ch05-rod-PEEK.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=cInk] coordinates {(1.07,133) (23.8,133)};
+    \node[anchor=west] at (axis cs:0.36,70) {مرکز فولاد};
+    \node[anchor=east] at (axis cs:5,82) {مرکز پلیمر};
+    \node[anchor=north, fill=white, inner sep=1pt] (sp) at (axis cs:0.115,108) {سطح پلیمر};
+    \draw[cInk, line width=0.4pt] (sp.north)--(axis cs:0.14,130.5);
+    \node[note, anchor=south east] at (axis cs:40,134) {$133$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

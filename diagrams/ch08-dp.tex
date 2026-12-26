@@ -1,0 +1,35 @@
+% Chapter 8: one instrument, three quantities
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \newcommand{\DP}[2]{\draw[cInkB, line width=0.8pt, fill=c4!12] (#1,#2) circle (4mm); \node[font=\footnotesize] at (#1,#2) {$\Delta P$};}
+  % pressure
+  \begin{scope}
+    \draw[cInkB, line width=0.8pt, fill=c2!12, rounded corners=2pt] (0,8mm) rectangle (26mm,32mm);
+    \node at (13mm,20mm) {بخار، $P$};
+    \draw[cInkB, line width=0.8pt] (13mm,8mm)--(13mm,0); \DP{13mm}{-4mm}
+    \draw[cInkB, line width=0.8pt] (17mm,-4mm)--(25mm,-4mm); \node[anchor=west, font=\footnotesize, align=center] at (25mm,-4mm) {جو};
+    \node[font=\small\bfseries] at (15mm,38mm) {فشار نسبی};
+  \end{scope}
+  % level
+  \begin{scope}[shift={(48mm,0)}]
+    \draw[cInkB, line width=0.8pt, fill=c2!12, rounded corners=2pt] (0,8mm) rectangle (24mm,32mm);
+    \fill[c1!30] (0.4mm,8.5mm) rectangle (23.6mm,21mm);
+    \draw[dimline] (5mm,8.5mm)--(5mm,21mm); \node[anchor=west] at (5.5mm,14.5mm) {$h_w$};
+    \draw[cInkB, line width=0.8pt] (18mm,8mm)--(18mm,0); \DP{18mm}{-4mm}
+    \draw[cInkB, line width=0.8pt] (24mm,28mm)--(31mm,28mm)--(31mm,-4mm)--(22mm,-4mm);
+    \node[font=\small\bfseries] at (14mm,38mm) {سطح آب};
+  \end{scope}
+  % flow
+  \begin{scope}[shift={(92mm,0)}]
+    \draw[cInkB, line width=0.8pt, fill=c1!18] (0,12mm) rectangle (38mm,26mm);
+    \fill[cInkB] (18mm,12mm) rectangle (19.5mm,16mm); \fill[cInkB] (18mm,22mm) rectangle (19.5mm,26mm);
+    \draw[flow, draw=c1] (34mm,19mm)--(5mm,19mm);
+    \draw[cInkB, line width=0.8pt] (25mm,12mm)--(25mm,-4mm)--(22.7mm,-4mm) (12.5mm,12mm)--(12.5mm,-4mm)--(14.7mm,-4mm);
+    \DP{18.7mm}{-4mm}
+    \node[font=\small\bfseries] at (19mm,38mm) {دبی};
+    \node[anchor=south, note] at (19mm,27mm) {صفحه روزنه‌دار};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

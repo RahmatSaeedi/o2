@@ -1,0 +1,74 @@
+% Chapter 21, P&ID of the sterilizer subsystem.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.3pt}, water/.style={draw=c1, line width=1.2pt},
+  vac/.style={draw=c4, line width=1.3pt}, air/.style={draw=c3, line width=1.3pt},
+  sig/.style={draw=cInkB, line width=0.6pt, densely dashed}, tap/.style={draw=cInk, line width=0.6pt},
+  lab/.style={font=\footnotesize, text=cInk, align=center},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=9.5mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm+3.2mm) arc (180:0:2mm) -- cycle;}
+\newcommand{\Vv}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm-3mm)--(#1mm+2mm,#2mm+3mm)--(#1mm-2mm,#2mm+3mm)--(#1mm+2mm,#2mm-3mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm+3.2mm,#2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm+3.2mm,#2mm+2mm) arc (90:-90:2mm) -- cycle;}
+\newcommand{\Mh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.4mm) (#1mm-1.8mm,#2mm+3.4mm)--(#1mm+1.8mm,#2mm+3.4mm);}
+\newcommand{\Mv}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm-3mm)--(#1mm+2mm,#2mm+3mm)--(#1mm-2mm,#2mm+3mm)--(#1mm+2mm,#2mm-3mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm+3.4mm,#2mm) (#1mm+3.4mm,#2mm+1.8mm)--(#1mm+3.4mm,#2mm-1.8mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.6mm) rectangle (#1mm+2.6mm,#2mm+2.6mm);
+  \fill[cInk] (#1mm-2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm+2.6mm)--cycle;}
+\newcommand{\Chk}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.2mm) rectangle (#1mm+2.6mm,#2mm+2.2mm);
+  \draw[cInk, line width=0.7pt, -{Stealth[length=1.6mm]}] (#1mm+2.6mm,#2mm+2.2mm)--(#1mm-2.6mm,#2mm-2.2mm);}
+\newcommand{\Pump}[2]{\draw[cInk, line width=0.7pt, fill=cFill] (#1mm,#2mm) circle (5mm); \draw[cInk, line width=0.7pt] (#1mm+0mm,#2mm+5mm)--(#1mm-5mm,#2mm)--(#1mm+0mm,#2mm-5mm);}
+\newcommand{\Tun}[2]{\draw[cInk, line width=0.8pt] (#1mm-9mm,#2mm+5mm)--(#1mm-3mm,#2mm-3mm)--(#1mm-3mm,#2mm-7mm) (#1mm+9mm,#2mm+5mm)--(#1mm+3mm,#2mm-3mm)--(#1mm+3mm,#2mm-7mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=1pt, fill=cFill, rounded corners=4mm] (48mm,-2mm) rectangle (112mm,34mm);
+  \draw[cInk, line width=0.8pt, fill=white, rounded corners=3mm] (52mm,2mm) rectangle (108mm,30mm);
+  \node[lab] at (76mm,16mm) {محفظه\\\T{STZ-301}}; \node[lab, font=\scriptsize] at (62mm,-0mm) {ژاکت};
+  % steam
+  \draw[pipe] (158mm,24mm)--(108mm,24mm); \Mh{152}{24} \Mh{138}{24} \Vh{124}{24}
+  \draw[pipe] (145mm,24mm)--(145mm,17mm); \Mv{145}{14} \draw[pipe] (145mm,11mm)--(145mm,7mm);
+  \node[lab, font=\scriptsize] at (152mm,19.5mm) {\T{HV-301}}; \node[lab, font=\scriptsize] at (138mm,19.5mm) {\T{HV-302}}; \node[lab, font=\scriptsize] at (124mm,19.5mm) {\T{XV-301}}; \node[lab, font=\scriptsize, anchor=north] at (145mm,7mm) {\T{HV-303}};
+  \node[lab, anchor=south] at (152mm,29.5mm) {\T{ST-301}};
+  \draw[pipe] (131mm,24mm)--(131mm,4mm)--(112mm,4mm); \Vv{131}{14.5} \node[lab, font=\scriptsize, anchor=west] at (132.5mm,8.6mm) {\T{XV-306}};
+  % vacuum breaker of the jacket, downstream of XV-306
+  \draw[air] (116mm,4mm)--(116mm,15mm); \Chk{116}{9.5} \node[lab, font=\scriptsize, anchor=west] at (118.8mm,9.5mm) {\T{VB-301}};
+  % air
+  \draw[air] (64mm,58mm)--(64mm,30mm); \draw[cInk, line width=0.7pt, fill=white] (59mm,53mm) rectangle (69mm,59mm); \draw[cInkB, densely dashed] (64mm,53mm)--(64mm,59mm); \node[lab, anchor=east] at (58mm,56mm) {\T{F-301}};
+  \Vv{64}{47} \node[lab, anchor=east, font=\scriptsize] at (61mm,47mm) {\T{XV-305}}; \Chk{64}{39.5} \node[lab, anchor=east, font=\scriptsize] at (60.5mm,39.5mm) {\T{CV-303}};
+  % instruments
+  \draw[tap] (82mm,30mm)--(82mm,43mm); \In{82}{48}{PT\\301} \draw[tap] (94mm,30mm)--(94mm,43mm); \In{94}{48}{PT\\302}
+  \draw[tap] (104mm,30mm)--(104mm,38mm); \draw[cInk, line width=0.7pt, fill=white] (101.5mm,38mm)--(106.5mm,38mm)--(104mm,42mm)--cycle; \draw[tap] (104mm,42mm)--(104mm,49mm); \node[lab, anchor=west, font=\scriptsize] at (107mm,41mm) {\T{PSV-301}};
+  % jacket drain
+  \draw[water] (112mm,-0mm)--(116mm,-0mm)--(116mm,-10mm)--(158mm,-10mm); \Trap{126}{-10} \node[lab, font=\scriptsize] at (126mm,-15mm) {\T{TR-301}}; \node[lab, anchor=south] at (148mm,-9.5mm) {آب چگالیده};
+  % bottom outlet
+  \draw[vac] (80mm,2mm)--(80mm,-18mm); \draw[cInk, line width=0.7pt, fill=white] (76.5mm,-10mm) rectangle (83.5mm,-5mm); \draw[cInkB, densely dashed] (76.5mm,-10mm)--(83.5mm,-5mm); \node[lab, anchor=east, font=\scriptsize] at (76mm,-7.5mm) {\T{S-301}};
+  \draw[tap] (80mm,-14mm)--(91mm,-14mm); \In{96}{-12}{TT\\301}
+  \draw[vac] (80mm,-18mm)--(80mm,-24mm); \draw[vac] (80mm,-24mm)--(12mm,-24mm);
+  \Vh{67}{-24} \node[lab, font=\scriptsize] at (67mm,-29mm) {\T{XV-303}};
+  \draw[cInk, line width=0.7pt, fill=white] (44mm,-29mm) rectangle (58mm,-19mm); \draw[c1, line width=0.8pt] (46mm,-19mm)--(46mm,-21mm)--(48.5mm,-27mm)--(51mm,-21mm)--(53.5mm,-27mm)--(56mm,-21mm)--(56mm,-19mm); \node[lab, font=\scriptsize, anchor=north] at (51mm,-29mm) {\T{E-301}};
+  \Chk{35}{-24} \node[lab, font=\scriptsize] at (35mm,-29mm) {\T{CV-301}};
+  \Pump{17}{-24} \node[lab, font=\scriptsize] at (17mm,-16.5mm) {\T{P-301}};
+  \draw[vac] (12mm,-24mm)--(6mm,-24mm)--(6mm,-52mm)--(74mm,-52mm)--(74mm,-57mm);
+  % water supply
+  \draw[water] (-8mm,40mm)--(36mm,40mm)--(36mm,-10mm)--(56mm,-10mm)--(56mm,-19mm); \node[lab, anchor=south] at (-1mm,40.5mm) {\T{SW-302}};
+  \draw[tap] (18mm,40mm)--(18mm,46mm); \In{18}{50.6}{TI\\301}
+  \Vv{36}{26} \node[lab, anchor=east, font=\scriptsize] at (33mm,26mm) {\T{XV-307}};
+  \draw[water] (10mm,40mm)--(10mm,24mm); \Vv{10}{32} \node[lab, anchor=east, font=\scriptsize] at (7mm,32mm) {\T{XV-308}};
+  \fill[c1!18] (1.4mm,8.4mm) rectangle (18.6mm,16mm); \draw[cInk, line width=0.8pt] (1mm,21mm)--(1mm,8mm)--(19mm,8mm)--(19mm,21mm); \node[lab] at (10mm,12mm) {\T{T-303}};
+  \draw[water] (10mm,8mm)--(10mm,3mm)--(25mm,3mm)--(25mm,-24mm)--(22mm,-24mm);
+  \draw[tap] (14.8mm,-6mm)--(25mm,-6mm); \In{10}{-6}{TT\\304}
+  \draw[water] (46mm,-19mm)--(46mm,-14mm)--(41mm,-14mm)--(41mm,-22.5mm) (41mm,-25.5mm)--(41mm,-46mm)--(98mm,-46mm)--(98mm,-57mm);
+  \draw[tap] (41mm,-38mm)--(47.3mm,-38mm); \In{52}{-38}{TT\\303}
+  % direct exhaust and trap
+  \draw[pipe] (80mm,-24mm)--(80mm,-44.5mm) (80mm,-47.5mm)--(80mm,-57mm); \Vv{80}{-31} \node[lab, anchor=west, font=\scriptsize] at (86mm,-33mm) {\T{XV-304}}; \Chk{80}{-40} \node[lab, anchor=east, font=\scriptsize] at (76.5mm,-40mm) {\T{CV-302}};
+  \draw[water] (80mm,-24mm)--(128mm,-24mm)--(128mm,-52mm)--(92mm,-52mm)--(92mm,-57mm); \Vh{100}{-24} \node[lab, font=\scriptsize] at (100mm,-29mm) {\T{XV-302}}; \Trap{114}{-24} \node[lab, font=\scriptsize] at (114mm,-29mm) {\T{TR-302}};
+  % tundish
+  \draw[cInk, line width=0.8pt] (68mm,-60mm)--(68mm,-72mm)--(104mm,-72mm)--(104mm,-60mm); \fill[c1!18] (68.4mm,-71.6mm) rectangle (103.6mm,-66mm); \node[lab] at (86mm,-69mm) {\T{T-301}};
+  \draw[tap] (104mm,-69mm)--(110mm,-69mm); \In{115}{-69}{TT\\302} \draw[sig] (119.8mm,-69mm)--(136mm,-69mm)--(136mm,-58mm);
+  \draw[water] (158mm,-56mm)--(102mm,-56mm)--(102mm,-58mm); \Vh{136}{-56} \node[lab, font=\scriptsize, anchor=west] at (137.5mm,-60.5mm) {\T{XV-309}}; \node[lab, anchor=south] at (150mm,-55.5mm) {آب سرد};
+  \draw[water, -{Stealth[length=2.2mm]}] (72mm,-72mm)--(72mm,-79mm)--(40mm,-79mm); \node[lab, anchor=south] at (52mm,-78.5mm) {\T{DR-303}};
+  \node[lab, anchor=east] at (66mm,-61mm) {فاصله هوایی};
+\end{tikzpicture}}
+\end{document}

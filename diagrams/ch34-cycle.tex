@@ -1,0 +1,15 @@
+% Chapter 34: pressure across chamber wall and door through a cycle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=130mm, height=78mm, xmin=0, xmax=46, ymin=-330, ymax=250, xtick={0,10,20,30,40,46},
+      xlabel={زمان از بسته شدن در (دقیقه)}, ylabel={فشار سمت محفظه منهای فشار سمت دیگر ($\mathrm{kPa}$)}]
+    \addplot[sLimit, forget plot] coordinates {(0,0) (46,0)};
+    \addplot[s1] table[col sep=comma, x=t, y=chamber] {data/ch34-cycle.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=door] {data/ch34-cycle.csv};
+    \legend{دیواره محفظه (سمت دیگر: ژاکت), درِ محفظه (سمت دیگر: اتاق)}
+    \node[anchor=south] at (axis cs:33,-290) {$-294$}; \node[anchor=south] at (axis cs:19,214) {$+213$};
+    \node[anchor=south] at (axis cs:33,-78) {$-81$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

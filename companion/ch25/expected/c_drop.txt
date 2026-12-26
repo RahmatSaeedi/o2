@@ -1,0 +1,18 @@
+main: G 103.39 kg/(m2 s)  u 24.847 m/s  Re 1.587e+05  f 0.02472
+  viscosity 1.4659e-05 Pa s; B = P1 v1 = 192262 J/kg; fL/2d = 21.972
+  Darcy, density of the start 56.44 kPa (project 56.417); X = 0.0706
+  friction only 1-sqrt(1-2X): 58.59 kPa; with acceleration 58.80 kPa
+  small steps with steam tables: 58.72 kPa, dryness at the end 1.0015
+  end of the main 741.2 kPa, velocity there 26.71 m/s
+branch: u 25.83 m/s f 0.02475; drop 11.49 kPa from 741.2 (project, from 800:
+    10.561)
+  own value from 800: 10.567; velocity at the valve 26.21 m/s
+before the valve 729.7 kPa; total fall 70.3 kPa = 8.79 % of 800
+guide: 10 % of the gauge pressure 709.2 = 70.9 kPa, so at least 729.1 kPa
+    before the valve; fall from 800 is 9.9 % of gauge
+end of the pulse on the design day, three generators: 757.6 kPa, main 695.4,
+    valve 683.2, fall 16.5 % of gauge
+  roughness 0.0015 mm: fall of the main 39.4 kPa
+  roughness 0.0450 mm: fall of the main 58.8 kPa
+  roughness 0.2000 mm: fall of the main 89.9 kPa
+P v of saturated steam: 800 192.26, 730 191.35, 400 184.96 kJ/kg

@@ -1,0 +1,37 @@
+% Chapter 35: what is left of the door plate
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[door] (0,24mm) rectangle (11.899999999999988mm,33mm);
+  \draw[draw=c2, fill=c2!30] (11.899999999999988mm,24mm) rectangle (28.899999999999988mm,33mm);
+  \draw[draw=c5, fill=c5!35] (28.899999999999988mm,24mm) rectangle (34mm,33mm);
+  \node[lab, anchor=east] at (-2mm,28.5mm) {ورق ۳۰};
+  \node[lab] at (11.899999999999988mm,36mm) {\T{28.7}};
+
+  \draw[door] (0,0mm) rectangle (28.90000000000005mm,9mm);
+  \draw[draw=c2, fill=c2!30] (28.90000000000005mm,0mm) rectangle (113.90000000000005mm,9mm);
+  \draw[draw=c5, fill=c5!35] (113.90000000000005mm,0mm) rectangle (119mm,9mm);
+  \node[lab, anchor=east] at (-2mm,4.5mm) {ورق ۳۵};
+  \node[lab] at (28.90000000000005mm,12mm) {\T{29.7}};
+
+  \draw[sLimit] (16.575000000000024mm,-7mm)--(16.575000000000024mm,42mm);
+  \node[lab] at (16.575000000000024mm,45mm) {لازم: \T{28.98}};
+  \draw[draw=cRule] (0,-7mm)--(122.40000000000005mm,-7mm);
+  \foreach \t in {28,29,...,35} {\draw[draw=cRule] ({(\t-28)*17mm},-7mm)--++(0,-1.5mm); \node[lab] at ({(\t-28)*17mm},-11mm) {\T{\t}};}
+  \node[lab] at (60mm,-17mm) {ضخامت (میلی‌متر)};
+  \begin{scope}[shift={(58mm,28mm)}]
+  \draw[draw=c5, fill=c5!35] (0,6mm) rectangle (5mm,10mm); \node[lab, anchor=west] at (6mm,8mm) {انحراف پایینی ورق};
+  \draw[draw=c2, fill=c2!30] (0,0) rectangle (5mm,4mm); \node[lab, anchor=west] at (6mm,2mm) {تراشیده‌شده در کارگاه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

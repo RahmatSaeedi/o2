@@ -1,0 +1,10 @@
+WATER BALANCE OF THE DESIGN DAY, m3/d
+  process (vacuum pumps, cooling, washers)    22.821
+  dialysis                                    10.080
+  RO concentrate                               8.840
+  rinse                                        4.171
+  backwash                                     3.310
+  softener waste                               1.772
+  make-up for steam                            0.646
+  permeate losses                              0.601
+  sum                                         52.240   raw water 52.239

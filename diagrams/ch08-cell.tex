@@ -1,0 +1,19 @@
+% Chapter 8: conductivity cell
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \draw[cInkB, line width=0.8pt, fill=c1!14, rounded corners=2pt] (0,0) rectangle (56mm,32mm);
+  \fill[cInkB] (14mm,5mm) rectangle (16mm,27mm); \fill[cInkB] (40mm,5mm) rectangle (42mm,27mm);
+  \draw[dimline] (16mm,3mm)--(40mm,3mm); \node[anchor=north, font=\footnotesize] at (28mm,-0.5mm) {فاصله $\ell$};
+  \foreach \x/\y in {22/10,33/14,25/22,36/24}{\draw[c2, fill=c2!25] (\x mm,\y mm) circle (1.7mm); \node[font=\tiny] at (\x mm,\y mm) {$+$};}
+  \foreach \x/\y in {21/16,29/9,31/20,36/9}{\draw[c4, fill=c4!20] (\x mm,\y mm) circle (1.7mm); \node[font=\tiny] at (\x mm,\y mm) {$-$};}
+  \draw[cInkB, line width=0.8pt] (15mm,27mm)--(15mm,40mm)--(23mm,40mm) (33mm,40mm)--(41mm,40mm)--(41mm,27mm);
+  \node[blk, minimum width=10mm, minimum height=7mm] at (28mm,40mm) {$V,\ I$};
+  \node[anchor=east, align=center] at (-3mm,18mm) {الکترود\\با مساحت $A$};
+  \draw[cRule] (-3mm,18mm)--(14mm,18mm);
+  \node[blkA, minimum width=40mm] (g) at (92mm,30mm) {رسانایی الکتریکی\\\mbox{$\kappa=K_{\mathrm{cell}}\,I/V$}};
+  \node[blkA, minimum width=40mm] (h) at (92mm,8mm) {مقدار در ۲۵ درجه\\\mbox{$\kappa_{25}$}};
+  \draw[flow] (57mm,30mm)--(g); \draw[flow] (g)--(h) node[midway, anchor=west, font=\footnotesize] {دمای آب};
+\end{tikzpicture}}
+\end{document}

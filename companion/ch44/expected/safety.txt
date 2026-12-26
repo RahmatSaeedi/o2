@@ -1,0 +1,46 @@
+Stored energy, set free by a sudden expansion to 90.75 kPa
+  generator water 150.0 kg: dryness 0.1265, 27.72 kJ/kg, 4158 kJ
+  mass that flashes 19.0 kg; lifts a car of 1500 kg 283 m
+  chamber steam at 134 C: 1.600 kg, 76.9 kJ/kg, 123 kJ
+  water test 0.39 MPa gauge: 33.5 J
+  same test with air: 237 kJ
+  all work of the air: 436 kJ in Herat, 427 at sea level
+  water test: water 33.5 J, two doors 442 J, shell 41 J, sum 516 J
+  ratio of the air test to the water test 459
+  generator without subtracting the atmosphere: 49.0 kJ/kg, 7349 kJ
+Burn: steam to water at 45 C 2482 kJ/kg, water 95 to 45 C 210 kJ/kg, ratio
+    11.8
+Door
+  area 0.7854 m2
+  dp    0.30 kPa  force    0.236 kN  = weight of      24 kg
+  dp    1.00 kPa  force    0.785 kN  = weight of      80 kg
+  dp    3.00 kPa  force    2.356 kN  = weight of     240 kg
+  dp    5.00 kPa  force    3.927 kN  = weight of     400 kg
+  dp    9.17 kPa  force    7.202 kN  = weight of     734 kg
+  dp  213.45 kPa  force  167.643 kN  = weight of   17095 kg
+Layers
+  cycles per year 13741; early commands 1.374 per year
+  after the interlock 0.01374; after the catch 0.000687
+  with one person hurt fatally in 1 of 10: 6.87e-05
+  with a shared sensor in each of 5 sterilizers: 0.005687 = 8.3 times; fatal
+    in 1 of 10: 5.69e-04
+Bypass (nu 0.10 per year, q 0.01)
+     0.0 h/a: 0.00100 per year, 1.00 times
+     8.0 h/a: 0.00109 per year, 1.09 times
+    24.0 h/a: 0.00127 per year, 1.27 times
+    88.5 h/a: 0.00200 per year, 2.00 times
+   168.0 h/a: 0.00290 per year, 2.90 times
+   720.0 h/a: 0.00914 per year, 9.14 times
+  8760.0 h/a: 0.10000 per year, 100.00 times
+  doubled at b = 0.01010 = 88.5 h
+Shorter exposure
+  chamber: 4 min 78.0, 3 min 58.5 equivalent min
+  slow instrument of chapter 10: 10.85 and 3.55, lost 67 %
+  time constant 0.10 min: 72.4 and 52.9, lost 27 %
+  time constant 0.25 min: 63.9 and 44.4, lost 31 %
+  time constant 0.50 min: 49.8 and 30.5, lost 39 %
+  time constant 1.00 min: 25.0 and 10.8, lost 57 %
+  time constant 1.50 min: 10.8 and 3.6, lost 67 %
+  decades for D = 1.5 min: 7.2 and 2.4
+  vapour pressure of seal water at 26 C 3.36 kPa
+  vapour pressure of seal water at 35 C 5.63 kPa

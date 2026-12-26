@@ -1,0 +1,30 @@
+% Chapter 38, order of the chamber fabrication with hold points.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{blk/.append style={minimum width=31mm, minimum height=13mm}}
+  % right to left in every row; a hold point sits on the arrow that must wait
+  \node[blk] (a) at (120mm,0) {ورود ورق\\و گواهی مواد};
+  \node[blk] (b) at (80mm,0) {نورد و جوش\\بدنه محفظه};
+  \node[blkC] (c) at (40mm,0) {پرتونگاری جوش\\بدنه محفظه};
+  \node[blkC] (d) at (0,0) {آزمون فشار محفظه\\با درپوش موقت};
+  \node[blkWarn] (e) at (120mm,-30mm) {بستن ژاکت روی\\بدنه محفظه};
+  \node[blkC] (f) at (80mm,-30mm) {آزمون فشار ژاکت\\در دو مرحله};
+  \node[blk] (g) at (40mm,-30mm) {پرداخت سطح و\\سوار کردن درها};
+  \node[blkC] (h) at (0,-30mm) {آزمون فشار\\با درهای اصلی};
+  \node[blk] (k) at (120mm,-60mm) {عایق و کنترل};
+  \node[blkC] (l) at (80mm,-60mm) {آزمون پذیرش\\کارخانه};
+  \node[blk] (m) at (40mm,-60mm) {بسته‌بندی\\و بارگیری};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[flow] (d.south)--(0,-15mm)--(120mm,-15mm)--(e.north);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \draw[flow] (h.south)--(0,-45mm)--(120mm,-45mm)--(k.north);
+  \draw[flow] (k)--(l); \draw[flow] (l)--(m);
+  \foreach \x/\y in {101.4/0, 21.4/0, 60/-15, 61.4/-30, 60/-45, 61.4/-60} {\node[circle, draw=c5, fill=white, line width=1pt, inner sep=1pt, minimum size=5.5mm] at (\x mm,\y mm) {\T{H}};}
+  \node[note, anchor=west] at (139mm,-30mm) {پس از این گام،\\درزهای محفظه\\دیگر از بیرون\\دیده نمی‌شوند};
+
+\end{tikzpicture}}
+\end{document}

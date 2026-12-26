@@ -1,0 +1,12 @@
+examples and exercises
+  exm small: leaving 25.2 C, entering 20.9 C, Psat 2.47, Pu 3.59, flow 25.9
+      (to 10 kPa 22.5, ideal 18.9), ideal 20.9 m3/h, ln 2.872
+  exm hole: 1.180e-05 kg/s, 6.150e-08 m2, 0.28 mm
+  exm deep: 20 kPa, Tsat 60.1, h 2373, water 7.8 L/min
+  exm deep: 7 kPa, Tsat 39.0, h 2461, water 29.4 L/min
+  self-test: box 31.1 m3/h; half water: leaving 43.2, entering 37.8 C
+  1: 1.29 min;  3: 3.27 kg/kg, 16.3 kg
+  4: 13.8 kPa;  5: Tsat(350) 138.9, factor 0.880, 102 s
+  6: Psat(41) 7.79, Pu 8.91, 4.13 min; fresh water that gives 41 C: 2.11 L/min
+  7: 4.22 min
+  8: Psat 2.43, Pu 3.55, 59.8 m3/h, with tolerance 66.4

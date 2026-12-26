@@ -1,0 +1,21 @@
+% Chapter 42: which tests after which work
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, node distance=8mm, blk/.append style={text width=33mm, minimum height=12mm}]
+  \node[blk] (a) at (104mm,0) {کار تمام شد و\\ثبت شد};
+  \node[blkA] (q1) at (52mm,0) {آیا کار ممکن است\\هوابندی، قفل ایمنی در،\\حسگر، خلأ، کیفیت بخار\\یا آب، یا برنامه کنترل\\را تغییر داده باشد؟};
+  \node[blkC] (r1) at (0,0) {آزمون عادی\\روزانه};
+  \node[blkB] (q2) at (52mm,-32mm) {آیا قطعه یا تنظیم با\\طرح تأییدشده یکی است؟};
+  \node[blkC] (r2) at (0,-32mm) {آزمون‌های همان بخش\\و سپس آزمون روزانه};
+  \node[blkWarn] (r3) at (52mm,-56mm) {کنترل تغییر: بازبینی\\و آزمون‌های لازم};
+  \node[blk] (e) at (0,-56mm) {امضای مسئول بخش\\برای بازگشت به خدمت};
+  \draw[flow] (a)--(q1);
+  \draw[flow] (q1)-- node[above, note]{نه} (r1);
+  \draw[flow] (q1)-- node[right, note]{بله} (q2);
+  \draw[flow] (q2)-- node[above, note]{بله} (r2);
+  \draw[flow] (q2)-- node[right, note]{نه} (r3);
+  \draw[flow] (r3)--(e);
+  \draw[flow] (r2)--(e);
+  \draw[flow] (r1.west) -- ++(-7mm,0) |- (e.west);
+\end{tikzpicture}}
+\end{document}

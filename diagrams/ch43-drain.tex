@@ -1,0 +1,18 @@
+% Chapter 43: one evening: drain events and floor water on one time axis
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\t in {0/20,30/21,60/22,90/23}{\draw[cGridline] (\x mm,-4mm)--(\x mm,40mm); \node[anchor=north, text=cInkB] at (\x mm,-4mm) {$\t{:}00$};}
+  \draw[cRule] (0,-4mm)--(98mm,-4mm);
+  \fill[c1!60] (0,30mm) rectangle (98mm,34mm);
+  % 30 mm = 1 h; exhausts of 3 min; the fourth one 21:58 to 22:01, backwash 21:55 to 22:05, floor water 21:59 to 22:07
+  \foreach \x in {8,27,43,59,79}{\fill[c3!75] (\x mm,20mm) rectangle +(1.5mm,4mm);}
+  \fill[c2!85] (57.5mm,10mm) rectangle +(5mm,4mm);
+  \fill[c5!85] (59.5mm,0mm) rectangle +(4mm,4mm);
+  \node[anchor=west] at (100mm,32mm) {شورابه اسمز معکوس، پیوسته};
+  \node[anchor=west] at (100mm,22mm) {تخلیه استریل‌کننده‌ها};
+  \node[anchor=west] at (100mm,12mm) {شست‌وشوی معکوس فیلتر};
+  \node[anchor=west] at (100mm,2mm) {آب روی کف};
+  \draw[boundary] (56mm,-2mm) rectangle (65mm,37mm);
+\end{tikzpicture}}
+\end{document}

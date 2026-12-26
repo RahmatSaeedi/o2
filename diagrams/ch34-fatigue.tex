@@ -1,0 +1,19 @@
+% Chapter 34: stress ranges and design curves
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=130mm, height=84mm, legend columns=2, xmode=log, ymode=log, xmin=1e4, xmax=1e8, ymin=10, ymax=600,
+      ytick={10,20,50,100,200,500}, yticklabels={$10$,$20$,$50$,$100$,$200$,$500$},
+      xlabel={تعداد چرخه تا خرابی، در منحنی طراحی}, ylabel={دامنه تغییر تنش ($\mathrm{MPa}$)}]
+    \addplot[s1] table[col sep=comma, x=n, y=C] {data/ch34-fatigue.csv};
+    \addplot[s2] table[col sep=comma, x=n, y=F] {data/ch34-fatigue.csv};
+    \addplot[s3] table[col sep=comma, x=n, y=W] {data/ch34-fatigue.csv};
+    \addplot[s4] table[col sep=comma, x=n, y=G] {data/ch34-fatigue.csv};
+    \addplot[sLimit, forget plot] coordinates {(164890,10) (164890,600)};
+    \legend{ورق ساده (رده C), قطعه جوش‌شده (رده F), ریشه جوش یک‌سویه (رده W), جزئیات ضعیف‌تر (رده G)}
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk, forget plot] coordinates {(164890,116.0) (164890,46.7) (164890,20.2)};
+    \node[anchor=east] (mk) at (axis cs:5.5e4,76) {مرکزِ در: $116$}; \draw[cInk, line width=0.4pt] (mk.east) -- (axis cs:1.55e5,112); \node[anchor=east] at (axis cs:1.5e5,46.7) {کنار حلقه انتهایی: $47$};
+    \node[anchor=east] at (axis cs:1.5e5,20.2) {تنش محیطی: $20$}; \node[anchor=west] at (axis cs:1.75e5,420) {سه برابر عمر طرح};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

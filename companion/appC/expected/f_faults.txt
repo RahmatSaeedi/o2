@@ -1,0 +1,8 @@
+planted fault                   B kg/d  pencil limits balance second project
+no fault                         36.17       -      -       -      -       -
+plus instead of minus            33.14    SEEN   SEEN    SEEN   SEEN    SEEN
+blowdown feed forgotten, once    34.59    SEEN   SEEN    SEEN   SEEN    SEEN
+blowdown feed forgotten, both    34.59    SEEN   SEEN    SEEN      -    SEEN
+steam in kg/h                     2.13       -      -       -      -    SEEN
+salt of the permeate taken       46.85       -      -       -      -    SEEN
+droplets not in the model        36.17       -      -       -      -       -

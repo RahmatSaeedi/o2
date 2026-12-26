@@ -1,0 +1,17 @@
+% Chapter 36: a held strip that is heated and cooled
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\frm}[1]{\begin{scope}[xshift=#1]
+    \foreach \x in {0,34}{\fill[cInkB!55] (\x mm,-9mm) rectangle ++(4mm,18mm);}\end{scope}}
+  \frm{92mm}\frm{46mm}\frm{0mm}
+  \fill[cFill, draw=cInkB] (96mm,-2.5mm) rectangle (126mm,2.5mm);
+  \fill[c2!45, draw=cInkB] (50mm,-3.3mm) rectangle (80mm,3.3mm);
+  \fill[c1!25, draw=cInkB] (4mm,-2.2mm) rectangle (34mm,2.2mm);
+  \draw[flow] (56mm,0)--(51mm,0); \draw[flow] (74mm,0)--(79mm,0); 
+  \draw[flow] (5mm,0)--(12mm,0); \draw[flow] (33mm,0)--(26mm,0);
+  \node[note, anchor=north] at (111mm,-11mm) {نوار سرد، بسته\\میان دو گیره};
+  \node[note, anchor=north] at (65mm,-11mm) {گرم: فشرده و پس از\\$53\ \mathrm{K}$ تسلیم می‌شود};
+  \node[note, anchor=north] at (19mm,-11mm) {دوباره سرد: کوتاه‌تر است\\و کشیده می‌ماند};
+\end{tikzpicture}}
+\end{document}

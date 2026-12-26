@@ -1,0 +1,15 @@
+COMPARISON WITH PUBLISHED NUMBERS
+maker, 26 x 61 x 49 in: volume 1.274 m3, 32 kg/cycle, peak 115 kg/h, 844
+      L/cycle
+  per m3: 25.1 kg and 663 L; this book 13.4 kg, 264 L
+  this model with that volume, 165 kg steel, our doors: 14.4 kg in the chamber
+  the same, doors from 60 C: 17.9 kg
+  mean flow of the maker, 60 min: 32 kg/h, peak/mean 3.6
+NHS: 125 kW for 15 min = 31.2 kWh, steam 45 kg; as a flow 181 kg/h
+  this book: peak 99 kW, 15 min 46.8 kg/h = 32 kW
+  heat of the steam of one cycle 8.85 kWh, with pump 10.76 kWh
+McGain: 15.0 kWh and 572 L per active cycle; standby 40 %
+  15.7 + 0.14 x 21.2 = 18.7 kWh; at 40 kg 21.3
+  heat to warm 1 kg steel by 112 K: 0.0156 kWh/kg
+standby here: 0.96 kW, 23 kWh a day
+  this model with 21.2 kg steel: 10.41 kg, 9.1 kWh with pump

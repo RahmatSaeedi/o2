@@ -1,0 +1,15 @@
+% Chapter 23: air dissolved in the feed water
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=66mm, xmin=20, xmax=98, ymin=0, ymax=18,
+      xtick={20,40,60,80,90}, ytick={0,5,10,15}, xlabel={دمای آب مخزن (درجه سلسیوس)},
+      ylabel={هوای حل‌شده (میلی‌لیتر بر کیلوگرم آب)}]
+    \addplot[s1] table[col sep=comma, x=t, y=herat] {data/ch23-gas.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=kabul] {data/ch23-gas.csv};
+    \draw[sLimit] (axis cs:90,0)--(axis cs:90,12);
+    \node[anchor=south, font=\footnotesize] at (axis cs:90,12) {مخزن ما};
+    \node[anchor=west, font=\footnotesize] at (axis cs:50,12.4) {هرات}; \node[anchor=east, font=\footnotesize] at (axis cs:43,9) {کابل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,31 @@
+pump at full speed, 52 mm line
+case                           V      H    loss    f     shaft W  u
+base, 20 C                    11.67  18.39   6.39 0.0275    1000  1.526
+winter, 5 C                   11.62  18.50   6.50 0.0283    1002  1.520
+lower tank level, lift 14 m   11.06  19.76   5.76 0.0276    1002  1.447
+old pipe, eps 1 mm            10.50  20.99   8.99 0.0485    1001  1.373
+old pipe, 14 m, 5 C            9.94  22.12   8.12 0.0488     998  1.300
+old pipe, bore 50 mm          10.00  22.00  10.00 0.0492     997  1.415
+the same, 14 m, 5 C            9.47  23.02   9.02 0.0495     993  1.340
+by hand at 10 m3/h: u 1.3080, Re 67785, f 0.02779, u2/2g 0.08723, pipe 3.730,
+      fittings 1.004, total 16.73
+  factor f(L/d + 360) + 1.5 = 54.26
+roughness 0.05 mm: V 12.01
+roughness 0.30 mm: V 11.33
+35 mm, roughness 0.05 mm: V 7.27, two pumps 8.16, ratio 1.122
+35 mm, roughness 0.30 mm: V 6.18, two pumps 6.69, ratio 1.082
+old pipe 50 mm, 14 m, 5 C, one input changed:
+  f 10 % lower: V 9.72
+  f 10 % higher: V 9.25
+  eps 0.5 mm: V 10.00
+  eps 2 mm: V 8.81
+  fittings with K of the new pipe: V 9.67
+shortage in the worst case: 0.53 m3/h = 13 m3 a day = 5 %
+aged pipe with a measured flow at base conditions, and what it gives at 14 m
+      and 5 C:
+  bore 52 mm, eps 0.99 mm: base 10.5 -> 9.95
+  bore 52 mm, eps 0.52 mm: base 11.0 -> 10.41
+  bore 51 mm, eps 0.75 mm: base 10.5 -> 9.94
+  bore 51 mm, eps 0.37 mm: base 11.0 -> 10.40
+  bore 50 mm, eps 0.55 mm: base 10.5 -> 9.94
+  bore 50 mm, eps 0.26 mm: base 11.0 -> 10.39

@@ -1,0 +1,28 @@
+% Chapter 28, lesson h: feed pressure and permeate salinity against water temperature, new and aged membranes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=left, width=78mm, height=74mm, xmin=8, xmax=28, ymin=0, ymax=1.45,
+      xtick={10,15,20,26}, ytick={0,0.4,0.8,1.2}, yticklabel style={/pgf/number format/fixed},
+      xlabel={دمای آب (درجه سلسیوس)}, ylabel={فشار خوراک (مگاپاسکال نسبی)}]
+    \addplot[s2] table[col sep=comma, x=t, y=pold] {data/ch28-envelope.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=pnew] {data/ch28-envelope.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c2] coordinates {(10,1.1837) (26,0.7406)};
+    \node[anchor=south west, text=cInk] at (axis cs:10.4,1.18) {$1.18$};
+    \node[anchor=south, text=cInk] at (axis cs:26,0.77) {$0.74$};
+    \node[anchor=south west, text=cInk] at (axis cs:16,0.99) {غشای پیر};
+    \node[anchor=north east, text=cInk] at (axis cs:15.5,0.79) {غشای نو};
+  \end{axis}
+  \begin{axis}[bookplot, at={(left.south east)}, anchor=south west, xshift=20mm, width=78mm, height=74mm, xmin=8, xmax=28, ymin=0, ymax=36,
+      xtick={10,15,20,26}, ytick={0,10,20,30},
+      xlabel={دمای آب (درجه سلسیوس)}, ylabel={شوری تراوه ($\mathrm{mg/L}$)}]
+    \addplot[s2] table[col sep=comma, x=t, y=cold] {data/ch28-envelope.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=cnew] {data/ch28-envelope.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c2] coordinates {(10,16.01) (26,28.01)};
+    \node[anchor=south east, text=cInk] at (axis cs:25.8,28.3) {$28$};
+    \node[anchor=south, text=cInk] at (axis cs:10.2,16.8) {$16$};
+    \node[anchor=south east, text=cInk] at (axis cs:19,22.6) {غشای پیر};
+    \node[anchor=north west, text=cInk] at (axis cs:18.5,13.6) {غشای نو};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

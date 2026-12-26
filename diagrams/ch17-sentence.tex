@@ -1,0 +1,16 @@
+% Chapter 17, lesson a: one plant under three conditions (expected/ch17_requirement.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=70mm, ybar, bar width=17mm, xmin=0.4, xmax=4.3, ymin=0, ymax=24,
+      xtick={1,2,3}, xticklabels={{۲۵ درجه، غشای نو},{۱۰ درجه، غشای نو},{۱۰ درجه، غشای کارکرده}}, ytick={0,5,10,15,20},
+      x tick label style={font=\footnotesize, text=cInk}, ylabel={تراوه ($\mathrm{m^3/d}$)},]
+    \addplot[draw=c1, fill=c1!30] coordinates {(1,20) (2,11.69) (3,9.35)};
+    \node at (axis cs:1,6) {$20.0$}; \node at (axis cs:2,6) {$11.7$}; \node at (axis cs:3,6) {$9.35$};
+    \draw[sLimit] (axis cs:0.4,20.63)--(axis cs:3.55,20.63);
+    \draw[s2] (axis cs:0.4,10.08)--(axis cs:3.55,10.08);
+    \node[anchor=west, align=right] at (axis cs:3.56,20.63) {نیاز کل\\$20.6$};
+    \node[anchor=west, align=right] at (axis cs:3.56,10.08) {دیالیز\\$10.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

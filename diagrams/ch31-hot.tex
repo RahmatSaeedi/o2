@@ -1,0 +1,15 @@
+% Chapter 31, lesson f: hot water along the loop, bare and insulated.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=64mm, xmin=0, xmax=160, ymin=74, ymax=88,
+      xtick={0,40,80,120,160}, ytick={76,78,80,82,84,86}, xlabel={طول پیموده‌شده در حلقه ($\mathrm m$)}, ylabel={دمای آب (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=x, y=t] {data/ch31-hot20.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=t] {data/ch31-hot0.csv};
+    \draw[sLimit] (axis cs:0,80)--(axis cs:160,80);
+    \node[anchor=south, note] at (axis cs:22,80) {$80$ درجه};
+    \node[anchor=south] at (axis cs:112,84.1) {با عایق ۲۰ میلی‌متری: پایان $82.3$};
+    \node[anchor=north] at (axis cs:88,77.8) {بدون عایق: پایان $77.0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

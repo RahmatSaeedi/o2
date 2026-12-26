@@ -1,0 +1,42 @@
+{
+  "dialysis_off_hours_with_tank": {
+    "value": 15.962,
+    "unit": "h/a",
+    "note": "hours a year without dialysis water, base design, 4 h tank reserve credited",
+    "tag": "computed",
+    "source": "companion/ch18/ch18_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_off_hours_saved_by_second_pretreatment_line": {
+    "value": 6.7159,
+    "unit": "h/a",
+    "note": "hours a year saved by a second pretreatment line",
+    "tag": "computed",
+    "source": "companion/ch18/ch18_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_off_hours_saved_by_third_first_pass_train": {
+    "value": 0.50803,
+    "unit": "h/a",
+    "note": "hours a year saved by a third first-pass train",
+    "tag": "computed",
+    "source": "companion/ch18/ch18_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_off_hours_saved_by_larger_tank": {
+    "value": 3.4701,
+    "unit": "h/a",
+    "note": "hours a year saved by a tank with 8 h reserve (16 m3)",
+    "tag": "computed",
+    "source": "companion/ch18/ch18_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "process_water_off_hours_saved_by_second_pretreatment_line": {
+    "value": 11.067,
+    "unit": "h/a",
+    "note": "hours a year of softened process water saved by a second pretreatment line",
+    "tag": "computed",
+    "source": "companion/ch18/ch18_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

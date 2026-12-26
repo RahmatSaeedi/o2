@@ -1,0 +1,21 @@
+lag 40 K, class C, range 144.9 MPa: 1.155e+06 cycles = 384.96 years
+lag 40 K, class D, range 144.9 MPa: 4.996e+05 cycles = 166.52 years
+lag 40 K, class F, range 144.9 MPa: 2.071e+05 cycles = 69.02 years
+lag 40 K, class W, range 289.8 MPa: 6573 cycles = 2.19 years
+lag 20 K, class C, range 80.9 MPa: 8.88e+06 cycles = 2959.94 years
+lag 20 K, class D, range 80.9 MPa: 2.87e+06 cycles = 956.70 years
+lag 20 K, class F, range 80.9 MPa: 1.19e+06 cycles = 396.53 years
+lag 20 K, class W, range 161.8 MPa: 3.776e+04 cycles = 12.59 years
+bending at a rigid ring: range 214.6 MPa, class D 51.2 years, class W doubled
+    0.67 years
+reverse 40 K on cooling: range 256.0 MPa, class D 30.2 years, class W doubled
+    0.40 years
+pressure alone, class D: 3.15e+08 cycles by the first branch (beyond 1e7)
+Miner: 3000 at range D(40) + 300 cold starts at 273 MPa: damage per year
+    0.01002, life 99.8
+share of growth life 0.5-1 mm: 0.495 (stepped 0.495); 1-3 mm: 0.505; 2-3 mm:
+    0.155
+growing shape factor, end at 3.0 mm: share left after 1 mm 0.139
+growing shape factor, end at 1.8 mm: share left after 1 mm 0.136
+class D seam, time from 1 mm: 84 years (constant shape, simple range); 7.1
+    years (both severe); half 3.6

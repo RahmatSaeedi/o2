@@ -1,0 +1,22 @@
+% Chapter 28, lesson f: concentrate leaving each element, two arrangements with the same pump flow.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=76mm, xmin=0.7, xmax=9.4, ymin=0, ymax=2.0,
+      xtick={1,...,9}, ytick={0,0.5,1,1.5,2}, yticklabel style={/pgf/number format/fixed},
+      xlabel={شماره المان در مسیر آب}, ylabel={دبی شورابه خروجی از هر المان ($\mathrm{m^3/h}$)}]
+    \addplot[s1, mark=*, mark size=1.8pt, mark options={solid}] table[col sep=comma, x=n, y=qc] {data/ch28-flow-line.csv};
+    \addplot[s2, mark=square*, mark size=1.8pt, mark options={solid}, restrict expr to domain={\thisrow{n}}{1:3}]
+      table[col sep=comma, x=n, y=qc] {data/ch28-flow-two.csv};
+    \addplot[s2, mark=square*, mark size=1.8pt, mark options={solid}, restrict expr to domain={\thisrow{n}}{4:6}]
+      table[col sep=comma, x=n, y=qc] {data/ch28-flow-two.csv};
+    \addplot[sLimit] coordinates {(0.7,0.7) (9.4,0.7)};
+    \node[anchor=north east, text=cInkB] at (axis cs:9.4,0.68) {راهنمای سازنده: دست‌کم $0.7$};
+    \node[anchor=south west, text=cInk] at (axis cs:3.5,1.42) {آرایش \mbox{$1:1:1$}، ۹ المان پشت سر هم};
+    \node[anchor=south, text=cInk] at (axis cs:2.0,0.86) {آرایش \mbox{$2:1$}، طبقه ۱};
+    \node[anchor=south west, text=cInk] at (axis cs:4.0,0.96) {طبقه ۲};
+    \draw[draw=c5, line width=1pt] (axis cs:3,0.541) circle (2.8mm);
+    \node[anchor=north, text=cInk] at (axis cs:3,0.44) {$0.54$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

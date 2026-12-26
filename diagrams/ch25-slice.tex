@@ -1,0 +1,16 @@
+% Chapter 25, lesson c: momentum balance of a thin slice.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=1.2pt] (0,0)--(120mm,0) (0,24mm)--(120mm,24mm);
+  \fill[c1!15] (45mm,0.2mm) rectangle (75mm,23.8mm); \draw[c1, line width=0.9pt, dashed] (45mm,0)--(45mm,24mm) (75mm,0)--(75mm,24mm);
+  \draw[flow, line width=1.3pt, draw=c1] (92mm,12mm)--(76mm,12mm); \node[anchor=west] at (92mm,12mm) {$P$};
+  \draw[flow, line width=1.3pt, draw=c1] (30mm,12mm)--(44mm,12mm); \node[anchor=east] at (30mm,12mm) {$P+\mathrm dP$};
+  \draw[flow, draw=c2] (74mm,18mm)--(66mm,18mm); \node at (61mm,18mm) {$u$};
+  \draw[flow, draw=c2] (60mm,7mm)--(46.5mm,7mm); \node at (67mm,7mm) {$u+\mathrm du$};
+  \foreach \y in {-1.6,25.6} \draw[flow, draw=c5] (52mm,\y mm)--(68mm,\y mm);
+  \node[anchor=north] at (60mm,-3mm) {اصطکاک دیواره $\tau_w$، خلاف جهت جریان};
+  \draw[dimline] (45mm,30mm)--(75mm,30mm); \node[anchor=south] at (60mm,30.5mm) {$\mathrm dx$};
+  \node[note, anchor=south] at (108mm,25mm) {جریان از راست به چپ};
+\end{tikzpicture}}
+\end{document}

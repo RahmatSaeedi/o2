@@ -1,0 +1,29 @@
+signal,fa,loss
+generator pressure (one each),فشار هر مولد,هشدار
+main pressure behind the generators,فشار خط اصلی,مانند فشار کم؛ اجازه آغاز داده نمی‌شود
+generator ready,مولد آماده است,آماده شمرده نمی‌شود
+generator heat permit,اجازه گرم کردن مولد,گرم‌کن خاموش
+feed tank level,سطح مخزن آب تغذیه,هشدار؛ شیر شناور کار می‌کند
+level of each tank,سطح هر مخزن تراوه,سیگنال آب نوبت خاموش؛ برنامه تازه شوینده آغاز نمی‌شود
+low-level and high-level switches,کلید سطح بسیار کم؛ کلید سطح زیاد,بسیار کم: پمپ‌ها می‌ایستند؛ زیاد: رشته‌ها می‌ایستند
+flow into the tank,دبی ورودی مخزن,هشدار؛ حجم فقط با مقایسه دو حسگر سطح وارسی می‌شود
+flow out to the second pass and rinse loop,دبی به گذر دوم و حلقه آبکشی,مانند سطر پیش
+hardness and feed pressure good,سختی و فشار خوراک خوب است,رشته‌ها می‌ایستند
+total chlorine test confirmed,آزمون دستی کلر کل تأیید شده,شیر ایستگاه‌ها بسته
+permeate conductivity|trains,رسانایی تراوه گذر نخست,تراوه به فاضلاب
+train running,رشته کار می‌کند,روشن شمرده نمی‌شود
+train in production mode (cleaning valves closed),رشته در حالت تولید است,تراوه به فاضلاب
+train run permit,اجازه کار رشته,رشته می‌ایستد
+permeate conductivity|second pass,رسانایی پس از گذر دوم,شیر ایستگاه‌ها بسته
+unit run permit,اجازه کار گذر دوم,واحد می‌ایستد
+loop pressure and return flow,فشار و دبی برگشت حلقه دیالیز,هشدار
+disinfection valve closed (limit switch),شیر مسیر آب داغ بسته است,شیر ایستگاه‌ها بسته
+release key,کلید آزادسازی حلقه,شیر ایستگاه‌ها بسته
+station valve,فرمان مشترک شیر ایستگاه‌ها,همه شیرهای ایستگاه بسته
+washer permit,اجازه برنامه شوینده,برنامه تازه آغاز نمی‌شود
+rinse pump running,پمپ آبکشی کار می‌کند,هشدار
+power good (grid; diesel set),برق شبکه و دیزل,ترتیب بازیابی
+room alarm lamp and horn,چراغ و بوق هشدار,—
+operator reset,بازنشانی بهره‌بردار,راه‌اندازی دوباره انجام نمی‌شود
+request; phase; fault; hold order,درخواست، مرحله، خطا، «صبر کن»,اجازه تازه داده نمی‌شود؛ چرخه جاری ادامه دارد
+start permit (wired),اجازه آغاز چرخه,چرخه تازه آغاز نمی‌شود

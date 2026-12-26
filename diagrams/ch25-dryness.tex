@@ -1,0 +1,16 @@
+% Chapter 25, lesson f: dryness at the end of the main when the water is not drained.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=150, ymin=0.65, ymax=1.01, xtick={0,50,100,150}, ytick={0.7,0.8,0.9,1.0},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1},
+      xlabel={جریان خط اصلی ($\mathrm{kg/h}$)}, ylabel={کسر خشکی در انتهای خط اصلی}]
+    \addplot[sLimit] coordinates {(0,0.956) (150,0.956)};
+    \addplot[s1] table[col sep=comma, x=q, y=chi] {data/ch25-dryness.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(6.564,0.684) (57.06,0.955) (147.99,0.978)};
+    \node[anchor=west] at (axis cs:9,0.69) {فقط ژاکت‌ها: ۰٫۶۸}; \node[anchor=north west] at (axis cs:56,0.925) {پرمصرف‌ترین ساعت (میانگین)};
+    \node[anchor=south east] at (axis cs:150,0.982) {پرمصرف‌ترین دقیقه};
+    \node[note, anchor=north east] at (axis cs:150,0.952) {کمترین مقدار لازم پیش از شیر: ۰٫۹۵۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

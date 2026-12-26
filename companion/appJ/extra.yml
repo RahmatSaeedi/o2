@@ -1,0 +1,30 @@
+# Terms that a chapter defines in bold type but that are not rows of glossary/terms-fa-en.csv yet (student review,
+# 2026-12-25). The two long lists print them too. A row is skipped as soon as the CSV has the same English term:
+# then delete it here. c: the chapter that defines the term.
+- {en: ion, fa: یون, c: 12}
+- {en: cation, fa: کاتیون, c: 12}
+- {en: anion, fa: آنیون, c: 12}
+- {en: charge number, fa: عدد بار, c: 12}
+- {en: activity coefficient, fa: ضریب فعالیت, c: 12}
+- {en: amorphous, fa: بی‌شکل, c: 12}
+- {en: total organic carbon, fa: کل کربن آلی, abbr: TOC, c: 12}
+- {en: Langelier index, fa: اندیس لانژلیه, abbr: LSI, c: 12}
+- {en: Raoult's law, fa: قانون رائول, c: 13}
+- {en: van 't Hoff's law, fa: قانون وانت‌هوف, c: 13}
+- {en: Arrhenius equation, fa: رابطه آرنیوس, c: 13}
+- {en: apparent permeability, fa: تراوایی ظاهری, c: 13}
+- {en: range, fa: گستره, c: 8}
+- {en: contact, fa: کنتاکت, c: 9}
+- {en: relay, fa: رله, c: 9}
+- {en: terminal, fa: ترمینال, c: 9}
+- {en: governing route, fa: مسیر تعیین‌کننده, c: 25}
+- {en: inverted bucket trap, fa: تله سطلی وارونه, c: 26}
+- {en: rule of three, fa: قاعده سه, c: 41}
+- {en: Bayes' theorem, fa: قانون بیز, c: 43}
+- {en: dimension, fa: بُعد, c: 2}
+- {en: exponential integral, fa: انتگرال نمایی, c: 10}
+- {en: derivative, fa: مشتق, c: A}
+- {en: integral, fa: انتگرال, c: A}
+- {en: probability density, fa: چگالی احتمال, c: A}
+- {en: Taylor expansion, fa: بسط تیلور, c: A}
+- {en: efficiency, fa: بازده, c: A}

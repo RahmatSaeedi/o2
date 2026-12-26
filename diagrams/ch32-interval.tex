@@ -1,0 +1,17 @@
+% Chapter 32: lowest pressure against the start interval
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=74mm, xmin=0, xmax=14, ymin=200, ymax=840, xtick={0,2,4,6,8,10,12,14},
+      ytick={250,400,520,650,800}, xlabel={فاصله آغاز (دقیقه)}, ylabel={کمترین فشار مطلق (\mbox{kPa})}]
+    \draw[sLimit] (axis cs:0,650)--(axis cs:14,650);
+    \addplot[s1] table[col sep=comma, x=wait, y=p] {data/ch32-interval.csv};
+    \draw[s2] (axis cs:6.84,200)--(axis cs:6.84,760); \draw[s3] (axis cs:9.75,200)--(axis cs:9.75,760);
+    \node[anchor=south, align=center, font=\footnotesize] at (axis cs:6.2,760) {حد پایین\\برای چهار آغاز};
+    \node[anchor=south west, align=center, font=\footnotesize] at (axis cs:9.3,760) {ردیف بی‌پایان\\آغازها};
+    \node[anchor=north west, font=\footnotesize] at (axis cs:0,648) {حد فشار در کار عادی};
+    \node[anchor=west] at (axis cs:3.2,270) {حل گام‌به‌گام};
+    \draw[cRule, line width=0.4pt] (axis cs:3.2,280)--(axis cs:2.6,292);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

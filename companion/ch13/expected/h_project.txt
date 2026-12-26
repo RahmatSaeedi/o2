@@ -1,0 +1,2 @@
+winter feed pressure of the first design: 1183.7 kPa with phi 0.95, 1181.8
+      with 0.93, difference 1.9 kPa

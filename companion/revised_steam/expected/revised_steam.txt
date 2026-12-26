@@ -1,0 +1,78 @@
+PACK MODEL (chapter 11) IN THE PROJECT CHAMBER, limit y 0.0571
+evacuations   y at centre   with gas at its limit
+  2             1.0000        1.0000
+  3             0.1608        0.1942
+  4             0.0107        0.0441
+  5             0.0007        0.0341
+  6             0.0000        0.0334
+  4 evacuations: constant pressure, with gas, 5 evac. with gas; rising
+      pressure
+    base                    0.011 0.044 0.034 0.012 0.028
+    tortuosity 2            0.020 0.084 0.065 0.024 0.053
+    heating in 120 s        0.016 0.068 0.052 0.024 0.044
+    1.3 x mass              0.020 0.083 0.065 0.022 0.045
+    tortuosity 2 and 120 s  0.031 0.129 0.100 0.047 0.085
+
+CYCLE
+  cycle 48.75 min (first 46), occupied 58.75 min (first 56)
+  first design, 134 C, 400 kPa    3.536 1.949 1.249 4.552  sum 11.286 kg
+  heating straight from 150 kPa   3.536 1.949 1.249 3.742  sum 10.476 kg
+  revised, 135.5 C, 360 kPa       3.544 1.955 1.253 4.822  sum 11.574 kg
+  revised, doors 118 C            2.137 1.177 0.862 4.213  sum 8.388 kg
+  set point 135.5 C = 317.8 kPa; door force Kabul 185.5 kN on 1000 mm
+    on 1012.5 mm 190.2, design 241.5 kN
+  pump 33.0 min, seal water 165.0 L, soft water 265.2 L
+  electricity 2.056 kWh per cycle
+
+FLEET
+  machines needed on the design day 4.147
+  first design, 4 machines: last load out 23:55
+  4 machines, interval 14: last load out 23:58, largest queue 47.1 units
+  5 machines, interval 14: last load out 23:58, largest queue 37.5 units
+  4 machines, random days with delays: last out, median 26:18, 90 % 28:02
+  5 machines, random days with delays: last out, median 24:14, 90 % 25:20
+  years until too few: 4: 8.1, 5: 19.4, 6: 28.6
+  least filling: 4: 0.882, 5: 0.706, 6: 0.588, 7: 0.504, 8: 0.441
+  work together: 5 of 5: 0.8181, 4 of 5: 0.9908, 5 of 6: 0.9865
+  front (m): 5: 11.8, 6: 13.9, 7: 16.1
+
+STEAM IN TIME
+  one admission 150.0, highest instant 207.8 kg/h for 1.5 min
+  with doors at 118 C 144.2 kg/h
+  one admission, generator at 765.1 kPa: before valve 741 kPa
+  gap 14: 1.5 min together; no overlap from 17.0 min
+  the first pulse meets a heating for gaps between 10.5 and 17.0 min
+  gap, five machines without pause: peak, 15 min mean; doors 118 C: the same;
+      lowest generator pressure with 2, 3
+    10 min  150 85 106 64 675 767
+    14 min  208 68 144 51 675 734
+    17 min  150 55 94 42 720 765
+  day   2 generators: lowest 675; valve 626 at 208 kg/h, 28.4 m/s
+  day   3 generators: lowest 734; valve 690 at 208 kg/h, 26.0 m/s
+  queue 2 generators: lowest 675; valve 626 at 208 kg/h, 28.4 m/s
+  queue 3 generators: lowest 734; valve 690 at 208 kg/h, 26.0 m/s
+  main DN32, queue, 3 generators: before valve 721 kPa, 14.4 m/s
+
+PRESSURE AND VALVES
+  reducing valve stuck open 270 kg/h
+  relief opening Herat 185 mm2 (d 15.4 mm), Kabul 189 mm2 (d 15.5 mm)
+  inlet valve 400 kPa: 81.9 mm2, 360 kPa: 90.7 mm2
+  the larger opening passes 99 kg/h into a chamber at the set point
+  fully open reducing valve needs 527 kPa for supply 400, 503 kPa for supply
+      360
+  relief valve must be closed again at 280 kPa gauge; normal pressure in Kabul
+      278
+
+GENERATORS
+  reserve 800 to 650 kPa with feed: 2: 4.63 kg, 3: 6.94 kg
+  first_day: steam 789.3 kg/d = chambers 609.4 + jackets 111.6
+    + pipes 68.3 + morning 0.0; blowdown 0.0458, 36.2 kg
+    make-up 645.6 kg; electricity 592.1, with standing losses 592.1 kWh/d
+  day_sum: steam 916.9 kg/d = chambers 625.0 + jackets 139.5
+    + pipes 77.0 + morning 75.4; blowdown 0.0787, 72.1 kg
+    make-up 772.6 kg; electricity 692.6, with standing losses 735.5 kWh/d
+  morning after a night: 4 machines 61.1 kg, 5 machines 75.4 kg
+    five machines: 1.12 h with two generators, 0.70 h with three
+  after days off, least: 4: 112 kg, 5: 139 kg
+  electricity of the steam side and the cycles: 846.5 kWh on the design day
+  pipe loss counted twice (kept): 15.7 kWh/d; soft water + 0.675 m3/d

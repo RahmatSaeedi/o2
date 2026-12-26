@@ -1,0 +1,41 @@
+% Chapter 35: sheet 5, orientation of nozzles and seams, seen from the loading side
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.085mm, y=0.085mm]
+  \draw[c1, line width=1.6pt] (0,0) circle (479); \draw[c2, line width=1.2pt] (0,0) circle (525);
+  \draw[axis] (-620,0)--(620,0); \draw[axis] (0,-640)--(0,640);
+  \draw[cInk, fill=white, line width=0.6pt, rotate=0] (-17.0,483) rectangle (17.0,640);
+  \node[lab] at (0,705) {\T{N1, N3, N4, N5}};
+  \draw[cInk, fill=white, line width=0.6pt, rotate=-180] (-40.0,483) rectangle (40.0,640);
+  \node[lab] at (0,-705) {\T{N2, N8}};
+  \draw[cInk, fill=white, line width=0.6pt, rotate=-270] (-17.0,483) rectangle (17.0,640);
+  \node[lab] at (-705,-0) {\T{N6}};
+  \draw[cInk, fill=white, line width=0.6pt, rotate=-300] (-13.5,527) rectangle (13.5,640);
+  \node[lab] at (-611,353) {\T{N7}};
+  \draw[cInk, fill=white, line width=0.6pt, rotate=-30] (-13.5,527) rectangle (13.5,640);
+  \node[lab] at (352,611) {\T{N9}};
+  \draw[cInk, fill=white, line width=0.6pt, rotate=-330] (-10.5,527) rectangle (10.5,640);
+  \node[lab] at (-353,611) {\T{N10}};
+  \fill[cInk] (415,-239) circle (1.1mm); \draw[ld] (415,-239)--(312,-180) node[lab, fill=white, inner sep=1pt] {\T{W1, 120\textdegree}};
+  \fill[cInk] (455,263) circle (1.1mm); \draw[ld] (455,263)--(537,310) node[lab, fill=white, inner sep=1pt] {\T{W4, 60\textdegree}};
+  \fill[cInk] (-455,-263) circle (1.1mm); \draw[ld] (-455,-263)--(-537,-310) node[lab, fill=white, inner sep=1pt] {\T{W5, 240\textdegree}};
+  \draw[cInk, fill=cFill, line width=0.7pt] (-421,-700)--(-421,-317) arc[start angle=217, end angle=323, radius=527] --(421,-700)--(330,-700)--(230,-560)--(-230,-560)--(-330,-700)--cycle;
+  \draw[c2, line width=1.2pt] (0,0) circle (525);
+  \draw[cInk, fill=white, line width=0.6pt] (-40,-640) rectangle (40,-483);
+  \draw[cInk, line width=1pt] (-560,-712)--(-120,-712) (120,-712)--(560,-712);
+  \node[lab, fill=white] at (0,120) {محفظه: \T{8}\\ژاکت بخار: \T{4}\\فاصله: \T{40}};
+  \draw[-{Stealth[length=2mm]}, draw=cInkB, line width=0.6pt] (0,300) arc[start angle=90, end angle=50, radius=300]; \node[lab] at (210,330) {زاویه};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

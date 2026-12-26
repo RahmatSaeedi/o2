@@ -1,0 +1,15 @@
+storage 0.0334 kg/kPa
+spaced      lowest  705.4 kPa at minute 38.0
+together    lowest  637.1 kPa at minute 17.0
+one heater  lowest  289.8 kPa at minute 47.0
+recovery with 2 heaters 34.6 kPa/min
+recovery with 1 heaters 14.7 kPa/min
+backwash       19.861 m3/h
+concentrate     0.514 m3/h
+pumps           1.200 m3/h
+cooling         2.003 m3/h
+pipe           20.145 m3/h
+backwash with pumps and concentrate 21.58, with one exhaust 23.58, night 20.38
+fullest flow 21.67 m3/h at depth 0.94, 1.076 times the full pipe
+fullest at n 0.010 0.011 0.012 0.013: 26.0 23.6 21.7 20.0
+water left over in the exhaust 95 L

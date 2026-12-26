@@ -1,0 +1,15 @@
+% Chapter 32: one generator lost: interval alone against interval with pressure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=76mm, xmin=0, xmax=90, ymin=200, ymax=840, xtick={0,10,20,30,40,50,60,70,80,90},
+      ytick={250,400,520,650,800}, xlabel={زمان پس از نخستین آغاز (دقیقه)}, ylabel={فشار مطلق مولد (\mbox{kPa})}]
+    \addplot[s5] table[col sep=comma, x=t, y=p] {data/ch32-rule-interval1.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=p] {data/ch32-rule-both1.csv};
+    \draw[sLimit] (axis cs:0,520)--(axis cs:90,520);
+    \node[anchor=north east, font=\footnotesize] at (axis cs:90,518) {حد توقف موقت تپ‌ها};
+    \node[anchor=west] at (axis cs:44,300) {فقط فاصله ۱۴ دقیقه};
+    \node[anchor=south] at (axis cs:50,805) {فاصله و فشار با هم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 17, lesson g: what makes a text binding.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={minimum width=42mm, minimum height=13mm}]
+  \node[blkWarn] (law) at (92mm,30mm) {قانون و مقررات محل};
+  \node[blkB] (con) at (0,30mm) {قرارداد خرید};
+  \node[blkA] (std) at (46mm,4mm) {استاندارد با سال ویرایش};
+  \node[blk] (gui) at (46mm,-20mm) {راهنما، تجربه، برگه سازنده};
+  \node[blkC] (req) at (46mm,56mm) {نیازمندی الزام‌آور پروژه};
+  \end{scope}
+  \draw[flow] (law)--(req) ; \draw[flow] (con)--(req);
+  \draw[flow] (std)--(law); \draw[flow] (std)--(con);
+  \draw[flowinfo] (gui)--(std);
+  \node[note, anchor=west] at (76mm,45.5mm) {به‌خودی‌خود الزام‌آور}; \node[note, anchor=east] at (16mm,45.5mm) {با امضای دو طرف};
+  \node[note, anchor=west] at (76mm,14mm) {با ارجاع قانون}; \node[note, anchor=east] at (16mm,14mm) {با ذکر در متن};
+  \node[note, anchor=west] at (48mm,-8.5mm) {دلیل انتخاب};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 4, lesson h: pressure against enthalpy near dry saturated steam; throttling is a vertical path.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=84mm, xmin=2560, xmax=2790, ymin=50, ymax=620,
+      xtick={2600,2650,2700,2750}, ytick={91,200,320,500}, /pgf/number format/1000 sep={},
+      xlabel={آنتالپی ویژه (کیلوژول بر کیلوگرم)}, ylabel={فشار مطلق (کیلوپاسکال)}]
+    \addplot[s1] table[col sep=comma, x=hv, y=p, restrict y to domain=60:600] {data/ch04-dome.csv};
+    \addplot[s4] table[col sep=comma, x=x97, y=p, restrict y to domain=60:600] {data/ch04-dome.csv};
+    \draw[flow, draw=c2, line width=1.1pt] (axis cs:2684.9,500)--(axis cs:2684.9,322);
+    \draw[flow, draw=c2, line width=1.1pt] (axis cs:2748.1,500)--(axis cs:2748.1,322);
+    \draw[flow, draw=c2, line width=0.8pt, densely dashed] (axis cs:2684.9,320)--(axis cs:2684.9,93);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(2684.87,500) (2684.87,320) (2748.11,500) (2748.11,320) (2684.87,90.75)};
+    \node[anchor=south east] at (axis cs:2683,505) {ورودی: $\chi=0.97$};
+    \node[anchor=west] at (axis cs:2687,335) {$\chi=0.980$};
+    \node[anchor=south west] at (axis cs:2750,505) {ورودی: $\chi=1$};
+    \node[anchor=west, align=right] at (axis cs:2750,310) {$9$ درجه\\فوق‌گرم};
+    \node[anchor=west] at (axis cs:2689,100) {$7$ درجه فوق‌گرم};
+    \node[anchor=east, align=right] at (axis cs:2645,240) {خط $\chi=0.97$};
+    \node[anchor=west] at (axis cs:2718,225) {بخار اشباع خشک};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,64 @@
+Example 1, clinic
+  q                2407.296
+  h                2727.028
+  hf                640.185
+  feed              334.992
+  hf2               604.723
+  mean               11.000
+  kw                 10.030
+  need                4.700
+  need_model          4.700
+  res                 0.884
+  water             319.055
+  capacity           53.161
+  capacity_model     53.161
+  kw2                35.549
+Example 2, burner
+  Herat 62.4 kW, Kabul 56.1 kW, steam 71.9 kg/h, larger by 1.112: 89.0
+Example 3, water for a fall of 10 percent
+  fall of h 16.68 kJ/kg
+  design day: shortage 2.255 kg, water 323 kg
+  queue 10: shortage 3.218 kg, water 460 kg
+Exercises
+  1  1.1247; 30.75 kW
+  2  one generator to 720 kPa 1.188 kg
+  3  b 0.0158; at 0.02: 396 mg/L
+  5  load 3.53 kg/h: off 594 s, on 57 s
+  6  hfg 1100 kPa 1999.5: 108.0 kg/h; rule 95.3
+  7  Herat 80 C 5.19, Kabul 80 C 4.09, head 3.58 m
+  8  one of 60 left: 4.38 loads/h; busiest hour 61.1 kg/h
+     an endless train every 14 min with one 60 kg/h unit: shortage 3.16 kg;
+      every 10 min 11.2; reserve 2.31; mean 58.9 kg/h
+  9  shortage 8.071 kg, water 523 kg
+  11 capacity, shortage, water, given back in 40 min, kW
+     15   6.25 kg   424 kg   7.3 kg  10.0 kW
+     20   5.83 kg   396 kg  10.7 kg  13.4 kW
+     30   5.00 kg   339 kg  17.3 kg  20.1 kW
+Small checks
+  22 C: P_sat 2.65 kPa; kH O2 4.153, N2 8.207 GPa
+  90 C: P_sat 70.18 kPa; kH O2 7.007, N2 11.944 GPa
+  bicarbonate 10 mg/L: 0.164 mmol, 3.67 mL
+  softened water 829.14 mg/L; blowdown at 2000 mg/L 0.547
+  carbon dioxide 12.371 mg/L = 6.30 mL/kg
+  one failed of three, 143 kg in queue 10: lowest 678 kPa
+  one first pulse alone (starts 15 min apart or more), two units: lowest 730
+      kPa
+  shortage of the design day in the reserve formula: 724 kPa
+  water in each of two units: lowest pressure on the design day, in the 10
+      min queue
+    210 kg: 729.0 and 706.9 kPa
+    220 kg: 731.5 and 710.3 kPa
+    290 kg: 743.8 and 727.4 kPa
+    300 kg: 745.1 and 729.2 kPa
+  blowdown share at 300 mg/L 0.0795
+  40 kg/h with the 300 mg/L limit: 2398.2 kJ/kg, 27.47 kW
+  double demand: 1.2 x 122.3 / 2 = 73.4 kg/h
+  30 min without steam makes 2.7 loads wait
+  condensed for load and doors 2.68 and 4.79 kg
+Morning with five machines
+  jackets and lines 12.73 kg/h; left with two 67.3, with three 107.3 kg/h
+  night     75.4 kg: 1.12 h with two, 0.70 h with three
+  days off  138.9 kg: 2.07 h with two, 1.30 h with three
+  test starts      7:00 7:17 7:34 7:51 8:08
+  ready, 46.00 min 7:46 8:03 8:20 8:37 8:54
+  ready, 48.75 min 7:49 8:06 8:23 8:40 8:57

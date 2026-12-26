@@ -1,0 +1,11 @@
+steel: diffusivity 3.99e-06 m2/s
+slab mm, film time s, conduction time s, Bi (h = 10 kW/m2K)
+   1     0.19     0.06     0.33
+   5     0.94     1.57     1.67
+  20     3.76    25.07     6.67
+  60    11.28   225.60    20.00
+drying by the heat of load and its own water: left, x, lambda, mean hfg
+  7 kPa, load from 20 C: T_v 39.00, left 0.118, 0.1743, 4.516, 2289 kJ/kg
+  4 kPa, load from 20 C: T_v 28.96, left 0.038, 0.1916, 4.516, 2302 kJ/kg
+  7 kPa, load from 40 C: T_v 39.00, left 0.000, 0.1743, 5.476, 2289 kJ/kg
+steel 10 kg: condensate 0.248 kg, left 0.029 kg, heat still needed 70 kJ

@@ -1,0 +1,14 @@
+flow in the main, kg/h
+  jackets       6.56
+  mean         42.41
+  hour         57.06
+  peak        147.99
+  two         289.42
+  three       430.85
+  four        572.28
+  largest half minute 202.62 (last heating 54.62 on top of the peak minute)
+mean 42.41; weighted by the steam of every half minute 91.7, of every hour
+    49.0
+peak minute minus one branch 4.920 = 3 jackets 4.923
+
+800 kPa: t 170.41 C  vg 0.24033  rho 4.161  hfg 2047.3

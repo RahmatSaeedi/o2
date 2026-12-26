@@ -1,0 +1,18 @@
+% Chapter 45: the boundary of the plant and every stream that crosses it (m3 per design day). expected/a_verify.txt, part B.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[boundary] (0,2mm) rectangle (56mm,-88mm);
+  \node[blk, minimum width=40mm, minimum height=22mm] at (28mm,-43mm) {پیش‌تصفیه، اسمز معکوس،\\مخزن‌ها، مولد بخار،\\استریل‌کننده‌ها};
+  \node[note] at (28mm,-83mm) {مرز سامانه};
+  \draw[flow, line width=2.4pt, draw=c1] (92mm,-43mm)--(57mm,-43mm);
+  \node[anchor=south, text=cInk] at (76mm,-40mm) {آب خام\ \mbox{$52.24$}};
+  \foreach \y/\t/\v in {0/خلأ و خنک‌کاری استریل‌کننده‌ها/13.64, 10/دیالیز/10.08, 20/آب نرم دستگاه‌های شوینده/9.18, 30/شورابه گذر نخست/8.84,
+      40/آبکشی با تراوه/4.17, 50/شست‌وشوی معکوس فیلتر/3.31, 60/پسماند سختی‌گیر/1.77, 70/آب چگالیده محفظه و زیرآب‌زنی/0.65, 80/تلفات تراوه/0.60}{
+    \pgfmathsetmacro{\w}{0.5+0.13*\v}
+    \draw[line width=\w pt, draw=c1, -{Stealth[length=2.4mm, width=2.4mm]}] (-1mm,-3mm-\y mm)--(-20mm,-3mm-\y mm);
+    \node[anchor=east, text=cInk] at (-33mm,-3mm-\y mm) {\t};
+    \node[anchor=east, text=cInk] at (-21mm,-3mm-\y mm) {\mbox{$\v$}};
+  }
+\end{tikzpicture}}
+\end{document}

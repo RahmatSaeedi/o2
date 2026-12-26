@@ -1,0 +1,26 @@
+elements needed 8.611  real flux 23.92
+fresh 1.8235 waste 0.2735 recycle 0.4265 feed 2.2500
+TCF 15 C 0.7036  26 C 1.0300
+back 0.3156 MPa
+winter pressure 1.4441 drop 0.0620 tds 0.6017
+summer pressure 1.0986 tds 1.5213 concentrate 178.14 feed 56.47
+power 1.8051 kW
+summer: vessels, flow per vessel, salt in, flux, permeate salt, pressure
+   2.000     1.125    56.469    24.639     0.933     1.099
+   2.000     0.948    66.866    24.259     1.160     1.086
+   2.000     0.773    81.714    23.966     1.510     1.077
+   1.000     1.201   104.765    23.604     1.768     1.070
+   1.000     1.031   121.746    23.155     2.149     1.056
+   1.000     0.864   144.821    22.791     2.692     1.045
+hand: J/A 1.0981 MPa, sum 1.4447
+hand: B 0.3395 y 0.6889 mean 95.7 beta 1.134 cp 1.541
+without recycle tds 1.064
+passage of pass 2: recovery 0.70 no recycle 0.0274, 0.85 no recycle 0.0380,
+      0.85 with recycle 0.0543
+loop pressure by a separate pump 0.2718 kW at 0.50, 0.3020 at 0.45
+extra power of back pressure 0.3945 kW
+day: hours 18.75 energy 33.85 kWh per m3 used 3.358
+night always on: 9.48 kWh/d, concentrate 1.436 m3/d
+revised, all night on: permeate 20.63 -> 22.24 m3/d, first pass 18.53 h/d,
+      to the drain 1.50 m3/d
+revised concentrate 46 winter, 81 summer mg/L

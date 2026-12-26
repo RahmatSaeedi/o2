@@ -1,0 +1,4 @@
+interruptions a year 17.5; hours without power 0.88
+chance that one load is hit 0.001532; loads a year 13741; loads lost 21.1
+machine hours to repeat them 19.6; steam 270 kg
+ratio 22

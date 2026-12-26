@@ -1,0 +1,45 @@
+1. mass balance of the flow diagram, kg/h
+   drip leg     residual, issue A:     0.0
+   sterilizer   residual, issue A:   -12.0
+   S6 from the balance: 330.0
+2. scale
+   800 mm at 1:50 on A3: 16.00 mm; on the A4 copy 11.31 mm -> read as 566 mm
+   A4 / A3 side: 0.7071 and 0.7071; 1/sqrt 2 = 0.7071
+3. isometric
+   foreshortening sqrt(2/3) = 0.8165
+   east 2000 north 1500: true 2500, on the drawing 1803
+   north 1500, fall 1:100: 15 mm; pipe 1500.075
+   east 2000, fall 1:100: 20 mm; pipe 2000.100
+4. steam nozzle N1 in the room, mm
+   A (2900.0, 1500.0, 1850)
+   B (2840.0, 1500.0, 1800)
+   centre of the DN 40 line above the nozzle: 7.45
+   drop from EL 3665: A 1815, B 1858
+   A: distance 900 - fixed 126 = cut 774
+   B: distance 840 - fixed 483 = cut 357
+5. tolerance
+   worst case 42.5, root sum of squares 15.9
+   blank 399.5; gap planned 361, measured 352, cut 348, difference -9
+   the gap itself (without the two root gaps of the pipe): worst case 40.5
+6. steam 120 kg/h at 400 kPa abs, 143.6 C, v = 0.4624 m3/kg
+   DN 40: area 1314 mm2, u = 11.7 m/s
+   DN 25: area 560 mm2, u = 27.5 m/s
+   friction per metre, ratio (D40/D25)^5 = 8.4
+   120 kg/h, DN 40, 6.5 m: 0.56 kPa (with f = 0.025: 0.59)
+   120 kg/h, DN 25, 6.5 m: 4.90 kPa (with f = 0.025: 4.99)
+   220 kg/h, DN 40, 6.5 m: 1.78 kPa (with f = 0.025: 1.99)
+   220 kg/h, DN 25, 6.5 m: 16.02 kPa (with f = 0.025: 16.76)
+7. loop: cable 4.2 ohm; limit at 21 mA 571 ohm
+   two receivers 504.2, three 754.2; voltage left with three 8.2 V
+   with three the current stops at 15.9 mA = 74 % of the range
+8. stale copies: k=6, p=0.1: 0.469; k=2: 0.19; k=6, p=0.02: 0.114
+   pairs of 6 parties: 15
+9. worked examples and exercises
+   nozzle turned 90 deg: (3200, 840, 950)
+   turned 180 deg, corner fixed: (3160, 300); body fixed: (4060, 1700)
+   45 deg elbow DN 40: pure arc 57 tan 22.5 = 23.6, table 29
+   offset 300 at 45 deg: travel 424.3, cut 362.3
+   offset 320 at 45 deg: travel 452.5, cut 390.5
+   220 kg/h DN 40: 21.5 m/s, DN 25: 50.5
+   stale k=4, p=0.05: 0.185; pairs of 8: 28
+   cable 150 m, 0.5 mm2: 10.5 ohm

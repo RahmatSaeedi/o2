@@ -1,0 +1,4 @@
+J 18.519, A 18.102, NDP 1.0230; y 0.6316, mean ratio 1.5810, mean c 1384,
+      beta 1.1133
+osmotic 0.0887, half drop 0.0259, back 0.05: P 1.1876 against 1.1837
+B aged winter 0.1927; hand permeate 16.04 against 16.01

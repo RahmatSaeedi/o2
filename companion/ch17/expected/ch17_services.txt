@@ -1,0 +1,43 @@
+sterile service kW: 4.810 1.142 5.271 8.551 = 19.77
+plant room kW: 1.640 1.142 3.480 = 6.26
+  air for the sterile service in Herat, 14 -> 22 C: 8146 m3/h, density 1.0858
+  air for the sterile service in Kabul, 14 -> 22 C: 9062 m3/h, density 0.9761
+  air for the sterile service in sea level, 14 -> 22 C: 7296 m3/h, density 1.
+  2124
+  steam generators         54.68 kW
+  feed tank                 3.29 kW
+  vacuum pumps             12.00 kW
+  controls 0.5 kW each      2.00 kW
+  first pass                1.04 kW
+  second pass               1.81 kW
+  rinse loop                0.64 kW
+sum 75.44 kW; mean of the design day 31.75 kW
+busiest hour: 4.286 loads, heat of load and doors 5622 9121 kJ, room 23.50 kW
+  air in the busiest hour in Herat: 9683 m3/h
+  air in the busiest hour in Kabul: 10771 m3/h
+a bare door in still air loses 10.7 K in 10 min; time constant 100 min
+raw water 52.239 m3/d, mean 2.177 m3/h; supply 12 h a day: tank 26.1 m3, infl
+  ow 4.35 m3/h
+backwash 35 m/h x 0.5675 m2 = 19.86 m3/h for 10 min, 9.1 x mean flow
+sterilizer metal 816 kg, water of the pressure test 955 kg
+tank water 2 m high: 19.57 kPa
+Herat: in 52.239, out 52.240 m3/d
+  process          22.821
+  dialysis         10.080
+  concentrate       8.840
+  rinse             4.171
+  backwash          3.310
+  softener          1.772
+  steam             0.646
+  loss              0.601
+Kabul: in 58.261, out 58.266 m3/d
+  process          22.251
+  dialysis         10.080
+  concentrate      13.747
+  rinse             4.171
+  backwash          3.310
+  softener          3.461
+  steam             0.646
+  loss              0.601
+salt: raw 41.50 + softener 30.38 kg/d -> 1376 mg/L in the drain
+dialysate salt at 9 g/L: 77.8 kg/d

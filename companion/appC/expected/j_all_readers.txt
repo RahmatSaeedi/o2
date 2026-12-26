@@ -1,0 +1,647 @@
+# owner name: folders whose programs asked for it (appC_rebuild.py)
+ch13 salt_permeability_temperature_constant: ch28
+ch23 morning_steam_after_night: ch20 revised_steam
+ch25 reducing_valve_full_open_flow: revised_steam
+ch34 door_bar_share_one_lost: revised_vessel
+ch35 chamber_long_seam_length: ch36
+ch35 chamber_ring_seam_length: ch36
+ch35 chamber_shell_length: revised_vessel
+ch35 jacket_ring_seam_length: ch36
+ch35 sterilizer_vessel_mass: ch39 revised_vessel
+ch35 weld_groove_angle: ch36
+ch35 weld_root_gap: ch36
+ch36 water_test_pumped_volume: revised_vessel
+ch36 water_test_pumped_volume_with_doors: revised_vessel
+constants arc_efficiency_gtaw: ch36
+constants chloride_conservative_316: ch39
+constants chloride_guide_316_cold_water: ch39
+constants cotton_fibre_conductivity_dry: ch05
+constants cotton_heat_capacity: ch05 ch11 ch25 revised_steam
+constants density_316l_300k: ch36
+constants density_cotton_fibre: ch05 ch11 ch25 revised_steam
+constants density_steel_304l: ch07
+constants dialysis_water_aluminium_limit: ch16
+constants dialysis_water_bacteria_limit: ch16
+constants dialysis_water_endotoxin_limit: ch16
+constants dialysis_water_total_chlorine_limit: ch16
+constants diffusivity_water_air_coefficient: ch11 ch25 revised_steam
+constants diffusivity_water_air_exponent: ch11 ch25 revised_steam
+constants dutch_hospital_beds: ch15
+constants dutch_hospital_sterilizer_cycles_per_week: ch15
+constants dutch_hospital_tray_stock: ch15
+constants dutch_hospital_trays_per_chamber: ch15
+constants dutch_hospital_trays_per_week: ch15
+constants elective_admission_highest_day_excess_five_day_mean: ch15
+constants elective_admission_monday_excess_seven_day_mean: ch15
+constants elevation_herat: ch04 ch11 ch17 ch20 ch23 ch26 ch27 ch45 design
+constants elevation_kabul: ch04 ch11 ch17 ch20 ch23 ch26 ch27 ch45 design
+constants endotoxin_threshold_dose: ch16
+constants enthalpy_of_molten_316l: ch36
+constants equilibration_time_small_chamber: ch11 ch25 revised_steam
+constants faraday_constant: ch07 ch12 ch27 ch28 revised_water
+constants filmtec_tcf_above_25c: ch17 ch28 ch29 ch31 ch42 revised_water
+constants filmtec_tcf_below_25c: ch17 ch28 ch29 ch31 ch42 revised_water
+constants gas_constant: ch04 ch07 ch10 ch11 ch12 ch14 ch17 ch18 ch21 ch22 ch23
+    ch24 ch25 ch27 ch28 ch39 ch40 ch42 revised_steam revised_water
+constants leak_test_limit_10min: ch11 ch22 ch40 ch41 ch42
+constants lethality_reference_temperature: ch10 ch17 ch22 ch41 ch44 ch45
+constants lethality_reference_z_value: ch10 ch17 ch22 ch41 ch44 ch45
+constants mass_attenuation_iron_100kev: ch36
+constants mean_heat_capacity_316l_to_melting: ch36
+constants mean_thermal_conductivity_316l_to_melting: ch36
+constants melting_temperature_316l: ch36
+constants molar_mass_dry_air: ch04 ch17 ch21 ch22 ch39 ch40 ch42
+constants molar_mass_sodium_chloride: ch28 ch29 ch31 revised_water
+constants molar_mass_water: ch04 ch11 ch18 ch21 ch23 ch24 ch25 revised_steam
+constants peek_conductivity: ch05
+constants peek_density: ch05
+constants peek_heat_capacity: ch05
+constants planning_chamber_filling: ch15
+constants planning_chamber_volume_per_bed_week: ch15
+constants planning_chamber_volume_per_case: ch15
+constants planning_pack_hours_per_bed_week: ch15
+constants planning_pack_hours_per_case: ch15
+constants planning_workstation_use: ch15
+constants proof_strength_316l_en: ch25
+constants proof_strength_316l_minimum: ch36
+constants pt100_coefficient_a: ch08
+constants pt100_coefficient_b: ch08
+constants same_day_cancellation_share: ch15
+constants stainless_304_conductivity: ch05 ch11 ch19 ch31
+constants stainless_304_density: ch05 ch11
+constants stainless_304_heat_capacity: ch05 ch11
+constants stainless_contact_conductance: ch05
+constants standard_atmosphere_lapse_rate: ch04 ch11 ch17
+constants standard_atmosphere_pressure: ch04 ch11 ch17 ch22 ch25 ch34
+    revised_steam revised_vessel
+constants standard_atmosphere_temperature: ch04 ch11 ch17
+constants standard_gravity: appA ch02 ch03 ch04 ch05 ch06 ch08 ch09 ch11 ch13
+    ch14 ch17 ch21 ch24 ch25 ch26 ch27 ch29 ch30 ch31 ch37 ch39 ch44 ch45
+    revised_water
+constants steam_ncg_limit_ml_per_100ml: ch11 ch41
+constants stefan_boltzmann_constant: ch05
+constants stone_wool_conductivity_100C: ch05
+constants stone_wool_conductivity_150C: ch05
+constants stone_wool_conductivity_50C: ch05
+constants teaching_spore_d_value_121_1: ch10 ch41 ch44
+constants test_pack_mass: ch11 ch25 revised_steam
+constants test_pack_temperature_limit: ch11 ch25 revised_steam
+constants test_pack_volume: ch11 ch25 revised_steam
+constants thermal_expansion_austenitic_steel: ch07 ch25 ch30 ch31 ch34 ch35
+    ch36 ch37 ch39 ch40 revised_vessel
+constants thermal_expansion_austenitic_steel_to_500c: ch36
+constants thermal_expansion_carbon_steel: ch07 ch25
+constants youngs_modulus_austenitic_steel: ch07 ch25 ch36 ch37 ch39 ch40
+design air_time: ch19 ch20 ch22 ch24 ch25 ch34 revised_steam
+design arrival_profile: ch01 ch15 ch20 ch25 ch30 ch32 ch38 ch45 revised_steam
+    revised_water
+design atmospheric_pressure: ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch26 ch29 ch30
+    ch34 ch35 ch37 ch38 ch39 ch40 ch41 ch42 ch43 ch44 ch45 revised_steam
+    revised_vessel
+design atmospheric_pressure_kabul: ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch26
+    ch29 ch30 ch37 ch38 ch40 ch42 ch44 ch45 revised_steam
+design bed_occupancy: ch20
+design blowdown_design_day: ch43 ch45
+design blowdown_fraction: ch01 ch18 ch23 ch43
+design carbon_contact_time: ch45
+design carbon_contact_time_real: revised_water
+design carbon_contact_time_real_kabul: revised_water
+design carbon_volume_total: ch27 ch28 ch31 ch45
+design carbon_volume_total_kabul: ch27
+design chamber_allowable_stress: ch34 ch35 revised_vessel
+design chamber_allowed_external_pressure: ch35 ch38 ch45
+design chamber_buckling_safety_factor: ch34 ch35 ch38 revised_vessel
+design chamber_condensate_per_cycle: ch23 ch26
+design chamber_corrosion_allowance: ch34 ch35 ch36 ch38 revised_vessel
+design chamber_design_external_pressure: ch35 ch38 ch45 revised_vessel
+design chamber_design_pressure: ch01 ch17 ch22 ch24 ch25 ch34 ch35 ch38 ch44
+    revised_vessel
+design chamber_elastic_modulus: ch34 ch35 ch38 ch44 revised_vessel
+design chamber_inside_diameter: ch34 ch35 ch36 ch38 ch39 ch41 ch44
+    revised_vessel
+design chamber_inside_length: ch19 ch34 ch35 ch38 ch39 ch41 revised_vessel
+design chamber_joint_efficiency: ch34 revised_vessel
+design chamber_life_cycles: ch36 revised_vessel
+design chamber_life_pressure_swings: revised_vessel
+design chamber_material: ch41
+design chamber_shell_mass: ch17 ch19 ch23 ch26 ch34 ch38 ch39 ch40 ch45
+design chamber_test_pressure: ch34 ch35 ch36 ch38 ch44 revised_vessel
+design chamber_units: ch15 ch19 ch20 ch25 ch32 ch41 ch44 revised_steam
+design chamber_volume: ch01 ch17 ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch35 ch36
+    ch38 ch39 ch40 ch41 ch42 ch43 ch44 ch45 revised_steam revised_vessel
+design chamber_volume_use: ch22 ch41
+design chamber_wall_nominal: ch35 ch36 ch38 ch39 ch44 revised_vessel
+design chamber_wall_required: ch36 ch38
+design common_cause_fraction: ch17 ch18 ch22 ch33 ch44 revised_water
+design concentrate_langelier_without_softener: ch27
+design concentrate_langelier_without_softener_kabul: ch27
+design condensate_return_fraction: ch23 ch26 ch44
+design cycle_time: ch19 ch20 ch22 ch25 ch32 ch33 ch40 ch42 ch43 revised_steam
+design cycles_design_day: ch17 ch20 ch26 ch27 ch33 ch38 ch42 ch44 ch45
+    revised_steam
+design cycles_design_day_kabul: ch27
+design cycles_design_year_mean: ch20 ch33 ch34 ch38 ch42 ch44
+design cycles_per_sterilizer_day: ch15 ch17 ch20 ch33 ch42 ch44 ch45
+design cycles_today: ch20 ch22 ch33 ch41 ch42
+design daily_test_time: ch01 ch20 ch25 ch32 ch38 revised_steam
+design design_polarisation_factor: ch28 ch29 ch38 ch42 ch45
+design dialysate_per_treatment: ch16
+design dialysis_hourly_profile: ch30 ch32 ch33 revised_water
+design dialysis_loop_flow: ch17 ch44 ch45
+design dialysis_loop_inside_diameter: ch39
+design dialysis_loop_length: ch44
+design dialysis_loop_pump_head: ch31
+design dialysis_loop_return_flow: ch31
+design dialysis_loop_velocity: ch44
+design dialysis_loop_volume: ch31 ch39 ch44
+design dialysis_shift_starts: ch32
+design dialysis_station_flow_total: ch16 ch31
+design dialysis_treatment_time: ch32
+design dialysis_treatments_design_day: ch01 ch16 ch31
+design dialysis_water_availability: ch17
+design dialysis_water_design_day: ch01 ch16 ch17 ch18 ch28 ch31 ch45
+    revised_water
+design dialysis_water_design_day_high: ch16
+design dialysis_water_design_day_low: ch16
+design dialysis_water_per_treatment: ch01 ch16
+design dialysis_water_today: ch16
+design discount_rate: ch18 ch38 ch44
+design door_deflection: ch38 ch44 revised_vessel
+design door_gasket_diameter: ch17 ch19 ch22 ch34 ch35 ch36 ch38 ch44
+    revised_steam revised_vessel
+design door_heat_capacity: ch17 ch18 ch22 ch23 ch25 ch35 ch40 ch43 ch45
+    revised_steam
+design door_load_design: ch45
+design door_load_operating: ch45
+design door_load_operating_kabul: ch45
+design door_locking_bars: ch34 ch35 revised_vessel
+design door_loss_coefficient: ch19
+design door_mass: ch17 ch19 ch34 ch38 ch39 ch40 ch45
+design door_plate_factor: ch34 revised_vessel
+design door_start_temperature: ch17 ch18 ch19 ch23 ch25 ch40 ch43 ch45
+    revised_steam
+design door_thickness_nominal: ch19 ch35 ch36 ch38 ch44
+design door_thickness_required: ch35
+design drain_temperature_limit: ch17 ch19 ch26
+design drying_time: ch19 ch20 ch22 ch24 ch25 ch34 ch38 revised_steam
+design elective_cases_per_room: ch01 ch20 ch25 revised_steam
+design elective_rooms: ch17 ch20 ch45
+design electric_energy_design_day: ch17 ch44
+design electric_energy_per_cycle: ch44
+design electricity_price: ch18 ch38 ch44
+design elements_per_housing: ch13 ch17 ch40
+design emergency_cases_per_day: ch20 ch42
+design emergency_reserve_fraction: ch01 ch17 ch20 ch25 ch44 ch45 revised_steam
+design evacuation_time: ch19 ch20 ch21 ch22 ch24 ch25 ch34 ch38 ch40 ch45
+    revised_steam
+design exhaust_cooling_water_per_cycle: ch01 ch20 ch21 ch26 ch43 revised_steam
+design exhaust_time: ch19 ch20 ch22 ch24 ch25 ch34 ch43 revised_steam
+design exposure_pressure: ch17 ch18 ch21 ch22 ch23 ch24 ch25 ch26 ch34 ch36
+    ch39 ch40 ch42 ch43 ch44 ch45 revised_steam revised_vessel
+design exposure_pressure_gauge: ch22 ch38 ch45
+design exposure_pressure_gauge_kabul: ch34 ch38
+design exposure_temperature: ch17 ch19 ch20 ch22 ch24 ch38 ch40 ch41 ch42 ch45
+design exposure_time: ch19 ch20 ch22 ch34 ch41 ch44
+design feed_tank_heat_design_day: ch17 ch18 ch26
+design feed_tank_temperature: ch17 ch23 ch24 ch26 ch40 ch45 revised_steam
+design feed_water_design_day: ch24
+design feed_water_tds: ch23 ch24 ch43
+design filter_backwash_design_day: ch17 ch18 ch45
+design filter_design_flow: ch27
+design filter_diameter: ch17 ch27 ch40 ch43 ch45
+design filter_diameter_kabul: ch27
+design filter_velocity: ch27 ch45
+design final_rinse_per_unit: ch01 ch30 ch45 revised_water
+design first_pass_array: ch13 ch17 ch40
+design first_pass_concentrate_design_day: ch17 ch18 ch44
+design first_pass_concentrate_design_day_kabul: ch17
+design first_pass_concentrate_flow: ch28 ch29 ch37 ch43 ch45 revised_water
+design first_pass_concentrate_flow_kabul: revised_water
+design first_pass_concentrate_tds: ch29 ch37 ch45
+design first_pass_design_flux: ch28
+design first_pass_elements: ch17 ch28 ch29 ch38 ch40
+design first_pass_feed_flow: ch27 ch28 ch29 ch31 ch37 ch42 ch45
+design first_pass_feed_flow_kabul: ch27 ch31 ch45
+design first_pass_feed_pressure_summer: ch29 ch42
+design first_pass_feed_pressure_winter: ch29 ch37 ch38 ch42 ch45
+design first_pass_feed_pressure_winter_kabul: ch29 ch45
+design first_pass_feed_tds: ch13 ch17 ch29 ch42 ch43
+design first_pass_group_availability: ch01 ch18
+design first_pass_mean_flux: ch42 ch43
+design first_pass_mtbf: ch17 ch18 ch33 ch42
+design first_pass_mttr: ch17 ch18 ch33
+design first_pass_permeate_flow: ch01 ch13 ch17 ch18 ch28 ch29 ch30 ch31 ch32
+    ch33 ch37 ch40 ch42 ch43 ch45 revised_water
+design first_pass_permeate_tds: ch18 ch23 ch28 ch30 ch31 ch43 revised_steam
+    revised_water
+design first_pass_permeate_tds_kabul: ch23
+design first_pass_permeate_tds_winter: ch30 ch31 ch45
+design first_pass_pressure_drop: ch29 ch38 ch42
+design first_pass_pump_flow: ch17 ch29 ch37 ch43 ch45
+design first_pass_pump_flow_kabul: ch29 ch45
+design first_pass_pump_power: ch17 ch29 ch44 revised_water
+design first_pass_pump_power_kabul: ch29 revised_water
+design first_pass_recovery: ch01 ch13 ch17 ch27 ch28 ch30 ch37 ch40 ch43 ch45
+    revised_water
+design first_pass_recovery_kabul: ch27 ch28 revised_water
+design first_pass_recovery_limit: ch29 revised_water
+design first_pass_recovery_limit_kabul: ch29 revised_water
+design first_pass_recycle_flow: ch28 ch29 ch42 revised_water
+design first_pass_recycle_flow_kabul: revised_water
+design first_pass_rejection_system: ch16
+design first_pass_run_hours: ch01 ch28
+design first_pass_run_hours_design_day: ch17 ch27 ch28 ch44 ch45 revised_water
+design first_pass_specific_energy: ch29 revised_water
+design first_pass_specific_energy_kabul: ch29
+design first_pass_trains: ch28 ch33
+design fuel_boiler_efficiency: ch18
+design generator_capacity: ch01 ch20 ch23 ch24 ch25 ch26 ch32 ch33 ch40 ch43
+    ch45
+design generator_electric_efficiency: ch17 ch18 ch26 ch44 ch45 revised_steam
+design generator_electric_power: ch23 ch39
+design generator_flash_needed: ch20 ch24
+design generator_flash_reserve: ch18 ch20 ch24 ch26
+design generator_group_availability: ch01 ch18
+design generator_heat_input: ch18 ch23 ch25 ch32 revised_steam
+design generator_heat_per_kg: ch18 ch23 ch25 ch32 ch44 revised_steam
+design generator_margin: ch01 ch45
+design generator_mtbf: ch18 ch33 ch42
+design generator_mttr: ch18 ch33
+design generator_pressure: ch18 ch22 ch23 ch24 ch25 ch26 ch32 ch37 ch39 ch40
+    ch43 ch44 ch45 revised_steam
+design generator_pressure_low: ch25 ch32 ch40
+design generator_steam_temperature: ch18 ch39
+design generator_total_running_power: ch17 ch18
+design generator_water_content: ch18 ch23 ch24 ch25 ch32 ch40 ch43 ch44
+    revised_steam
+design generator_water_tds_limit: ch23 ch24
+design generators_duty: ch01 ch18 ch20 ch23 ch24 ch26 ch33 ch45
+design generators_standby: ch33
+design hardness_load_design_day: ch45
+design hardness_load_design_day_kabul: ch45
+design heat_to_load_and_doors: ch45
+design heating_time: ch19 ch20 ch22 ch25 ch34 ch38 ch40 ch45 revised_steam
+design high_pressure_pump_efficiency: ch29 ch44
+design hospital_beds: ch20
+design ideal_air_dilution: ch42
+design insulation_conductivity: ch19 ch25 ch30 ch31
+design investment_cost: ch44
+design jacket_gap: ch34
+design jacket_inside_diameter: ch19 ch20 ch35 ch38 ch39 revised_vessel
+design jacket_insulation_thickness: ch19 ch20
+design jacket_shell_mass: ch17 ch19 ch23 ch26 ch34 ch38 ch39 ch40 ch45
+design jacket_steam_flow: ch01 ch18 ch20 ch22 ch23 ch24 ch25 ch26 ch32 ch38
+    ch40 ch43 ch44 ch45 revised_steam
+design jacket_wall_nominal: ch19 ch20 ch35 revised_vessel
+design jacket_wall_required: ch35
+design load_carriage_mass: ch19 ch23 ch40
+design load_fill_fraction: ch15 ch20 ch25 ch32 revised_steam
+design load_heat_capacity: ch17 ch18 ch22 ch23 ch24 ch25 ch38 ch39 ch43 ch45
+    revised_steam
+design load_mass: ch39
+design load_steel_per_unit: ch19 ch24 ch40 ch41 ch44
+design load_steel_per_unit_high: ch41
+design load_temperature_after_admissions: ch44
+design load_textile_per_unit: ch19 ch24 ch40 ch44
+design loading_time: ch19 ch20 ch23 ch24 ch25 revised_steam
+design loop_end_pressure: ch30
+design loop_minimum_velocity: ch30 ch31
+design maintenance_cost_fraction: ch18 ch44
+design makeup_hourly_profile: ch28 ch32
+design makeup_water_design_day: ch01 ch16 ch17 ch18 ch24 ch30 ch44 ch45
+    revised_steam revised_water
+design makeup_water_design_day_kabul: ch17
+design manual_rinse_water: ch01 ch30 ch45 revised_water
+design mean_to_design_day_ratio: ch27 ch30
+design membrane_element_area: ch13 ch17 ch28 ch29 ch31 ch38 ch40 ch43
+    revised_water
+design membrane_salt_ageing: ch13 ch17 ch28 ch29 ch31 revised_water
+design membrane_salt_permeability: ch13 ch17 ch29 ch31 ch40 ch43
+design membrane_test_flow: ch17 ch28 revised_water
+design membrane_test_rejection: ch28 revised_water
+design membrane_water_ageing: ch13 ch17 ch28 ch29 ch31 revised_water
+design membrane_water_permeability: ch13 ch17 ch29 ch31 ch38 ch40 ch42 ch43
+design osmotic_coefficient: ch13 ch28 revised_water
+design other_units_per_day: ch17 ch20 ch42 ch45
+design outside_film_coefficient: ch19 ch25 ch30 ch31
+design peak_day_factor: ch01 ch17 ch20 ch25 ch44 revised_steam
+design permeate_design_day: ch01 ch16 ch17 ch18 ch27 ch28 ch29 ch30 ch31 ch44
+    ch45 revised_water
+design permeate_design_day_high: ch28 ch30
+design permeate_design_day_kabul: ch27
+design permeate_design_day_low: ch28 ch30
+design permeate_hourly_demand: ch01 ch18 ch28 ch32 ch33
+design permeate_loss_fraction: ch01 ch16 ch17 ch18 ch28 ch29 ch30 ch32 ch33
+    ch44 ch45 revised_water
+design permeate_tank_temperature_winter: ch30
+design permeate_tank_volume: ch01 ch18 ch30 ch31 ch32 ch33 ch39 ch40 ch45
+    revised_water
+design permeate_tank_volume_high: ch30
+design permeate_tank_volume_low: ch30
+design power_group_availability: ch01 ch18
+design power_mtbf: ch18 ch33
+design power_mttr: ch18 ch33
+design present_worth_factor: ch44
+design pretreatment_group_availability: ch01 ch17 ch18
+design pretreatment_mtbf: ch18 ch27 ch33 ch42 ch44
+design pretreatment_mttr: ch18 ch27 ch33 ch44
+design process_water_peak_factor: ch27 ch45 revised_water
+design process_water_peak_factor_kabul: ch27
+design pulse_approach_fraction: ch18 ch19 ch23 ch24 ch25 ch40 ch43 ch44 ch45
+    revised_steam
+design pulse_high_pressure: ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch26 ch34 ch36
+    ch40 ch41 ch43 ch44 ch45 revised_steam revised_vessel
+design pulse_low_pressure: ch18 ch19 ch21 ch22 ch23 ch24 ch25 ch34 ch36 ch38
+    ch40 ch41 ch43 ch45 revised_steam revised_vessel
+design pulse_time: ch19 ch20 ch22 ch25 ch34 ch40 ch45 revised_steam
+design pump_suction_pressure: ch29 ch45 revised_water
+design raw_bicarbonate: ch17 ch27 ch28 ch31 revised_water
+design raw_bicarbonate_kabul: ch17 ch27 ch28 revised_water
+design raw_calcium: ch16 ch17 ch27 ch28 ch31 revised_water
+design raw_calcium_kabul: ch17 ch27 ch28 revised_water
+design raw_carbon_dioxide: ch23 ch24 ch28 ch30 ch31 revised_water
+design raw_carbon_dioxide_kabul: ch24 revised_water
+design raw_cation_charge: ch27
+design raw_chloride: ch17 ch27 ch28 ch31 ch37 ch39 revised_water
+design raw_chloride_kabul: ch17 ch27 ch28 revised_water
+design raw_conductivity: revised_water
+design raw_conductivity_kabul: revised_water
+design raw_fluoride: ch16 ch17 ch27 ch28 ch31 revised_water
+design raw_fluoride_kabul: ch17 ch27 ch28 revised_water
+design raw_free_chlorine: ch16 ch17 ch27 ch31
+design raw_hardness: ch01 ch16 ch27 ch31 ch43 ch44 ch45 revised_water
+design raw_hardness_kabul: ch27 ch45 revised_water
+design raw_langelier_index: ch27 revised_water
+design raw_langelier_index_kabul: revised_water
+design raw_magnesium: ch16 ch17 ch27 ch28 ch31 revised_water
+design raw_magnesium_kabul: ch17 ch27 ch28 revised_water
+design raw_nitrate: ch16 ch17 ch27 ch28 ch31 revised_water
+design raw_nitrate_kabul: ch17 ch27 ch28 revised_water
+design raw_osmotic_pressure: ch38 revised_water
+design raw_osmotic_pressure_kabul: revised_water
+design raw_ph: ch17 ch27 ch28 ch43 revised_water
+design raw_ph_kabul: ch17 ch27 ch28 revised_water
+design raw_potassium: ch17 ch27 ch28 ch31 revised_water
+design raw_potassium_kabul: ch17 ch27 ch28 revised_water
+design raw_silica: ch17 ch28 ch29 revised_water
+design raw_silica_kabul: ch17 ch28 ch45 revised_water
+design raw_sodium: ch16 ch17 ch27 ch28 ch31 revised_water
+design raw_sodium_kabul: ch17 ch27 ch28 revised_water
+design raw_sulfate: ch16 ch17 ch27 ch28 ch31 revised_water
+design raw_sulfate_kabul: ch17 ch27 ch28 revised_water
+design raw_tds: ch17 ch38 ch43
+design raw_water_design_day: ch17 ch18 ch33 ch44 ch45 revised_water
+design raw_water_design_day_high: ch27
+design raw_water_design_day_kabul: ch17 ch18 ch45 revised_water
+design raw_water_design_day_low: ch27
+design raw_water_per_year_kabul: ch44
+design raw_water_temperature_summer: ch19 ch26 ch28 ch29 revised_water
+design raw_water_temperature_summer_kabul: ch28 ch45
+design raw_water_temperature_winter: ch13 ch27 ch28 ch29 ch45 revised_water
+design raw_water_temperature_winter_kabul: ch17 ch27 ch28 ch29 ch45
+    revised_water
+design resin_working_capacity: ch01 ch27 ch43 ch45 revised_water
+design resin_working_capacity_kabul: ch27
+design retained_condensate_fraction: ch18 ch19 ch21 ch23 ch24 ch25 ch26 ch40
+    ch43 ch45 revised_steam
+design rinse_hourly_profile: ch32
+design rinse_loop_flow: ch39 ch40
+design rinse_loop_friction: ch40
+design rinse_loop_inside_diameter: ch39 ch40
+design rinse_loop_length: ch30 ch40
+design rinse_loop_pump_power: ch17 ch44 revised_water
+design rinse_loop_return_flow: ch30 ch40
+design rinse_loop_volume: ch30 ch39 ch40
+design rinse_peak_draw: ch30
+design rinse_water_design_day: ch17 ch18 ch28 ch30 ch44 ch45
+design room_temperature: ch17 ch18 ch19 ch23 ch24 ch25 ch26 ch32 ch37 ch38
+    ch39 ch40 ch42 ch43 ch44 ch45 revised_steam
+design salt_per_litre_resin: ch27 revised_water
+design salt_per_litre_resin_kabul: ch27
+design salt_per_year: ch27 ch42
+design salt_per_year_kabul: ch27 ch44
+design salt_price: ch44
+design schedule_largest_queue: ch20
+design schedule_last_load_end: ch20
+design schedule_most_running: ch20
+design schedule_start_minutes: ch18 ch20 ch23 ch25 ch32
+design schedule_starts_per_hour: ch20 ch39
+design second_pass_concentrate_design_day: ch01 ch16 ch17 ch27 ch28 ch30 ch45
+    revised_water
+design second_pass_concentrate_design_day_kabul: ch27
+design second_pass_concentrate_tds: ch17 ch28 ch45 revised_water
+design second_pass_concentrate_tds_kabul: ch28 revised_water
+design second_pass_feed_flow: ch31
+design second_pass_group_availability: ch18
+design second_pass_mtbf: ch18 ch33 ch42
+design second_pass_mttr: ch18 ch33
+design second_pass_permeate_flow: ch27 ch28 ch30 ch31 ch32 ch33 ch45
+    revised_water
+design second_pass_permeate_tds: ch28 ch30 ch31
+design second_pass_pump_power: ch17 ch31 ch44 revised_water
+design second_pass_pump_power_kabul: revised_water
+design second_pass_recovery: ch27 ch28 ch30 ch31 ch32 ch33 ch45 revised_water
+design second_pass_run_profile: ch30 ch31 ch32 ch33 ch44 revised_water
+design second_pass_units: ch33
+design silica_solubility_winter_kabul: ch45
+design site_elevation_kabul: ch45
+design small_pump_efficiency: ch30
+design soft_water_per_cycle: ch27 ch44 ch45 revised_steam
+design soft_water_per_cycle_kabul: ch27 ch45
+design softened_osmotic_pressure: ch13 ch17 ch28 ch29 ch31 ch40 ch42 ch43
+    revised_water
+design softened_osmotic_pressure_kabul: ch28 revised_water
+design softened_tds: ch13 ch17 ch23 ch28 ch29 ch31 ch40 ch42 ch43 ch45
+    revised_water
+design softened_tds_kabul: ch28 revised_water
+design softened_water_design_day: ch01 ch43 ch44 revised_water
+design softened_water_design_day_kabul: ch45 revised_water
+design softened_water_process_design_day: ch17 ch18 ch33 ch44 ch45
+    revised_water
+design softened_water_process_design_day_kabul: ch17 ch45 revised_water
+design softened_water_to_ro_design_day: ch17 ch44
+design softener_leakage: ch17 ch28 ch31 ch43 ch44
+design softener_regenerations_design_day: ch45 revised_water
+design softener_regenerations_design_day_kabul: revised_water
+design softener_resin_volume: ch01 ch27 ch43 ch45
+design softener_resin_volume_kabul: ch27
+design softener_salt_design_day: ch17 ch42 ch44 revised_water
+design softener_salt_design_day_kabul: revised_water
+design softener_waste_design_day: ch01 ch17 ch18 ch45
+design softener_waste_design_day_kabul: ch17
+design start_interval: ch01 ch20 ch25 ch32 ch38 ch41 revised_steam
+design steam_all_running_mean: ch33
+design steam_branch_flow: ch18 ch25 ch38 ch40 revised_steam
+design steam_branch_heat_loss_per_metre: ch17 ch24 ch39 ch43
+design steam_branch_inside_diameter: ch24 ch38 ch43
+design steam_branch_length: ch17 ch24 ch25 ch26 ch39 ch43 revised_steam
+design steam_branch_pressure_drop: ch18 ch25 ch32 ch40 ch43
+design steam_branch_velocity: ch38
+design steam_branch_warm_up_condensate: ch23 ch40 ch44 revised_steam
+design steam_design_day: ch18 ch20 ch24 ch26 ch44
+design steam_electric_energy_design_day: ch18 ch26 ch44 ch45
+design steam_electric_energy_per_kg: ch26 ch38 ch44
+design steam_exposure_mass: ch44
+design steam_fill_mass: ch34
+design steam_heating_mass: ch01 ch20 ch21 ch24 ch25 ch32 ch40 ch43 ch45
+design steam_hourly_profile: ch01 ch20 ch23 ch25 ch30 revised_water
+design steam_line_condensate: ch01 ch18 ch20 ch23 ch25 ch26 ch32 ch40 ch43
+    ch45 revised_steam
+design steam_main_flow: ch18 ch20 ch25 ch40 ch45
+design steam_main_heat_loss_per_metre: ch17 ch18 ch24 ch25 ch26 ch37 ch39
+design steam_main_inside_diameter: ch26 ch37 ch39 ch40
+design steam_main_length: ch17 ch24 ch25 ch26 ch39 revised_steam
+design steam_main_pressure_drop: ch18 ch25 ch32 ch39 ch40 ch43
+design steam_main_velocity: ch18 ch20 ch37
+design steam_main_warm_up_condensate: ch23 ch25 ch39 ch40 ch44 revised_steam
+design steam_mean_flow_sterilizer: ch01 ch23 ch24 ch33
+design steam_mean_hot_hours: ch18 ch24 ch26 ch44
+design steam_peak_flow_sterilizer: ch22 ch24 ch38
+design steam_peak_minute: ch17 ch20 ch24 ch26 ch38 ch43
+design steam_peak_quarter_hour: ch20 ch23 ch26 ch45
+design steam_peak_quarter_hour_high: ch23
+design steam_peak_quarter_hour_low: ch23
+design steam_per_cycle: ch01 ch22 ch33 ch34 ch38
+design steam_per_cycle_chamber: ch20 ch23 ch32 ch44 ch45 revised_steam
+design steam_pipe_insulation: ch25 ch39
+design steam_pulse_masses: ch01 ch20 ch21 ch24 ch25 ch32 ch40 ch43 ch45
+design steam_velocity_limit: ch25
+design steel_density: ch19 ch25 ch26 ch30 ch31 ch34 ch35 ch39 ch41
+    revised_vessel
+design steel_heat_capacity: ch19 ch24 ch25 ch26 ch30 ch31 ch35 ch40 ch44 ch45
+design sterile_service_availability: ch17 revised_water
+design sterilization_unit_volume: ch15
+design sterilizer_day_end: ch01 ch17 ch20 ch25 ch32 ch38 ch44 revised_steam
+design sterilizer_day_start: ch01 ch17 ch18 ch20 ch23 ch25 ch26 ch32 ch38 ch44
+    ch45 revised_steam
+design sterilizer_design_life: ch18 ch34 ch38 ch44
+design sterilizer_doors: ch38 ch39 ch44
+design sterilizer_group_availability: ch01 ch17 ch18 ch20
+design sterilizer_heat_loss: ch17 ch23 ch38 ch39 ch45
+design sterilizer_mtbf: ch01 ch17 ch18 ch20 ch33 ch42 ch44 revised_steam
+design sterilizer_mttr: ch01 ch17 ch18 ch20 ch33 ch42 ch44 revised_steam
+design sterilizer_occupied_time: ch01 ch15 ch17 ch18 ch19 ch20 ch23 ch25 ch32
+    ch33 ch38 ch41 ch42 ch44 ch45 revised_steam
+design sterilizer_supply_pressure: ch19 ch21 ch22 ch24 ch25 ch26 ch32 ch40
+    ch43 revised_steam
+design sterilizer_time_efficiency: ch01 ch15 ch20 ch25 ch32 ch38 revised_steam
+design sterilizer_utilisation_design_day: ch20
+design sterilizer_utilisation_today: ch20
+design sterilizers_duty: ch01 ch17 ch20 ch25 ch26 ch32 ch33 ch40 ch45
+design sterilizers_standby: ch20 ch38
+design sterilizers_total: ch17 ch20 ch22 ch24 ch25 ch33 ch34 ch38 ch39 ch41
+    ch42 ch44
+design supply_dryness: ch17 ch19 ch24 ch25 ch41 ch43 revised_steam
+design supply_enthalpy: ch18 ch19 ch23 ch24 ch40 ch43 ch44 ch45 revised_steam
+design tank_balancing_volume: ch18 ch31 ch45 revised_water
+design tank_deficit_profile: ch18 ch31 ch33
+design tank_reserve_hours: ch01 ch17 ch18 ch30 revised_water
+design tank_reserve_volume: ch40 ch45 revised_water
+design tank_usable_fraction: ch01 ch18 ch30 ch31 ch32 ch33 ch45 revised_water
+design textile_heat_capacity: ch19 ch24 ch40 ch44
+design units_design_day: ch01 ch17 ch20 ch25 ch27 ch30 ch32 ch38 ch44 ch45
+    revised_steam revised_water
+design units_design_day_high: ch17 ch20 ch45
+design units_design_day_kabul: ch27
+design units_design_day_low: ch17
+design units_per_case: ch01 ch20 ch25 ch42 revised_steam
+design units_per_cycle: ch01 ch15 ch17 ch20 ch32 ch38 ch42 ch44 ch45
+design units_per_day: ch01 ch17 ch20 ch44 revised_steam
+design units_per_day_design_year: ch20 ch44
+design units_wards_per_day: ch17 ch42 ch45
+design vacuum_pulses: ch18 ch19 ch20 ch22 ch23 ch34 ch36 ch41 ch45
+    revised_vessel
+design vacuum_pump_capacity_needed: ch35 ch38 ch45
+design vacuum_pump_capacity_needed_kabul: ch45
+design vacuum_pump_fresh_water: ch19 ch20 ch21 ch38 ch40 ch43 ch45
+    revised_steam
+design vacuum_pump_power: ch17 ch19 ch20 ch21 ch38 ch45 revised_steam
+design vacuum_pump_time_per_cycle: ch21
+design vacuum_pump_water_per_cycle: ch01 ch21 ch44
+design ward_units_per_occupied_bed: ch20
+design washer_soft_water_per_unit: ch01 ch27 ch45
+design washer_soft_water_per_unit_kabul: ch27
+design water_plant_energy_design_day: ch44 revised_water
+design water_plant_energy_design_day_kabul: ch44 revised_water
+design water_price: ch38 ch44
+design working_days_per_year: ch15 ch27 ch33 ch34 ch38 ch42 ch44
+design workload_growth_factor: ch01 ch17
+design workload_growth_rate: ch01 ch20 ch25 revised_steam
+design workload_growth_years: ch17 ch20 ch45
+revised_steam cycle_time: ch23 ch32
+revised_steam electric_energy_per_cycle: ch44
+revised_steam electric_energy_steam_and_cycles: revised_water
+revised_steam evacuations_per_cycle: ch41
+revised_steam generator_steam_reserve: ch20 ch24 ch26
+revised_steam generator_water_tds_limit: ch24
+revised_steam inlet_valve_opening: ch25
+revised_steam jacket_relief_set_pressure: ch25 ch26 revised_vessel
+revised_steam maintenance_days_per_machine: ch42
+revised_steam makeup_water_design_day: revised_water
+revised_steam morning_steam_after_days_off: ch23
+revised_steam morning_steam_after_night: ch20 ch23
+revised_steam operating_set_point: ch45
+revised_steam operating_set_pressure: ch25 ch35 ch36 revised_vessel
+revised_steam pressure_needed_before_valve: ch40
+revised_steam seal_water_per_cycle: ch21
+revised_steam soft_water_increase_design_day: revised_water
+revised_steam start_interval: ch01 ch15 ch32 ch41
+revised_steam start_interval_cold_machine: ch23 ch41
+revised_steam steam_admission_masses: ch25 ch32 ch40
+revised_steam steam_electric_energy_design_day: ch44
+revised_steam steam_line_condensate: ch23 ch26 ch32 ch40
+revised_steam steam_peak_instant_generator_outlet: ch37
+revised_steam steam_pulses_per_cycle: ch36 ch41
+revised_steam sterilizer_occupied_time: ch01 ch15 ch20 ch21 ch32 ch38 ch41
+    ch42 ch44
+revised_steam sterilizer_supply_pressure: ch21 ch24 ch25 ch26 ch32 ch40
+revised_steam sterilizers_needed_design_day: ch42
+revised_steam vacuum_pump_flow: ch22
+revised_steam vacuum_pump_time_per_cycle: ch21
+revised_vessel chamber_allowed_external_pressure_yield: ch45
+revised_vessel chamber_wall_accept_after_polish: ch36
+revised_vessel chamber_wall_required_revised: ch36
+revised_vessel door_bar_width_revised: ch35
+revised_vessel door_pressure_diameter_revised: ch22 ch35
+revised_vessel door_release_force: ch22
+revised_vessel jacket_chamber_difference_limit: ch22
+revised_vessel jacket_collapse_pressure_empty: ch21
+revised_vessel jacket_difference_at_warming_limit: ch22
+revised_vessel jacket_lag_share_corroded: ch22
+revised_vessel jacket_lag_share_unequal_films: ch22
+revised_vessel jacket_warming_rate_limit: ch22
+revised_vessel steam_pipe_support_tolerance_calculated: ch37
+revised_vessel steam_pipe_support_tolerance_calculated_dn25: ch37
+revised_vessel sterilizer_cold_start_steam_bound: ch40
+revised_water carbon_volume_total: ch28 ch30 ch31 ch45
+revised_water filter_backwash_flow: ch40
+revised_water first_pass_feed_pressure_first_winter_fouled_kabul: ch29
+revised_water first_pass_feed_pressure_winter: ch29 ch37 ch45
+revised_water first_pass_feed_pressure_winter_kabul: ch29 ch37 ch45
+revised_water first_pass_pump_power: ch44
+revised_water first_pass_run_hours_design_day: ch31 ch44
+revised_water first_winter_recovery_kabul: ch45
+revised_water high_pressure_pipe_design_pressure: ch37 ch38
+revised_water high_pressure_pipe_test_pressure: ch37
+revised_water high_pressure_pump_efficiency: ch44
+revised_water high_pressure_pump_margin_kabul: ch45
+revised_water high_pressure_pump_stages: ch29
+revised_water high_pressure_stop: ch37
+revised_water permeate_design_day: ch16 ch30 ch31
+revised_water permeate_flow_second_pass_off_kabul: ch45
+revised_water pump_suction_pressure_limit: ch37
+revised_water raw_carbon_dioxide: ch30
+revised_water recovery_second_pass_off: ch28 ch31
+revised_water recovery_second_pass_off_kabul: ch28 ch45
+revised_water second_pass_concentrate_design_day: ch16
+revised_water second_pass_concentrate_tds_summer: ch31
+revised_water second_pass_concentrate_tds_winter: ch31
+revised_water second_pass_run_hours: ch30 ch44
+revised_water silica_polarisation_factor: ch28 ch29
+revised_water silica_polarisation_factor_kabul: ch28
+revised_water silica_recovery_limit: ch29
+revised_water silica_wall_ratio_design: ch28
+revised_water silica_wall_ratio_design_kabul: ch28
+revised_water silica_wall_ratio_first_winter: ch28
+revised_water silica_wall_ratio_first_winter_kabul: ch28
+revised_water softener_salt_design_day: ch42

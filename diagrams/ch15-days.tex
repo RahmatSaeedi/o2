@@ -1,0 +1,18 @@
+% Chapter 15, lesson d: spread of the units of the other days and of the first working day of the week.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, height=66mm, xmin=160, xmax=320, ymin=0, ymax=2.9, xtick={160,200,240,280,320},
+      ytick={0,1,2}, xlabel={بسته‌های یک روز (واحد)}, ylabel={چگالی احتمال (درصد بر واحد)}]
+    \addplot[draw=none, fill=c2!35, domain=0:1] table[col sep=comma, x=u, y=first, restrict expr to domain={\thisrow{u}}{274:320}]
+       {data/ch15-days.csv} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=u, y=usual] {data/ch15-days.csv};
+    \addplot[s2] table[col sep=comma, x=u, y=first] {data/ch15-days.csv};
+    \addplot[sLimit] coordinates {(273.75,0)(273.75,2.55)};
+    \node[anchor=east] at (axis cs:201,2.0) {روزهای دیگر هفته};
+    \node[anchor=south] at (axis cs:247,2.33) {روز نخست هفته};
+    \node[anchor=south] at (axis cs:273.75,2.55) {مرز \mbox{$274$} واحد};
+    \draw[cInkB, line width=0.4pt] (axis cs:277,0.12)--(axis cs:290,0.75) node[anchor=south west, inner sep=1pt] {\mbox{$6\%$} روزهای نخست هفته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

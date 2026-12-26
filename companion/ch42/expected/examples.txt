@@ -1,0 +1,28 @@
+EXAMPLE 1: conductivity of permeate, uS/cm, limit 20
+  mean week 4.5, mean 15.050, Stt 42, Str 12.60, slope 0.300, s 0.2236
+  line at 20 in week 21.0
+  upper band at 20 in week 17.0
+  week 12: 17.30 +- 0.86 -> 18.16
+  week 16: 18.50 +- 1.13 -> 19.63
+  week 17: 18.80 +- 1.20 -> 20.00
+  week 18: 19.10 +- 1.28 -> 20.38
+EXAMPLE 2: closing valve, one hidden failure in 8 years, 2 demands a year
+  wanted U 0.010; interval 0.160 a = 58 d
+  six months: U 0.03125, event every 16 a; exact U 0.0306
+EXAMPLE 3: same hole in Kabul
+  P_atm 81.58 / 90.75 = 0.8990; 0.088 -> 0.0791; hole at the limit 0.343 mm
+ANSWERS
+  1 chamber 0.50 m3: hole 0.235 mm
+  2 filter: s 0.798, limits 11.61 16.39
+  4 seal 8.49 months; failures in it 0.125
+  5 membrane 34.67 / 36.24 = -0.043
+  6 generator 1 %: 80 h = 3.3 d
+  7 conductivity meter 7.8 months
+  8 doubling 5 d: 16.6 d to the limit, first sample 8.6 d, then -3 d
+  9 mean 1.5: at most 3 0.9344, at most 4 0.9814
+  self test e 2: permeability ratio at equal pressure, 22 to 12 C: flux factor
+       0.698
+  self test k 2: MTBF 3000, f 0.3: 0.9259; f 0: 0.9843
+  self test d 1: C2 x 8: factor 0.500
+  11 weekly leak test: action level 0.0973, line there on day 53.7; time saved
+       375 h a year

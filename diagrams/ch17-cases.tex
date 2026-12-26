@@ -1,0 +1,16 @@
+% Chapter 17, lesson h: feed pressure and permeate salinity against feed temperature, aged membranes (data/ch17-cases.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, at={(0,0)}, width=78mm, height=68mm, xmin=5, xmax=31, ymin=0, ymax=1.6, xtick={10,18,26}, ytick={0,0.4,0.8,1.2}, xlabel={دمای آب خوراک (درجه)}, ylabel={فشار خوراک ($\mathrm{MPa}$ نسبی)}, title={فشار پمپ}]
+    \addplot[s1] table[col sep=comma, x=T, y=p] {data/ch17-cases.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(10,1.1837)};
+    \node[anchor=south west, align=center] at (axis cs:10.3,1.19) {زمستان: $1.18$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(92mm,0)}, width=78mm, height=68mm, xmin=5, xmax=31, ymin=0, ymax=36, xtick={10,18,26}, ytick={0,10,20,30}, xlabel={دمای آب خوراک (درجه)}, ylabel={شوری تراوه ($\mathrm{mg/L}$)}, title={کیفیت آب}]
+    \addplot[s2] table[col sep=comma, x=T, y=c] {data/ch17-cases.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(26,28.014)};
+    \node[anchor=south east, align=center] at (axis cs:25.6,28.6) {تابستان: $28.0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

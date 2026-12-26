@@ -1,0 +1,14 @@
+programs run 133, finished 133, failed 0, rounds 3
+  needed a second or later round: 34
+
+files of the book      all  rebuilt   same  spaces  digits  other
+expected               399      399    399       0       0      0
+plot data              294      294    294       0       0      0
+
+differs in the digits: none
+
+differs otherwise: none
+
+in the book, but made by no program: none
+
+made by a program, but not in the book: none

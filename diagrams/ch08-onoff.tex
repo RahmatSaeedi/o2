@@ -1,0 +1,20 @@
+% Chapter 8: on-off control with the steam valve open
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=0, xmax=600, ymin=132, ymax=136.2,
+      xtick={0,120,240,360,480,600}, xticklabels={0,2,4,6,8,10}, ytick={132.5,133,133.8,134.2,135,135.5},
+      xlabel={زمان (دقیقه)}, ylabel={دما (درجه سلسیوس)}, restrict x to domain=0:600]
+    \addplot[sLimit] coordinates {(0,134.2) (600,134.2)};
+    \addplot[sLimit] coordinates {(0,133.8) (600,133.8)};
+    \addplot[sInk] table[col sep=comma, x=t, y=true] {data/ch08-onoff.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=read] {data/ch08-onoff.csv};
+    \node[anchor=south west, font=\footnotesize] at (axis cs:602,134.0) {ناحیه};
+    \node[anchor=north west, font=\footnotesize] at (axis cs:602,134.05) {بی‌اثر};
+    \addlegendimage{sInk}
+  \end{axis}
+  \draw[sInk] (20mm,-14mm)--(30mm,-14mm); \node[anchor=west] at (31mm,-14mm) {دمای واقعی آب};
+  \draw[s2] (66mm,-14mm)--(76mm,-14mm); \node[anchor=west] at (77mm,-14mm) {عدد نمایشگر};
+\end{tikzpicture}}
+\end{document}

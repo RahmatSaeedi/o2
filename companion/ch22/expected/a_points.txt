@@ -1,0 +1,19 @@
+P_sat(134) = 304.20; design 304.2; P_sat(135.5) = 317.78; P_sat(137) = 331.85
+dT/dP at 134 C = 0.1124 C/kPa; finite difference 0.1124
+v_g 0.5979 h_fg 2162.0
+10 kPa (0.1 bar) = 1.12 C
+pressure limit 1.00 kPa, u_p 0.577 kPa = 0.065 C; u_gap 0.249, 2u 0.50 C
+smallest air fraction seen (gap = 2u): 1.45 %
+gap 1.0 C: air 2.89 %; gap 2.0 C: 5.71 %
+  air  1.0 %  gap 0.34 C   linear 0.34
+  air  2.0 %  gap 0.69 C   linear 0.68
+  air  5.0 %  gap 1.75 C   linear 1.71
+  air 10.0 %  gap 3.57 C   linear 3.42
+Herat: gauge reading at 134 C 213.45; if the program adds 101.325: T_sat
+    135.17 C shown, error 1.17
+   gauge setting copied from sea level 202.88: real temperature 132.79 C
+Kabul: gauge reading at 134 C 222.62; if the program adds 101.325: T_sat
+    136.16 C shown, error 2.16
+   gauge setting copied from sea level 202.88: real temperature 131.72 C
+leak test 1.3 kPa in 10 min; 0.25 % of 400 kPa = 1.00; of 20 kPa = 0.050 kPa
+16-bit step of a 400 kPa range 0.0061; 12-bit step 0.098 kPa

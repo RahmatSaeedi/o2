@@ -1,0 +1,659 @@
+# Constants and project values: the only place they are typed. Programs read them with companion/bookdata.py.
+# Fields: value, unit, note, tag (data | document | assumed | computed), source, retrieved.
+gas_constant:
+  value: 8.314462618
+  unit: "J/(mol K)"
+  note: "molar gas constant, exact"
+  tag: computed
+  source: "product of the exact SI values of k and N_A"
+  retrieved: "2026-12-25"
+standard_gravity:
+  value: 9.80665
+  unit: "m/s2"
+  note: "standard acceleration of gravity"
+  tag: assumed
+  source: "exact by convention; recalled"
+  retrieved: "2026-12-25"
+molar_mass_water:
+  value: 18.01528
+  unit: "g/mol"
+  note: "molar mass of water"
+  tag: assumed
+  source: "recalled standard value; not opened"
+  retrieved: "2026-12-25"
+elevation_herat:
+  value: 920.0
+  unit: "m"
+  note: "city of Herat above sea level"
+  tag: document
+  source: "Wikipedia, Herat, infobox; secondary source"
+  retrieved: "2026-12-25"
+elevation_kabul:
+  value: 1791.0
+  unit: "m"
+  note: "city of Kabul above sea level"
+  tag: document
+  source: "Wikipedia, Kabul; secondary source"
+  retrieved: "2026-12-25"
+cdc_wrapped_132_time:
+  value: 4.0
+  unit: "min"
+  note: "shortest exposure of wrapped supplies at 132 C, prevacuum sterilizer"
+  tag: document
+  source: "CDC guideline 2008, steam sterilization page (cdc2008steam)"
+  retrieved: "2026-12-25"
+cdc_wrapped_121_time:
+  value: 30.0
+  unit: "min"
+  note: "shortest exposure of wrapped supplies at 121 C, gravity displacement"
+  tag: document
+  source: "CDC guideline 2008, steam sterilization page (cdc2008steam)"
+  retrieved: "2026-12-25"
+cdc_dryness_fraction_min:
+  value: 0.97
+  unit: ""
+  note: "dryness fraction of steam for sterilization"
+  tag: document
+  source: "CDC guideline 2008, steam sterilization page (cdc2008steam)"
+  retrieved: "2026-12-25"
+standard_atmosphere_pressure:
+  value: 101.325
+  unit: kPa
+  note: pressure of the standard atmosphere at sea level, absolute
+  tag: document
+  source: U.S. Standard Atmosphere 1976, table 2 (ussa1976)
+  retrieved: '2026-12-25'
+standard_atmosphere_temperature:
+  value: 288.15
+  unit: K
+  note: temperature of the standard atmosphere at sea level
+  tag: document
+  source: U.S. Standard Atmosphere 1976, table 2 (ussa1976)
+  retrieved: '2026-12-25'
+standard_atmosphere_lapse_rate:
+  value: 0.0065
+  unit: K/m
+  note: fall of temperature with geopotential height, 0 to 11 km
+  tag: document
+  source: U.S. Standard Atmosphere 1976, table 4 (ussa1976)
+  retrieved: '2026-12-25'
+molar_mass_dry_air:
+  value: 28.9644
+  unit: g/mol
+  note: mean molar mass of dry air at sea level
+  tag: document
+  source: U.S. Standard Atmosphere 1976, section 1.2.4 (ussa1976)
+  retrieved: '2026-12-25'
+pt100_coefficient_a:
+  value: 0.0039083
+  unit: 1/C
+  note: linear coefficient of the platinum resistance thermometer, above 0 C (IEC 60751)
+  tag: document
+  source: Texas Instruments SBAA275A, section 1.1 (ti_rtd); the standard itself not opened
+  retrieved: '2026-12-25'
+pt100_coefficient_b:
+  value: -5.775e-07
+  unit: 1/C2
+  note: quadratic coefficient of the platinum resistance thermometer (IEC 60751)
+  tag: document
+  source: Texas Instruments SBAA275A, section 1.1 (ti_rtd); the standard itself not opened
+  retrieved: '2026-12-25'
+lethality_reference_temperature:
+  value: 121.1
+  unit: C
+  note: reference temperature of F0 (250 F)
+  tag: document
+  source: SHTM 2010 part 5, A1.6 (shtm2010part5)
+  retrieved: '2026-12-25'
+lethality_reference_z_value:
+  value: 10.0
+  unit: C
+  note: z-value in the definition of F0
+  tag: document
+  source: SHTM 2010 part 5, A1.6 (shtm2010part5)
+  retrieved: '2026-12-25'
+teaching_spore_d_value_121_1:
+  value: 1.5
+  unit: min
+  note: decimal reduction time of the resistant spores of the teaching examples at 121.1 C
+  tag: assumed
+  source: chosen inside the 1 to 2 min that the CDC guideline gives for G. stearothermophilus at 121 C
+  retrieved: '2026-12-25'
+stefan_boltzmann_constant:
+  value: 5.670374419e-08
+  unit: W/(m2 K4)
+  note: Stefan-Boltzmann constant
+  tag: computed
+  source: 2 pi^5 k^4/(15 h^3 c^2) from the exact SI values
+  retrieved: '2026-12-25'
+stainless_304_density:
+  value: 8000.0
+  unit: kg/m3
+  note: density of AISI 304 at 20 C
+  tag: document
+  source: Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed. 2024 (lienhard2024), Table A.1
+  retrieved: '2026-12-25'
+stainless_304_conductivity:
+  value: 15.0
+  unit: W/(m K)
+  note: thermal conductivity of AISI 304; 15.1 at 20 C (nist304), 15 at 100 C (Table A.1)
+  tag: document
+  source: Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed. 2024 (lienhard2024), Table A.1; NIST 304 page
+  retrieved: '2026-12-25'
+stainless_304_heat_capacity:
+  value: 470.0
+  unit: J/(kg K)
+  note: heat capacity of AISI 304 near 20 C; the fit has 5 % scatter and ends at 300 K
+  tag: document
+  source: NIST cryogenics material page, 304 Stainless, curve fit at 293 K (nist304)
+  retrieved: '2026-12-25'
+peek_density:
+  value: 1310.0
+  unit: kg/m3
+  note: density of unfilled PEEK at 20 C
+  tag: document
+  source: Smiths Metal data sheet for Victrex PEEK 450G (smithspeek2023)
+  retrieved: '2026-12-25'
+peek_conductivity:
+  value: 0.25
+  unit: W/(m K)
+  note: thermal conductivity of unfilled PEEK at 20 C
+  tag: document
+  source: Smiths Metal data sheet for Victrex PEEK 450G (smithspeek2023)
+  retrieved: '2026-12-25'
+peek_heat_capacity:
+  value: 1340.0
+  unit: J/(kg K)
+  note: heat capacity of unfilled PEEK at 100 C
+  tag: document
+  source: Smiths Metal data sheet for Victrex PEEK 450G (smithspeek2023)
+  retrieved: '2026-12-25'
+stone_wool_conductivity_50C:
+  value: 0.04
+  unit: W/(m K)
+  note: stone-wool pipe section, mean temperature 50 C
+  tag: document
+  source: Rockwool ProRox PS 970 product data sheet PDS 020/EN, 2018 (rockwool2018)
+  retrieved: '2026-12-25'
+stone_wool_conductivity_100C:
+  value: 0.046
+  unit: W/(m K)
+  note: stone-wool pipe section, mean temperature 100 C
+  tag: document
+  source: Rockwool ProRox PS 970 product data sheet PDS 020/EN, 2018 (rockwool2018)
+  retrieved: '2026-12-25'
+stone_wool_conductivity_150C:
+  value: 0.053
+  unit: W/(m K)
+  note: stone-wool pipe section, mean temperature 150 C
+  tag: document
+  source: Rockwool ProRox PS 970 product data sheet PDS 020/EN, 2018 (rockwool2018)
+  retrieved: '2026-12-25'
+cotton_fibre_conductivity_dry:
+  value: 0.045
+  unit: W/(m K)
+  note: loose cotton fibres; rounded inside the measured range 0.038 to 0.055
+  tag: assumed
+  source: rounded; range from Angelotti et al. 2024 (angelotti2024)
+  retrieved: '2026-12-25'
+cotton_heat_capacity:
+  value: 1300.0
+  unit: J/(kg K)
+  note: heat capacity of dry cotton
+  tag: assumed
+  source: recalled handbook value; not opened
+  retrieved: '2026-12-25'
+stainless_contact_conductance:
+  value: 3000.0
+  unit: W/(m2 K)
+  note: stainless on stainless, air in the gaps, 1 to 10 atm contact; inside 2000 to 3700
+  tag: document
+  source: Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed. 2024 (lienhard2024), Table 2.1 and Example 2.9
+  retrieved: '2026-12-25'
+emittance_stainless_polished:
+  value: 0.12
+  unit: ''
+  note: total emittance of polished stainless steel at 40 C; middle of 0.07 to 0.17
+  tag: document
+  source: Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed. 2024 (lienhard2024), Table 10.1
+  retrieved: '2026-12-25'
+emittance_white_paint:
+  value: 0.93
+  unit: ''
+  note: total emittance of white paint at 40 C; middle of 0.89 to 0.97
+  tag: document
+  source: Lienhard and Lienhard, A Heat Transfer Textbook, 6th ed. 2024 (lienhard2024), Table 10.1
+  retrieved: '2026-12-25'
+diffusivity_water_air_coefficient:
+  value: 1.87e-06
+  unit: atm cm2/(s K^2.072)
+  note: A in P D = A T^s for water vapour in air (trace diffusion), 282 to 450 K
+  tag: document
+  source: Marrero and Mason 1972, Table 13, air-H2O (marrero1972)
+  retrieved: '2026-12-25'
+diffusivity_water_air_exponent:
+  value: 2.072
+  unit: ''
+  note: s in P D = A T^s for water vapour in air, 282 to 450 K
+  tag: document
+  source: Marrero and Mason 1972, Table 13, air-H2O (marrero1972)
+  retrieved: '2026-12-25'
+steam_ncg_limit_ml_per_100ml:
+  value: 3.5
+  unit: mL/(100 mL)
+  note: largest volume of non-condensable gas per 100 mL of condensate in the steam supply
+  tag: document
+  source: HTM 01-01 Part C, paragraphs 3.30 and 3.221 (htm0101c)
+  retrieved: '2026-12-25'
+leak_test_limit_10min:
+  value: 1.3
+  unit: kPa
+  note: largest pressure rise in the 10-minute hold of the air leakage test
+  tag: document
+  source: SHTM 01-01 Part C, paragraph 3.64 (shtm0101c)
+  retrieved: '2026-12-25'
+test_pack_temperature_limit:
+  value: 2.0
+  unit: K
+  note: largest temperature depression at the centre of the standard test pack caused by residual air
+  tag: document
+  source: HTM 01-01 Part C, paragraph 1.44 (htm0101c)
+  retrieved: '2026-12-25'
+test_pack_mass:
+  value: 7.0
+  unit: kg
+  note: mass of the standard cotton test pack
+  tag: document
+  source: SHTM 01-01 Part C, paragraph 3.85 (shtm0101c)
+  retrieved: '2026-12-25'
+test_pack_volume:
+  value: 0.0165
+  unit: m3
+  note: volume of the standard test pack, 220 x 300 x 250 mm
+  tag: document
+  source: SHTM 01-01 Part C, paragraph 3.84 (shtm0101c)
+  retrieved: '2026-12-25'
+equilibration_time_small_chamber:
+  value: 15.0
+  unit: s
+  note: longest equilibration time, chambers up to 800 L
+  tag: document
+  source: SHTM 01-01 Part C, small-load thermometric test (shtm0101c)
+  retrieved: '2026-12-25'
+heat_capacity_cotton_dry:
+  value: 1.3
+  unit: kJ/(kg K)
+  note: specific heat capacity of dry cotton
+  tag: assumed
+  source: recalled typical value; not opened
+  retrieved: '2026-12-25'
+density_cotton_fibre:
+  value: 1520.0
+  unit: kg/m3
+  note: density of the cotton fibre itself
+  tag: assumed
+  source: recalled typical value; not opened
+  retrieved: '2026-12-25'
+faraday_constant:
+  value: 96485.332
+  unit: C/mol
+  note: charge of one mole of electrons
+  tag: computed
+  source: product of the exact SI values of e and N_A
+  retrieved: '2026-12-25'
+youngs_modulus_austenitic_steel:
+  value: 200.0
+  unit: GPa
+  note: 304L and 316L, room temperature
+  tag: document
+  source: Outokumpu, Steel Grades, Properties and Global Standards, table 13 (outokumpu_grades)
+  retrieved: '2026-12-25'
+thermal_expansion_austenitic_steel:
+  value: 1.6e-05
+  unit: 1/K
+  note: 304L and 316L, mean value 20 to 100 C
+  tag: document
+  source: Outokumpu, table 13 (outokumpu_grades)
+  retrieved: '2026-12-25'
+youngs_modulus_carbon_steel:
+  value: 210.0
+  unit: GPa
+  note: non-alloy steel 1.0345, room temperature
+  tag: document
+  source: Outokumpu, table 13 (outokumpu_grades)
+  retrieved: '2026-12-25'
+thermal_expansion_carbon_steel:
+  value: 1.2e-05
+  unit: 1/K
+  note: non-alloy steel 1.0345, mean value 20 to 100 C
+  tag: document
+  source: Outokumpu, table 13 (outokumpu_grades)
+  retrieved: '2026-12-25'
+density_steel_304l:
+  value: 7900.0
+  unit: kg/m3
+  note: 304L (1.4307)
+  tag: document
+  source: Outokumpu, table 13 (outokumpu_grades)
+  retrieved: '2026-12-25'
+proof_strength_304l_en:
+  value: 200.0
+  unit: MPa
+  note: 304L (1.4307) hot-rolled plate, minimum 0.2 % proof strength, room temperature, EN
+  tag: document
+  source: Outokumpu, table 7 (outokumpu_grades)
+  retrieved: '2026-12-25'
+proof_strength_316l_en:
+  value: 220.0
+  unit: MPa
+  note: 316L (1.4404) hot-rolled plate, minimum 0.2 % proof strength, room temperature, EN
+  tag: document
+  source: Outokumpu, table 7 (outokumpu_grades)
+  retrieved: '2026-12-25'
+chloride_guide_304_cold_water:
+  value: 200.0
+  unit: mg/L
+  note: general guide for type 304, pH 6 to 8.5, natural waters
+  tag: document
+  source: Water UK IGN 4-25-02 (2023), section 5.3.3 (ign42502)
+  retrieved: '2026-12-25'
+chloride_guide_316_cold_water:
+  value: 1000.0
+  unit: mg/L
+  note: general guide for type 316, pH 6 to 8.5, natural waters
+  tag: document
+  source: Water UK IGN 4-25-02 (2023), section 5.3.3 (ign42502)
+  retrieved: '2026-12-25'
+chloride_conservative_304:
+  value: 50.0
+  unit: mg/L
+  note: 'conservative guide for type 304: low pH, heat, deposits, drying'
+  tag: document
+  source: Water UK IGN 4-25-02 (2023), section 5.3.3 (ign42502)
+  retrieved: '2026-12-25'
+chloride_conservative_316:
+  value: 250.0
+  unit: mg/L
+  note: 'conservative guide for type 316: low pH, heat, deposits, drying'
+  tag: document
+  source: Water UK IGN 4-25-02 (2023), section 5.3.3 (ign42502)
+  retrieved: '2026-12-25'
+molar_mass_sodium_chloride:
+  value: 58.44
+  unit: g/mol
+  note: molar mass of NaCl
+  tag: assumed
+  source: recalled standard value; not opened
+  retrieved: '2026-12-25'
+bw30_test_permeate_flow:
+  value: 40.0
+  unit: m3/d
+  note: permeate flow of one FilmTec BW30-400 element in the standard test
+  tag: document
+  source: FilmTec BW30-400 data sheet 45-D01505-en Rev. 4 (bw30400_2020)
+  retrieved: '2026-12-25'
+bw30_active_area:
+  value: 37.0
+  unit: m2
+  note: active membrane area of one FilmTec BW30-400 element
+  tag: document
+  source: FilmTec BW30-400 data sheet 45-D01505-en Rev. 4 (bw30400_2020)
+  retrieved: '2026-12-25'
+bw30_test_pressure:
+  value: 1.55
+  unit: MPa
+  note: feed pressure (gauge) of the standard test of BW30-400, 15.5 bar
+  tag: document
+  source: FilmTec BW30-400 data sheet 45-D01505-en Rev. 4 (bw30400_2020)
+  retrieved: '2026-12-25'
+bw30_test_feed_nacl:
+  value: 2.0
+  unit: g/L
+  note: NaCl in the feed of the standard test of BW30-400, 2000 ppm taken as 2.0 g/L
+  tag: document
+  source: FilmTec BW30-400 data sheet 45-D01505-en Rev. 4 (bw30400_2020)
+  retrieved: '2026-12-25'
+bw30_test_recovery:
+  value: 0.15
+  unit: ''
+  note: permeate flow over feed flow in the standard test of BW30-400
+  tag: document
+  source: FilmTec BW30-400 data sheet 45-D01505-en Rev. 4 (bw30400_2020)
+  retrieved: '2026-12-25'
+bw30_salt_rejection:
+  value: 0.995
+  unit: ''
+  note: stabilized NaCl rejection in the standard test of BW30-400; the guaranteed minimum is 0.990
+  tag: document
+  source: FilmTec BW30-400 data sheet 45-D01505-en Rev. 4 (bw30400_2020)
+  retrieved: '2026-12-25'
+filmtec_tcf_above_25c:
+  value: 2640.0
+  unit: K
+  note: constant of the temperature correction factor exp[k(1/298 - 1/(273+t))] of water permeability, t at least
+    25 C
+  tag: document
+  source: FilmTec technical manual, Table 3.9 (filmtec2009)
+  retrieved: '2026-12-25'
+filmtec_tcf_below_25c:
+  value: 3020.0
+  unit: K
+  note: same constant for t at most 25 C
+  tag: document
+  source: FilmTec technical manual, Table 3.9 (filmtec2009)
+  retrieved: '2026-12-25'
+salt_permeability_ratio_5_to_30c:
+  value: 4.06
+  unit: ''
+  note: NaCl permeability of one brackish-water membrane at 30 C over 5 C, 12 bar
+  tag: document
+  source: An et al. 2023, abstract (an2023)
+  retrieved: '2026-12-25'
+water_permeability_ratio_5_to_30c:
+  value: 2.62
+  unit: ''
+  note: water permeability of the same membrane at 30 C over 5 C
+  tag: document
+  source: An et al. 2023, abstract (an2023)
+  retrieved: '2026-12-25'
+planning_chamber_volume_per_case:
+  value: 0.065
+  unit: m3/case
+  note: sterilizer volume per theatre case in the worked example of the archived Scottish planning note
+  tag: document
+  source: SHPN 13 part 1 (1994, archived 2008), appendix 2, page 70
+  retrieved: '2026-12-25'
+planning_chamber_volume_per_bed_week:
+  value: 0.01
+  unit: m3/(bed week)
+  note: sterilizer volume per acute bed and week in the same worked example
+  tag: document
+  source: SHPN 13 part 1 (1994, archived 2008), appendix 2, page 70
+  retrieved: '2026-12-25'
+planning_pack_hours_per_case:
+  value: 1.0
+  unit: h/case
+  note: packing-room work per theatre case in the same worked example
+  tag: document
+  source: SHPN 13 part 1 (1994, archived 2008), appendix 2, page 69
+  retrieved: '2026-12-25'
+planning_pack_hours_per_bed_week:
+  value: 0.1
+  unit: h/(bed week)
+  note: packing-room work per acute bed and week in the same worked example
+  tag: document
+  source: SHPN 13 part 1 (1994, archived 2008), appendix 2, page 69
+  retrieved: '2026-12-25'
+planning_workstation_use:
+  value: 0.85
+  unit: ''
+  note: share of open hours a packing workstation is used in the same worked example
+  tag: document
+  source: SHPN 13 part 1 (1994, archived 2008), appendix 2, page 70
+  retrieved: '2026-12-25'
+dutch_hospital_trays_per_week:
+  value: 1770.76
+  unit: trays/week
+  note: trays reprocessed per week in a Dutch hospital of about 500 beds, operational data
+  tag: data
+  source: Bos et al. 2026, table 8
+  retrieved: '2026-12-25'
+dutch_hospital_sterilizer_cycles_per_week:
+  value: 99.79
+  unit: cycles/week
+  note: sterilizer cycles per week in the same hospital, operational data
+  tag: data
+  source: Bos et al. 2026, table 8
+  retrieved: '2026-12-25'
+dutch_hospital_beds:
+  value: 500
+  unit: beds
+  note: approximate number of beds of the same hospital
+  tag: document
+  source: Bos et al. 2026, section Case study
+  retrieved: '2026-12-25'
+dutch_hospital_tray_stock:
+  value: 2925
+  unit: trays
+  note: trays owned by the same hospital (current inventory)
+  tag: document
+  source: Bos et al. 2026, table 9
+  retrieved: '2026-12-25'
+same_day_cancellation_share:
+  value: 0.0288
+  unit: ''
+  note: share of elective patients who cancel on the day of surgery, one Australian hospital
+  tag: data
+  source: Spratt, Kozan and Sinnott 2018, section 3.3
+  retrieved: '2026-12-25'
+planning_chamber_filling:
+  value: 0.5
+  unit: ''
+  note: loading factor of the sterilizer in the worked example of the archived Scottish planning note
+  tag: document
+  source: SHPN 13 part 1 (1994, archived 2008), appendix 2, page 70
+  retrieved: '2026-12-25'
+dutch_hospital_trays_per_chamber:
+  value: 30
+  unit: trays
+  note: trays that fit in one sterilizer of the Dutch hospital
+  tag: document
+  source: Bos et al. 2026, section Case study
+  retrieved: '2026-12-25'
+mean_thermal_conductivity_316l_to_melting:
+  value: 24.96
+  unit: W/(m K)
+  note: 316L, mean over temperature from 300 to 1700 K (linear, 13.96 to 35.96)
+  tag: document
+  source: Kim, ANL-75-55 (anl7555), Table 10
+  retrieved: '2026-12-25'
+mean_heat_capacity_316l_to_melting:
+  value: 592.0
+  unit: J/(kg K)
+  note: 316L, enthalpy difference from 298 K to 1700 K (solid) divided by 1402 K
+  tag: document
+  source: Kim, ANL-75-55 (anl7555), Table 2, 198.23 cal/g
+  retrieved: '2026-12-25'
+enthalpy_of_molten_316l:
+  value: 1097000.0
+  unit: J/kg
+  note: 316L just molten at 1700 K above 298 K; heat of fusion 64 cal/g included
+  tag: document
+  source: Kim, ANL-75-55 (anl7555), Table 2, 262.23 cal/g
+  retrieved: '2026-12-25'
+melting_temperature_316l:
+  value: 1700.0
+  unit: K
+  note: one melting temperature used by the report for 304L and 316L
+  tag: document
+  source: Kim, ANL-75-55 (anl7555)
+  retrieved: '2026-12-25'
+density_316l_300k:
+  value: 7954.0
+  unit: kg/m3
+  note: 316L at 300 K
+  tag: document
+  source: Kim, ANL-75-55 (anl7555), Table 7
+  retrieved: '2026-12-25'
+arc_efficiency_gtaw:
+  value: 0.77
+  unit: ''
+  note: share of the arc energy that enters the work, TIG, electrode negative; standard deviation 0.07
+  tag: document
+  source: Stenbacka 2013 (stenbacka2013), mean of a literature review
+  retrieved: '2026-12-25'
+thermal_expansion_austenitic_steel_to_500c:
+  value: 1.76e-05
+  unit: 1/K
+  note: 19 Cr 9 Ni steel, mean value 20 to 500 C
+  tag: document
+  source: IMOA, Practical Guidelines (imoa2020), table 16
+  retrieved: '2026-12-25'
+proof_strength_316l_minimum:
+  value: 170.0
+  unit: MPa
+  note: 316L plate, 0.2 per cent proof strength, least value at room temperature
+  tag: document
+  source: IMOA, Practical Guidelines (imoa2020), table of mechanical properties
+  retrieved: '2026-12-25'
+mass_attenuation_iron_100kev:
+  value: 0.3717
+  unit: cm2/g
+  note: iron, X-rays of 100 keV, narrow beam
+  tag: document
+  source: NIST, X-Ray Mass Attenuation Coefficients (nist_xray)
+  retrieved: '2026-12-25'
+dialysis_water_aluminium_limit:
+  value: 0.01
+  unit: mg/L
+  note: maximum aluminium in dialysis water
+  tag: document
+  source: BS EN ISO 13959:2015 table reproduced in the UK Renal Association guideline (ukkidney2016water); the standard
+    itself not opened
+  retrieved: '2026-12-25'
+dialysis_water_total_chlorine_limit:
+  value: 0.1
+  unit: mg/L
+  note: maximum total chlorine in dialysis water
+  tag: document
+  source: BS EN ISO 13959:2015 table reproduced in the UK Renal Association guideline (ukkidney2016water); same
+    value in ANSI/AAMI RD52:2004 (cms2026esrd)
+  retrieved: '2026-12-25'
+dialysis_water_bacteria_limit:
+  value: 100.0
+  unit: CFU/mL
+  note: maximum total viable microbial count in dialysis water
+  tag: document
+  source: BS EN ISO 13959:2015 as quoted in the UK Renal Association guideline (ukkidney2016water)
+  retrieved: '2026-12-25'
+dialysis_water_endotoxin_limit:
+  value: 0.25
+  unit: EU/mL
+  note: maximum endotoxin concentration in dialysis water
+  tag: document
+  source: BS EN ISO 13959:2015 as quoted in the UK Renal Association guideline (ukkidney2016water)
+  retrieved: '2026-12-25'
+endotoxin_threshold_dose:
+  value: 5.0
+  unit: EU/(kg h)
+  note: the FDA guide gives 5 EU/kg as the threshold pyrogenic dose in ONE HOUR, routes other than intrathecal; reading it
+    as a rate per hour of treatment is a generalisation of this book (ledger A-161)
+  tag: document
+  source: FDA Inspection Technical Guide, Bacterial Endotoxins/Pyrogens (fda_endotoxin)
+  retrieved: '2026-12-25'
+elective_admission_monday_excess_seven_day_mean:
+  value: 0.2
+  unit: ''
+  note: Monday admissions above the seven-day mean, passage on elective surgical admissions, hospitals of New York
+    State in 2015
+  tag: document
+  source: Heslin et al. 2024, results, text at figure 2
+  retrieved: '2026-12-25'
+elective_admission_highest_day_excess_five_day_mean:
+  value: 0.13
+  unit: ''
+  note: highest day of the five-day week above the mean of Monday to Friday, elective admissions, hospitals of New
+    York State in 2015
+  tag: document
+  source: Heslin et al. 2024, results, text at figure 2
+  retrieved: '2026-12-25'

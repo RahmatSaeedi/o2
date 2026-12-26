@@ -1,0 +1,16 @@
+% Chapter 29: absolute pressure along the drain line, one valve, or orifice, valve and orifice in series
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=70mm, xmin=0, xmax=10, ymin=-250, ymax=1350, xtick=\empty, ytick={0,300,600,900,1200},
+      xlabel={راه شورابه از لوله فشار تا فاضلاب}, ylabel={فشار مطلق (کیلوپاسکال)}]
+    \addplot[s5] coordinates {(0,1223) (2.6,1223) (3,-175) (3.6,91) (10,91)};
+    \addplot[s3] coordinates {(0,1223) (2.5,1223) (3.0,549) (3.6,676) (5.2,676) (5.7,61) (6.3,178) (7.7,178) (8.1,71) (8.6,91) (10,91)};
+    \addplot[sLimit] coordinates {(0,1.2) (10,1.2)};
+    \node[anchor=west, align=right] at (axis cs:3.7,800) {روزنه، شیر، روزنه};
+    \node[anchor=north west] at (axis cs:3.1,-60) {فقط یک شیر};
+    \node[anchor=south west] at (axis cs:8.7,110) {فاضلاب};
+    \node[anchor=north east] at (axis cs:10,-5) {فشار اشباع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

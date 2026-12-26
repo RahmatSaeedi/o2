@@ -1,0 +1,13 @@
+% Chapter 2: heat of one hour cut into portions
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=30mm, minimum height=16mm] (a) at (118mm,0) {گرم‌کن\\$12\ \mathrm{kJ}$ در هر ثانیه};
+  \node[blkB, minimum width=30mm, minimum height=16mm] (b) at (72mm,0) {گرمای یک ساعت\\$43\,200\ \mathrm{kJ}$};
+  \draw[flow] (a)--node[above, font=\footnotesize]{$\times\,3600\ \mathrm{s}$}(b);
+  \foreach \i in {0,...,18} \draw[draw=c1, fill=c1!15, line width=0.4pt] (28mm-\i*2mm,-8mm) rectangle ++(1.7mm,16mm);
+  \draw[draw=c1, fill=c1!45, line width=0.4pt] (-9.9mm,-8mm) rectangle ++(1.4mm,2.3mm);
+  \draw[flow] (b.west)--node[above, font=\footnotesize]{$\div\,2256.5\ \mathrm{kJ/kg}$}(31mm,0);
+  \node[anchor=north, align=center] at (10mm,-10mm) {$19.1$ کیلوگرم بخار\\هر خانه: $2256.5\ \mathrm{kJ}$ برای ۱ کیلوگرم};
+\end{tikzpicture}}
+\end{document}

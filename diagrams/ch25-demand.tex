@@ -1,0 +1,15 @@
+% Chapter 25, lesson a: hourly means of the design day and the peak minute.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=6, xmax=24, ymin=0, ymax=230, xtick={6,9,12,15,18,21,24}, ytick={0,50,100,150,200},
+      xlabel={ساعت روز طراحی}, ylabel={جریان خط اصلی ($\mathrm{kg/h}$)}]
+    \addplot[ybar, bar width=4.6mm, bar shift=0pt, draw=c1, fill=c1!35] table[col sep=comma, x=h, y=q] {data/ch25-demand.csv};
+    \addplot[s2] coordinates {(6,147.99) (24,147.99)};
+    \addplot[sLimit] coordinates {(6,202.62) (24,202.62)};
+    \node[anchor=south] at (axis cs:15,148) {پرمصرف‌ترین دقیقه: ۱۴۸}; \node[anchor=south] at (axis cs:15,202.6) {نیم دقیقه نخست تپ: ۲۰۳};
+    \node[anchor=south, fill=white, inner sep=1.5pt] at (axis cs:15,66) {میانگین هر ساعت، حداکثر ۵۷};
+    \draw[flowinfo] (axis cs:8.6,60)--(axis cs:7.5,10); \node[anchor=south, align=center] at (axis cs:8.6,62) {فقط ژاکت‌ها: ۶٫۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

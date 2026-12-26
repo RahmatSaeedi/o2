@@ -1,0 +1,50 @@
+% Chapter 38, seven parties, 21 pairs, one register.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n0) at (90.0:33mm) {استریل‌کننده};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n1) at (38.6:33mm) {بخار};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n2) at (-12.9:33mm) {آب};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n3) at (-64.3:33mm) {کنترل};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n4) at (-115.7:33mm) {برق};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n5) at (-167.1:33mm) {ساختمان};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (n6) at (-218.6:33mm) {نصب};
+  \begin{scope}[on background layer]
+  \draw[cInkB, line width=0.5pt] (n1)--(n0);
+  \draw[cInkB, line width=0.5pt] (n2)--(n0);
+  \draw[cInkB, line width=0.5pt] (n2)--(n1);
+  \draw[cInkB, line width=0.5pt] (n3)--(n0);
+  \draw[cInkB, line width=0.5pt] (n3)--(n1);
+  \draw[cInkB, line width=0.5pt] (n3)--(n2);
+  \draw[cInkB, line width=0.5pt] (n4)--(n0);
+  \draw[cInkB, line width=0.5pt] (n4)--(n1);
+  \draw[cInkB, line width=0.5pt] (n4)--(n2);
+  \draw[cInkB, line width=0.5pt] (n4)--(n3);
+  \draw[cInkB, line width=0.5pt] (n5)--(n0);
+  \draw[cInkB, line width=0.5pt] (n5)--(n1);
+  \draw[cInkB, line width=0.5pt] (n5)--(n2);
+  \draw[cInkB, line width=0.5pt] (n5)--(n3);
+  \draw[cInkB, line width=0.5pt] (n5)--(n4);
+  \draw[cInkB, line width=0.5pt] (n6)--(n0);
+  \draw[cInkB, line width=0.5pt] (n6)--(n1);
+  \draw[cInkB, line width=0.5pt] (n6)--(n2);
+  \draw[cInkB, line width=0.5pt] (n6)--(n3);
+  \draw[cInkB, line width=0.5pt] (n6)--(n4);
+  \draw[cInkB, line width=0.5pt] (n6)--(n5);
+  \end{scope}
+  \begin{scope}[xshift=105mm]
+  \node[blkB, minimum width=26mm, minimum height=13mm] (c) at (0,0) {فهرست مرزهای\\اتصال};
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m0) at (90.0:33mm) {استریل‌کننده}; \draw[flow, <->] (m0)--(c);
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m1) at (38.6:33mm) {بخار}; \draw[flow, <->] (m1)--(c);
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m2) at (-12.9:33mm) {آب}; \draw[flow, <->] (m2)--(c);
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m3) at (-64.3:33mm) {کنترل}; \draw[flow, <->] (m3)--(c);
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m4) at (-115.7:33mm) {برق}; \draw[flow, <->] (m4)--(c);
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m5) at (-167.1:33mm) {ساختمان}; \draw[flow, <->] (m5)--(c);
+  \node[blkA, minimum width=22mm, minimum height=9mm] (m6) at (-218.6:33mm) {نصب}; \draw[flow, <->] (m6)--(c);
+  \end{scope}
+  \node[lab] at (0,-44mm) {۲۱ گفت‌وگوی جداگانه}; \node[lab] at (105mm,-44mm) {یک فهرست، هفت طرف};
+
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+% Chapter 39: from the pressure to the number on the screen, and what each test covers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={minimum width=27mm, minimum height=14mm}]
+  \node[blkA] (p) at (117mm,0) {فشار محفظه\\\mbox{$304\ \mathrm{kPa}$}};
+  \node[blkB] (t) at (78mm,0)  {فرستنده\\بازه تا \mbox{$400$}};
+  \node[blkB] (c) at (39mm,0)  {کنترل‌کننده\\بازه تا \mbox{$500$}};
+  \node[blkWarn] (d) at (0,0)  {صفحه نمایش\\\mbox{$380\ \mathrm{kPa}$}};
+  \end{scope}
+  \draw[flow] (p)--(t); \draw[flow] (t)--(c); \draw[flow] (c)--(d);
+  \node[note, anchor=south] at (58.5mm,1mm) {$16.17$};
+  \node[note, anchor=north] at (58.5mm,-1mm) {$\mathrm{mA}$};
+  \draw[flowinfo] (58.5mm,21mm)--(58.5mm,6.5mm);
+  \node[note, anchor=south] at (58.5mm,21mm) {مولد جریان، ورودی ساختگی};
+  \draw[dimline, draw=c5] (58.5mm,-13mm)--(-13mm,-13mm);
+  \node[anchor=north] at (23mm,-14mm) {آزمون با جریان ساختگی};
+  \draw[dimline, draw=c3] (130mm,-24mm)--(-13mm,-24mm);
+  \node[anchor=north] at (58mm,-25mm) {آزمون کامل، با فشار واقعی و فشارسنج مرجع};
+\end{tikzpicture}}
+\end{document}

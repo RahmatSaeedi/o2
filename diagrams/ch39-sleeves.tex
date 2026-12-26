@@ -1,0 +1,22 @@
+% Chapter 39: drain pipe through five walls, falling to the left; heights enlarged 5 times
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % right end x=132, slope drawn 0.1; walls every 28 mm
+  \draw[sLimit] (142mm,20mm)--(2mm,20mm);
+  \node[note, anchor=south] at (90mm,20.8mm) {تراز غلاف نخست};
+  \foreach \x/\n in {132/1,104/2,76/3,48/4,20/5}
+    \fill[cRule!70] (\x mm-2mm,-6mm) rectangle (\x mm+2mm,30mm);
+  \draw[draw=c1, line width=3pt] (142mm,21mm)--(2mm,7mm);
+  \foreach \x/\y/\d in {132/20/0,104/17.2/38,76/14.4/76,48/11.6/114,20/8.8/152} {
+    \draw[draw=cInk, fill=white, line width=0.9pt] (\x mm-2.6mm,\y mm-3mm) rectangle (\x mm+2.6mm,\y mm+3mm);
+    \node[anchor=north, font=\footnotesize] at (\x mm,-7mm) {$\d\ \mathrm{mm}$};
+  }
+  \draw[draw=c1, line width=3pt] (142mm,21mm)--(2mm,7mm);
+  \draw[draw=c5, line width=1.1pt, densely dashed] (48mm-2.8mm,14.4mm-3.2mm) rectangle (48mm+2.8mm,14.4mm+3.2mm);
+  \draw[draw=c5, line width=0.7pt, -{Stealth}] (60mm,30mm)--(51mm,18mm);
+  \node[note, text=cInk, anchor=south] at (61mm,31mm) {غلاف \mbox{$38\ \mathrm{mm}$} بالاتر: شیب این فاصله صفر};
+  \node[note, anchor=north] at (76mm,-14mm) {پایین‌تر از غلاف نخست (ارتفاع‌ها بزرگ‌نمایی شده‌اند)};
+  \draw[flow] (14mm,1mm)--(3mm,-0.1mm); \node[note, anchor=north] at (8mm,-1mm) {به چاله};
+\end{tikzpicture}}
+\end{document}

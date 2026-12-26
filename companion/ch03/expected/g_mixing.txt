@@ -1,0 +1,11 @@
+tau = 7.059 h; to reach 5 from 50 with inlet 3: ln 23.50 = 3.157 tau = 22.3 h,
+    water 9.47 m3
+t = 0 tau: c = 50.00, left 1.0000
+t = 1 tau: c = 20.29, left 0.3679
+t = 2 tau: c = 9.36, left 0.1353
+t = 3 tau: c = 5.34, left 0.0498
+t = 4 tau: c = 3.86, left 0.0183
+t = 5 tau: c = 3.32, left 0.0067
+drain to 0.15 m3 and fill: 5.35 after 6.71 h, water 2.85 m3
+again: 3.12 after 13.41 h, water 5.70 m3
+ratio of times 3.3

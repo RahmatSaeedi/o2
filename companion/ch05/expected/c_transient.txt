@@ -1,0 +1,65 @@
+left fraction for 133 C: theta = 0.008772
+
+[f] time constant rho c d/(4 h) of a steel cylinder
+sensor 6 mm, still air    tau =    564.00 s, Bi = h d/4k = 0.0010, t(133) =
+      2671.2
+sensor 6 mm, moving air   tau =    112.80 s, Bi = h d/4k = 0.0050, t(133) =
+      534.2
+sensor 6 mm, steam        tau =      0.70 s, Bi = h d/4k = 0.8000, t(133) =
+      3.3
+sensor 3 mm, moving air   tau =     56.40 s, Bi = h d/4k = 0.0025, t(133) =
+      267.1
+rod 30 mm, still air      tau =   2820.00 s, Bi = h d/4k = 0.0050, t(133) =
+      13356.1
+rod 30 mm, steam          tau =      3.52 s, Bi = h d/4k = 4.0000, t(133) =
+      16.7
+sensor 6 mm in steam, exact: Bi0 = 1.60, slowest time constant 1.02 s, t(133)
+      = 5.1 s
+free convection and radiation on 6 mm at 77 C: h = 12.4
+Bi(V/A)   rate exact/lumped (cylinder)   (slab)
+  0.01         0.9950               0.9967
+  0.05         0.9754               0.9836
+  0.10         0.9516               0.9675
+  0.20         0.9065               0.9368
+  0.50         0.7885               0.8535
+  1.00         0.6396               0.7402
+  2.00         0.4551               0.5798
+
+[g] rods of radius 15 mm, h = 8000 W/m2K, 20 C -> 134 C
+steel a = 3.9894e-06 m2/s, R2/a = 56.40 s, Bi = 8.00, rho c = 3.760 MJ/m3K
+      lambda = 2.1286, A = 1.5526, Fo = 1.1424, t = 64.4 s = 1.07 min
+      rings: 64.4 s (60 or 40), 64.4 s (30); surface at 133 C after 40.84 s
+      h = 4000: 79.3 s
+      h = 16000: 57.4 s
+PEEK  a = 1.4242e-07 m2/s, R2/a = 1579.86 s, Bi = 480.00, rho c = 1.755 MJ/m3K
+      lambda = 2.3998, A = 1.6020, Fo = 0.9042, t = 1428.5 s = 23.81 min
+      rings: 1428.4 s (60 or 40), 1428.0 s (30); surface at 133 C after 22.56
+      s
+      h = 4000: 1434.5 s
+      h = 16000: 1425.5 s
+ratio of times 22.2, of R2/a 28.0
+steel, k = 13.8: 68.8 s = 1.1 min
+PEEK, k = 0.2: 1784.2 s = 29.7 min
+PEEK, k = 0.3: 1191.4 s = 19.9 min
+steel, film coefficient changes with the drop, pure steam: 58.1 s
+steel, film coefficient changes with the drop, h halved: 68.1 s
+steel: steam rises linearly in 5 min; centre at 133 C 25 s after the chamber
+PEEK: steam rises linearly in 5 min; centre at 133 C 1292 s after the chamber
+PEEK rod 150 mm long: axial Fo at that time = 0.0362
+PEEK 20 mm rod: 10.60 min; 40 mm: 42.28 min
+
+[g] cotton pack 200 mm thick, 200 kg/m3: a = 1.731e-07 m2/s, t = 116562 s =
+      32.4 h
+cotton pack, conductivity three times larger: 10.8 h
+cylinder Bi 0.1: lambda 0.44168 A 1.0246; slab 0.31105 1.0161
+cylinder Bi 1: lambda 1.25578 A 1.2071; slab 0.86033 1.1191
+cylinder Bi 8: lambda 2.12864 A 1.5526; slab 1.39782 1.2570
+cylinder Bi 480: lambda 2.39982 A 1.6020; slab 1.56753 1.2732
+cylinder Bi 1e+09: lambda 2.40483 A 1.6020; slab 1.57080 1.2732
+steel block 40 mm, h 8000: Bi 10.667, lambda 1.4369, A 1.2631, t 241.3 s
+steel block 40 mm, h 4000: Bi 5.333, lambda 1.3269, A 1.2431, t 282.1 s
+
+ramp 0.380 K/s, tau 112.8 s: rate x tau = 42.9 K; lag at 5 min 39.9 K; within
+      1 K after another 416 s; tau 5 s: lag 1.90 K
+slab, half of the heat inside: temperature fraction in the centre and at the
+      face: Bi 0.1: 0.492, 0.516; Bi 1: 0.433, 0.630; Bi 10: 0.278, 0.898

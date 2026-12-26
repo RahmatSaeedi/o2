@@ -1,0 +1,59 @@
+first loads: ready and start (4 machines)
+    1  ready 07:56  start 08:00  out 08:56
+    2  ready 08:34  start 08:34  out 09:30
+    3  ready 09:07  start 09:06  out 10:02
+    4  ready 09:29  start 09:28  out 10:24
+    5  ready 09:51  start 09:51  out 10:47
+    6  ready 10:10  start 10:09  out 11:05
+    7  ready 10:25  start 10:25  out 11:21
+    8  ready 10:41  start 10:41  out 11:37
+    9  ready 10:57  start 10:57  out 11:53
+   10  ready 11:11  start 11:11  out 12:07
+   11  ready 11:25  start 11:25  out 12:21
+   12  ready 11:39  start 11:39  out 12:35
+last loads
+   49  ready 19:33  start 20:17  out 21:13
+   50  ready 19:56  start 20:31  out 21:27
+   51  ready 20:30  start 20:45  out 21:41
+   52  ready 21:10  start 21:09  out 22:05
+   53  ready 22:05  start 22:05  out 23:01
+   54  ready 23:00  start 22:59  out 23:55
+
+machines  last out  largest queue at   mean wait   smallest gap of starts
+  3       26:01     95.2 units 19:11   128.7 min     16 min
+  4       23:55     37.5 units 17:57    35.8 min     14 min
+  5       23:55      7.5 units 15:55     8.7 min     11 min
+  6       23:55      7.3 units 08:00     8.5 min     11 min
+4 machines without any start interval: same starts = True
+queue by hours (arrival - 4 machines): 30.92 units, plus one load 37.72
+
+intake closed at 22:04: 53 loads, last out 23:00, left for the morning 6.85 
+      units
+every turnaround 56.0 min, 4 machines: last out 23:56, queue  37.6, busy 0.840
+every turnaround 56.0 min, 5 machines: last out 23:56, queue   7.6, busy 0.672
+every turnaround 65.9 min, 4 machines: last out 24:26, queue  70.0, busy 0.988
+every turnaround 65.9 min, 5 machines: last out 24:06, queue  27.4, busy 0.791
+4 machines, 14.0 min between starts: last out 23:55, queue  37.5, mean wait  
+      35.8
+4 machines, 14.5 min between starts: last out 23:55, queue  44.5, mean wait  
+      44.2
+5 machines, 14.0 min between starts: last out 23:55, queue  37.5, mean wait  
+      35.8
+5 machines, 14.5 min between starts: last out 23:55, queue  44.5, mean wait  
+      44.2
+tests from 07:00, 60 min each, 17 min apart, machines free at ['08:00', 
+      '08:17', '08:34', '08:51', '09:08']: same starts = True (5 machines), 
+      True (4 machines)
+
+a few loads with the three terms: ready, machine free, start before + 
+      interval, start
+    2  08:34   --    08:10  08:34
+    3  09:07   --    08:44  09:06
+   14  12:06  12:07  12:03  12:07
+   15  12:19  12:21  12:17  12:21
+   16  12:31  12:35  12:31  12:35
+   31  15:21  16:05  16:01  16:05
+   40  17:08  18:11  18:07  18:11
+   51  20:30  20:45  20:41  20:45
+   53  22:05  21:13  21:19  22:05
+   54  23:00  21:27  22:15  22:59

@@ -1,0 +1,18 @@
+door area 0.7854 m2; at 134 C 167.6 kN
+  3 kPa: 3.00 kPa -> 2.356 kN = 240 kg
+  10 kPa: 10.00 kPa -> 7.854 kN = 801 kg
+  18 kPa: 18.00 kPa -> 14.137 kN = 1442 kg
+  20 kPa: 20.00 kPa -> 15.708 kN = 1602 kg
+  1.0 kPa: 1.00 kPa -> 0.785 kN = 80 kg
+  0.05 kPa: 0.05 kPa -> 0.039 kN = 4 kg
+  Herat: absolute switch at 101.325: 10.58 kPa -> 8.306 kN = 847 kg
+  Kabul: the same: 19.75 kPa -> 15.508 kN = 1581 kg
+gauge pressure for 100 N: 0.127 kPa; for 250 N 0.318 kPa
+revised, outer edge of the gasket 1012.5 mm: area 0.8052 m2; 100 N = 124 Pa;
+    switch with an error of 0.05 kPa: at most 0.07 kPa
+jacket ahead of the chamber, sudden step from 20 to 134 C = 114 C: 52 C,
+    unequal films 74 C; limit 45 C, at 10 C/min 26 C; warming takes 11.4 min
+air 100 C: rho 0.847 kg/m3; speed at 10 kPa 154 m/s; gap area 0.0251 m2
+8 mm gap: 10 kPa gone in 0.091 s, 20 kPa in 0.129 s
+water at 100.8 kPa boils at 99.81 C, at 90.75 at 96.92: 1 kg gives 5.4 g steam
+    = 10.0 L

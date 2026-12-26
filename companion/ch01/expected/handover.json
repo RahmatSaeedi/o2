@@ -1,0 +1,34 @@
+{
+  "raw_water_per_extra_unit": {
+    "value": 82.445,
+    "unit": "L/unit",
+    "note": "raw water that one more sterilization unit needs",
+    "tag": "computed",
+    "source": "companion/ch01/ch01_system.py",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_per_extra_unit": {
+    "value": 12.112,
+    "unit": "L/unit",
+    "note": "permeate of one more unit: rinse, steam, losses",
+    "tag": "computed",
+    "source": "companion/ch01/ch01_system.py",
+    "retrieved": "2026-12-25"
+  },
+  "units_limit_of_ro_plant": {
+    "value": 447.51,
+    "unit": "units/d",
+    "note": "units a day the RO plant allows beside 72 treatments",
+    "tag": "computed",
+    "source": "companion/ch01/ch01_system.py",
+    "retrieved": "2026-12-25"
+  },
+  "units_limit_of_sterilizers": {
+    "value": 371.57,
+    "unit": "units/d",
+    "note": "units a day of four duty sterilizers",
+    "tag": "computed",
+    "source": "companion/ch01/ch01_system.py",
+    "retrieved": "2026-12-25"
+  }
+}

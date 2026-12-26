@@ -1,0 +1,11 @@
+% Chapter 2: two streams
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blkA/.append style={minimum width=34mm}, blkB/.append style={minimum width=34mm}]
+  \node[blkB] (a) at (104mm,13mm) {آب چگالیده\\$T_1=90$، $\dot m_1=?$};
+  \node[blkA] (b) at (104mm,-13mm) {آب تازه\\$T_2=15$، $\dot m_2=?$};
+  \node[blk] (m) at (54mm,0) {مخزن آب تغذیه\\(اختلاط)};
+  \node[blkD, minimum width=34mm] (c) at (6mm,0) {آب تغذیه\\$T=60$، $\dot m=15$};
+  \draw[flow] (a.west)--++(-8mm,0) |- ([yshift=2.5mm]m.east); \draw[flow] (b.west)--++(-8mm,0) |- ([yshift=-2.5mm]m.east); \draw[flow] (m)--(c);
+\end{tikzpicture}}
+\end{document}

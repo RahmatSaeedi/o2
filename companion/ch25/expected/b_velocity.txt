@@ -1,0 +1,12 @@
+velocity at the start of the main (dry steam, 800 kPa), m/s
+   DN    d mm   mean      hour      peak     drop peak kPa/100 m
+  DN15   17.1    12.33     16.59     43.02     587.9
+  DN20   22.5     7.12      9.58     24.85     141.1
+  DN25   27.9     4.63      6.23     16.16      46.5
+  DN32   36.7     2.68      3.60      9.34      11.4
+  DN40   42.8     1.97      2.65      6.87       5.3
+needed inside diameter at 25 m/s: 22.43 mm; after the valve (400 kPa, vg
+    0.4624) 30.59 mm
+  after the valve DN20: 46.2 m/s
+  after the valve DN25: 30.1 m/s
+  after the valve DN32: 17.4 m/s

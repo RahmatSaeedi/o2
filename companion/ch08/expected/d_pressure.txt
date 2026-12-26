@@ -1,0 +1,12 @@
+P_sat(133.5) = 299.78, P_sat(134.5) = 308.67 kPa
+P_sat(134) = 304.20 kPa; dP/dT = 8.90 kPa/C
+0-600 kPa, 0.25 % = 1.5 kPa -> 0.169 C
+saturation temperature at 300 and 310 kPa: 133.53 134.65
+gauge reading 202.9 kPa at 101.3; same gauge at 90 kPa atmosphere: 132.71 C
+water: 998.2 kg/m3 at 20 C, 931.4 at 134 C
+0.40 m at 20 C gives 3.916 kPa; same at 134 C means 0.429 m
+orifice 20 mm in 50 mm, 25 kPa: 4.947 m3/h
+  dp  25.00 kPa: flow 4.947; error 0.10 kPa -> 0.2 % (linear 0.2 %)
+  dp   6.25 kPa: flow 2.473; error 0.10 kPa -> 0.8 % (linear 0.8 %)
+  dp   1.00 kPa: flow 0.989; error 0.10 kPa -> 4.9 % (linear 5.0 %)
+  dp   0.25 kPa: flow 0.495; error 0.10 kPa -> 18.3 % (linear 20.0 %)

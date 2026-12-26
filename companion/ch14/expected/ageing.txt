@@ -1,0 +1,30 @@
+element-by-element solution at 800 kPa gauge, 75 %, 1000 mg/L:
+day 0: permeate 12.03 m3/h at 22.4 mg/L, path loss 190 kPa
+17 C, unchanged membrane: permeate 9.67 m3/h at 20.7 mg/L, path loss 135 kPa
+17 C, flow factor 0.85: permeate 8.43 m3/h at 23.5 mg/L, path loss 108 kPa
+
+normalisation by hand, day 0: 12.0 m3/h, 25 C, loss 190 kPa, permeate 22.4
+    mg/L
+unit A: Q 9.7 (-19.2 %), TCF 0.7561, loss 132, NDP 544 -> 577, normalised
+    12.09 (+0.8 %); permeate 20.7 -> 22.1 mg/L (-1.2 %)
+unit B: Q 8.4 (-30.0 %), TCF 0.7561, loss 104, NDP 544 -> 592, normalised
+    10.22 (-14.9 %); permeate 23.5 -> 21.8 mg/L (-2.9 %)
+false change of salt passage 17 to 25 C if its constant is 4726 K, not 3020
+    K: 1.171
+A0 33.74 L/(m2 h MPa): membrane resistance 29.63 kPa m2 h/L; layer for
+    factor 0.85: 5.23
+check: factor 0.850; extra pressure at 18 L/(m2 h): 94 kPa
+at 28 and 12 L/(m2 h): 146 and 63 kPa
+
+free chlorine (mg/L), days to 200 and to 1000 mg h/L
+ 0.05    166.7    833.3
+ 0.10     83.3    416.7
+ 0.50     16.7     83.3
+ 2.00      4.2     20.8
+
+flux, permeate conc for c_m = 2000 at 25 C
+ 10   36.7
+ 20   18.5
+ 30   12.4
+ 40    9.3
+layer at 15 C, flux 18: 134 kPa

@@ -1,0 +1,41 @@
+n of n runs successful: bound of theta at 0.95; estimate 3/n
+  n =    1   bound 0.9500   3/n 3.0000
+  n =    2   bound 0.7764   3/n 1.5000
+  n =    3   bound 0.6316   3/n 1.0000
+  n =    5   bound 0.4507   3/n 0.6000
+  n =    6   bound 0.3930   3/n 0.5000
+  n =    8   bound 0.3123   3/n 0.3750
+  n =   10   bound 0.2589   3/n 0.3000
+  n =   12   bound 0.2209   3/n 0.2500
+  n =   20   bound 0.1391   3/n 0.1500
+  n =   30   bound 0.0950   3/n 0.1000
+  n =   59   bound 0.0495   3/n 0.0508
+  n =  100   bound 0.0295   3/n 0.0300
+  n =  299   bound 0.0100   3/n 0.0100
+chance of 3 of 3 at theta 0.05 / 0.2 / 0.5: 0.8574 0.5120 0.1250
+no failure, to show theta < 0.1: 29
+no failure, to show theta < 0.05: 59
+no failure, to show theta < 0.01: 299
+no failure, to show theta < 0.001: 2995
+no failure, to show theta < 1e-06: 2995731
+3 runs of 56 min on one sterilizer: 2.8 h
+10 runs of 56 min on one sterilizer: 9.3 h
+59 runs of 56 min on one sterilizer: 55.1 h
+  revised cycle, 10 runs of 58.75 min: 9.8 h
+  revised cycle, 59 runs of 58.75 min: 57.8 h
+with failures:
+  0 of 59: bound 0.0495
+  1 of 59: bound 0.0779
+  1 of 93: bound 0.0500
+  2 of 124: bound 0.0499
+  1 of 3: bound 0.8646
+  1 of 24: bound 0.1829
+  runs to show 0.05 with 1 failure: 93; with 2: 124
+repeating until 3 of 3 is seen: chance of success
+  theta 0.05, m = 1, 2, 4, 6, 10: 0.8574 0.9797 0.9996 1.0000 1.0000
+  theta 0.2, m = 1, 2, 4, 6, 10: 0.5120 0.7619 0.9433 0.9865 0.9992
+  theta 0.3, m = 1, 2, 4, 6, 10: 0.3430 0.5684 0.8137 0.9196 0.9850
+  theta 0.5, m = 1, 2, 4, 6, 10: 0.1250 0.2344 0.4138 0.5512 0.7369
+  simulated, theta 0.5, m = 4: 0.4140
+cycles of one sterilizer in a year at opening: 2351; bound 0.00127
+12 samples, none over the limit: 0.2209; 72: 0.0408

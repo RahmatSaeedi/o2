@@ -1,0 +1,46 @@
+rim speed 2900 rpm, r 80 mm: 24.3 m/s, U^2/g 60.2 m, U^2/2g 30.1
+pump alone:  V      H     eta   hydraulic W  shaft W
+          2   31.60  0.216       172        796
+          4   30.40  0.384       331        861
+          6   28.40  0.504       463        919
+          8   25.60  0.576       557        967
+         10   22.00  0.600       598        997
+         12   17.60  0.576       574        997
+line 35 mm:  V   loss   needed   pump   difference
+          0.0    0.00   12.00   32.00     20.00
+          2.0    1.53   13.53   31.60     18.07
+          4.0    5.75   17.75   30.40     12.65
+          6.0   12.64   24.64   28.40      3.76
+          6.5   14.78   26.78   27.77      0.99
+          7.0   17.09   29.09   27.10     -1.99
+          8.0   22.19   34.19   25.60     -8.59
+         10.0   34.40   46.40   22.00    -24.40
+  by hand: k = 0.3512, V = 6.66; two pumps 7.29; wide pipe k = 0.0473, V =
+      11.65
+case                      V     H    eta  shaft W  kWh/m3  Re     NPSHR
+one pump, 35 mm         6.67  27.55 0.534     937   0.140   67182  2.39
+two pumps, 35 mm        7.32  30.66 0.359    1701   0.232   73743  1.77
+one pump, 52 mm        11.67  18.39 0.583    1000   0.086   79088  4.22
+two pumps, 52 mm       16.77  24.97 0.584    1948   0.116  113663  2.91
+  two pumps, 35 mm: flow x 1.098, energy per m3 x 1.654
+  one pump, 52 mm: flow x 1.749, energy per m3 x 0.610
+  two pumps, 52 mm: flow x 2.514, energy per m3 x 0.828
+  1 m3 is filled in 9.0 min
+  head times share: friction part of head at 35 mm 0.564
+  two pumps in series, 35 mm: 9.71 m3/h by hand
+    with f at each flow: V 9.77, H 44.9, eta 0.60, 0.204 kWh/m3, x 1.45
+  static head 0 m: one pump 8.47, two 9.30, gain 9.8 %
+  static head 12 m: one pump 6.67, two 7.32, gain 9.8 %
+  static head 24 m: one pump 4.18, two 4.58, gain 9.6 %
+  air, 1.2 kg/m3: 32 m = 377 Pa = 3.8 cm of water
+10 m3/h in 52 mm needs 16.73 m (loss 4.73); pump at full speed gives 22.00
+  valve burns 5.27 m; shaft 997 W
+  speed ratio 0.9140 (2651 rpm), eta 0.5947 at V/Vb 1.094, Vb 9.14, shaft 765
+      W, saving 0.233; kWh/m3 0.0765 and 0.0997
+  K of the valve on 52 mm: 60.4
+  speed x 0.9: V 9.72 m3/h = 0.833 of full speed
+  speed x 0.8: V 7.56 m3/h = 0.648 of full speed
+  speed x 0.7: V 4.95 m3/h = 0.424 of full speed
+  speed x 0.62: V 1.37 m3/h = 0.118 of full speed
+  speed x 0.61: V 0.00 m3/h = 0.000 of full speed
+  no flow below speed ratio 0.612

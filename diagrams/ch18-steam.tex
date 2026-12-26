@@ -1,0 +1,25 @@
+% Chapter 18: steam
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\tikzset{blk/.append style={minimum width=27mm, minimum height=11mm, font=\footnotesize},
+  lab/.style={font=\scriptsize, text=cInk, align=center}, ttl/.style={font=\footnotesize\bfseries, text=cInk, align=center}}
+\node[ttl] at (24mm,0) {بخار مرکزی};
+\node[blkB] (a1) at (-14mm,0) {دیگ سوختی\\کل بیمارستان};
+\node[blkC] (a3) at (-104mm,0) {استریل‌کننده};
+\draw[flow, draw=c2, line width=1.4pt] (a1)--(a3) node[lab, midway, above] {همان بخار، لوله بلند};
+\node[ttl] at (24mm,-20mm) {بخار با\\گرمای بخار};
+\node[blkB] (b1) at (-14mm,-20mm) {دیگ سوختی\\کل بیمارستان};
+\node[blkA] (b2) at (-66mm,-20mm) {مبدل؛ تراوه\\می‌جوشد};
+\node[blkC] (b3) at (-104mm,-20mm) {استریل‌کننده};
+\draw[flow, draw=c2, line width=1.4pt] (b1)--(b2) node[lab, midway, above] {فقط گرما};
+\draw[flow, draw=c1, line width=1.4pt] (b2)--(b3);
+\node[ttl] at (24mm,-40mm) {مولد اختصاصی};
+\node[blk] (c1) at (-14mm,-40mm) {برق};
+\node[blkA] (c2) at (-66mm,-40mm) {مولد برقی؛ تراوه\\می‌جوشد};
+\node[blkC] (c3) at (-104mm,-40mm) {استریل‌کننده};
+\draw[flow, draw=cInkB, dashed] (c1)--(c2) node[lab, midway, above] {کابل};
+\draw[flow, draw=c1, line width=1.4pt] (c2)--(c3);
+\end{tikzpicture}}
+\end{document}

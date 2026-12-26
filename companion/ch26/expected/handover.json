@@ -1,0 +1,114 @@
+{
+  "main_trap_orifice": {
+    "value": 2.0,
+    "unit": "mm",
+    "note": "orifice of the drip traps on main and branches",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_trap_orifice": {
+    "value": 4.0,
+    "unit": "mm",
+    "note": "orifice of the trap of one jacket",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "drip_leg_height": {
+    "value": 700.0,
+    "unit": "mm",
+    "note": "height of water above the trap at the start",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_slope": {
+    "value": 0.01,
+    "unit": "",
+    "note": "fall of the steam lines in the direction of flow",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "pipe_warm_up_time": {
+    "value": 10.0,
+    "unit": "min",
+    "note": "shortest controlled warm-up of the main",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "steam_loss_of_open_main_trap": {
+    "value": 9.4603,
+    "unit": "kg/h",
+    "note": "steam through one 2 mm trap that failed open",
+    "tag": "computed",
+    "source": "companion/ch26/ch26_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "time_from_blocked_trap_to_full_low_end": {
+    "value": 19.4472,
+    "unit": "min",
+    "note": "time until water fills the section at the low end after the end trap blocks",
+    "tag": "computed",
+    "source": "companion/ch26/ch26_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_trap_count_lines": {
+    "value": 8,
+    "unit": "",
+    "note": "float traps with a 2 mm orifice: three on the main, one per branch",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "steam_trap_count_jackets": {
+    "value": 5,
+    "unit": "",
+    "note": "float traps with a 4 mm orifice, one per jacket",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "return_line_nominal_size": {
+    "value": "DN25",
+    "unit": "",
+    "note": "condensate return header",
+    "tag": "assumed",
+    "source": "chosen in chapter 26",
+    "retrieved": "2026-12-25"
+  },
+  "return_flow_running": {
+    "value": 12.2215,
+    "unit": "kg/h",
+    "note": "condensate returned while all five jackets and all lines are hot",
+    "tag": "computed",
+    "source": "companion/ch26/ch26_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "return_heat_above_feed_tank_design_day": {
+    "value": 12.3058,
+    "unit": "kWh/d",
+    "note": "heat of the returned condensate above the feed-tank temperature",
+    "tag": "computed",
+    "source": "companion/ch26/ch26_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "hammer_pressure_low": {
+    "value": 12.2388,
+    "unit": "MPa",
+    "note": "pressure rise when 250 g of cold water meets a water column, half wave speed",
+    "tag": "computed",
+    "source": "companion/ch26/ch26_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "hammer_pressure_high": {
+    "value": 48.9553,
+    "unit": "MPa",
+    "note": "the same against a closed valve, full wave speed",
+    "tag": "computed",
+    "source": "companion/ch26/ch26_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

@@ -1,0 +1,5 @@
+hardness 369.7 mg/L CaCO3 (Ca 229.7, Mg 140.0), carbonate 255.9, other 113.8
+most CaCO3 from Ca+2HCO3: Ca 2.295 mmol, HCO3/2 2.557 mmol -> 230 mg/L
+CO2 released: 2.295 mmol/L = 101 mg/L; all alkalinity to OH: 225 mg/L
+with the dissolved CO2 of the feed: 295 mg/kg = 150 mL/kg
+after a softener (Ca, Mg -> Na): Na 268 mg/L

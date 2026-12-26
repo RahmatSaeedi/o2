@@ -1,0 +1,17 @@
+open tank, surface 0.8 m above the pump, suction loss 0.5 m, 10 m3/h, NPSHR
+      3.50 m
+   t    Psat kPa   rho    (P-Psat)/rho g   NPSHA   margin   ratio
+  20.0     2.34   998.16      10.11        10.41     6.91    2.97
+  40.0     7.38   992.18       9.65         9.95     6.45    2.84
+  60.0    19.95   983.18       8.44         8.74     5.24    2.50
+  80.0    47.41   971.78       5.66         5.96     2.46    1.70
+  85.0    57.87   968.60       4.58         4.88     1.38    1.39
+  90.0    70.18   965.30       3.29         3.59     0.09    1.03
+  95.0    84.61   961.89       1.77         2.07    -1.43    0.59
+  99.9   101.06   958.43       0.03         0.33    -3.17    0.09
+limit 3.5 m at 90.3 C; limit 1.25 x 3.5 = 4.375 m at 87.0 C
+95 C: surface needed above the pump 3.10 m
+boiling water, any pressure: surface needed 4.88 m
+cold water 20 C: greatest suction lift 5.24 m
+surface pressure 82 kPa, 85 C: NPSHA 2.84 m
+NPSHR at 11.7 m3/h 4.24, at 6.7 2.40

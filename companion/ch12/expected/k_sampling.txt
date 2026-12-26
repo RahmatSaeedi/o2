@@ -1,0 +1,14 @@
+well 0.20 m, column 60 m: 1.88 m3, three volumes 5.65 m3, at 6 m3/h 57 min
+season  T   EC   pH   Ca  HCO3  SiO2  SDI   SI    silica limit  ratio
+winter  12   980 6.9   82  290   23   2.1 -0.42    90.2   3.92
+spring  14   760 7.1   66  240   19   4.6 -0.34    94.0   4.95
+summer  22  1180 6.8   98  325   25   1.9 -0.27   110.2   4.41
+autumn  19  1120 6.8   94  318   25   2.0 -0.33   103.9   4.16
+mean sheet: 16.75 1010.00 6.90 85.00 293.25 23.00 2.65 SI -0.33, ratio 4.32
+pH 0.10: 0.100
+Ca 5 %: 0.022
+alkalinity 5 %: 0.022
+pK2 0.02: 0.020
+pKsp 0.02: 0.020
+standard uncertainty of SI 0.108, twice 0.22
+duplicates 92 and 96 mg/L: relative difference 4.3 %

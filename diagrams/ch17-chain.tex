@@ -1,0 +1,28 @@
+% Chapter 17, lesson k: chain of one requirement in both directions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkD, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n0) at (126mm,0) {سازنده غشا};
+  \node[font=\footnotesize\bfseries, anchor=south] at (126mm,8mm) {منشأ};
+  \node[blkB, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n1) at (105mm,0) {کلر آزاد زیر\\حد سازنده};
+  \node[font=\footnotesize\bfseries, anchor=south] at (105mm,8mm) {نیازمندی};
+  \node[blk, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n2) at (84mm,0) {زمان تماس};
+  \node[font=\footnotesize\bfseries, anchor=south] at (84mm,8mm) {محاسبه};
+  \node[blkA, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n3) at (63mm,0) {دو بستر کربن};
+  \node[font=\footnotesize\bfseries, anchor=south] at (63mm,8mm) {تجهیز};
+  \node[blk, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n4) at (42mm,0) {نمونه و هشدار};
+  \node[font=\footnotesize\bfseries, anchor=south] at (42mm,8mm) {کنترل};
+  \node[blk, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n5) at (21mm,0) {جای شیر نمونه};
+  \node[font=\footnotesize\bfseries, anchor=south] at (21mm,8mm) {نقشه};
+  \node[blkC, minimum width=16.5mm, minimum height=14mm, font=\footnotesize] (n6) at (0mm,0) {اندازه‌گیری\\کلر};
+  \node[font=\footnotesize\bfseries, anchor=south] at (0mm,8mm) {آزمون};
+  \draw[flow] (n0)--(n1);
+  \draw[flow] (n1)--(n2);
+  \draw[flow] (n2)--(n3);
+  \draw[flow] (n3)--(n4);
+  \draw[flow] (n4)--(n5);
+  \draw[flow] (n5)--(n6);
+  \draw[flow, draw=c1] (126mm,18mm)--(0,18mm) node[midway, above] {رفت: آیا این نیازمندی به آزمون می‌رسد؟};
+  \draw[flow, draw=c2] (0,-13mm)--(126mm,-13mm) node[midway, below] {برگشت: این تجهیز برای کدام نیازمندی است؟};
+\end{tikzpicture}}
+\end{document}

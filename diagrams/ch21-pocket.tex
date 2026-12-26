@@ -1,0 +1,41 @@
+% Chapter 21, water pocket and sloped line.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.3pt}, water/.style={draw=c1, line width=1.2pt},
+  vac/.style={draw=c4, line width=1.3pt}, air/.style={draw=c3, line width=1.3pt},
+  sig/.style={draw=cInkB, line width=0.6pt, densely dashed}, tap/.style={draw=cInk, line width=0.6pt},
+  lab/.style={font=\footnotesize, text=cInk, align=center},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=9.5mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm+3.2mm) arc (180:0:2mm) -- cycle;}
+\newcommand{\Vv}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm-3mm)--(#1mm+2mm,#2mm+3mm)--(#1mm-2mm,#2mm+3mm)--(#1mm+2mm,#2mm-3mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm+3.2mm,#2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm+3.2mm,#2mm+2mm) arc (90:-90:2mm) -- cycle;}
+\newcommand{\Mh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.4mm) (#1mm-1.8mm,#2mm+3.4mm)--(#1mm+1.8mm,#2mm+3.4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.6mm) rectangle (#1mm+2.6mm,#2mm+2.6mm);
+  \fill[cInk] (#1mm-2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm+2.6mm)--cycle;}
+\newcommand{\Chk}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.2mm) rectangle (#1mm+2.6mm,#2mm+2.2mm);
+  \draw[cInk, line width=0.7pt, -{Stealth[length=1.6mm]}] (#1mm+2.6mm,#2mm+2.2mm)--(#1mm-2.6mm,#2mm-2.2mm);}
+\newcommand{\Pump}[2]{\draw[cInk, line width=0.7pt, fill=cFill] (#1mm,#2mm) circle (5mm); \draw[cInk, line width=0.7pt] (#1mm+0mm,#2mm+5mm)--(#1mm-5mm,#2mm)--(#1mm+0mm,#2mm-5mm);}
+\newcommand{\Tun}[2]{\draw[cInk, line width=0.8pt] (#1mm-9mm,#2mm+5mm)--(#1mm-3mm,#2mm-3mm)--(#1mm-3mm,#2mm-7mm) (#1mm+9mm,#2mm+5mm)--(#1mm+3mm,#2mm-3mm)--(#1mm+3mm,#2mm-7mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cInk, line width=0.9pt, fill=cFill, rounded corners=2mm] (45mm,10mm) rectangle (68mm,30mm); \node[lab] at (56.5mm,20mm) {محفظه\\\babelsublr{$P_1$}};
+    \draw[c1, line width=5.2pt] (40mm,-9mm)--(40mm,-18mm)--(26mm,-18mm)--(26mm,0mm);
+    \draw[cInk, line width=0.7pt] (58mm,10mm)--(58mm,2.6mm)--(42.6mm,2.6mm)--(42.6mm,-20.6mm)--(23.4mm,-20.6mm)--(23.4mm,7.4mm)--(2mm,7.4mm);
+    \draw[cInk, line width=0.7pt] (52.8mm,10mm)--(52.8mm,7.4mm)--(37.4mm,7.4mm)--(37.4mm,-15.4mm)--(28.6mm,-15.4mm)--(28.6mm,2.6mm)--(28.6mm,12.6mm)--(2mm,12.6mm);
+    \draw[dimline] (18mm,-9mm)--(18mm,0mm); \draw[cInkB, line width=0.3pt] (16mm,-9mm)--(37mm,-9mm) (16mm,0)--(23mm,0); \node[lab, anchor=east] at (17mm,-4.5mm) {\babelsublr{$h$}};
+    \node[lab, anchor=south] at (8mm,13.5mm) {به پمپ، \babelsublr{$P_2$}};
+    \node[lab] at (34mm,-28mm) {جیب آب: \mbox{$P_1-P_2=\rho g h$}};
+  \end{scope}
+  \begin{scope}[shift={(86mm,0)}]
+    \draw[cInk, line width=0.9pt, fill=cFill, rounded corners=2mm] (45mm,10mm) rectangle (68mm,30mm); \node[lab] at (56.5mm,20mm) {محفظه\\\babelsublr{$P_1$}};
+    \draw[cInk, line width=0.7pt] (58mm,10mm)--(58mm,1mm)--(16mm,-7mm)--(16mm,-20mm)--(10.8mm,-20mm)--(10.8mm,-2.6mm)--(2mm,-2.6mm);
+    \draw[cInk, line width=0.7pt] (52.8mm,10mm)--(52.8mm,5.3mm)--(16mm,-1.7mm)--(16mm,2.6mm)--(2mm,2.6mm);
+    \draw[c1, line width=1.2pt, -{Stealth[length=2mm]}] (50mm,1mm)--(24mm,-4mm); \fill[c1!60] (11.2mm,-19.8mm) rectangle (15.6mm,-13mm);
+    \node[lab, anchor=west] at (18mm,-17mm) {آب به چگالنده\\می‌رود}; \node[lab] at (34mm,-28mm) {شیب پیوسته: \mbox{$P_1\approx P_2$}};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

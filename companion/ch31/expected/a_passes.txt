@@ -1,0 +1,12 @@
+passage first 0.03379 second 0.05430 both 0.001835; reduction 29.6 18.4 545
+ion  softened  limit  allowed passage  after one  margin  after two
+sodium          244.998   70.00    0.286    8.2777     8.5   0.44952
+sulfate         145.000  100.00    0.690    4.8991    20.4   0.26604
+nitrate as N      4.066    2.00    0.492    0.1374    14.6   0.00746
+fluoride          0.500    0.20    0.400    0.0169    11.8   0.00092
+potassium         4.000    8.00    2.000    0.1351    59.2   0.00734
+calcium           1.081    2.00    1.851    0.0365    54.8   0.00198
+magnesium         0.559    4.00    7.157    0.0189   211.8   0.00103
+first pass lets 0.10 through: sodium 24.5, after second 1.33
+first pass lets 0.30 through: sodium 73.5, after second 3.99
+first pass lets 0.50 through: sodium 122.5, after second 6.65

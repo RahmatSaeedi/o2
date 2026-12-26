@@ -1,0 +1,28 @@
+% Chapter 4, lesson a: the same gauge reading at three elevations; pressures above absolute zero. 1 mm = 4 kPa.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=0.8pt] (-4mm,0)--(140mm,0);
+  \node[anchor=north, text=cInkB, font=\footnotesize] at (68mm,-9mm) {خط پایین: صفر فشار مطلق (خلأ کامل)};
+  \foreach \x/\atm/\name in {0/25.33/{سطح دریا}, 34/22.69/{هرات}, 68/20.40/{کابل}}{
+    \draw[draw=c2, fill=c2!12, line width=0.7pt] (\x mm,0) rectangle ++(18mm,\atm mm);
+    \draw[draw=c1, fill=c1!14, line width=0.7pt] (\x mm,\atm mm) rectangle ++(18mm,50.75mm);
+    \node at (\x mm+9mm,\atm mm+25mm) {$203.0$};
+    \node[anchor=north] at (\x mm+9mm,-1mm) {\name};
+  }
+  \node at (9mm,12.6mm) {$101.3$}; \node at (43mm,11.3mm) {$90.8$}; \node at (77mm,10.2mm) {$81.6$};
+  \node[anchor=south] at (9mm,76.1mm) {$304.3$}; \node[anchor=south] at (43mm,73.4mm) {$293.8$};
+  \node[anchor=south] at (77mm,71.2mm) {$284.6$};
+  % vacuum case, Herat
+  \draw[draw=c2, line width=0.7pt, densely dashed] (112mm,0) rectangle ++(18mm,22.69mm);
+  \draw[draw=c1, fill=c1!30, line width=0.7pt] (112mm,0) rectangle ++(18mm,1.25mm);
+  \draw[dimline, draw=cInk] (121mm,22.69mm)--(121mm,1.25mm);
+  \node[anchor=west, note, text=cInk] at (131mm,12mm) {فشار نسبی\\$-85.8$};
+  \node[anchor=north] at (121mm,-1mm) {هرات، خلأ};
+  \draw[cInkB, line width=0.5pt] (112mm,0.7mm)--(108mm,4mm);
+  \node[anchor=south, note] at (103mm,4mm) {فشار مطلق\\$5\ \mathrm{kPa}$};
+  \node[anchor=south, note, text=cInk] at (121mm,24mm) {فشار جو هرات\\$90.8\ \mathrm{kPa}$};
+  \node[note, anchor=west, text=cInk] at (90mm,48mm) {فشار نسبی};
+  \node[note, anchor=west, text=cInk] at (87mm,14mm) {فشار جو};
+\end{tikzpicture}}
+\end{document}

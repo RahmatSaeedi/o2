@@ -1,0 +1,23 @@
+example 1: D126 0.5138 min, r 7.699, t 3.956 min, F at 121.1 13.86, F0 12.23
+example 2: left 0.9163, D 1.860; 14 min: mean 0.0770, one unit 0.926
+  expected 18.5 of 20; all 20 without growth 0.214
+  with D 1.7: one unit without growth 0.797, 8 or fewer of 20 1.2e-04
+  95 % interval of D from 8 of 20: 1.77 to 1.94 min
+negative indicator, 5 % limit: 1e5, D 1.5: F0 6.79
+  log reduction 4.52; 1e6, D 2: 11.05
+  1000 spores at that F0: mean 0.0300
+no growth with 95 %: mean 0.0513
+  1e5, D 1.5: F0 9.43; 1e6, D 2: 14.58
+ex 1: L(118) 0.4898, minutes 30.6
+ex 2: 20 and 14 min
+ex 3: D 0.5: killed per minute 99.0 %
+ex 3: D 1.5: killed per minute 78.5 %
+ex 3: D 2: killed per minute 68.4 %
+ex 4: D 37.5 min, end point 10^0.20 = 1.58
+ex 5: L 0.0776 0.4898 1.0000 1.0000 0.1230; F0 5.180
+ex 6: 1.585 0.631
+ex 7: at 10 min 4.64e-03; true time 21 min
+ex 8: F0 of the instrument after 1 min 0.026; chamber 19.5
+ex 9: z 9.27 C, E 321 kJ/mol
+one in 26 instruments
+log10 values: E ratio 134/121 F0 3.99

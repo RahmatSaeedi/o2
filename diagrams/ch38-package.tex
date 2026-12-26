@@ -1,0 +1,24 @@
+% Chapter 38, from the design documents to the proof.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{blk/.append style={minimum width=36mm, minimum height=13mm}}
+  \node[blkA] (r) at (132mm,0) {مبنای طراحی\\و محاسبه‌ها};
+  \node[blkA] (n) at (132mm,-20mm) {نقشه‌ها\\و فهرست‌ها};
+  \node[blkD] (s) at (86mm,0) {مشخصات فنی};
+  \node[blkD] (d) at (86mm,-20mm) {برگه داده تجهیز};
+  \node[blkD] (c) at (86mm,-40mm) {دامنه کار\\و شرایط قرارداد};
+  \node[blkB] (o) at (42mm,-20mm) {پیشنهاد فروشنده\\و انحراف‌های آن};
+  \node[blkC] (p) at (0,-20mm) {مدرک اثبات:\\بازرسی و آزمون};
+  \draw[boundary] (64mm,10mm) rectangle (154mm,-50mm);
+  \node[lab] at (109mm,14mm) {بسته خرید};
+  \draw[flow] (r)--(s); \draw[flow] (n)--(d); \draw[flow] (r)--(n); \draw[flow] (s)--(d);
+  \draw[flow] (s.west)--(o); \draw[flow] (d)--(o); \draw[flow] (c.west)--(o); \draw[flow] (o)--(p);
+  \draw[flowinfo] (p.north)--(0,18mm)--(132mm,18mm)--(r.north);
+  \node[note, fill=white] at (32mm,18mm) {برای هر نیازمندی یک مدرک اثبات لازم است};
+
+\end{tikzpicture}}
+\end{document}

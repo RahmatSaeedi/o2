@@ -1,0 +1,24 @@
+% Chapter 14, lesson d: driving pressure and flux along the twelve positions, 15 C and 35 C.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=74mm, height=66mm, xmin=0.5, xmax=12.5, ymin=0, ymax=1100, xtick={1,6,7,12},
+      ytick={0,250,500,750,1000}, xlabel={شماره المان در مسیر}, ylabel={فشار نسبی (کیلوپاسکال)}, title={فشار، ۱۵ درجه}]
+    \addplot[name path=P, s1] table[col sep=comma, x=n, y=P] {data/ch14-cold75.csv};
+    \addplot[name path=O, s2] table[col sep=comma, x=n, y=dpi] {data/ch14-cold75.csv};
+    \addplot[c3!16] fill between[of=P and O];
+    \node[anchor=south] at (axis cs:7,945) {فشار کانال خوراک};
+    \node[anchor=north] at (axis cs:6,120) {فشار اسمزی};
+    \node at (axis cs:6,520) {فشار محرک خالص};
+  \end{axis}
+  \begin{axis}[bookplot, at={(92mm,0)}, width=74mm, height=66mm, xmin=0.5, xmax=12.5, ymin=0, ymax=29, xtick={1,6,7,12},
+      xlabel={شماره المان در مسیر}, ylabel={شار آب ($\mathrm{L/(m^2\,h)}$)}, title={شار، دو دما}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[col sep=comma, x=n, y=J] {data/ch14-cold75.csv};
+    \addplot[s5, mark=square*, mark size=1.4pt, mark options={solid}] table[col sep=comma, x=n, y=J] {data/ch14-hot75.csv};
+    \draw[sLimit] (axis cs:0.5,18.02)--(axis cs:12.5,18.02);
+    \node[anchor=south west] at (axis cs:9.2,18.2) {میانگین};
+    \node[anchor=west] at (axis cs:2.6,24.8) {۳۵ درجه};
+    \node[anchor=north east] at (axis cs:4.6,18) {۱۵ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

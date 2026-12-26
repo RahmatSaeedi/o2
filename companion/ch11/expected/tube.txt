@@ -1,0 +1,31 @@
+model against the record of Tessarolo et al. 2020 (read by eye)
+WVF = steam partial pressure at the closed end / 304 kPa
+L m   t s    measured   model   model without diffusion
+0.7    392       0.27     0.23     0.00
+0.7    638       0.47     0.44     0.00
+0.7   1000       0.90     0.94     0.00
+0.7   1170       0.95     0.96     0.00
+0.5    392       0.18     0.30     0.00
+0.5    638       0.46     0.51     0.00
+0.5   1000       0.97     0.98     0.00
+0.5   1170       0.98     0.99     0.00
+air column at 304 kPa without mixing, L Pv/Pe, Pv = 13 kPa:
+0.7 m: 29.9 mm
+0.5 m: 21.4 mm
+other assumptions, 0.7 m at 638, 1000 s:
+  tube at 100 C 0.421 0.922
+  D 20 % lower  0.413 0.916
+  320 cells     0.439 0.938
+1 pulse(s): air at the closed end, start of exposure and after 240 s
+  0.15 m 0.1921 0.1231
+  0.25 m 0.3122 0.2131
+  0.50 m 0.4988 0.3566
+  1.00 m 0.7154 0.5476
+4 pulse(s): air at the closed end, start of exposure and after 240 s
+  0.15 m 0.0006 0.0004
+  0.25 m 0.0051 0.0030
+  0.50 m 0.0414 0.0245
+  1.00 m 0.1892 0.1147
+D at 130 C: 4.74e-04 (10 kPa), 4.74e-05 (100), 1.56e-05 m2/s (304)
+spread length sqrt(4 D t), 10 kPa, 60 s: 0.337 m
+spread length sqrt(4 D t), 304 kPa, 60 s: 0.061 m

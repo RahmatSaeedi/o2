@@ -1,0 +1,17 @@
+% Chapter 7: chemistry inside a pit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (0,0) rectangle (12,2.6);
+  \fill[cInkB!40] (0,-3.2) rectangle (12,0);
+  \fill[c2!22] (4.9,0) .. controls (4.0,-1) and (4.1,-2.5) .. (6,-2.6) .. controls (7.9,-2.5) and (8.0,-1) .. (7.1,0) -- cycle;
+  \draw[c3, line width=2pt] (0,0)--(4.9,0) (7.1,0)--(12,0);
+  \node[anchor=west, text=cInk] at (0.1,0.3) {لایه غیرفعال (کاتد)};
+  \draw[flow, draw=c1] (5.5,1.8)--(5.5,-0.9); \node[anchor=east] at (5.4,1.5) {$\mathrm{Cl^-}$};
+  \draw[flow, draw=c2] (6.5,-1.2)--(6.5,1.5); \node[anchor=west] at (6.6,1.2) {$\mathrm{Fe^{2+},\,Cr^{3+}}$};
+  \node[align=center, font=\footnotesize] at (6,-1.75) {اسیدی و\\پر از کلرید};
+  \draw[dimline] (8.4,0)--(8.4,-2.6); \node[anchor=west] at (8.5,-1.3) {$\ell$};
+  \draw[flow, draw=c3] (4.4,-2.3) .. controls (3,-2.2) and (2.2,-1.4) .. (2.0,-0.25); \node[anchor=north, font=\footnotesize] at (2.4,-2.2) {الکترون‌ها};
+  \node[anchor=east, text=cInkB] at (11.9,2.2) {آب با کلرید کم و اکسیژن};
+\end{tikzpicture}}
+\end{document}

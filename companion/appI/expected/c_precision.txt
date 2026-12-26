@@ -1,0 +1,32 @@
+first design, factor 1.1, recovery 0.70: threshold 23.66 mg/L (not used)
+revised model, recovery 0.65, second pass on:  limit 24.72 mg/L
+               recovery 0.60, second pass off: limit 24.99 mg/L
+mean 22: largest u = (24.72 - 22)/1.645 = 1.655 mg/L
+mean 21: largest u = (24.72 - 21)/1.645 = 2.263 mg/L
+mean 23: largest u = (24.72 - 23)/1.645 = 1.047 mg/L
+mean 26 with u = 0.8 and 2.0: upper bounds 27.32 and 29.29 mg/L
+recovery 0.60, second pass on, limit 28.95: mean 26, largest u 1.80
+recovery 0.60, second pass on, limit 28.95: mean 27.5, largest u 0.88
+mean 26, scatter 3.0, laboratory 0.6: samples 4; s from these samples: 6
+mean 22, scatter 4.0, laboratory 0.6: samples 7; s from these samples: 9
+mean 22, scatter 4.0, laboratory 1.8: samples None; s from these samples: None
+mean 21, scatter 4.0, laboratory 1.8: samples 9; s from these samples: 11
+
+exercise: hardness, mean 285, limit 298.8, scatter 12, laboratory 5 mg/L
+largest u 8.39; samples 4, s from these samples: 6
+
+example: Kabul silica 24 instead of 28, 8 C, first-design factor
+solubility 83.17; Y_max(28) 0.6297; Y_max(24) 0.6826
+threshold for 0.60: 30.24; for 0.65: 26.46 mg/L
+film model, 24 mg/L, recovery 0.6, second pass on, permeate 1.2: 0.890
+film model, 24 mg/L, recovery 0.6, second pass off, permeate 1.0: 1.008
+film model, 24 mg/L, recovery 0.55, second pass off, permeate 1.0: 0.860
+
+exercise: Herat, silica 22, coldest water 8 C
+solubility at 8 C 83.17 mg/L
+recovery 0.65: beta 1.490, ratio 0.959, threshold 22.93 mg/L
+recovery 0.6: beta 1.430, ratio 0.816, threshold 26.95 mg/L
+recovery 0.65: ratio 1 at 6.94 C, beta there 1.519
+
+exercise: units per operation 2.7 instead of 2.5
+units of the design day 389.2; loads 57.23

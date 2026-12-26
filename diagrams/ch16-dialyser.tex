@@ -1,0 +1,25 @@
+% Chapter 16: the two streams of a dialyser and the single wall between them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  % channels
+  \fill[c5!10] (0,0) rectangle (110mm,14mm);          % blood
+  \fill[c1!10] (0,-20mm) rectangle (110mm,-6mm);      % dialysate
+  \draw[draw=cInkB, line width=0.6pt] (0,0) rectangle (110mm,14mm);
+  \draw[draw=cInkB, line width=0.6pt] (0,-20mm) rectangle (110mm,-6mm);
+  % membrane
+  \draw[draw=cInk, line width=1.2pt, dash pattern=on 2pt off 1.4pt] (0,-3mm) -- (110mm,-3mm);
+  \node[note, anchor=west] at (112mm,-3mm) {غشای دیالیزور};
+  % labels inside the channels
+  \node[text=cInk] at (55mm,7mm) {خون بیمار: حدود \mbox{$0.25\ \mathrm{L/min}$}};
+  \node[text=cInk] at (55mm,-13mm) {دیالیزات: \mbox{$0.5\ \mathrm{L/min}$}، در چهار ساعت \mbox{$120\ \mathrm{L}$}};
+  % flow arrows (counter-current)
+  \draw[flow] (103mm,11mm) -- (88mm,11mm);
+  \draw[flow] (7mm,-17mm) -- (22mm,-17mm);
+  % transfer across the wall
+  \draw[flow, draw=c5] (80mm,1.5mm) -- (80mm,-7.5mm);
+  \node[note, anchor=south west, text=c5] at (81mm,-1mm) {اوره و نمک اضافی};
+  \draw[flow, draw=c1] (34mm,-7.5mm) -- (34mm,1.5mm);
+  \node[note, anchor=north east, text=c1] at (33mm,-5mm) {آلاینده آب};
+\end{tikzpicture}}
+\end{document}

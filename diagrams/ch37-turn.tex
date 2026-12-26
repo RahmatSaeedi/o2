@@ -1,0 +1,21 @@
+% Chapter 37, figure turn.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  hot/.style={draw=c2, line width=1.4pt, dash pattern=on 5pt off 2pt, line join=round}}
+\newcommand{\Anchor}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1pt, fill=cInk!25] (-2mm,-3mm) rectangle (2mm,3mm);\draw[cInk] (-2mm,-3mm)--(2mm,3mm) (-2mm,3mm)--(2mm,-3mm);\end{scope}}
+\newcommand{\GuideH}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (-2.2mm,1.9mm)--(2.2mm,1.9mm) (-2.2mm,-1.9mm)--(2.2mm,-1.9mm);\end{scope}}
+\newcommand{\GuideV}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (1.9mm,-2.2mm)--(1.9mm,2.2mm) (-1.9mm,-2.2mm)--(-1.9mm,2.2mm);\end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=17mm, y=17mm]
+  \draw[cInk, line width=1.6pt] (4.2,0)--(0,0)--(0,4.0); \draw[cInk, line width=1.6pt] (4.2,1.838)--(1.838,1.838)--(1.838,4.0);
+  \fill[c1!25] (2.404,0)--(0,2.404)--(0.636,3.04)--(3.04,0.636)--cycle; \draw[c1, line width=1pt] (2.404,0)--(0,2.404)--(0.636,3.04)--(3.04,0.636)--cycle;
+  \draw[cInkB, line width=0.6pt, densely dashed] (0,0)--(1.838,1.838);
+  \fill[c5] (1.838,1.838) circle (1.6pt); \node[lab, anchor=south west] at (1.86,1.86) {گوشه درونی};
+  \node[lab, anchor=north east] at (-0.05,-0.05) {گوشه بیرونی};
+  \node[lab] at (0.42,0.95) {$L/2$}; \node[lab] at (1.72,1.36) {$b$};
+  \draw[dimline] (3.9,0)--(3.9,1.838); \node[lab, anchor=west] at (3.95,0.92) {$w$};
+  \draw[dimline] (0,3.8)--(1.838,3.8); \node[lab, anchor=south] at (0.92,3.82) {$w$};
+  \node[lab] at (2.45,0.55) {واحد};
+\end{tikzpicture}}
+
+\end{document}

@@ -1,0 +1,6 @@
+door free at travel 28; design travel 33
+inner end locked 158, unlocked 125; neighbours touch at 74.6
+drive radius drawn 150: overlap 25
+longest bar that leaves radius 150 free 375
+bearing pressure 17.5 MPa
+door force on 1000: 235.6 kN; on 1012.5: 241.5 kN; +2.5 %

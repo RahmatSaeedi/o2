@@ -1,0 +1,14 @@
+% Chapter 34: half cylinder
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c2!10] (-28mm,0) arc (180:0:28mm) -- cycle;
+  \fill[cInkB!60] (-31mm,0) arc (180:0:31mm) -- (28mm,0) arc (0:180:28mm) -- cycle;
+  \foreach \a in {20,40,...,160}{\draw[flow, draw=c2] (\a:17mm)--(\a:27mm);}
+  \draw[flow, draw=c1, line width=1.4pt] (-29.5mm,0)--(-29.5mm,-15mm); \draw[flow, draw=c1, line width=1.4pt] (29.5mm,0)--(29.5mm,-15mm);
+  \node[anchor=east] at (-32mm,-9mm) {$\sigma_h\,t_w\,\ell$}; \node[anchor=west] at (32mm,-9mm) {$\sigma_h\,t_w\,\ell$};
+  \node at (0,8mm) {فشار $P$}; \draw[dimline] (0,-3mm)--(28mm,-3mm) node[midway, below] {$r$};
+  \draw[cMuted, densely dashed] (-28mm,0)--(28mm,0);
+  \draw[cInkB, line width=.4pt] (55:29.5mm)--(55:42mm) node[above right] {ضخامت $t_w$};
+\end{tikzpicture}}
+\end{document}

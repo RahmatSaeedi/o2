@@ -1,0 +1,16 @@
+usable 8.50 m3, lowest level of the day 6.738 (end of hour 19); share of
+      fresh water 0.8405
+fresh water 1.0086 m3/h; tau full tank 8.428 h, lowest level 6.681 h
+full tank, inlet 0.5: 0.1 mg/L after 1.88 h; after 4 h 0.189, 5 h 0.224
+full tank, inlet 0.4: 0.1 mg/L after 2.42 h; after 4 h 0.151, 5 h 0.179
+full tank, inlet 0.2: 0.1 mg/L after 5.84 h; after 4 h 0.076, 5 h 0.089
+full tank, inlet 0.15: 0.1 mg/L after 9.26 h; after 4 h 0.057, 5 h 0.067
+lowest level, inlet 0.5: 0.1 mg/L after 1.49 h; after 4 h 0.225, 5 h 0.263
+lowest level, inlet 0.4: 0.1 mg/L after 1.92 h; after 4 h 0.180, 5 h 0.211
+lowest level, inlet 0.2: 0.1 mg/L after 4.63 h; after 4 h 0.090, 5 h 0.105
+lowest level, inlet 0.15: 0.1 mg/L after 7.34 h; after 4 h 0.068, 5 h 0.079
+full tank, repaired after 5 h at 0.224: 0.1 again after 6.79 h more; above
+      the limit 9.91 h
+with the hourly level, fault at 6:10: limit after 1.88 h, after 5 h 0.225,
+      0.1 again 6.07 h after the repair
+salt in the tank with the loop return: 16.95 mg/L; dialysis water 0.920

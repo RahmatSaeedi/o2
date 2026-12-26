@@ -1,0 +1,45 @@
+% Chapter 9, issue B: the chain of lengths and the three instrument branches, to scale.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\draw[cInkB, line width=0.4pt, fill=cFill] (0.00mm,-45.5mm) rectangle (8.26mm,-38.5mm);
+\node[lab] at (4.13mm,-49.5mm) {\T{57}};
+\draw[cInkB, line width=0.4pt, fill=c5] (8.26mm,-45.5mm) rectangle (8.55mm,-38.5mm);
+\draw[cInkB, line width=0.4pt, fill=c4!25] (8.55mm,-48.0mm) rectangle (17.54mm,-36.0mm);
+\node[lab] at (13.05mm,-52.0mm) {\T{62}};
+\draw[cInkB, line width=0.4pt, fill=cInk] (17.54mm,-48.0mm) rectangle (17.98mm,-36.0mm);
+\draw[cInkB, line width=0.4pt, fill=c2!30] (17.98mm,-48.0mm) rectangle (41.90mm,-36.0mm);
+\node[lab] at (29.94mm,-52.0mm) {\T{165}};
+\draw[cInkB, line width=0.4pt, fill=cInk] (41.90mm,-48.0mm) rectangle (42.34mm,-36.0mm);
+\draw[cInkB, line width=0.4pt, fill=c4!25] (42.34mm,-48.0mm) rectangle (51.33mm,-36.0mm);
+\node[lab] at (46.83mm,-52.0mm) {\T{62}};
+\draw[cInkB, line width=0.4pt, fill=c5] (51.33mm,-45.5mm) rectangle (51.62mm,-38.5mm);
+\draw[cInkB, line width=0.4pt, fill=c1!35] (51.62mm,-45.5mm) rectangle (103.38mm,-38.5mm);
+\node[lab] at (77.50mm,-42.0mm) {\T{357}};
+\draw[cInkB, line width=0.4pt, fill=c5] (103.38mm,-45.5mm) rectangle (103.67mm,-38.5mm);
+\draw[cInkB, line width=0.4pt, fill=cFill] (103.67mm,-45.0mm) rectangle (112.95mm,-39.0mm);
+\node[lab] at (108.31mm,-49.0mm) {\T{64}};
+\draw[cInkB, line width=0.4pt, fill=c5] (112.95mm,-45.0mm) rectangle (113.24mm,-39.0mm);
+\draw[cInkB, line width=0.4pt, fill=c4!25] (113.24mm,-47.0mm) rectangle (121.36mm,-37.0mm);
+\node[lab] at (117.30mm,-51.0mm) {\T{56}};
+\draw[cInkB, line width=0.4pt, fill=cInk] (121.36mm,-47.0mm) rectangle (121.80mm,-37.0mm);
+\draw[dimline] (0,-30.0mm)--(121.80mm,-30.0mm); \node[lab, anchor=south] at (60.90mm,-30.0mm) {\T{840}};
+ \node[lab] at (4mm,-55mm) {سه‌راهی}; \node[lab] at (13mm,-60mm) {فلنج}; \draw[cRule] (13mm,-54mm)--(13mm,-57mm); \node[lab] at (30mm,-57mm) {شیر \T{HV-101}}; \node[lab] at (47mm,-60mm) {فلنج}; \draw[cRule] (47mm,-54mm)--(47mm,-57mm);
+ \node[lab] at (109mm,-55mm) {کاهنده}; \node[lab] at (118mm,-60mm) {فلنج}; \draw[cRule] (118mm,-53mm)--(118mm,-57mm);
+ \foreach \x/\n in {91.78/PT, 80.18/PSL, 68.58/PI}{\draw[cInk, line width=0.9pt] (\x mm,-45.5mm)--(\x mm,-49.5mm); \fill[cInk] (\x mm,-49.5mm) circle (0.5mm); \node[lab] at (\x mm,-52.5mm) {\T{\n}}; \draw[cRule] (\x mm,-55mm)--(\x mm,-64mm);}
+ \draw[cRule] (103.38mm,-46mm)--(103.38mm,-64mm);
+ \foreach \x/\y in {68.58/80.18, 80.18/91.78, 91.78/103.38}{\draw[dimline] (\x mm,-62mm)--(\y mm,-62mm); \node[lab, anchor=north] at ({(\x+\y)/2*1mm},-62.5mm) {\T{80}};}
+ \node[note, anchor=west] (n) at (64mm,-34.3mm) {اضافه طول در سر شیر}; \draw[flowinfo, solid] (64mm,-34.3mm)--(54mm,-34.3mm)--(52.5mm,-38mm);
+\end{tikzpicture}}
+\end{document}

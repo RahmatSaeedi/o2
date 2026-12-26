@@ -1,0 +1,10 @@
+magnesium: share of the hardness 46 %, K 2.59/1.56^2 = 1.06
+cations 10.86 meq/L, hardness 5.363 meq/L, x 0.494
+K 1.668; K q/c: raw water 307, brine 1.83 eq/L: 1.82
+resin in contact with raw water: right side 592, y = 0.960
+same x in brine: y = 0.590
+K x 0.5: raw y 0.944, brine y 0.478
+K x 2: raw y 0.971, brine y 0.687
+sodium 124 -> 245.0 mg/L; sum of ions and silica 794.5 -> 829.1 mg/L
+conductivity 982 -> 974 uS/cm (-0.8 %)
+Kabul: sum 969.5 -> 1037.3 mg/L, sodium 296

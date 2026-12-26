@@ -1,0 +1,20 @@
+% Chapter 13, lesson i: measured permeate concentration against c/J_w (points read from Li and Li 2025, Fig. 1c).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=80mm, xmin=0, xmax=5100, ymin=0, ymax=830, xtick={0,1000,2000,3000,4000,5000},
+      ytick={0,200,400,600,800}, xlabel={غلظت نمک کنار غشا تقسیم بر شار آب \quad $\left(\frac{\mathrm{mg/L}}{\mathrm{L/(m^2\,h)}}\right)$}, ylabel={غلظت نمک در تراوه ($\mathrm{mg/L}$)}]
+    \addplot[s1] coordinates {(0,25.4) (5000,312.9)};
+    \addplot[s2] coordinates {(0,225.9) (4700,815.8)};
+    \addplot[only marks, mark=*, mark size=1.5pt, color=c1] table[col sep=comma, x=x, y=cp] {data/ch13-leak-new.csv};
+    \addplot[only marks, mark=square*, mark size=1.6pt, color=c2] table[col sep=comma, x=x, y=cp] {data/ch13-leak-damaged.csv};
+    \node[anchor=west] at (axis cs:3500,150) {المان نو};
+    \node[anchor=east] at (axis cs:2500,660) {همان المان، آسیب‌دیده};
+    \addplot[only marks, mark=o, mark size=2pt, color=cInk] coordinates {(0,225.9) (0,25.4)};
+    \node[anchor=west, text=cInkB] at (axis cs:560,215) {عرض از مبدأ: $226$};
+    \draw[cInkB, line width=0.4pt] (axis cs:560,215)--(axis cs:70,225);
+    \node[anchor=west, text=cInkB] at (axis cs:1500,38) {عرض از مبدأ: $25$};
+    \draw[cInkB, line width=0.4pt] (axis cs:1500,34)--(axis cs:70,24);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

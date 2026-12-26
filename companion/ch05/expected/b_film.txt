@@ -1,0 +1,18 @@
+steam 134 C: p = 304.20 kPa, hfg = 2162.04 kJ/kg, rho_v = 1.6724
+liquid at 129 C: rho = 935.70, cp = 4.2628, k = 0.6835, nu = 2.2995e-07
+drop K   delta mm   h bottom   h mean   flux kW/m2  condensate g/s per m width
+    1     0.0464      14722     19630       19.6         1.36
+    2     0.0552      12371     16495       33.0         2.29
+    5     0.0696       9818     13091       65.5         4.54
+   10     0.0831       8228     10970      109.7         7.61
+   20     0.0997       6853      9137      182.7        12.68
+   50     0.1290       5274      7032      351.6        24.39
+  100     0.1620       4147      5530      553.0        38.37
+drop 1 K: G/mu = 6.5
+drop 10 K: G/mu = 35.4
+drop 100 K: G/mu = 112.9
+film Reynolds number 4 G/mu = 141
+sensible share cp dT/hfg = 0.0197
+mean surface speed of the film: 0.147 m/s
+height 0.6 m, 10 K: h mean = 7757
+halved by 1 % air: 5485

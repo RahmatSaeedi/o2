@@ -1,0 +1,26 @@
+% Chapter 29: states of one train; the dashed line is the path of every trip
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=24mm, minimum height=13mm}}
+  \node[blk,b]  (s) at (128mm,0) {ایست};
+  \node[blkA,b] (f) at (96mm,0)  {پر کردن};
+  \node[blkA,b] (r) at (64mm,0)  {افزایش فشار};
+  \node[blkA,b] (n) at (32mm,0)  {دور ریختن\\تراوه};
+  \node[blkC,b] (p) at (0,0)     {تولید};
+  \node[blkB,b] (u) at (64mm,30mm) {آب‌شویی\\با تراوه};
+  \node[blkWarn,b, minimum width=52mm] (x) at (48mm,-28mm) {قطع ایمنی\\پس از بازنشانی: آب‌شویی};
+  \node[blkD,b] (c) at (128mm,-28mm) {شست‌وشوی\\شیمیایی};
+  \draw[flow] (s)--(f); \draw[flow] (f)--(r); \draw[flow] (r)--(n);
+  \draw[flow] ([yshift=2mm]n.west)--([yshift=2mm]p.east); \draw[flow] ([yshift=-2mm]p.east)--([yshift=-2mm]n.west);
+  \draw[flow] (p.north)|-(u.west); \draw[flow] (u.east)-|(s.north);
+  \draw[flow] (n.north)|-(u.195); \draw[flow] (r)--(u); \draw[flow] (f.north)|-(u.345);
+  \draw[flow, draw=c5, densely dashed] (p.south)|-(x.west); \draw[flow, draw=c5, densely dashed] (n.south)--(n.south|-x.north);
+  \draw[flow, draw=c5, densely dashed] (r.south)--(r.south|-x.north) ; \draw[flow, draw=c5, densely dashed] (f.south)|-(x.east);
+  \draw[flow] (s.south)--(c.north); \draw[flow] (c.east)--(147mm,-28mm)--(147mm,45mm)--(64mm,45mm)--(u.north);
+  \node[note, anchor=south] at (16mm,8mm) {کیفیت خوب}; \node[note, anchor=north] at (16mm,-8mm) {کیفیت بد};
+  \node[note, anchor=south] at (32mm,31mm) {پایان درخواست آب}; 
+  \node[note, anchor=east] at (126mm,-14mm) {کلید\\و قطعه لوله}; \node[note, anchor=south] at (106mm,46mm) {برداشتن کلید و قطعه لوله};
+  \node[note, anchor=south] at (100mm,31mm) {پایان آب‌شویی};
+\end{tikzpicture}}
+\end{document}

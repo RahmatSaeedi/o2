@@ -1,0 +1,47 @@
+chamber 134.0 C, body from 90.0 C, time constant 1.5 min, hold 3.5 min
+F0 from the chamber 68.24; of the body 6.608 (exact), 6.608 (steps), ratio 
+    0.097
+  t 0.0  T  90.00  L   0.001  F0 so far   0.000
+  t 0.5  T 102.47  L   0.014  F0 so far   0.002
+  t 1.0  T 111.41  L   0.107  F0 so far   0.026
+  t 1.5  T 117.81  L   0.469  F0 so far   0.154
+  t 2.0  T 122.40  L   1.349  F0 so far   0.583
+  t 2.5  T 125.69  L   2.877  F0 so far   1.613
+  t 3.0  T 128.05  L   4.949  F0 so far   3.552
+  t 3.5  T 129.73  L   7.300  F0 so far   6.608
+trapezoid of these eight rows: 6.708
+xi0 10.131, xi at the end 0.9825, E1 0.2260, E1(xi0) 3.60e-06
+delay 4.339 min = 2.893 time constants
+cooling adds 0.73 (steps), 0.68 (straight line); slope 46.5 C/min
+log reduction 4.41: 1000 spores -> 0.0393; needed 13.5 min
+1e5 spores on the body: 3.93 left, no growth 2.0 %; in the chamber 3.2e-41
+hold for F0 13.5: 4.26 min (long-hold formula 5.03)
+hold for F0 15: 4.39 min (long-hold formula 5.11)
+hold for F0 30: 5.52 min (long-hold formula 5.88)
+hold for F0 58.5: 7.22 min (long-hold formula 7.34)
+at 3.5 min: exact 6.61, long-hold formula -16.36
+at 5 min: exact 22.57, long-hold formula 12.88
+at 6 min: exact 37.57, long-hold formula 32.38
+at 7 min: exact 54.60, long-hold formula 51.88
+hold for F0 13.5 with time constant 3 min: 7.04
+readings: start 90 C, end 128.73 C: tau 1.65, F0 4.99
+readings: start 90 C, end 129.73 C: tau 1.50, F0 6.61
+readings: start 90 C, end 130.73 C: tau 1.35, F0 8.90
+readings: start 60 C, end 129.73 C: tau 1.23, F0 5.40
+readings: start 100 C, end 129.73 C: tau 1.69, F0 7.43
+readings: start 100 C, end 130.73 C: tau 1.49, F0 9.87
+a body at the end temperature from the start: F0 25.6
+10 mm steel rod: 1.18 s at 8000 W/(m2 K); 90 s needs 104 W/(m2 K)
+setting 135.5 C: body at 134 C after 5.12 min; F0 then 33.2, after 3 min 
+    more 104.6
+time constants 0.5, 1, 1.5, 2, 3 min at 3.5 min hold:
+  tau 0.25: end 134.0 C, F0 54.14, delay 0.72
+  tau 0.5: end 134.0 C, F0 40.13, delay 1.45
+  tau 1: end 132.7 C, F0 17.38, delay 2.89
+  tau 1.5: end 129.7 C, F0 6.61, delay 4.34
+  tau 2: end 126.4 C, F0 2.67, delay 5.79
+  tau 3: end 120.3 C, F0 0.63, delay 8.68
+example: tau 2, chamber 121.1 from 40 C: delay 7.01 min, exact hold for 15: 
+    22.01
+D 1.0 and 2.0: 1000 spores -> 0.00025, 0.5
+start 80 and 100 C: F0 4.59, 9.79

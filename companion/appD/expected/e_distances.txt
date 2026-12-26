@@ -1,0 +1,16 @@
+N8 - W6/W7                      26.6
+saddle sterile - W6/W7          50.0
+saddle loading - W4/W5          64.4
+saddle sterile - W4/W5          64.4
+N2 - N8                         66.5
+saddle loading - N2             70.0
+N2 - W6/W7                     120.0
+N1 - N5                        159.4
+N3 - N4                        159.4
+N4 - W6/W7                     179.7
+N5 - W6/W7                     179.7
+N7 - W6/W7                     186.6
+N9 - W6/W7                     186.6
+saddle loading - N8            216.6
+N4 - N9                        242.2
+N6 - W5                        255.6

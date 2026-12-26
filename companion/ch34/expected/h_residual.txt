@@ -1,0 +1,8 @@
+5 psig (accident)       34.474 kPa ->   27.076 kN =    2761 kg weight
+2 psi (patent valve)    13.790 kPa ->   10.830 kN =    1104 kg weight
+5 kPa                    5.000 kPa ->    3.927 kN =     400 kg weight
+1 kPa                    1.000 kPa ->    0.785 kN =      80 kg weight
+0.1 kPa                  0.100 kPa ->    0.079 kN =       8 kg weight
+force 200 N at pressure 0.255 kPa
+5 kPa on a free door of 207 kg: 18.9 m/s2; after 0.3 m 3.4 m/s (constant
+    pressure, upper bound)

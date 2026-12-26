@@ -1,0 +1,5 @@
+1 N9 on the outside of the upper half 1379.7, flat 1374.4
+2 bar 350: inner end locked 208, unlocked 175
+3 N2 cut at 545: p 307.1, slot 14.4
+4 small chamber 600 x 6, hole 90 deg: flat 476.0, outside 480.7
+5 travel for 5 mm more tip: 38

@@ -1,0 +1,18 @@
+neck  bore wall outside hole  need  wall  neck  mass kg
+N1    26.6  7.0   40.6  44.6  182.5   0.5  180.0  0.97 SHORT
+N2    54.0 13.0   80.0  84.0  357.3   1.1  384.0  3.60 enough
+N3    26.6  7.0   40.6  44.6  182.5   0.5  180.0  0.97 SHORT
+N4    26.6  7.0   40.6  44.6  182.5   0.5  180.0  0.97 SHORT
+N5    26.6  7.0   40.6  44.6  182.5   0.5  180.0  0.97 SHORT
+N6    26.6  7.0   40.6  44.6  182.5   0.5  180.0  0.97 SHORT
+N7    20.5  3.2   26.9  30.9   30.8  29.9   24.2  0.22 enough
+N8    20.5  3.2   26.9  30.9   30.8  29.9   24.2  0.22 enough
+N9    20.5  3.2   26.9  30.9   30.8  29.9   24.2  0.22 enough
+N10   14.9  3.2   21.3  25.3   23.1  22.5   24.2  0.17 enough
+all necks 9.3 kg
+DN25 neck of 8 mm: need 182.5, have 224.5
+round hole of N1 in the jacket: need 39.2, have 119.1
+round hole of N2 in the jacket: need 76.7, have 236.5
+guide ring welds of one door: W24 2430, W25 2807 mm, 12 pieces each
+bridge stress: ring to 525 129, ring to 520 135 MPa
+bore area: N4 556, N9 330 mm2

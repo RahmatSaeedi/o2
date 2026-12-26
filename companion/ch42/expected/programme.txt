@@ -1,0 +1,83 @@
+SAMPLES
+volume, mean count and chance to read <= 50/mL when the water has 100/mL
+  0.1 mL: mean 10, chance 0.067
+  0.5 mL: mean 50, chance 7.2e-05
+  1.0 mL: mean 100, chance 2.4e-08
+  none found in 0.1 mL at 10/mL: 0.368; in 1 mL: 4.5e-05
+  4 good samples: up to 52.7 % bad; rule 3/n 75.0 %
+  12 good samples: up to 22.1 % bad; rule 3/n 25.0 %
+  52 good samples: up to 5.6 % bad; rule 3/n 5.8 %
+  growth from 50 to 100 with doubling 10 d: 10 d; factor in 30 d 8; in 7 d
+      1.625
+  growth constant 0.0693 1/d
+
+  loop after disinfection 10/mL, doubling 10 d: 50 on day 23.2, 100 on day
+      33.2
+  day 7: 16.2; sample day 30: 80; result day 37: 130; latest first sample 25.2
+       d
+  sample day 20: 40; day 45: 226; interval from the action level: result in 7
+      d 2 d, in 2 d 7 d; doubling 5 d -3 d
+
+LOADS IN QUESTION
+  a day 13.66 loads 93 units; a week (7 d) 95.6 loads 650 units
+  bad machine passes with chance 0.2:
+   at least one pass in 1: 0.200; all 1 pass 0.2000
+   at least one pass in 2: 0.360; all 2 pass 0.0400
+   at least one pass in 3: 0.488; all 3 pass 0.0080
+  good machine fails with chance 0.02: three passes 0.9412
+  exercise: chance 0.1, five tries 0.4095; three in a row 0.0010
+
+WORK HOURS IN A YEAR
+  sterilizer weekly        5 x  1.50 h x  52 =    390
+  sterilizer quarterly     5 x  6.00 h x   4 =    120
+  sterilizer yearly        5 x 16.00 h x   1 =     80
+  generator weekly         3 x  0.25 h x  52 =     39
+  generator monthly        3 x  1.00 h x  12 =     36
+  generator yearly         3 x 12.00 h x   1 =     36
+  RO unit weekly           4 x  0.50 h x  52 =    104
+  RO unit cleaning         4 x  8.00 h x   2 =     64
+  RO unit yearly           4 x  6.00 h x   1 =     24
+  pretreatment weekly      1 x  1.00 h x  52 =     52
+  pretreatment yearly      1 x 16.00 h x   1 =     16
+  loop disinfection        2 x  4.00 h x  12 =     96
+  instrument check        60 x  1.00 h x   1 =     60
+  groups: sterilizer 590, generator 111, RO 192, pretreatment 68, loop 96,
+      instrument 60
+  failures a year: sterilizer 29.2, generator 6.6, first pass 7.0, second pass
+       5.8, pretreatment 1.5
+  planned 1117 h; 50.1 repairs x 6.0 h = 300 h; sum 1417 h
+  one technician 1080 h; needed 1.31
+  out of service for plan, one sterilizer 118 h/a = 0.0135 of the year
+   = 7.38 days of 16 h; revised plan 8 d/a
+  sterilizers for the design day: first cycle 3.95, revised 4.15, ch 19-20
+      4.15
+  quiet day: 79 units, 11.6 loads, 0.85 machines; usual day 2.36 machines;
+      design year 2.87; design day 3.95
+
+SPARE PARTS
+  gaskets: mean demand in 90 d 2.466
+   P(0) 0.0849  at most 0: 0.0849
+   P(1) 0.2095  at most 1: 0.2944
+   P(2) 0.2582  at most 2: 0.5526
+   P(3) 0.2122  at most 3: 0.7649
+   P(4) 0.1308  at most 4: 0.8957
+   P(5) 0.0645  at most 5: 0.9602
+   P(6) 0.0265  at most 6: 0.9867
+  stock for 95 %: 5; for 30 d: mean 0.822 stock 3; 1.5 mean -> 4 (0.9814,
+      0.9344)
+  shelf empty for a visitor: stock 3 0.447, 5 0.104, 6 0.040
+  share 0: mean down time 24 h, one 0.9843, four of five 0.9976, down 21 h/a
+  share 0.1: mean down time 96 h, one 0.9398, four of five 0.9680, down 281
+      h/a
+  share 0.3: mean down time 240 h, one 0.8621, four of five 0.8570, down 1253
+      h/a
+  share 1: mean down time 744 h, one 0.6684, four of five 0.4644, down 4692
+      h/a
+  share 0.1 with MTBF 3000: down 79 h/a
+  share 0.1 with MTBF 6000: down 21 h/a
+  salt: 30.4 kg/d, 21 d -> 638 kg, with 7 d more 850 kg; year 7732 kg
+  salt, revised design: 32.3 kg/d, 28 d -> 905 kg
+
+RECORDS
+  one cycle 0.221 MB; 39.26 a day; 13741 cycles a year; 3.03 GB a year; ten
+      years 30.3 GB

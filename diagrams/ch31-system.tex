@@ -1,0 +1,29 @@
+% Chapter 31, lesson a: flow sheet of the dialysis water system with sampling points. Flow runs right to left, then left to right.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=18mm, minimum height=13mm},
+    smp/.style={circle, draw=cInk, fill=white, line width=0.6pt, inner sep=0.8pt, font=\scriptsize}]
+  \node[blk]  (c1) at (112mm,0) {بستر کربن\\۱};
+  \node[blk]  (c2) at (85mm,0)  {بستر کربن\\۲};
+  \node[blkA] (p1) at (53mm,0)  {گذر نخست};
+  \node[blkA] (t)  at (22mm,0)  {مخزن تراوه};
+  \node[blkB] (p2) at (22mm,-32mm) {گذر دوم};
+  \draw[flow] (130mm,0)--(c1); \node[note, anchor=south] at (127mm,1mm) {آب نرم};
+  \draw[flow] (c1)--(c2); \draw[flow] (c2)--(p1); \draw[flow] (p1)--(t); \draw[flow] (t)--(p2);
+  \draw[flow, draw=c5] (p1.north)--++(0,7mm) node[note, anchor=south] {شورابه به فاضلاب};
+  % loop
+  \draw[flow, draw=c1, line width=1.2pt] (p2.east)--(122mm,-32mm)--(122mm,-54mm)--(3mm,-54mm)--(3mm,0)--(t.west);
+  \foreach \x in {62,72,82,92,102,112}{\draw[draw=c1, line width=0.8pt] (\x mm,-32mm)--(\x mm,-36mm);
+     \draw[draw=cInkB, fill=cFill, line width=0.6pt] (\x mm-3.4mm,-43mm) rectangle (\x mm+3.4mm,-36mm);}
+  \node[note, anchor=north] at (87mm,-44mm) {۲۴ ایستگاه دیالیز};
+  \node[note, anchor=south] at (70mm,-54mm) {برگشت حلقه به مخزن};
+  % divert
+  \draw[flow, draw=c5] (42mm,-32mm)--(42mm,-43mm) node[note, anchor=north] {به فاضلاب،\\هنگام هشدار};
+  \draw[fill=white, draw=cInk, line width=0.6pt] (40mm,-34mm)--(44mm,-30mm)--(44mm,-34mm)--(40mm,-30mm)--cycle;
+  % second-pass concentrate
+  \draw[flow, dashed] (28mm,-25.5mm)--(28mm,-17mm)--(69mm,-17mm)--(69mm,-0.6mm);
+  \node[note, anchor=north] at (56mm,-17.5mm) {شورابه گذر دوم به خوراک گذر نخست};
+  \node[smp] at (98.5mm,0) {S1}; \node[smp] at (73.5mm,0) {S2}; \node[smp] at (37.5mm,0) {S3};
+  \node[smp] at (35.5mm,-32mm) {S4}; \node[smp] at (55mm,-32mm) {S5}; \node[smp] at (118mm,-32mm) {S6}; \node[smp] at (12mm,-54mm) {S7}; \node[smp] at (22mm,-15mm) {S8};
+\end{tikzpicture}}
+\end{document}

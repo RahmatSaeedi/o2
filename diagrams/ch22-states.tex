@@ -1,0 +1,29 @@
+% Chapter 22: states of the sequence
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=20mm, minimum height=11mm}}
+  \node[blk,b] (r) at (132mm,0) {آماده};
+  \node[blk,b] (l) at (99mm,0) {قفل درها};
+  \node[blkA,b] (e) at (66mm,0) {خلأ};
+  \node[blkB,b] (p) at (66mm,-24mm) {تپ بخار};
+  \node[blkB,b] (h) at (33mm,-24mm) {گرم کردن};
+  \node[blkB,b, line width=1.2pt] (x) at (0,-24mm) {تماس};
+  \node[blkA,b] (o) at (0,-48mm) {تخلیه بخار};
+  \node[blkA,b] (v) at (33mm,-48mm) {خلأ پایانی};
+  \node[blkA,b] (d) at (66mm,-48mm) {خشک کردن};
+  \node[blkA,b] (a) at (99mm,-48mm) {ورود هوا};
+  \node[blkC,b] (ok) at (132mm,-48mm) {پذیرفته};
+  \node[blkWarn,b] (ab) at (99mm,-24mm) {توقف امن}; \node[blkWarn,b] (f) at (132mm,-24mm) {مردود};
+  \draw[flow] (r)--(l) node[midway, above, note] {آغاز}; \draw[flow] (l)--(e) node[midway, above, note] {قفل شد};
+  \draw[flow] ([xshift=-3mm]e.south)--([xshift=-3mm]p.north) node[midway, left, note] {فشار کم}; \draw[flow] ([xshift=3mm]p.north)--([xshift=3mm]e.south) node[midway, right, note] {فشار بالا؛\\تپ مانده};
+  \draw[flow] (p)--(h) node[midway, below, note] {تپ سوم}; \draw[flow] (h)--(x) node[midway, below, note] {در بازه}; \draw[flow] (x)--(o) node[midway, right, note] {زمان پیوسته کامل};
+  \draw[flow] (o)--(v) node[midway, below, note] {هم‌فشار}; \draw[flow] (v)--(d) node[midway, below, note] {فشار کم}; \draw[flow] (d)--(a) node[midway, below, note] {پایان}; \draw[flow] (a)--(ok) node[midway, below, note] {هم‌فشار};
+  \draw[flow, draw=c5] (76mm,-36mm)--(99mm,-36mm)--(ab.south);
+  \node[note, anchor=east] at (75mm,-36mm) {از هر حالت فعال: نبود یک شرط، پایان مهلت؛\\فقط در «تماس»: دما بیرون از بازه};
+  \draw[flow, draw=c5] (ab)--(f) node[midway, below, note] {هم‌فشار};
+  \draw[flow] (f)--(r) node[midway, right, note] {اجازه شخص مجاز؛\\درِ سمت بارگیری};
+  \draw[flow] (ok.south)--(132mm,-60mm)--(166mm,-60mm)--(166mm,0)--(r.east); \node[note, anchor=north] at (112mm,-56mm) {بیرون آوردن محموله\\از سمت استریل};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 36: from the draft to the seam
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=34mm, minimum height=15mm}}
+  \node[blkA,b] (a) at (112mm,0) {پیش‌نویس\\دستورالعمل};
+  \node[blk,b] (b) at (70mm,0) {قطعه آزمون جوش\\و ثبت جوشکاری};
+  \node[blkB,b] (c) at (28mm,0) {آزمون‌های مخرب\\و غیرمخرب};
+  \node[blkD,b] (d) at (28mm,-26mm) {گزارش صلاحیت\\دستورالعمل};
+  \node[blkC,b] (e) at (70mm,-26mm) {دستورالعمل\\جوشکاری};
+  \node[blk,b] (f) at (112mm,-26mm) {جوش محفظه با\\جوشکار دارای صلاحیت};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d) node[midway, left, note] {قبول}; \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flowinfo, draw=c5] (c.north) -- ++(0,9mm) -| (a.north); \node[note, anchor=south] at (70mm,17mm) {رد: پیش‌نویس اصلاح می‌شود};
+\end{tikzpicture}}
+\end{document}

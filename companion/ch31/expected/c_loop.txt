@@ -1,0 +1,22 @@
+tube mm  return  supply m3/h  velocity m/s  friction kPa  elements
+least velocity 0.457 m/s
+  16.0   0.3309   1.0509      1.452        272.7      5.84
+  22.1   0.6314   1.3514      0.979         91.0      7.51
+  34.8   1.5655   2.2855      0.667         26.4     12.70
+least velocity 0.600 m/s
+  16.0   0.4343   1.1543      1.595        321.5      6.41
+  22.1   0.8286   1.5486      1.121        115.6      8.60
+  34.8   2.0545   2.7745      0.810         37.1     15.41
+least velocity 0.914 m/s
+  16.0   0.6619   1.3819      1.909        441.6      7.68
+  22.1   1.2627   1.9827      1.436        178.7     11.02
+  34.8   3.1310   3.8510      1.125         66.1     21.39
+supply Re 21773  f 0.02545  viscosity 0.001136
+return Re 11650
+pump head 32.248 m
+volume 61.38 L, once round 143 s
+last piece without return: 0.0; one station 0.0217 m/s, Re 422
+all draw : start 275.8 first 246.9 last station 209.7 kPa, end velocity 0.601
+no draw  : start 315.8 first 286.9 last station 229.0 kPa
+travel s : first 35.6 last 131.2 end 197.8; idle last 106.9
+0.4 m3/h taken before the end: return 0.429 m3/h, 0.310 m/s

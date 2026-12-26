@@ -1,0 +1,19 @@
+% Chapter 24, lesson e: dryness that keeps superheat between 0 and 25 K in Herat (companion/ch24)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=78mm, xmin=200, xmax=900, ymin=0.94, ymax=1.004, ytick={0.94,0.95,0.96,0.97,0.98,0.99,1}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+      xtick={200,300,400,500,600,700,800,900}, xlabel={فشار مطلق بخار پیش از کاهش فشار (\mbox{kPa})}, ylabel={کسر خشکی پیش از کاهش فشار}]
+    \addplot[name path=lo, s1] table[col sep=comma, x=p, y=low] {data/ch24-window.csv};
+    \addplot[name path=hi, s2] table[col sep=comma, x=p, y=high] {data/ch24-window.csv};
+    \addplot[c3!14] fill between[of=lo and hi];
+    \draw[sLimit] (axis cs:200,0.95)--(axis cs:900,0.95);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(800,0.9986) (800,0.9736)};
+    \node[anchor=south, note] at (axis cs:300,0.9502) {حد آزمون خشکی: $0.95$};
+    \node[anchor=west] at (axis cs:470,0.9965) {فوق‌گرم: بیش از $25$ درجه};
+    \node at (axis cs:560,0.972) {میان $0$ و $25$ درجه};
+    \node[anchor=north] at (axis cs:350,0.9640) {پس از انبساط هنوز مرطوب};
+    \node[anchor=south, note] at (axis cs:800,0.9993) {با جداکننده}; \node[anchor=north, note] at (axis cs:800,0.9728) {بدون جداکننده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

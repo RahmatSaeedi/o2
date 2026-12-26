@@ -1,0 +1,13 @@
+test pressure 0.39 MPa; hoop with 8 mm 23.4 MPa; door centre with 30 mm 134.1
+    MPa
+jacket test with the chamber open: 0.390 MPa outside over inside; design
+    0.40132
+share of the elastic collapse pressure: 0.25
+water 957 + 171 kg; steel (shells and doors) 816 kg; together 1944 kg; per
+    foot of 4: 4.8 kN
+stored energy: water 33 J; air 427 kJ; ratio 12901
+bent doors at the test: 2 x 237 J; stretched shell 48 J
+ridge 2 mm: pool width 87 mm, 0.157 L (exact segment 0.157 L)
+the same on a floor of 1:100: length 200 mm, 0.0093 L, heat 22 kJ
+heat to dry it at 10 kPa: 375 kJ
+fall 1:100 over the length: 13.5 mm

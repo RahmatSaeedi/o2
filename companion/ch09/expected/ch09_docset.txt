@@ -1,0 +1,21 @@
+set A: 14 finding(s)
+  balance   STZ-101: in minus out = -12 kg/h
+  size      ST-101 ends DN 40, N1 is DN 25
+  place     ST-101 ends [2900, 1500, 1850], N1 at [2840, 1500, 1800]
+  drain     ST-101: low point [2000, 1500, 1850] without drip leg
+  access    HV-101 at EL 3675
+  tag       PI-101 names 2 instruments
+  interface signal 'steam ready' has no source terminal
+  issue     PID-001 uses VND-201 rev A, current B
+  issue     GA-001 uses VND-201 rev A, current B
+  issue     ISO-101 uses VND-201 rev A, current B
+  issue     LL-001 uses VND-201 rev A, current B
+  issue     IL-001 uses VND-201 rev A, current B
+  issue     CS-001 uses VND-201 rev A, current B
+  issue     SL-001 uses VND-201 rev A, current B
+set B: 0 finding(s)
+set B, tappings written on the isometric: 0 finding(s)
+set B, first print without tappings: 3 finding(s)
+  tapping   PT-101 has no place on the isometric of ST-101
+  tapping   PSL-101 has no place on the isometric of ST-101
+  tapping   PI-101 has no place on the isometric of ST-101

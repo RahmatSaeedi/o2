@@ -1,0 +1,21 @@
+% Chapter 7: section of the door ring at the gasket groove, with the path of the leak
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % shell comes from the left, ring in the middle, door on the right; inside of the vessel is below
+  \fill[cInkB!28] (0,2.0) rectangle (3.4,2.5);
+  \fill[cInkB!45] (3.4,1.2) rectangle (6.2,4.6);
+  \fill[white] (3.9,2.3) rectangle (6.2,3.7);
+  \fill[c4!45, rounded corners=4pt] (4.0,2.36) rectangle (6.35,3.64);
+  \fill[cFill, draw=cInkB] (6.4,0.6) rectangle (7.3,4.9);
+  \fill[c1!45] (3.9,2.3) rectangle (4.0,3.7); \fill[c1!45] (3.9,2.3) rectangle (6.2,2.36); \fill[c1!45] (3.9,3.64) rectangle (6.2,3.7);
+  \draw[c5, line width=2.2pt] (3.9,3.0)--(3.38,3.0);
+  \draw[flow, draw=c5] (3.35,3.0)--(2.2,3.0);
+  \node[anchor=east, align=right] at (2.15,3.25) {قطره آب\\در بیرون};
+  \draw[dimline] (3.4,3.35)--(3.9,3.35);
+  \node[anchor=south, align=center] (b) at (2.3,4.7) {ته شیار: ۳ میلی‌متر}; \draw[cInkB] (b)--(3.62,3.42);
+  \node[align=center] at (5.15,3.0) {واشر}; \node at (4.8,1.7) {حلقه}; \node[align=center] at (6.85,2.8) {در};
+  \node[anchor=west] (w) at (7.6,4.1) {آب مانده در شیار}; \draw[c1] (w)--(6.1,3.67);
+  \node at (1.6,1.55) {پوسته}; \node[text=cInkB] at (3.4,0.5) {درون محفظه: بخار};
+\end{tikzpicture}}
+\end{document}

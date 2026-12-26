@@ -1,0 +1,21 @@
+winter aged 1.1837 MPa, 16.01 mg/L; summer aged 0.7406, 28.01
+winter new: 0.9798 MPa, 10.77 mg/L, last flux 16.80, first 19.55
+summer new: 0.6257 MPa, 18.98 mg/L, last flux 15.60, first 20.33
+winter pressure kept in summer, new membranes, drain valve untouched:
+      permeate 2.497 m3/h, in 24 h 59.9 m3, pump 3.20, first flux 42.1,
+      recovery 0.829, silica at the wall 141.7 mg/L, solubility 119.2
+winter pressure kept in summer, aged, drain valve untouched: permeate 2.040
+      m3/h, in 24 h 49.0 m3, pump 2.74, first flux 33.8, recovery 0.799,
+      silica at the wall 120.2 mg/L, solubility 119.2
+summer pressure kept in winter, aged, drain valve untouched: permeate 0.708
+      m3/h, in 24 h 17.0 m3, pump 1.41, first flux 11.4, recovery 0.579,
+      silica at the wall 57.5 mg/L, solubility 86.8
+A_w factor 1.0: winter pressure 0.9793 MPa (-17.3 %), permeate 16.05
+A_w factor 0.9: winter pressure 1.0701 MPa (-9.6 %), permeate 16.03
+A_w factor 0.8: winter pressure 1.1837 MPa (+0.0 %), permeate 16.01
+A_w factor 0.7: winter pressure 1.3298 MPa (+12.3 %), permeate 15.99
+A_w factor 0.6: winter pressure 1.5245 MPa (+28.8 %), permeate 15.97
+B_s factor 1.0: summer permeate 18.89 mg/L
+B_s factor 1.5: summer permeate 28.01 mg/L
+B_s factor 2.0: summer permeate 36.93 mg/L
+B_s factor 3.0: summer permeate 54.16 mg/L

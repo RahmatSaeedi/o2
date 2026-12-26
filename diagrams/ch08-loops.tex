@@ -1,0 +1,20 @@
+% Chapter 8: dip of the temperature after the steam valve opens
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=130mm, height=76mm, xmin=0, xmax=1100, ymin=132.2, ymax=134.6,
+      xtick={60,360,660,960}, xticklabels={0,5,10,15}, ytick={132.5,133,133.5,134},
+      xlabel={زمان پس از باز شدن شیر بخار (دقیقه)}, ylabel={دمای واقعی (درجه سلسیوس)}]
+    \addplot[s4, restrict x to domain=0:900] table[col sep=comma, x=t, y=p] {data/ch08-loops.csv};
+    \addplot[s1, restrict x to domain=0:900] table[col sep=comma, x=t, y=pi] {data/ch08-loops.csv};
+    \addplot[s2, restrict x to domain=0:900] table[col sep=comma, x=t, y=pid] {data/ch08-loops.csv};
+    \addplot[sInk, restrict x to domain=0:900] table[col sep=comma, x=t, y=ff] {data/ch08-forward.csv};
+    \node[anchor=west] at (axis cs:910,132.66) {تناسبی};
+    \node[anchor=west] at (axis cs:275,133.2) {\mbox{PI}};
+    \node[anchor=south west] at (axis cs:300,134.2) {\mbox{PI} با پیش‌خور};
+    \node[anchor=north west] at (axis cs:560,133.62) {\mbox{PID}};
+    \draw[cRule, line width=0.4pt] (axis cs:575,133.6)--(axis cs:300,133.97);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 27, lessons b and c: the filter in service and in backwash.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\sa/\an in {80/16/10,0/23/15}{
+    \fill[c2!28] (\x mm,0) rectangle (\x mm+30mm,\sa mm);
+    \fill[cInkB!38] (\x mm,\sa mm) rectangle (\x mm+30mm,\sa mm+\an mm);
+    \draw[cInkB, line width=0.8pt, rounded corners=3pt] (\x mm,-4mm) rectangle (\x mm+30mm,50mm);
+    \draw[cInkB, line width=0.5pt] (\x mm,0)--(\x mm+30mm,0);}
+  \draw[flow, draw=c1, line width=1.2pt] (95mm,60mm)--(95mm,46mm);
+  \draw[flow, draw=c1, line width=1.2pt] (95mm,-1mm)--(95mm,-12mm);
+  \draw[flow, draw=c1, line width=1.2pt] (15mm,-12mm)--(15mm,-1mm);
+  \draw[flow, draw=c1, line width=1.2pt] (15mm,47mm)--(15mm,60mm);
+  \node[anchor=west, align=right] at (112mm,21mm) {آنتراسیت\\درشت و سبک};
+  \node[anchor=west, align=right] at (112mm,8mm) {ماسه\\ریز و سنگین};
+  \node[anchor=south] at (95mm,60mm) {آب خام: ۹٫۳ متر بر ساعت};
+  \node[anchor=south] at (15mm,60mm) {به فاضلاب، با ذره‌ها};
+  \node[anchor=north] at (95mm,-12mm) {آب صاف‌شده};
+  \node[anchor=north] at (15mm,-12mm) {شست‌وشو: ۳۵ متر بر ساعت یا بیشتر};
+  \draw[dimline] (34mm,0)--(34mm,38mm); \node[anchor=west, align=right] at (35mm,26mm) {بستر\\منبسط};
+  \draw[dimline] (76mm,0)--(76mm,26mm); \node[anchor=east] at (75.5mm,13mm) {۰٫۸ متر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 10, lesson b: the same survivors on a linear and on a logarithmic scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=lin, width=62mm, height=66mm, xmin=0, xmax=7.6, ymin=0, ymax=1080, xtick={0,1.5,3,4.5,6,7.5},
+      ytick={0,250,500,750,1000}, xlabel={زمان (دقیقه)}, ylabel={تعداد بازمانده‌ها}, title={مقیاس خطی}]
+    \addplot[s1, restrict x to domain=0:7.5] table[col sep=comma, x=t, y=n] {data/ch10-survivor.csv};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=c1] coordinates {(0,1000)(1.5,100)(3,10)(4.5,1)(6,0.1)(7.5,0.01)};
+  \end{axis}
+  \begin{axis}[bookplot, at={(lin.south east)}, xshift=16mm, anchor=south west, width=62mm, height=66mm, xmin=0, xmax=7.6, ymode=log,
+      ymin=0.005, ymax=2500, xtick={0,1.5,3,4.5,6,7.5}, ytick={0.01,0.1,1,10,100,1000}, xlabel={زمان (دقیقه)}, title={مقیاس لگاریتمی}]
+    \addplot[s1, restrict x to domain=0:7.5] table[col sep=comma, x=t, y=n] {data/ch10-survivor.csv};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=c1] coordinates {(0,1000)(1.5,100)(3,10)(4.5,1)(6,0.1)(7.5,0.01)};
+    \draw[cInkB, line width=0.6pt, densely dashed] (axis cs:1.5,100)--(axis cs:3,100)--(axis cs:3,10);
+    \node[anchor=south] at (axis cs:2.35,115) {$D_T$};
+    \node[anchor=west] at (axis cs:3.05,45) {یک‌دهم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

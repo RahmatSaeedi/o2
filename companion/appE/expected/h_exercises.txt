@@ -1,0 +1,9 @@
+1: 6 mm open: (3.175, 12); both: True, 14 mm: False
+2: 155 A 12.2 V: 1891 W; at 75 1.513, slowest 75.6; at 95 1.194
+3: W6 films, overlap 10: 24
+4: lapsed 3 months from 2026-05-31: 2026-08-31
+5: filler W24, leg 5 both sides, one door: 0.52 kg
+8: 6 months from 2026-05-31: 2026-11-30
+3b: speed 75-85: 1600 to 1875 W, width ratio 3.18
+5b: W4 pass, 1680 mm of wire: 6.33 mm2; three 19.0, need 19.0
+6: indications 3+4+2 = 9 mm in 96 mm, limit 8

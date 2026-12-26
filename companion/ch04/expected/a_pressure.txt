@@ -1,0 +1,9 @@
+P_atm (kPa): sea 101.325, Herat 90.75, Kabul 81.58
+gauge 203.0: absolute sea 304.32, Herat 293.75, Kabul 284.58
+door 0.36 m2: at 203.0 kPa gauge 73.08 kN = 7.45 t
+door at 5 kPa absolute, Herat: gauge -85.75 kPa, force -30.87 kN
+door at 5 kPa absolute, Kabul: gauge -76.58 kPa
+gauge -70 kPa: absolute Herat 20.75, Kabul 11.58 kPa
+ratio of those two 1.792
+water column 1 m: 9.807 kPa
+steam at 134 C, 1 m high: 16.4 Pa

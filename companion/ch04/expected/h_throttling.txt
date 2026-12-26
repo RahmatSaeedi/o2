@@ -1,0 +1,15 @@
+ 500.0 -> 320.00, chi1 0.950: h 2642.71, t 135.74, chi2 0.9605
+ 500.0 -> 320.00, chi1 0.970: h 2684.87, t 135.74, chi2 0.9801
+ 500.0 -> 320.00, chi1 0.980: h 2705.95, t 135.74, chi2 0.9898
+ 500.0 -> 320.00, chi1 0.990: h 2727.03, t 135.74, chi2 0.9996
+ 500.0 -> 320.00, chi1 1.000: h 2748.11, t 144.78, superheat 9.04 K
+ 304.2 ->  90.75, chi1 1.000: h 2725.53, t 123.98, superheat 27.06 K
+P 500: t 151.84 hl 640.19 hfg 2107.92 hv 2748.11 sl 1.8606 sv 6.8206
+P 320: t 135.74 hl 570.93 hfg 2156.92 hv 2727.86 sl 1.6950 sv 6.9700
+chi1 for dry saturated outlet: 0.9904
+why drier, per kg: vapour 19.64 + drops 2.08 = 21.72 kJ; / hfg2 = 0.0101
+cp at saturation 320: 2.278; estimate 8.89 K; cp at outlet 2.207
+s in 6.6718, out 6.8649
+kinetic energy at 30 m/s: 0.45 kJ/kg; at 200 m/s 20
+lowest dryness the test sees, Herat: 0.9633
+Herat: hl 406.09 hfg 2264.59 hv 2670.68

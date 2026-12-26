@@ -1,0 +1,15 @@
+% Chapter 34: flat door bends between its supports
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=130mm, height=66mm, xmin=-520, xmax=520, ymin=0, ymax=3.4, xtick={-500,-250,0,250,500}, ytick={0,1,2,2.88},
+      xlabel={فاصله از مرکز صفحه ($\mathrm{mm}$)}, ylabel={خیز صفحه به بیرون ($\mathrm{mm}$)}]
+    \addplot[s1] table[col sep=comma, x=r, y=w] {data/ch34-door.csv};
+    \addplot[sLimit, forget plot] coordinates {(-520,2.8752) (0,2.8752)};
+    \addplot[s5, forget plot] coordinates {(500,0) (270,1.996)};
+    \node[anchor=west] at (axis cs:365,1.55) {شیب $\theta=0.0087$};
+    \addplot[only marks, mark=*, mark size=2.6pt, color=cInk, forget plot] coordinates {(-500,0) (500,0)};
+    \node[anchor=south] at (axis cs:-385,0.1) {دایره واشر}; \node[anchor=south] at (axis cs:0,2.9) {بیشترین خمش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

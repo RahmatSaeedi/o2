@@ -1,0 +1,20 @@
+% Chapter 23: three generators, feed tank and manifold
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{v/.pic={\draw[cInk, fill=white, line width=0.7pt] (-1.8mm,-1.3mm)--(1.8mm,1.3mm)--(1.8mm,-1.3mm)--(-1.8mm,1.3mm)--cycle;},
+    b/.style={minimum width=26mm, minimum height=13mm}}
+  \node[blkA,b, minimum width=30mm] (t) at (104mm,-26mm) {مخزن آب تغذیه\\۹۰ درجه};
+  \node[note] at (104mm,-7mm) {آب جبرانی، آب برگشتی}; \draw[flow] (104mm,-10mm)--(t.north);
+  \foreach \i/\y/\n in {1/0/۱,2/-26/۲,3/-52/۳}{
+    \node[blkB,b] (g\i) at (46mm,\y mm) {مولد \n};
+    \draw[flow] (78mm,\y mm)--(g\i.east); \draw[cInk, fill=white, line width=0.8pt] (69mm,\y mm+1.6mm)--(66mm,\y mm)--(69mm,\y mm-1.6mm)--cycle; \draw[cInk, line width=0.9pt] (66mm,\y mm-1.6mm)--(66mm,\y mm+1.6mm); \node[circle, draw=cInk, fill=white, inner sep=0pt, minimum size=5mm, font=\tiny] at (75mm,\y mm) {\mbox{P}};
+    \draw[flow] (g\i.west)--(8mm,\y mm); \pic at (15mm,\y mm) {v}; \draw[cInk, fill=white, line width=0.8pt] (27mm,\y mm+1.6mm)--(24mm,\y mm)--(27mm,\y mm-1.6mm)--cycle; \draw[cInk, line width=0.9pt] (24mm,\y mm-1.6mm)--(24mm,\y mm+1.6mm);
+    \draw[c5, line width=0.9pt, -{Stealth[length=1.8mm]}] ($(g\i.north)+(8mm,0)$)--++(0,6mm);
+    \draw[cInkB, line width=0.7pt, -{Stealth[length=1.8mm]}] ($(g\i.south)+(-8mm,0)$)--++(0,-5mm);}
+  \draw[cInk, line width=0.8pt] (t.west)--(82mm,-26mm) (82mm,0)--(82mm,-52mm) (82mm,0)--(77mm,0) (82mm,-26mm)--(77mm,-26mm) (82mm,-52mm)--(77mm,-52mm);
+  \draw[cInk, line width=2.6pt] (7mm,3mm)--(7mm,-55mm);
+  \node[note, anchor=south] at (7mm,4mm) {کلکتور بخار}; \draw[flow, line width=1.2pt] (7mm,-26mm)--(-13mm,-26mm); \node[note, anchor=south] at (-6mm,-24mm) {به بخش\\استریل};
+  \node[note, text=c5!80!black, anchor=west] at (56mm,11mm) {شیر اطمینان، جدا برای هر مولد}; \node[note, anchor=north] at (38mm,-64.5mm) {زیرآب‌زنی};
+\end{tikzpicture}}
+\end{document}

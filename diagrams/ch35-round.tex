@@ -1,0 +1,35 @@
+% Chapter 35: radial deviation makes a bending moment; stress against deviation
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[shift={(0,0)}]
+  \draw[cInkB, line width=0.6pt, dash pattern=on 4pt off 2pt] (0,0) circle (22mm);
+  \draw[c1, line width=1.4pt] plot[domain=0:360, samples=120, smooth cycle] ({(22+3*cos(3*\x+90))*cos(\x)*1mm},{(22+3*cos(3*\x+90))*sin(\x)*1mm});
+  \foreach \a in {15,60,105,150,195,240,285,330} {\draw[-{Stealth[length=1.6mm]}, draw=cInkB, line width=0.5pt] (\a:33mm)--(\a:27mm);}
+  \node[lab] at (0,36mm) {فشار بیرونی $P$};
+  \draw[c5, line width=1.2pt] (-90:19mm)--(-90:22mm); \draw[c5, line width=1.2pt] (90:22mm)--(90:25mm);
+  \node[lab, anchor=north] at (0,-33mm) {ناگردی $w_0$}; \draw[ld] (0,-33mm)--(0,-22.3mm);
+  \node[lab] at (0,0) {خط‌چین: دایره طراحی\\خط پر: بدنه ساخته‌شده\\(انحراف بزرگ‌نمایی\\شده است)};
+\end{scope}
+\begin{axis}[bookplot, at={(55mm,-27mm)}, anchor=south west, width=88mm, height=66mm, xmin=0, xmax=4, ymin=0, ymax=220,
+  xlabel={ناگردی $w_0$ (میلی‌متر)}, ylabel={تنش محیطی بیشینه (\babelsublr{MPa})}]
+  \addplot[s1] table[x=w0, y=sum, col sep=comma]{data/ch35-round.csv};
+  \addplot[s3] table[x=w0, y=membrane, col sep=comma]{data/ch35-round.csv};
+  \addplot[sLimit] coordinates {(0,115) (4,115)};
+  \addplot[only marks, mark=*, mark size=1.8pt, cInk] coordinates {(1.9,108.3)};
+  \node[lab, anchor=south west] at (axis cs:0.05,116) {تنش مجاز \T{115}};
+  \node[lab, anchor=south west] at (axis cs:1.9,32) {فقط فشار (بدنه گرد)};
+  \node[lab, anchor=north west] at (axis cs:2.0,103) {حد نقشه: \T{1.9}};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

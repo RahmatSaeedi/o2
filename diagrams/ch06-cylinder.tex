@@ -1,0 +1,18 @@
+% Chapter 6: force balance on a cylinder of fluid inside the pipe
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt] (0,14mm)--(110mm,14mm) (0,-14mm)--(110mm,-14mm);
+  \fill[c1!16] (22mm,-8mm) rectangle (88mm,8mm);
+  \draw[c1, line width=0.8pt, dashed] (22mm,-8mm) rectangle (88mm,8mm);
+  \draw[cMuted, line width=0.4pt, dash pattern=on 4pt off 2pt on 1pt off 2pt] (0,0)--(110mm,0);
+  \draw[flow, line width=1.3pt] (102mm,3mm)--(88.5mm,3mm); \node[anchor=west] at (102mm,4mm) {$P_1\,\pi r^2$};
+  \draw[flow, line width=1.3pt] (9mm,3mm)--(21.5mm,3mm); \node[anchor=east] at (9mm,4mm) {$P_2\,\pi r^2$};
+  \foreach \x in {34,48,62,76}{\draw[flow, draw=c2] (\x mm,9.5mm)--++(9mm,0); \draw[flow, draw=c2] (\x mm,-9.5mm)--++(9mm,0);}
+  \node[anchor=south] at (55mm,14.5mm) {دیواره لوله، $r=R_0=d/2$};
+  \node[text=cInk, fill=c1!16, inner sep=1pt] at (55mm,-4mm) {تنش برشی $\tau$ روی سطح جانبی $2\pi r L$};
+  \draw[dimline] (22mm,-18mm)--(88mm,-18mm) node[midway, below] {$L$};
+  \draw[dimline] (84mm,0)--(84mm,8mm); \node[anchor=east] at (83.5mm,4mm) {$r$};
+  \draw[flow, draw=c1, line width=1.2pt] (66mm,3.2mm)--(48mm,3.2mm); \node[anchor=west] at (66mm,4mm) {$v(r)$};
+\end{tikzpicture}}
+\end{document}

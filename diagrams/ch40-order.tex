@@ -1,0 +1,32 @@
+% Chapter 40: bars of the first start; the critical path is red. Numbers: ch40_water.order(real_tasks()).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {0,6,12,18,24,30,36} {\draw[cGridline] (\x*2.85mm,3mm)--(\x*2.85mm,-72mm); \node[note] at (\x*2.85mm,-76mm) {$\x$};}
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (0.00mm,-2.0mm) rectangle (5.70mm,2.0mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-0.0mm) {شست‌وشوی پیش‌تصفیه};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (5.70mm,-8.8mm) rectangle (7.12mm,-4.8mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-6.8mm) {شست‌وشوی کم‌فشار غشا};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (7.12mm,-15.6mm) rectangle (9.97mm,-11.6mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-13.6mm) {ساعت نخست، به زهکش};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (9.97mm,-22.4mm) rectangle (77.66mm,-18.4mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-20.4mm) {بیرون بردن گندزدا از مخزن‌ها};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (77.66mm,-29.2mm) rectangle (84.79mm,-25.2mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-27.2mm) {پر شدن مخزن};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (84.79mm,-36.0mm) rectangle (87.62mm,-32.0mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-34.0mm) {گرم شدن مولد};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (87.62mm,-42.8mm) rectangle (89.05mm,-38.8mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-40.8mm) {گرم شدن خط اصلی};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (89.05mm,-49.6mm) rectangle (92.25mm,-45.6mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-47.6mm) {گرم شدن چهار دستگاه};
+  \draw[draw=c1, fill=c1!15, line width=0.6pt] (9.97mm,-56.4mm) rectangle (78.38mm,-52.4mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-54.4mm) {کار پیوسته گذر نخست};
+  \draw[draw=c1, fill=c1!15, line width=0.6pt] (84.79mm,-63.2mm) rectangle (87.64mm,-59.2mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-61.2mm) {شروع گذر دوم};
+  \draw[draw=c5, fill=c5!25, line width=0.6pt] (92.25mm,-70.0mm) rectangle (103.65mm,-66.0mm);
+  \node[anchor=west, font=\footnotesize] at (107mm,-68.0mm) {آزمون یکپارچه};
+  \draw[dimline] (78.38mm,-54.4mm)--(89.40mm,-54.4mm);
+  \node[note, anchor=north east] at (79.40mm,-57.4mm) {زمان شناور: $3.9$ ساعت};
+  \node[note] at (52mm,-82mm) {ساعت از آغاز کار};
+\end{tikzpicture}}
+\end{document}

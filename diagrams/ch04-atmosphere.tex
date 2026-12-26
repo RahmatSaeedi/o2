@@ -1,0 +1,27 @@
+% Chapter 4, lesson b: layer of air (left) and pressure of the standard atmosphere against elevation (right).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cRule, line width=0.6pt] (0,0)--(0,60mm) (26mm,0)--(26mm,60mm);
+    \draw[draw=c2, fill=c2!14, line width=0.8pt] (0,26mm) rectangle (26mm,36mm);
+    \draw[flow] (13mm,48mm)--(13mm,36.6mm) node[pos=0, anchor=south] {$(P+\mathrm dP)A$};
+    \draw[flow] (13mm,14mm)--(13mm,25.4mm) node[pos=0, anchor=north] {$PA$};
+    \draw[flow, draw=c5] (21mm,31mm)--(21mm,20mm) node[anchor=north, font=\footnotesize] {وزن};
+    \node[font=\footnotesize] at (9mm,31mm) {هوا};
+    \draw[dimline] (30mm,26mm)--(30mm,36mm) node[midway, anchor=west] {$\mathrm dz_e$};
+    \draw[cInk, line width=0.8pt] (-3mm,0)--(29mm,0);
+    \node[anchor=north, font=\footnotesize] at (13mm,-1mm) {سطح زمین};
+  \end{scope}
+  \begin{scope}[shift={(56mm,0)}]
+  \begin{axis}[bookplot, width=98mm, height=74mm, xmin=0, xmax=3000, ymin=60, ymax=105,
+      xtick={0,920,1791,3000}, xlabel={ارتفاع از سطح دریا (متر)}, ylabel={فشار جو (کیلوپاسکال)}]
+    \addplot[s1] table[col sep=comma, x=z, y=p] {data/ch04-atmosphere.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(0,101.325) (920,90.75) (1791,81.58)};
+    \node[anchor=south west] at (axis cs:40,101.2) {سطح دریا: $101.3$};
+    \node[anchor=south west] at (axis cs:920,90.9) {هرات: $90.8$};
+    \node[anchor=south west] at (axis cs:1791,81.8) {کابل: $81.6$};
+  \end{axis}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

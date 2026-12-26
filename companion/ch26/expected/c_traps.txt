@@ -1,0 +1,8 @@
+float 60 mm, 40 g, arm 6: volume 113.1 cm3, buoyancy 0.995 N, net 0.603 N,
+      on the valve 3.62 N
+  seat 2 mm: opens up to 1151 kPa
+  seat 3 mm: opens up to 512 kPa
+  seat 4 mm: opens up to 288 kPa
+  seat 6 mm: opens up to 128 kPa
+cooling leg: cp 4.337; 15 K at 2.008 kg/h: 36.3 W; bare 26.7 mm pipe, 10
+      W/(m2 K), 163 -> 22 C: 118 W/m; length 0.31 m; at 11.27 kg/h 1.72 m

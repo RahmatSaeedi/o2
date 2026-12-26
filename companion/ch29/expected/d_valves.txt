@@ -1,0 +1,30 @@
+drain valve: Kv 0.5143/sqrt(11.320) = 0.1529
+recycle: drop 0.9320 MPa, Kv 0.0608
+without recycle: last housing 0.514, feed salt 716, pressure 1.1708,
+    permeate 14.55 mg/L
+with recycle: 0.700, 875, 1.1837, 16.01
+fresh salt 715.8; concentrate salt 2349 and 2352 mg/L
+pump power ratio with/without 1.123
+boiling in the valve: inlet 1223 kPa abs, drop 1132, limit 989 kPa (FL 0.90)
+  flow lost against the Kv formula 0.065
+  middle pressure at most 472 kPa abs = 382 gauge; first drop 750 of 989,
+    second 382 of 382
+nominal jet diameter for Cd 0.6: 2.52 mm
+end of stage 1: (1.900 - 0.818)/2 = 0.541 m3/h per housing
+for 0.70 there: recycle 0.504, pump 2.218, pressure 1.2023, feed salt 1086,
+    permeate 17.68 mg/L, end of stage 1 0.699, hydraulic power x 1.190, head
+    102.2 m, pump gives 109.2 m
+that recycle in summer: concentrate 0.679 MPa, Kv 0.230; in winter 0.166
+orifice 0.22, valve, orifice 0.55, winter: valve kv 0.230; inlet, drop,
+    largest useful drop:
+  1223, 546, 989 kPa
+  676, 498, 547 kPa
+  178, 87, 143 kPa
+orifice 0.22, valve, orifice 0.55, summer: valve kv 0.689; inlet, drop,
+    largest useful drop:
+  780, 546, 629 kPa
+  234, 56, 187 kPa
+  178, 87, 142 kPa
+one orifice for the middle pressure above: kv 0.188, but summer needs 0.196
+    in all
+flushing 1.9 m3/h at 0.30 MPa needs kv 1.10; the drain valve passes 0.27

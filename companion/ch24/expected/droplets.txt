@@ -1,0 +1,11 @@
+viscosity 1.506e-05 Pa s; densities 897.0 4.161
+flow   20.0 kg/h: rise 0.0106 m/s, largest droplet 18.1 um, Re 0.05
+flow   40.0 kg/h: rise 0.0212 m/s, largest droplet 25.6 um, Re 0.15
+flow   74.0 kg/h: rise 0.0393 m/s, largest droplet 34.9 um, Re 0.38
+flash reserve 5.36 kg = 1.287 m3 of steam, water content 0.334 m3
+largest shortage of the design day 2.13 kg = 0.51 m3; normal steam of one 
+    generator 0.160 m3/min over 0.167 m3 of water
+bend r = 30 mm, path 50 mm, gap 20 mm: cut diameter
+  peak     u 24.021 m/s  accel/g   1961.3  d   12.3 um  Re 32.7
+  mean     u  2.306 m/s  accel/g     18.1  d   39.7 um  Re 10.1
+  jackets  u  0.276 m/s  accel/g      0.3  d  115.0 um  Re 3.5

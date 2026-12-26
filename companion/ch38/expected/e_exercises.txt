@@ -1,0 +1,14 @@
+1 occupied 54, 5 rooms: 56.67
+kabul gauge 222.62; Herat setting in Kabul 132.96 C
+A at 65 min: 4.588
+C steam 12.4: total 661342
+plate 7.40: 0.9969; least reading 7.363
+30 valves, 933 h: mean 0.700
+sample 12 of 120 with 12 wrong 0.265
+mean 1.4 spares: [0.1665, 0.0537, 0.0143, 0.0032]
+vessel 300 L at 0.6 MPa: 1800 bar L; test 0.858 MPa
+gas energy / (gauge pressure x volume): 50:0.819 100:0.897 300:1.087
+      600:1.241 1000:1.361
+A made faster: steam 12.73, year 29848, total 651054
+3 duty 42.5 min; u for n=50 0.0831
+scale 0.03: n=5 u 0.0768, n=6 u 0.0712, n=7 u 0.0669

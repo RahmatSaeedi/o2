@@ -1,0 +1,7 @@
+at 304.20 kPa: h(20) 84.20, hl 563.49, hv 2725.53, hfg 2162.04
+heating 20 to 134: 479.28 kJ/kg; ratio latent/sensible 4.51
+superheat 10 K: 22.25 kJ/kg = 1.03 % of hfg
+P(vv-vl) = 181.6 kJ/kg = 8.4 % of hfg
+steel 10.0 kg, c 0.5: Q = 570 kJ, steam 0.2636 kg
+same with steam cooling from 144 to 134 as gas only: 25.6 kg
+volume condensed 158 L

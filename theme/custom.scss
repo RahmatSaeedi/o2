@@ -1,0 +1,75 @@
+/*-- scss:defaults --*/
+// Vazirmatn as the primary UI/body face for the (RTL) website.
+$font-family-sans-serif: "Vazirmatn", "Segoe UI", "Tahoma", sans-serif !default;
+$font-family-base: $font-family-sans-serif !default;
+$toc-font-size: 0.9rem !default;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&family=JetBrains+Mono&display=swap');
+
+// Persian body flows right-to-left.
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: "Vazirmatn", "Segoe UI", sans-serif;
+  line-height: 1.85;
+}
+
+// Left-to-right "islands": code, math, English terms, ASCII art.
+pre, code, kbd, samp, .sourceCode,
+div.sourceCode, pre.text, pre code {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  // Vazirmatn before the generic fallback: Persian inside code (comments,
+  // strings) would otherwise fall to Courier New, whose Arabic looks broken.
+  font-family: "JetBrains Mono", "Cascadia Code", "Consolas", "Vazirmatn", monospace;
+}
+
+.math, mjx-container, .katex, .katex-display {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+// Long display equations scroll horizontally instead of overflowing the page.
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+// Wrap long code lines so they never overflow the column (RTL page + LTR code).
+div.sourceCode, pre.sourceCode, pre, pre code, code.sourceCode,
+pre > code.sourceCode {
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+div.sourceCode { overflow-x: auto; max-width: 100%; }
+
+[dir="ltr"], .ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+// Headings keep Vazirmatn and RTL alignment.
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Vazirmatn", sans-serif;
+  text-align: right;
+}
+
+// Figures/captions centered regardless of direction.
+figure, .figure, figcaption { text-align: center; }
+
+// Tables read right-to-left by default.
+table { direction: rtl; }
+
+// Narrow screens: wide tables and long numbered equations scroll in their own
+// box, and long links wrap, so the page never becomes wider than the phone.
+@media (max-width: 991.98px) {
+  #quarto-content table { display: block; max-width: 100%; overflow-x: auto; }
+  #quarto-content table th, #quarto-content table td { min-width: 5.5em; }
+  #quarto-content span.math.display { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+  #quarto-content p, #quarto-content li, #quarto-content td, #quarto-content figcaption, #quarto-content .csl-entry, #quarto-content h1, #quarto-content h2, #quarto-content h3 { overflow-wrap: anywhere; }
+  #quarto-content a, #quarto-content code, #quarto-content em, #quarto-content .ltr { overflow-wrap: anywhere; white-space: normal; }
+}

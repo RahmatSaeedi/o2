@@ -1,0 +1,9 @@
+recovery from permeate and drain: 0.700 +- 0.0059 (standard), +- 0.012 (two)
+recovery from drain and feed: 0.700 +- 0.0085 (standard), +- 0.017 (two)
+recovery from permeate and feed: 0.700 +- 0.0198 (standard), +- 0.040 (two)
+drop 51.7 kPa; 15 percent of it 7.8 kPa
+two gauges 0 to 1600 kPa, class 1 percent: +-16 each, difference 22.6 kPa
+one difference transmitter 0 to 100 kPa, 0.5 percent: 0.5 kPa
+limit silica winter 0.721 against 0.700: room 0.021
+salt balance: in 1663.3, out 1663.3 g/h
+drift: 1.24 uS/cm per mg/L for the well water, 2.16 for dilute NaCl

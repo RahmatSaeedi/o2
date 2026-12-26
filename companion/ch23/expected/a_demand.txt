@@ -1,0 +1,46 @@
+One cycle
+  masses            3.536 1.949 1.249 4.552 kg, total 11.286
+  heat to load      6009 kJ
+  heat to doors     10717 kJ
+  share of doors    0.641
+  fill              3.816 kg
+  jacket, 56 min    1.532 kg
+  peak in heating   54.6 kg/h; first pulse 141.4 kg/h
+
+Design day (free window, half-minute clock; then whole clock minutes)
+  sum of peaks      572.3 kg/h
+  highest   1 min mean  175.30  147.99 kg/h
+  highest   2 min mean  139.94  139.94 kg/h
+  highest   5 min mean   92.69   92.69 kg/h
+  highest  10 min mean   66.78   66.78 kg/h
+  highest  15 min mean   62.96   61.13 kg/h
+  highest  30 min mean   60.60   60.60 kg/h
+  highest  60 min mean   57.97   57.97 kg/h
+  highest flow      202.6 kg/h, for half a minute
+  sum of the day    721.0 kg; with lines 789.3 kg
+  net capacity      75.98 kg/h
+  shortage          2.255 kg; three generators 1.255 kg
+  on whole minutes  2.132 kg
+  smallest gap between two starts 14 min
+
+Queue: interval, highest flow, 15 min mean, shortage, capacity needed
+     0    572.3    187.1    28.37    392.3
+     1    289.4    171.5    25.14    157.3
+     2    226.0    154.8    21.92    145.0
+     3    280.6    144.0    18.69    134.9
+     4    330.5    138.3    16.56    150.6
+     5    280.6    126.0    13.34    125.8
+     6    202.6    115.6    10.88    107.6
+     7    202.6    107.9     9.47     95.4
+     8    198.0     96.8     8.07     89.7
+     9    202.6     95.2     5.83     83.2
+   9.5    202.6     91.9     4.26     79.2
+    10    202.6     87.4     3.22     75.4
+    11    202.6     80.4     3.17     69.0
+    12    202.6     76.8     3.17     64.5
+    13    202.6     73.1     3.17     61.0
+    14    202.6     63.0     2.26     58.1
+  2 machines together, others idle: 289.4 kg/h, shortage 5.79 kg
+  3 machines together, others idle: 430.8 kg/h, shortage 17.08 kg
+  queue 10 min with three generators: shortage 2.17 kg
+  design day, low and high demand: shortage 2.02 and 2.63 kg

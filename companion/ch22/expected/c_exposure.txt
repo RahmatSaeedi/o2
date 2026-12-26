@@ -1,0 +1,25 @@
+rho_g(135) = 1.7188 kg/m3; slope 0.0469 kg/(m3 K); V slope 0.0449 kg/K
+steam in the chamber at 135 C: 1.645 kg; h_fg 2159
+rate from bleed alone -2.23 C/min
+heat into the colder metal (130.0 C at the start): 3.30 kW at first, 2.33 kW
+    at 150 s
+usable space 432 L of 957 L: equilibration limit 15 s
+true T at 150 s 135.50, at 160 s 134.91: -3.53 C/min; at 210 s 132.43
+sensor lowest 132.65 C at 3:30; true lowest 132.43
+sensor under 134 from 3:02 to 3:36: 34 s; screen says 4:00 at 4:35
+limit 134.00: added 4:00 (240 s), longest unbroken 3:01 (181 s)
+limit 134.47: added 3:45 (225 s), longest unbroken 2:48 (168 s)
+longest proved holding time after 15 s equilibration: 2:33 = 2.55 min
+one-minute print: 0:00=134.0 1:00=135.5 2:00=135.5 3:00=134.1 4:00=135.5
+F0 of the record at the drain 116 min; lethal rate at 134 19.50, at 132.65
+    14.3
+F0 of 4 min at 134: 78
+set-point between 134.97 and 136.03, middle 135.50
+P_sat at set 317.8 kPa abs = 227.0 gauge; at 137: 331.9
+alarm high on the display 136.53; trip 350 kPa abs = 138.86 C = 259.2 gauge
+design pressure 300 gauge = 390.8 abs = 142.8 C
+supply 400.0 abs = 309.2 gauge in Herat, 318.4 in Kabul
+generator 800.0 abs = 709.2 gauge
+longest cut of the steam: true T stays at 134: 26 s; sensor stays at 134.5: 22
+    s
+exposure needed for a proof of 240 s: 4:15

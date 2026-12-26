@@ -1,0 +1,34 @@
+{
+  "two_sterilizer_peak_10min": {
+    "value": 199.33,
+    "unit": "kg/h",
+    "tag": "computed",
+    "source": "companion/ch19/ch19_profile.py",
+    "retrieved": "2026-12-25",
+    "note": "highest flow of two sterilizers whose starts are exactly 10 min apart, jackets included"
+  },
+  "start_interval_without_overlap": {
+    "value": 14.5,
+    "unit": "min",
+    "tag": "computed",
+    "source": "companion/ch19/ch19_profile.py",
+    "retrieved": "2026-12-25",
+    "note": "smallest start difference at which no steam admission of two equal cycles overlaps, when larger than 0"
+  },
+  "steam_per_cycle_chamber_from_pulse_pressure": {
+    "value": 10.476,
+    "unit": "kg",
+    "tag": "computed",
+    "source": "companion/ch19/ch19_profile.py",
+    "retrieved": "2026-12-25",
+    "note": "chamber steam if heating starts from the pulse pressure and not from the evacuated pressure"
+  },
+  "drain_water_per_cycle": {
+    "value": 264.0,
+    "unit": "L",
+    "tag": "computed",
+    "source": "companion/ch19/ch19_profile.py",
+    "retrieved": "2026-12-25",
+    "note": "seal water, cooling water and condensed steam of one cycle, jacket condensate not counted"
+  }
+}

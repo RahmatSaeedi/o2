@@ -1,0 +1,18 @@
+% Chapter 34: ring that loses its round shape
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}
+    \draw[cMuted, densely dashed, line width=.7pt] (0,0) circle (22mm);
+    \draw[c1, line width=1.5pt] plot[domain=0:360, samples=120, smooth cycle] ({(22+4*cos(2*\x))*cos(\x)*1mm},{(22+4*cos(2*\x))*sin(\x)*1mm});
+    \foreach \a in {0,30,...,330}{\draw[flow, draw=c2] (\a:36mm)--(\a:28mm);}
+    \node[align=center] at (0,0) {لوله بلند\\دو موج};
+  \end{scope}
+  \begin{scope}[xshift=86mm]
+    \draw[cMuted, densely dashed, line width=.7pt] (0,0) circle (22mm);
+    \draw[c1, line width=1.5pt] plot[domain=0:360, samples=160, smooth cycle] ({(22+2.6*cos(5*\x))*cos(\x)*1mm},{(22+2.6*cos(5*\x))*sin(\x)*1mm});
+    \foreach \a in {0,30,...,330}{\draw[flow, draw=c2] (\a:36mm)--(\a:28mm);}
+    \node[align=center] at (0,0) {محفظه کوتاه\\پنج موج};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

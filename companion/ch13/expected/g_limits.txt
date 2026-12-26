@@ -1,0 +1,26 @@
+c_p ratio on halving, salt build-up exp(J_w/k): k 60: 1.47, k 100: 1.76, k
+      150: 1.92, k 300: 2.08, k 428: 2.13
+one temperature factor for water and salt, 10 C: 1.5 MPa 9.4 mg/L, at J_w 25
+      9.7 mg/L, pressure for 15 mg/L 0.99 MPa
+one temperature factor for water and salt, 35 C: 1.5 MPa 9.5 mg/L, at J_w 25
+      21.9 mg/L, pressure for 15 mg/L 1.01 MPa
+guaranteed values, 25 C: pressure for 15 mg/L 1.85 MPa, B/A 1.69, at 1.5 MPa
+      18.9 mg/L
+guaranteed values, 35 C: pressure for 15 mg/L 2.29 MPa, B/A 1.69, at 1.5 MPa
+      23.8 mg/L
+flux at dP = pi of the feed, J(J+B) = A pi B: 0.95 L/(m2 h), 2.2 % of 1.5 MPa
+straight line against the exponential form at 1.5 MPa, pi 0.16: 0.6 %
+straight line against the exponential form at 6.0 MPa, pi 2.59: 3.1 %
+second test: pressure for 30 L/(m2 h) 1.09 MPa against 1.03
+leak slope, new: B_s 0.044, delta 0.05 %, A_w 10.6, pi 2.5: 0.057
+leak slope, damaged: B_s 0.044, delta 0.4 %, A_w 11.5, pi 2.5: 0.159
+c beside the membrane over feed, recovery 3 to 23 %: 1.04 to 1.33
+new: further build-up exp(J_w/100): slope 0.058, intercept 2
+damaged: further build-up exp(J_w/100): slope 0.127, intercept 173
+cell with a leak of 0.6 %: 21 and 33 mg/L, ratio 1.6
+20 mg/L CO2 = 0.454 mmol/L: H+ 0.0142 mmol/L, 5.6 uS/cm; 9.4 mg/L NaCl = 0.161
+      mmol/L, 20.3 uS/cm
+example 1, Y 0.75: exact mean 1.85, pi 0.096, pressure 0.859 MPa
+exercise 10: sea 0.0715 (1.62), cell 0.2133 (1.025)
+exercise 11: Y max 0.568, least work at Y 0.4 3.31 MJ/m3 = 0.92 kWh/m3; pump
+      15 MJ/m3 = 4.17 kWh/m3

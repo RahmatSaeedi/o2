@@ -1,0 +1,23 @@
+% Chapter 36: argon trough on the root side
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (-45mm,0)--(-1.5mm,0)--(-7mm,10mm)--(-45mm,10mm)--cycle; \fill[cFill] (45mm,0)--(1.5mm,0)--(7mm,10mm)--(45mm,10mm)--cycle;
+  \draw[cInkB, line width=0.7pt] (-45mm,0)--(-1.5mm,0)--(-7mm,10mm)--(-45mm,10mm) (45mm,0)--(1.5mm,0)--(7mm,10mm)--(45mm,10mm);
+  \fill[c1!14] (-20mm,0) rectangle (20mm,-15mm);
+  \draw[cInkB, line width=1.2pt] (-26mm,0)--(-20mm,0)--(-20mm,-15mm)--(20mm,-15mm)--(20mm,0)--(26mm,0);
+  \draw[flow, c1] (-34mm,-10mm)--(-20mm,-10mm); \node[note, anchor=east] at (-35mm,-10mm) {ورود آرگون};
+  \draw[flow, c1] (20mm,-5mm)--(34mm,-5mm); \node[note, anchor=west] at (35mm,-5mm) {خروج و سنجش\\اکسیژن};
+  \node at (0,-8mm) {آرگون};
+  \draw[dimline] (-20mm,-19mm)--(20mm,-19mm) node[midway, below] {$40\ \mathrm{mm}$};
+  % torch
+  \draw[cInkB, fill=cGridline] (-4mm,31mm)--(-4mm,21mm)--(-1mm,17mm)--(1mm,17mm)--(4mm,21mm)--(4mm,31mm)--cycle;
+  \draw[c2, line width=1.4pt] (0,17mm)--(0,11mm); \fill[c2!50] (0,11mm)--(-3mm,3mm)--(3mm,3mm)--cycle;
+  \node[note, anchor=west] at (6mm,27mm) {مشعل تیگ}; \node[note, anchor=west] at (9mm,14mm) {گاز محافظ رو};
+  \draw[flow, c1] (-3mm,18mm)--(-9mm,12mm); \draw[flow, c1] (3mm,18mm)--(9mm,12mm);
+  \draw[c5, line width=1.4pt] (-9mm,10.6mm)--(-2.5mm,10.6mm) (2.5mm,10.6mm)--(9mm,10.6mm);
+  \draw[cInkB, line width=0.4pt] (-8mm,11mm)--(-15mm,16mm); \node[note, anchor=east] at (-15mm,17mm) {نوار درزگیر،\\جلوتر از قوس};
+  \node[note, anchor=west] at (46mm,5mm) {ورق محفظه};
+  \node[note, anchor=east] at (-24mm,-4mm) {ناودان};
+\end{tikzpicture}}
+\end{document}

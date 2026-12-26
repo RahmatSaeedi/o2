@@ -1,0 +1,16 @@
+key,low,high
+units-per-case,47.3387,57.4436
+elective-cases-per-room,47.2005,57.5818
+workload-growth-rate,49.04,55.4722
+peak-day-factor,49.5296,54.8517
+emergency-cases-per-day,51.6136,53.7715
+load-steel-per-unit,52.0705,52.7461
+final-rinse-per-unit,50.004,55.0532
+dialysis-stations,47.1532,56.4148
+dialysis-shifts-design,46.7451,52.2394
+load-fill-fraction,54.4828,50.8373
+washer-soft-water-per-unit,49.9572,56.4489
+vacuum-pump-fresh-water,48.4437,57.767
+raw-silica,48.4425,60.9611
+raw-water-temperature-winter,54.5828,52.2394
+hardness-factor,51.6984,52.7809

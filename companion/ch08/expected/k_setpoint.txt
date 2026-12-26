@@ -1,0 +1,40 @@
+calibrated         on-off    2u 0.47 dip 1.52 rise 2.28: lowest set-point
+    136.00, highest 134.24 C
+      width needed 4.76 of 3.0 C -> does not fit
+calibrated         P         2u 0.47 dip 1.56 rise 0.22: lowest set-point
+    136.04, highest 136.31 C
+      width needed 2.73 of 3.0 C -> fits
+calibrated         PI        2u 0.47 dip 1.45 rise 1.45: lowest set-point
+    135.92, highest 135.08 C
+      width needed 3.85 of 3.0 C -> does not fit
+calibrated         PID       2u 0.47 dip 0.48 rise 0.48: lowest set-point
+    134.96, highest 136.04 C
+      width needed 1.91 of 3.0 C -> fits
+calibrated         PI + load 2u 0.47 dip 0.59 rise 0.59: lowest set-point
+    135.06, highest 135.94 C
+      width needed 2.12 of 3.0 C -> fits
+class B, two wires on-off    2u 1.51 dip 1.52 rise 2.28: lowest set-point
+    137.04, highest 133.20 C
+      width needed 6.83 of 3.0 C -> does not fit
+class B, two wires P         2u 1.51 dip 1.56 rise 0.22: lowest set-point
+    137.08, highest 135.27 C
+      width needed 4.81 of 3.0 C -> does not fit
+class B, two wires PI        2u 1.51 dip 1.45 rise 1.45: lowest set-point
+    136.96, highest 134.04 C
+      width needed 5.93 of 3.0 C -> does not fit
+class B, two wires PID       2u 1.51 dip 0.48 rise 0.48: lowest set-point
+    136.00, highest 135.00 C
+      width needed 3.99 of 3.0 C -> does not fit
+class B, two wires PI + load 2u 1.51 dip 0.59 rise 0.59: lowest set-point
+    136.10, highest 134.90 C
+      width needed 4.20 of 3.0 C -> does not fit
+place added directly: 2u without it 0.32; set-point 135.21 to 135.79 C
+  and rise 0.75 C: highest 135.62 C; margin at 135.5: 3.9 u
+heater fails on from rest: reading 136.5 C after 43 s, true t_sat(340) after
+    47 s
+relief valve 400 kPa absolute = 299 kPa gauge at 101.3, 310 at 90 kPa
+pressure at 134, 135.5, 137, 138, 143.6 C: 304 318 332 342 400
+t_sat(330) = 136.81, t_sat(340) = 137.85, t_sat(400) = 143.61 C
+stuck heater from 135.5 C: 0.0828 C/s; to t_sat(340) 28 s, from there to
+    t_sat(400) 70 s
+reading reaches 136.5 C after 27 s (hand formula); true then 137.73 C

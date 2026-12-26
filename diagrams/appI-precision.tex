@@ -1,0 +1,15 @@
+% Appendix I: the same mean of 26 mg/L with two uncertainties against the threshold 28.95 (a_silica.txt)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=16mm, y=1mm]
+  % x = silica - 24
+  \draw[cInk, line width=0.8pt] (0.6,0)--(6.3,0);
+  \foreach \i/\y in {1/25,2/26,3/27,4/28,5/29,6/30} {\draw[cInk] (\i,0)--(\i,-1.8); \node[note, anchor=north] at (\i,-2) {\y};}
+  \node[note, anchor=north] at (3.5,-8) {سیلیس، \mbox{$\mathrm{mg/L}$}};
+  \draw[sLimit, draw=c5] (4.95,0)--(4.95,36); \node[note, anchor=south, text=c5] at (4.95,36) {آستانه \mbox{$28.95$}};
+  \fill[c1] (2,24) circle (1.5pt); \draw[s1, -{Stealth[length=2mm]}] (2,24)--(3.32,24);
+  \node[note, anchor=south] at (2.6,25) {\mbox{$u_c=0.8$}: پذیرفته};
+  \fill[c2] (2,10) circle (1.5pt); \draw[s2, -{Stealth[length=2mm]}] (2,10)--(5.29,10);
+  \node[note, anchor=south] at (3.4,11) {\mbox{$u_c=2.0$}: پذیرفته نمی‌شود};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 14, lesson c: concentration near the membrane and the three salt flows that balance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!7] (24mm,0) rectangle (92mm,52mm);
+  \fill[c1!17] (24mm,0) rectangle (54mm,52mm);
+  \fill[c4!55] (18mm,0) rectangle (24mm,52mm);
+  \draw[cInkB, line width=0.6pt] (0,0)--(92mm,0);
+  \draw[cInkB, line width=0.6pt, densely dashed] (54mm,0)--(54mm,52mm);
+  \draw[s1, line width=1.4pt] (92mm,24mm)--(54mm,24mm) .. controls (40mm,25mm) and (32mm,30mm) .. (24mm,43mm);
+  \draw[s1, line width=1.4pt] (0,3mm)--(18mm,3mm);
+  \node[anchor=south] at (76mm,24.5mm) {$c_b$};
+  \node[anchor=west] at (25mm,45mm) {$c_m=\beta\,c_b$};
+  \node[anchor=south] at (9mm,3.5mm) {$c_p$};
+  \draw[flow] (90mm,14mm)--(66mm,14mm); \node[anchor=south] at (79mm,14.5mm) {$J_w\,c$};
+  \draw[flow, draw=c2] (30mm,14mm)--(50mm,14mm); \node[anchor=south] at (40mm,14.5mm) {$-D\,\mathrm{d}c/\mathrm{d}x$};
+  \draw[flow, draw=c3] (17mm,14mm)--(2mm,14mm); \node[anchor=south] at (9mm,14.5mm) {$J_w\,c_p$};
+  \draw[dimline] (24mm,-4mm)--(54mm,-4mm); \node[anchor=north] at (39mm,-5mm) {لایه مرزی، ضخامت $\delta$};
+  \node[anchor=north] at (75mm,-5mm) {جریان اصلی خوراک};
+  \node[anchor=north] at (8mm,-5mm) {تراوه};
+  \node[anchor=south] at (21mm,53mm) {غشا};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 25, lesson g: two long runs push the ends of an offset leg.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, anc/.style={draw=cInk, fill=cInkB, minimum width=3mm, minimum height=9mm, inner sep=0}]
+  \draw[cRule, line width=2.6pt] (130mm,0)--(72mm,0)--(72mm,32mm)--(14mm,32mm);
+  \draw[c2, line width=2pt] (130mm,0)--(63mm,0) .. controls (63mm,11mm) and (79mm,21mm) .. (79mm,32mm)--(14mm,32mm);
+  \node[anc] at (131mm,0) {}; \node[anc] at (13mm,32mm) {};
+  \node[note] at (131mm,-9mm) {تکیه‌گاه ثابت}; \node[note] at (13mm,41mm) {تکیه‌گاه ثابت};
+  \foreach \x/\y in {112/0,95/0,48/32,31/32} \draw[cInk, line width=0.8pt] (\x mm-2mm,\y mm-3mm)--(\x mm+2mm,\y mm-3mm) (\x mm-2mm,\y mm+3mm)--(\x mm+2mm,\y mm+3mm);
+  \node[note] at (103mm,-9mm) {تکیه‌گاه راهنما};
+  \draw[flow, draw=c5] (72mm,-5mm)--(63mm,-5mm); \node[anchor=north] at (67mm,-6mm) {$\delta_A$};
+  \draw[flow, draw=c5] (72mm,37mm)--(79mm,37mm); \node[anchor=south] at (76mm,37.5mm) {$\delta_C$};
+  \draw[dimline] (54mm,0)--(54mm,32mm); \node[anchor=east] at (53mm,12mm) {بازوی انبساط $L_b$};
+  \node[anchor=south] at (103mm,4mm) {خط ۱۵ متری}; \node[anchor=north] at (31mm,28mm) {خط ۱۱ متری};
+\end{tikzpicture}}
+\end{document}

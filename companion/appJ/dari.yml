@@ -1,0 +1,176 @@
+# Dari supplement of appendix J. A pair with `src` was read in the opened document at page `p` of the PDF FILE
+# (not the printed number), 2026-12-25. `appJ_glossary.py --verify-dari FOLDER` finds every printed Dari word again in
+# the downloaded files (<src>.pdf) and that no proposal stands there; a source with `scan: true` was read by eye.
+# A pair without `src` is a proposal of this book and is printed as «پیشنهاد». Never add a source that was not opened.
+# No Dari-speaking professional has read this list.
+# ir: word of this book, or the usual Iranian word; da: Dari; en: English; note: remark printed after the Dari word.
+# full: the title as printed on the document in «», otherwise a short description.
+
+sources:
+  covid: {key: afgmoph2020covid, file: covidall, short: رهنمود کووید, full: "«رهنمود جامع وقایه، تشخیص، تریاژ و تداوی مرض کووید-۱۹»، وزارت صحت عامه"}
+  pharm: {key: afgmoph2020pharmacy, file: covid2, short: رهنمود داروخانه, full: "«رهنمود وقایه و کنترول انتان برای دیپارتمنت فارمسی شفاخانه‌ها و مراکز صحی»، وزارت صحت عامه"}
+  midw: {key: afgmoph2017midwifery, file: midw, short: قابلگی, full: "«بانک سؤالات قابلگی» (مامایی)، وزارت صحت عامه"}
+  nurs: {key: afgmoph2017nursing, file: nurs, short: نرسنگ, full: "بانک سؤالات نرسنگ (پرستاری)، وزارت صحت عامه؛ عنوان ندارد"}
+  tekn: {key: afgmoph2017technology, file: tekn, short: تکنالوژی طبی, full: "بانک سؤالات تکنالوژی طبی (علوم آزمایشگاهی)، وزارت صحت عامه؛ عنوان ندارد"}
+  hemo: {key: afgmoph2017dialysis, file: hemoreg, scan: true, short: لایحه دیالیز, full: "«لایحه ایجاد مراکز دیالیز»، وزارت صحت عامه"}
+  tender: {key: afgmoph2021machines, file: dialmach, short: شرطنامه دیالیز, full: "شرطنامه «تدارک ۱۵ پایه ماشین هیمودیالیز برای ایجاد و توسعه مرکز هیمودیالیز کابل»، وزارت صحت عامه"}
+  gen: {key: dab2021generator, file: gen, short: شرطنامه جنراتور, full: "شرطنامه «تهیه و نصب یک پایه جنراتور ۵۵۰ [KVA]{.ltr}»، بانک مرکزی افغانستان (د افغانستان بانک)"}
+  chem11: {key: afgmoechem11, file: chem11, short: کیمیای ۱۱, full: "کیمیا، کتاب درسی صنف یازدهم"}
+  phys10: {key: afgmoephys10, file: phys10, short: فزیک ۱۰, full: "فزیک، کتاب درسی صنف دهم"}
+  phys11: {key: afgmoephys11, file: phys11, short: فزیک ۱۱, full: "فزیک، کتاب درسی صنف یازدهم"}
+  phys12: {key: afgmoephys12, file: phys12, short: فزیک ۱۲, full: "فزیک، کتاب درسی صنف دوازدهم"}
+  tech: {key: temori2016, file: tech, short: تأسیسات, full: "کتاب دانشگاهی «تأسیسات و تجهیزات تخنیکی ساختمان»"}
+
+groups:
+  - title: بیمارستان و استریل‌سازی
+    slug: hospital
+    rows:
+      - {ir: بیمارستان, da: شفاخانه, en: hospital, src: pharm, p: 1}
+      - {ir: بیمار, da: مریض, en: patient, src: covid, p: 21}
+      - {ir: همراه بیمار, da: پایواز, en: patient's companion, src: hemo, p: 8}
+      - {ir: پیشگیری, da: وقایه, en: prevention, src: covid, p: 1}
+      - {ir: درمان, da: تداوی, en: treatment, src: covid, p: 1}
+      - {ir: بیماری, da: مرض, en: disease, src: covid, p: 1}
+      - {ir: بهداشت عمومی, da: صحت عامه, en: public health, src: covid, p: 1}
+      - {ir: مرکزهای درمانی, da: مراکز صحی, en: health centres, src: pharm, p: 1}
+      - {ir: بخش, da: دیپارتمنت, en: department, src: pharm, p: 1}
+      - {ir: داروخانه, da: فارمسی, en: pharmacy, src: pharm, p: 1}
+      - {ir: پزشکی (صفت), da: طبی, en: medical, src: covid, p: 21}
+      - {ir: گوشی پزشکی, da: ستاتیسکوپ, en: stethoscope, src: covid, p: 21}
+      - {ir: فشارسنج خون, da: آله فشار, en: blood pressure meter, src: covid, p: 21}
+      - {ir: مامایی, da: قابلگی, en: midwifery, src: midw, p: 1}
+      - {ir: پرستار, da: نرس, en: nurse, src: nurs, p: 31}
+      - {ir: پزشک, da: داکتر, en: physician, src: nurs, p: 31}
+      - {ir: دارو, da: ادویه, en: medicine, src: hemo, p: 9}
+      - {ir: کلیه, da: گرده, en: kidney, src: covid, p: 38}
+      - {ir: اتاق عمل, da: عملیاتخانه, en: operating theatre, src: covid, p: 22}
+      - {ir: آزمایشگاه, da: لابراتوار, en: laboratory, src: covid, p: 22}
+      - {ir: تخت دیالیز, da: چپرکت دیالیز, en: dialysis bed, src: hemo, p: 8}
+      - {ir: دستگاه دیالیز, da: ماشین دیالیز, en: dialysis machine, src: hemo, p: 8}
+      - {ir: دیالیز خونی, da: هیمودیالیز, en: hemodialysis, src: tender, p: 1}
+      - {ir: عفونت, da: انتان, en: infection, src: pharm, p: 1}
+      - {ir: استریل, da: معقم, en: sterile, src: hemo, p: 8}
+      - {ir: استریل‌سازی, da: "ستریلایزیشن؛ تعقیم", en: sterilization, src: hemo, p: 9}
+      - {ir: اتوکلاو, da: اتوکلاف, en: autoclave, src: tekn, p: 15}
+      - {ir: فور هوای خشک, da: اون, en: dry-heat oven, src: tekn, p: 15}
+      - {ir: گندزدایی, da: ضد عفونی, en: disinfection, src: covid, p: 18}
+      - {ir: آلودگی‌زدایی, da: غیر منتن ساختن, en: decontamination, src: midw, p: 115}
+      - {ir: پاک‌سازی, da: پاک‌کاری, en: cleaning, src: covid, p: 19}
+      - {ir: آلوده, da: "ملوث", en: contaminated, src: covid, p: 18}
+      - {ir: آلوده به میکروب, da: منتن, en: "infected, contaminated", src: tekn, p: 25}
+      - {ir: هاگ, da: سپور, en: spore, src: midw, p: 117}
+      - {ir: ابزار جراحی, da: سامان‌آلات جراحی, en: surgical instruments, src: midw, p: 115}
+      - {ir: درصد, da: فیصد, en: per cent, src: covid, p: 21}
+  - title: آب و شیمی
+    slug: water
+    rows:
+      - {ir: شیمی, da: کیمیا, en: chemistry, src: chem11, p: 1}
+      - {ir: لوله‌کشی آب, da: نلدوانی, en: water piping, src: hemo, p: 8}
+      - {ir: آزمون باکتری آب, da: معاینات بکتریایی آب, en: bacteriological tests of water, src: hemo, p: 8}
+      - {ir: آزمون شیمیایی آب, da: معاینات کیفیت کیمیاوی آب, en: chemical tests of water, src: hemo, p: 8}
+      - {ir: اسمز, da: آسموس, en: osmosis, src: chem11, p: 29}
+      - {ir: فشار اسمزی, da: فشار آسموتیک, en: osmotic pressure, src: chem11, p: 29}
+      - {ir: غشای نیمه‌تراوا, da: غشای نیمه قابل نفوذ, en: semipermeable membrane, src: chem11, p: 29}
+      - {ir: غشا, da: "غشا؛ ممبران", en: membrane, src: chem11, p: 29}
+      - {ir: رسانایی الکتریکی, da: هدایت برقی, en: electrical conductivity, src: chem11, p: 39}
+      - {ir: حلال, da: محلل, en: solvent, src: chem11, p: 6}
+      - {ir: ماده حل‌شده, da: ماده منحله, en: solute, src: chem11, p: 6}
+      - {ir: محلول اشباع, da: محلول مشبوع, en: saturated solution, src: chem11, p: 16}
+      - {ir: محلول فوق اشباع, da: محلول مافوق مشبوع, en: supersaturated solution, src: chem11, p: 6}
+      - {ir: انحلال‌پذیری, da: انحلالیت, en: solubility, src: chem11, p: 12}
+      - {ir: اسید, da: "تیزاب؛ اسید", en: acid, src: chem11, p: 42}
+      - {ir: قلیا, da: القلی, en: alkali, src: chem11, p: 7}
+      - {ir: یون, da: آیون, en: ion, src: chem11, p: 6}
+      - {ir: کاتیون, da: کتیون, en: cation, src: chem11, p: 45}
+      - {ir: آنیون, da: انیون, en: anion, src: chem11, p: 96}
+      - {ir: کلر, da: کلورین, en: chlorine, src: chem11, p: 53}
+      - {ir: کلسیم کربنات, da: کلسیم کاربونیت, en: calcium carbonate, src: chem11, p: 131}
+      - {ir: دی‌اکسید کربن, da: کاربن دای اکساید, en: carbon dioxide, src: chem11, p: 99}
+      - {ir: کل مواد حل‌شده, da: مجموع مواد جامد منحل, en: total dissolved solids, src: tech, p: 72}
+      - {ir: اندوتوکسین, da: اندوتوکسین, en: endotoxin, src: tekn, p: 37}
+  - title: گرما، فشار و تجهیزات
+    slug: heat
+    rows:
+      - {ir: دما, da: درجه حرارت, en: temperature, src: tekn, p: 43}
+      - {ir: دماسنج, da: ترمامتر, en: thermometer, src: pharm, p: 17}
+      - {ir: نقطه جوش, da: درجه غلیان, en: boiling point, src: chem11, p: 27}
+      - {ir: جرم, da: کتله, en: mass, src: phys10, p: 27}
+      - {ir: نیرو, da: قوه, en: force, src: phys11, p: 7}
+      - {ir: شتاب, da: تعجیل, en: acceleration, src: phys11, p: 45}
+      - {ir: گرانروی, da: لزوجیت, en: viscosity, src: phys11, p: 213}
+      - {ir: بازده, da: مؤثریت, en: efficiency, src: phys11, p: 153}
+      - {ir: فشار مطلق, da: فشار مطلقه, en: absolute pressure, src: phys11, p: 183}
+      - {ir: فشار جو, da: فشار اتموسفیر, en: atmospheric pressure, src: phys11, p: 179}
+      - {ir: رسانش, da: هدایت, en: conduction, src: phys12, p: 86}
+      - {ir: همرفت, da: کانوکشن, en: convection, src: phys12, p: 85}
+      - {ir: تابش, da: تشعشع, en: radiation, src: phys12, p: 8}
+      - {ir: چگالش (میعان), da: "کاندینزشن؛ تراکم", en: condensation, src: tech, p: 31}
+      - {ir: آب چگالیده, da: کندانس, en: condensate, src: tech, p: 31}
+      - {ir: گرمای نهان تبخیر, da: حرارت تبخیری, en: latent heat of vaporization, src: tech, p: 31}
+      - {ir: دیگ بخار, da: بایلر بخار, en: steam boiler, src: tech, p: 254}
+      - {ir: گرمایش, da: تسخین, en: heating, src: tech, p: 26}
+      - {ir: لوله, da: نل, en: pipe, src: tech, p: 43}
+      - {ir: شیر, da: وال, en: valve, src: tech, p: 109}
+      - {ir: شیر اطمینان, da: وال اطمینان, en: safety valve, src: tech, p: 56}
+      - {ir: شیر یک‌طرفه, da: وال یکطرفه, en: check valve, src: tech, p: 56}
+      - {ir: شیر کاهنده فشار, da: وال تنظیم‌کننده فشار, en: pressure reducing valve, src: tech, p: 109, note: در سند، برای گاز}
+      - {ir: افت فشار, da: سقوط فشار, en: pressure drop, src: tech, p: 124}
+      - {ir: خوردگی, da: زنگ‌خوردگی, en: corrosion, src: tech, p: 43}
+      - {ir: جوشکاری, da: "ویلدینگ؛ جوش‌کاری", en: welding, src: tech, p: 103}
+  - title: خرید، نصب و نگه‌داری
+    slug: work
+    rows:
+      - {ir: اسناد مناقصه, da: شرطنامه, en: tender documents, src: tender, p: 1}
+      - {ir: خرید, da: تدارک, en: procurement, src: tender, p: 1}
+      - {ir: موظف, da: مکلف, en: obliged, src: tender, p: 9}
+      - {ir: مناقصه, da: داوطلبی, en: tender, src: tender, p: 1}
+      - {ir: پیشنهاد فروشنده, da: آفر, en: "bid, offer", src: tender, p: 5}
+      - {ir: پیمانکار, da: قراردادی, en: contractor, src: tender, p: 5}
+      - {ir: تأمین‌کننده, da: اکمال‌کننده, en: supplier, src: tender, p: 55}
+      - {ir: مشخصات فنی, da: مشخصات تخنیکی, en: technical specification, src: tender, p: 54}
+      - {ir: فهرست, da: لست, en: list, src: tender, p: 51}
+      - {ir: روش اجرایی, da: طرزالعمل, en: procedure, src: tender, p: 3}
+      - {ir: استاندارد, da: ستندرد, en: standard, src: tender, p: 62}
+      - {ir: ضمانت, da: ورانتی, en: warranty, src: tender, p: 65}
+      - {ir: کارخانه, da: فابریکه, en: factory, src: tender, p: 46}
+      - {ir: قطعه یدکی, da: پرزه‌جات اضافی, en: spare part, src: tender, p: 10}
+      - {ir: نگه‌داری, da: حفظ و مراقبت, en: maintenance, src: tender, p: 10}
+      - {ir: تعمیر, da: ترمیم, en: repair, src: tender, p: 10}
+      - {ir: بازرسی, da: تفتیش, en: inspection, src: hemo, p: 9}
+      - {ir: مولد برق, da: جنراتور, en: electric generator, src: gen, p: 1}
+      - {ir: مهندسی, da: انجنیری, en: engineering, src: tech, p: 6}
+      - {ir: کارگاه, da: ورکشاپ, en: workshop, src: tech, p: 109}
+      - {ir: کالیبراسیون, da: کالیبریشن, en: calibration, src: tech, p: 230}
+  - title: پیشنهادهای این کتاب، بدون سند
+    slug: proposed
+    rows:
+      - {ir: اسمز معکوس, da: آسموس معکوس, en: reverse osmosis}
+      - {ir: تراوه, da: آب عبورکرده از ممبران, en: permeate}
+      - {ir: شورابه, da: آب غلیظ‌شده, en: concentrate}
+      - {ir: سختی‌گیر, da: ماشین نرم‌سازی آب, en: softener}
+      - {ir: کربن فعال, da: کاربن فعال, en: activated carbon}
+      - {ir: تله بخار, da: ستیم ترپ, en: steam trap}
+      - {ir: نشانگر زیستی, da: اندیکاتور بیولوژیکی, en: biological indicator}
+
+# w: the word; ir: what a reader in Iran expects; da: what it means in the Dari documents; act: what to do;
+# ix: the short text of the index; more: further pages that show the second meaning.
+traps:
+  - {w: پایه, ir: ستون یا تکیه‌گاه؛ سال تحصیلی, da: "واحد شمارش دستگاه؛ «یک پایه جنراتور» یعنی یک دستگاه مولد برق", ix: دستگاه (واحد شمارش), src: gen, p: 1, act: ببینید پیش از آن عدد آمده است یا نه}
+  - {w: داوطلب, ir: کسی که به خواست خود کاری را می‌پذیرد, da: شرکت‌کننده مناقصه, ix: شرکت‌کننده مناقصه, src: tender, p: 9, act: به عنوان سند نگاه کنید}
+  - {w: صنف, ir: گروه هم‌شغل‌ها, da: کلاس یا پایه مدرسه, ix: کلاس, src: chem11, p: 1, act: ببینید سند درسی است یا نه}
+  - {w: تعقیم, ir: استریل‌سازی, da: استریل‌سازی؛ پاستوریزه کردن و جوشاندن؛ یا گندزدایی با الکل و هیپوکلریت, ix: استریل‌سازی یا گندزدایی, src: covid, p: 21, more: [{src: tekn, p: 42}, {src: midw, p: 117}], act: عامل، دما و زمان را بخوانید}
+  - {w: معقم, ir: استریل, da: استریل؛ یا گندزدایی‌شده با الکل, ix: استریل یا گندزدایی‌شده, src: midw, p: 14, more: [{src: pharm, p: 17}], act: عامل را بخوانید}
+  - {w: غیر منتن ساختن, ir: آلودگی‌زدایی, da: آلودگی‌زدایی با محلول کلر؛ «غیر منتن سازی عالی» گندزدایی سطح بالاست, ix: آلودگی‌زدایی یا گندزدایی, src: midw, p: 115, more: [{src: midw, p: 117, w: غیر منتن سازی عالی}], act: روش را بخوانید}
+  - {w: تقطیر آب, ir: جوشاندن آب و چگالش بخار آن, da: سامانه تصفیه آب مرکز دیالیز؛ سند نوع دستگاه را نمی‌گوید, ix: تصفیه آب, src: hemo, p: 8, act: نوع دستگاه را بپرسید}
+  - {w: جوش دادن, ir: جوشکاری, da: جوشاندن در آب, ix: جوشاندن, src: midw, p: 117, act: به موضوع جمله نگاه کنید}
+  - {w: تراکم, ir: فشردن گاز, da: چگالش بخار، در تأسیسات؛ فشردن، در فزیک, ix: چگالش یا فشردن, src: tech, p: 31, more: [{src: phys11, p: 201}], act: ببینید بخار مایع می‌شود یا نه}
+  - {w: کثافت, ir: آلودگی، چرک, da: چگالی، در فزیک و کیمیا؛ آلودگی و زباله، در رهنمود شفاخانه, ix: چگالی یا آلودگی, src: phys11, p: 179, more: [{src: pharm, p: 9}], act: یکای کمیت و موضوع سند را ببینید}
+  - {w: تعمیر, ir: درست کردن دستگاه خراب, da: ساختمان, ix: ساختمان, src: tender, p: 22, act: ببینید درباره دستگاه است یا بنا}
+  - {w: معاینات, ir: معاینه بیمار, da: آزمون آب یا بازرسی کالا, ix: آزمون یا بازرسی, src: tender, p: 54, act: به موضوع آزمون نگاه کنید}
+  - {w: عارضه, ir: ناراحتی ناشی از درمان, da: خرابی تجهیزات, ix: خرابی, src: hemo, p: 9, act: ببینید درباره دستگاه است یا بیمار}
+  - {w: تمدید, ir: طولانی کردن مهلت, da: کشیدن لوله, ix: کشیدن لوله, src: hemo, p: 8, act: ببینید چه چیزی تمدید می‌شود، لوله یا مهلت}
+  - {w: هدایت, ir: راهنمایی؛ رساندن, da: رسانش گرما؛ با «برقی»، رسانایی الکتریکی, ix: رسانش, src: phys12, p: 86, act: ببینید چه چیزی منتقل می‌شود، گرما یا بار الکتریکی}
+  - {w: طاقت, ir: تحمل, da: توان، بر حسب وات, ix: توان (وات), src: phys11, p: 8, act: یکای کمیت را ببینید}
+  - {w: قراردادی, ir: طبق قرارداد, da: پیمانکار, ix: پیمانکار, src: tender, p: 5, act: ببینید اسم است یا صفت}
+  - {w: داوطلبی, ir: کار داوطلبانه, da: مناقصه, ix: مناقصه, src: tender, p: 1, act: به عنوان سند نگاه کنید}
+  - {w: ترمیم, ir: مرمت بنا یا زخم, da: تعمیر دستگاه, ix: تعمیر, src: tender, p: 10, act: در فارسی «تعمیر» بنویسید}

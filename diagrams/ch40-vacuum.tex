@@ -1,0 +1,17 @@
+% Chapter 40: two chambers, same rise in the last ten minutes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=72mm, xmin=0, xmax=15.4, ymin=0, ymax=3.4,
+      xtick={0,5,10,15}, ytick={0,1,2,3},
+      xlabel={زمان پس از بستن شیرها (دقیقه)}, ylabel={افزایش فشار محفظه (کیلوپاسکال)}]
+    \addplot[s1] table[col sep=comma, x=t, y=a] {data/ch40-vacuum.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=b] {data/ch40-vacuum.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(5,1.7) (10,2.6) (15,3.1)};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(5,0.7) (10,1.4) (15,2.1)};
+    \draw[dimline] (axis cs:13.6,1.7)--(axis cs:13.6,3.0); \draw[cRule] (axis cs:5,1.7)--(axis cs:14,1.7);
+    \node[anchor=south east] at (axis cs:9,2.62) {محفظه الف: آب مانده};
+    \node[anchor=north west] at (axis cs:7.2,0.95) {محفظه ب: نشت هوا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

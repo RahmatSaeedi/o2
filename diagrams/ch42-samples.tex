@@ -1,0 +1,25 @@
+% Chapter 42: growth in a loop, the sample and the late result
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=72mm, xmin=0, xmax=43, ymin=0, ymax=165,
+      xtick={0,10,20,30,40}, ytick={0,50,100,150}, xlabel={روز پس از گندزدایی},
+      ylabel={شمار باکتری در میلی‌لیتر ($\mathrm{CFU/mL}$)}, ylabel style={font=\footnotesize}]
+    \addplot[s2, domain=0:39.5, samples=80] {10*2^(x/10)};
+    \addplot[s5, domain=0:42, samples=2] {100};
+    \addplot[sLimit, domain=0:42, samples=2] {50};
+    \pgfplotsinvokeforeach{0,7,14,21,28}{
+      \addplot[s1, domain=#1:#1+7, samples=12] {10*2^((x-#1)/10)};
+      \draw[c1, densely dotted, line width=0.6pt] (axis cs:#1+7,16.2) -- (axis cs:#1+7,10);
+    }
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(20,40) (30,80)};
+    \addplot[only marks, mark=square*, mark size=2pt, color=cInk] coordinates {(37,130)};
+    \node[anchor=east, note] at (axis cs:19.3,40) {نمونه روز ۲۰: ۴۰، پذیرفته};
+    \node[anchor=north west, note] at (axis cs:30.3,79) {نمونه‌برداری: ۸۰};
+    \node[anchor=east, align=center] at (axis cs:36.2,133) {رسیدن نتیجه: ۱۳۰};
+    \node[anchor=south west] at (axis cs:0.4,101) {حد مجاز};
+    \node[anchor=south west] at (axis cs:0.4,51) {سطح اقدام};
+    \node[anchor=south, note] at (axis cs:28,18) {با گندزدایی هفتگی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% The pump is the 60 m3/h of the list with summer water, leak and line. Chapter 45: installed / required for the twelve lines of the list, Herat and Kabul. Data: ch45_figures.py (order changed here).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, width=118mm, height=100mm, xmin=0.55, xmax=1.45, ymin=0.4, ymax=12.6, y dir=reverse, ymajorgrids=true, xmajorgrids=false,
+  ytick={1,...,12}, yticklabel style={text=cInk, font=\small},
+  yticklabels={سختی‌گیر, کربن فعال, گذر دوم اسمز, استریل‌کننده کاری, پمپ فشار بالا, فیلتر چندلایه, گذر نخست اسمز, مولد بخار, مخزن تراوه, {پمپ خلأ، تابستان}, جداره محفظه, قفل در},
+  xlabel={نسبت اندازه موجود به اندازه لازم}, xtick={0.6,0.7,...,1.4}]
+  \draw[cInk, line width=0.8pt] (axis cs:1,0.4)--(axis cs:1,12.6);
+  \draw[c5, line width=0.9pt] (axis cs:1.185,1)--(axis cs:0.607,1) (axis cs:1.015,2)--(axis cs:0.870,2);
+  \draw[cInkB, line width=0.6pt] (axis cs:1.127,5)--(axis cs:1.030,5) (axis cs:1.075,6)--(axis cs:1.036,6) (axis cs:0.884,10)--(axis cs:0.983,10) (axis cs:1.406,12)--(axis cs:1.348,12);
+  \addplot[only marks, mark=o, mark size=3pt, color=c1, line width=1pt] coordinates
+    {(1.185,1) (1.015,2) (1.001,3) (1.012,4) (1.127,5) (1.075,6) (1.047,7) (1.090,8) (1.110,9) (0.884,10) (1.320,11) (1.406,12)};
+  \addplot[only marks, mark=*, mark size=1.7pt, color=c2] coordinates
+    {(0.607,1) (0.870,2) (1.001,3) (1.012,4) (1.030,5) (1.036,6) (1.047,7) (1.090,8) (1.110,9) (0.983,10) (1.320,11) (1.348,12)};
+  \node[anchor=center, text=cInk] at (axis cs:0.70,5.2) {کوچک‌تر از لازم};
+  \addplot[only marks, mark=o, mark size=3pt, color=c1, line width=1pt] coordinates {(0.62,10.2)};
+  \addplot[only marks, mark=*, mark size=1.7pt, color=c2] coordinates {(0.62,11.2)};
+  \node[anchor=west, text=cInk] at (axis cs:0.64,10.2) {هرات};
+  \node[anchor=west, text=cInk] at (axis cs:0.64,11.2) {کابل};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

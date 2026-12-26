@@ -1,0 +1,9 @@
+new      35 points: slope 0.0575 L/(m2 h), intercept 25.4 mg/L, delta 0.073 %
+    x 1200: line 94, through zero 69
+    x 2400: line 163, through zero 138
+    x 4000: line 255, through zero 230
+damaged  12 points: slope 0.1255 L/(m2 h), intercept 225.9 mg/L, delta 0.645 %
+    x 1200: line 377, through zero 151
+    x 2400: line 527, through zero 301
+    x 4000: line 728, through zero 502
+ratios: slope 2.18, intercept 8.9

@@ -1,0 +1,16 @@
+% Chapter 40: four questions, who answers them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\tikzset{b/.style={minimum width=45mm, minimum height=13mm}, q/.style={note, anchor=east, align=right, text width=78mm}}
+  \foreach \y/\s/\n/\t/\r in {
+    0/blk/a/{پیش‌راه‌اندازی}/{آیا نصب کامل، پاک و ایمن است؟ (دستگاه هنوز کار نمی‌کند)},
+    18/blkA/b/{آزمون عملکردی}/{آیا هر دستگاه به تنهایی کار خود را انجام می‌دهد؟},
+    36/blkB/c/{آزمون یکپارچه}/{آیا دستگاه‌ها با هم، در اوج مصرف و در خرابی، کار می‌کنند؟},
+    54/blkD/d/{صلاحیت‌سنجی و\\اعتبارسنجی}/{آیا همه محموله واقعی به مدت لازم در دمای لازم و در تماس با بخار می‌ماند؟}}
+    {\node[\s,b] (\n) at (0,\y mm) {\t}; \node[q] at (-26mm,\y mm) {\r};}
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[boundary] (-107mm,-10mm) rectangle (25mm,45mm);
+  \node[note, anchor=south east] at (-52mm,45.5mm) {محدوده این فصل};
+\end{tikzpicture}}
+\end{document}

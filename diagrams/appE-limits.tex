@@ -1,0 +1,23 @@
+% Appendix E: arc power against travel speed for the fill passes; data companion/appE
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=68, xmax=108, ymin=1250, ymax=2350,
+     xlabel={سرعت مشعل ($\mathrm{mm/min}$)}, ylabel={توان قوس، $V_aI$ ($\mathrm{W}$)}, xtick={70,75,...,105}, ytick={1400,1600,...,2200},
+     yticklabel style={/pgf/number format/1000 sep={}}]
+    \addplot[draw=none, fill=c3!22, forget plot] coordinates {(75,1789.7) (95,1789.7) (95,1875) (75,1875)} \closedcycle;
+    \addplot[s1, restrict x to domain=68:92] table[col sep=comma, x=u, y=most] {data/appE-limits.csv};
+    \addplot[s2, restrict x to domain=68:105] table[col sep=comma, x=u, y=least] {data/appE-limits.csv};
+    \addplot[sLimit] coordinates {(75,1250) (75,2200)}; \addplot[sLimit] coordinates {(95,1250) (95,2200)};
+    \addplot[only marks, mark=*, mark size=2.2pt, cInk] coordinates {(90,1800)};
+    \addplot[only marks, mark=x, mark size=3.2pt, line width=1.2pt, c5] coordinates {(75,2080)};
+    \addplot[only marks, mark=x, mark size=3.2pt, line width=1.2pt, c5] table[col sep=comma, x=u, y=power] {data/appE-pass4.csv};
+    \node[note, anchor=east] at (axis cs:74.6,2080) {۱۳ ولت،\\۱۶۰ آمپر};
+    \node[note, anchor=south east] at (axis cs:108,1828) {پاس ۴};
+    \node[note, anchor=west, align=center] at (axis cs:92.5,2300) {$q_a=1.5\ \mathrm{kJ/mm}$};
+    \node[note, anchor=north west, align=center] at (axis cs:80,1500) {$q_a=1.13\ \mathrm{kJ/mm}$};
+    \node[note, anchor=south, text=cInk] at (axis cs:85,1880) {بازه مجاز برگه};
+    \node[note, anchor=north] at (axis cs:90,1788) {اسمی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

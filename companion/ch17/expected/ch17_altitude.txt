@@ -1,0 +1,15 @@
+exponent M g/(R Gamma) = 5.2558
+Herat: h 920 m, base 0.97925, P 90.750 kPa, by steps 90.750
+  boiling 96.92 C; gauge 213.45 kPa; dP/dh -10.99 Pa/m
+  air density at 30 C 1.0428 kg/m3; ratio to sea level 0.8956
+  suction head lost 1.08 m of water
+Kabul: h 1791 m, base 0.95960, P 81.580 kPa, by steps 81.580
+  boiling 94.01 C; gauge 222.62 kPa; dP/dh -10.08 Pa/m
+  air density at 30 C 0.9375 kg/m3; ratio to sea level 0.8051
+  suction head lost 2.02 m of water
+P_sat(134) 304.20; gauge at sea level 202.87
+Herat, sea-level gauge kept: 293.62 kPa, 132.79 C, rate 0.758
+Kabul, sea-level gauge kept: 284.45 kPa, 131.72 C, rate 0.592
+weather page 100.4 kPa used: gauge 203.80, abs 294.55, 132.90 C
+sea-level 100.4 kPa, July 29 C, column 305.14 K: station 90.57 kPa
+elevation 900 instead of 920 m: 90.97 kPa; 977 m: 90.13

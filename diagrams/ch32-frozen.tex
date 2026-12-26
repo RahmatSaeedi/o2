@@ -1,0 +1,16 @@
+% Chapter 32: frozen level reading against the balance of flows
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=68mm, xmin=0, xmax=30, ymin=7.0, ymax=8.0, xtick={0,6,12,18,24,30},
+      ytick={7.2,7.5,7.8}, xlabel={زمان پس از توقف رشته (دقیقه)}, ylabel={حجم (\mbox{$\mathrm{m^3}$})}]
+    \addplot[s5, domain=0:30, samples=2] {7.8};
+    \addplot[s1, domain=0:30, samples=2] {7.8-1.486*x/60};
+    \draw[dimline] (axis cs:12.1,7.8)--(axis cs:12.1,7.5);
+    \node[anchor=west] at (axis cs:12.5,7.68) {\mbox{$\delta_V=0.3$}};
+    \node[anchor=south] at (axis cs:22,7.81) {عدد ثابت حسگر};
+    \node[anchor=west] at (axis cs:3,7.3) {حجم از موازنه دبی‌ها};
+    \draw[cRule, line width=0.4pt] (axis cs:8.5,7.34)--(axis cs:14,7.45);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

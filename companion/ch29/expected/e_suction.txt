@@ -1,0 +1,15 @@
+suction +0.20 MPa gauge: NPSH available 29.4 m (26 C)
+suction +0.10 MPa gauge: NPSH available 19.2 m (26 C)
+suction +0.05 MPa gauge: NPSH available 14.1 m (26 C)
+suction +0.00 MPa gauge: NPSH available 8.9 m (26 C)
+suction -0.05 MPa gauge: NPSH available 3.8 m (26 C)
+flow 1.9: required 1.15 m, lowest suction -73 kPa gauge, Kabul -65 (NPSH
+    available = 1.25 x required); with factor 1: -76 and -68
+flow 2.6: required 1.27 m, lowest suction -72 kPa gauge, Kabul -63 (NPSH
+    available = 1.25 x required); with factor 1: -75 and -67
+flow 4.0: required 2.23 m, lowest suction -60 kPa gauge, Kabul -52 (NPSH
+    available = 1.25 x required); with factor 1: -66 and -57
+pump closed: shaft 0.536 kW in 3 L: 0.0429 K/s, 2.57 K/min, 26 to 45 C in
+    7.4 min
+at 1.9 m3/h in winter the water warms by 0.21 K in the pump
+outlet or drain closed at the start: 45 s ramp + 10 s delay: 2.4 K

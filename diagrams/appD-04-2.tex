@@ -1,0 +1,122 @@
+% Written by companion/appD/appD_sheets.py: change the program, not this file
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{#1}}
+\newcommand{\IT}[1]{\tikz[baseline=(q.base)]\node[circle, draw=cInk, fill=white, line width=0.4pt, inner sep=0.3pt, minimum size=3.7mm, font=\scriptsize, text=cInk] (q) {\T{#1}};}
+\tikzset{lab/.style={font=\scriptsize, text=cInk, align=center, inner sep=1pt},
+  dl/.style={lab, fill=white}, big/.style={lab, font=\footnotesize\bfseries},
+  dm/.style={{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]}, line width=0.35pt, draw=cInkB}, ext/.style={draw=cInkB, line width=0.25pt}, ld/.style={draw=cInkB, line width=0.35pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.45pt}, jack/.style={draw=c2, fill=c2!30, line width=0.45pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.5pt}, door/.style={draw=c4, fill=c4!22, line width=0.5pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.5pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  red/.style={draw=c5, line width=1.3pt}, hid/.style={draw=cInkB, line width=0.4pt, dash pattern=on 2.2pt off 1.5pt},
+  axis/.style={draw=cInkB, line width=0.35pt, dash pattern=on 7pt off 2pt on 1.5pt off 2pt}, thinl/.style={draw=cInk, line width=0.5pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=4.8mm, font=\scriptsize}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\scriptsize, x=1mm, y=1mm]
+\draw[door] (9.600,156.000) rectangle (129.750,164.100);
+\draw[lbar] (30.660,164.100) rectangle (138.660,172.200);
+\draw[door, fill=c4!38] (113.550,172.470) rectangle (129.750,177.600);
+\draw[ring] (116.250,156.000)--(116.250,149.250)--(139.200,149.250)--(139.200,163.560)--(131.100,163.560)--(131.100,155.730)--(124.620,155.730)--(124.620,151.680)--(121.380,151.680)--(121.380,155.730)--(116.250,155.730)--cycle;
+\draw[ring] (131.100,172.470) rectangle (139.200,180.030);
+\draw[ext] (30.660,172.200)--(30.660,182.460) (138.660,172.200)--(138.660,182.460);
+\node[lab, anchor=south] at (30.660,182.460) {\T{R 158}};
+\node[lab, anchor=south] at (138.660,182.460) {\T{R 558}};
+\node[lab] at (66.300,168.150) {زبانه \IT{6}};
+\node[big, anchor=south] at (77.100,175.440) {زبانه بسته};
+\node[lab] at (74.400,160.050) {ورق در \IT{4}};
+\draw[door] (9.600,118.000) rectangle (129.750,126.100);
+\draw[lbar] (21.750,126.100) rectangle (129.750,134.200);
+\draw[door, fill=c4!38] (113.550,134.470) rectangle (129.750,139.600);
+\draw[ring] (116.250,118.000)--(116.250,111.250)--(139.200,111.250)--(139.200,125.560)--(131.100,125.560)--(131.100,117.730)--(124.620,117.730)--(124.620,113.680)--(121.380,113.680)--(121.380,117.730)--(116.250,117.730)--cycle;
+\draw[ring] (131.100,134.470) rectangle (139.200,142.030);
+\draw[ext] (21.750,134.200)--(21.750,144.460) (129.750,134.200)--(129.750,144.460);
+\node[lab, anchor=south] at (21.750,144.460) {\T{R 125}};
+\node[lab, anchor=south] at (129.750,144.460) {\T{R 525}};
+\node[lab] at (66.300,130.150) {زبانه \IT{6}};
+\node[big, anchor=south] at (77.100,137.440) {زبانه باز};
+\node[lab] at (74.400,122.050) {ورق در \IT{4}};
+\draw[lbar] (12.000,93.000) rectangle (92.000,101.000);
+\draw[lbar] (12.000,84.000) rectangle (92.000,90.000);
+\draw[draw=c1, line width=1.6pt] (86.400,90.000)--(92.000,90.000);
+\draw[ext] (12.000,101.000)--(12.000,107.400) (92.000,101.000)--(92.000,107.400) (86.400,90.000)--(86.400,105.000);
+\draw[dm] (12.000,105.400)--(92.000,105.400);
+\node[dl] at (44.000,105.400) {\T{400}};
+\draw[dm] (94.400,93.000)--(94.400,101.000);
+\node[lab, anchor=west] at (94.400,97.000) {\T{40}};
+\draw[dm] (94.400,84.000)--(94.400,90.000);
+\node[lab, anchor=west] at (94.400,87.000) {\T{30 $\pm$ 0.1}};
+\node[lab] at (52.000,97.000) {از رو};
+\node[lab] at (52.000,87.000) {از پهلو};
+\draw[ld] (89.200,90.000)--(100.000,106.200);
+\node[lab, anchor=west] at (100.000,106.200) {طول تماس با لایی: \T{28}};
+\draw[ring] (33.000,47.000) rectangle (55.500,66.500);
+\draw[thinl, fill=c3!60!black] (30.000,47.000) rectangle (33.000,66.500);
+\draw[lbar] (7.500,48.500) rectangle (30.000,65.000);
+\draw[ld] (31.500,64.250)--(36.000,70.250);
+\node[lab, anchor=south] at (36.000,70.250) {لایی تنظیم \IT{9}، ضخامت باز};
+\node[lab] at (18.750,56.750) {زبانه \IT{6}};
+\node[lab] at (44.250,56.750) {حلقه \IT{2}};
+\node[lab, anchor=north] at (33.000,44.750) {لایی میان زبانه و پنجره};
+\draw[ring] (66.000,47.000)--(100.000,47.000)--(100.000,75.000)--(66.000,75.000)--cycle;
+\draw[thinl, fill=white] (84.000,54.750) rectangle (100.000,67.250);
+\draw[gask] (87.000,55.000) rectangle (100.000,67.000);
+\draw[red] (100.000,47.000)--(100.000,54.750) (100.000,67.250)--(100.000,75.000);
+\node[lab, anchor=north] at (85.000,45.000) {واشر عقب‌رفته \IT{8}};
+\draw[dm] (84.000,78.000)--(100.000,78.000);
+\node[lab, anchor=south, yshift=0.5mm] at (92.000,78.000) {\T{16}};
+\draw[dm] (77.000,54.750)--(77.000,67.250);
+\node[lab, anchor=east] at (77.000,61.000) {\T{12.5}};
+\draw[ring] (108.000,47.000)--(142.000,47.000)--(142.000,75.000)--(108.000,75.000)--cycle;
+\draw[thinl, fill=white] (126.000,54.750) rectangle (142.000,67.250);
+\draw[gask] (132.000,55.000) rectangle (145.000,67.000);
+\draw[red] (142.000,47.000)--(142.000,54.750) (142.000,67.250)--(142.000,75.000);
+\node[lab, anchor=north] at (127.000,45.000) {بیشترین کورس \IT{8}};
+\draw[ext] (142.000,75.000)--(142.000,80.000) (145.000,67.000)--(145.000,80.000);
+\node[lab, anchor=south] at (143.500,80.000) {\T{3}};
+\draw[dm] (132.000,52.000)--(145.000,52.000);
+\node[lab, anchor=north] at (138.500,52.000) {\T{13}};
+\node[lab] at (77.000,34.000) {هر زبانه و هر لایی شماره پنجره خود را دارد. ضخامت لایی در مونتاژ انتخاب می‌شود. حد تعویض: ساییدگی \T{0.2}.};
+\node[lab] at (77.000,29.000) {جنس لایی و لاستیک واشر و نیروی اصطکاک آن: باز. پهنای واشر کمی کمتر از \T{12.5}.};
+\draw[cInk, line width=0.9pt] (0,0) rectangle (154.0,191.000);
+\draw[cInk, line width=0.7pt] (0,25.0)--(154.0,25.0);
+\fill[c5!12] (0.2,19.0) rectangle (153.8,24.8); \draw[cInk, line width=0.4pt] (0,19.0)--(154.0,19.0);
+\node[big] at (77.000,22.000) {مثال آموزشی؛ برای ساخت منتشر نشده است. از روی شکل اندازه نگیرید.};
+\draw[cInk, line width=0.4pt] (0,19.000) rectangle (44,9.500);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (43.4,18.600) {نوار مقیاس (فقط دو برش بالا)};
+\draw[cInk, line width=0.4pt] (44,19.000) rectangle (62,9.500);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (61.4,18.600) {جرم (کیلوگرم)};
+\node[lab, anchor=south] at (53.000,10.200) {\T{\T{3.8}}};
+\draw[cInk, line width=0.4pt] (62,19.000) rectangle (76,9.500);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (75.4,18.600) {یکا};
+\node[lab, anchor=south] at (69.000,10.200) {\T{mm}};
+\draw[cInk, line width=0.4pt] (76,19.000) rectangle (91,9.500);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (90.4,18.600) {بازنگری};
+\node[lab, anchor=south] at (83.500,10.200) {\T{\textbf{B}}};
+\draw[cInk, line width=0.4pt] (91,19.000) rectangle (118,9.500);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (117.4,18.600) {شماره};
+\node[lab, anchor=south] at (104.500,10.200) {\T{\textbf{CH-950-04-2}}};
+\draw[cInk, line width=0.4pt] (118,19.000) rectangle (154.0,9.500);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (153.4,18.600) {عنوان};
+\node[lab, anchor=south] at (136.000,10.200) {زبانه، لایی و واشر};
+\draw[cInk, line width=0.4pt] (0,9.500) rectangle (44,0.000);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (43.4,9.100) {مقیاس چاپ اصلی};
+\node[lab, anchor=south] at (22.000,0.700) {\T{1 : 3.7}، زبانه \T{1 : 5}، واشر \T{1 : 1}};
+\draw[cInk, line width=0.4pt] (44,9.500) rectangle (76,0.000);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (75.4,9.100) {برگه‌های وابسته};
+\node[lab, anchor=south] at (60.000,0.700) {\T{01, 03, 04-1, 08}};
+\draw[cInk, line width=0.4pt] (76,9.500) rectangle (91,0.000);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (90.4,9.100) {ردیف};
+\node[lab, anchor=south] at (83.500,0.700) {۵ از ۱۰};
+\draw[cInk, line width=0.4pt] (91,9.500) rectangle (118,0.000);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (117.4,9.100) {وارسی};
+\node[lab, anchor=south] at (104.500,0.700) {امضا نشده};
+\draw[cInk, line width=0.4pt] (118,9.500) rectangle (154.0,0.000);
+\node[lab, font=\tiny, text=cInkB, anchor=north east] at (153.4,9.100) {تأیید مهندس دارای صلاحیت};
+\node[lab, anchor=south] at (136.000,0.700) {امضا نشده};
+\draw[cInk, fill=cInk, line width=0.3pt] (5.000,13.400) rectangle (11.750,14.500);
+\draw[cInk, fill=white, line width=0.3pt] (11.750,13.400) rectangle (18.500,14.500);
+\draw[cInk, fill=cInk, line width=0.3pt] (18.500,13.400) rectangle (25.250,14.500);
+\draw[cInk, fill=white, line width=0.3pt] (25.250,13.400) rectangle (32.000,14.500);
+\node[lab, font=\tiny, anchor=north] at (5.000,13.400) {\T{0}}; \node[lab, font=\tiny, anchor=north] at (32.000,13.400) {\T{100}};
+\end{tikzpicture}}
+\end{document}

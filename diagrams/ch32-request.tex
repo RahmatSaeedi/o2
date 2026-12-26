@@ -1,0 +1,22 @@
+% Chapter 32: messages between two sterilizers, the central controller and the generators
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=30mm] at (110mm,0) {استریل‌کننده ۱};
+  \node[blkB, minimum width=30mm] at (75mm,0) {استریل‌کننده ۲};
+  \node[blkD, minimum width=30mm] at (35mm,0) {کنترل‌کننده مرکزی};
+  \node[blk, minimum width=30mm] at (0,0) {مولد بخار};
+  \foreach \x in {110,75,35,0} \draw[cRule, line width=0.8pt, densely dashed] (\x mm,-6mm)--(\x mm,-78mm);
+  \draw[flow] (110mm,-13mm)--(35mm,-13mm) node[pos=0.25, above, font=\footnotesize] {درخواست};
+  \draw[flow] (75mm,-20mm)--(35mm,-20mm) node[midway, above, font=\footnotesize] {درخواست};
+  \draw[flowinfo] (0,-20mm)--(35mm,-20mm) node[midway, above, font=\footnotesize] {فشار ۸۰۰};
+  \draw[flow, draw=c4] (35mm,-28mm)--(110mm,-28mm) node[pos=0.75, above, font=\footnotesize] {اجازه آغاز};
+  \draw[flow] (110mm,-36mm)--(35mm,-36mm) node[pos=0.25, above, font=\footnotesize] {آغاز شد};
+  \draw[flowinfo] (0,-46mm)--(35mm,-46mm) node[midway, above, font=\footnotesize] {فشار ۷۲۰};
+  \node[anchor=west, note] at (37mm,-46mm) {هنوز نه};
+  \draw[flowinfo] (0,-58mm)--(35mm,-58mm) node[midway, above, font=\footnotesize] {فشار ۷۸۰};
+  \draw[flow, draw=c4] (35mm,-64mm)--(75mm,-64mm) node[midway, above, font=\footnotesize] {اجازه آغاز};
+  \draw[flow] (75mm,-72mm)--(35mm,-72mm) node[midway, above, font=\footnotesize] {آغاز شد};
+  \draw[dimline] (118mm,-36mm)--(118mm,-64mm); \node[anchor=west, font=\footnotesize, align=center] at (119mm,-50mm) {دست‌کم\\۱۴ دقیقه};
+\end{tikzpicture}}
+\end{document}

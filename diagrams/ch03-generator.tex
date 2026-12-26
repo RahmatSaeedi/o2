@@ -1,0 +1,16 @@
+% Chapter 3: energy balance of the generator
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkB, minimum width=34mm, minimum height=26mm] (g) at (0,0) {مولد بخار\\$400\ \mathrm{kPa}$ مطلق};
+  \draw[boundary] (-22mm,-18mm) rectangle (22mm,18mm);
+  \draw[flow] (60mm,8mm)--([yshift=8mm]g.east); \draw[flow] (60mm,-8mm)--([yshift=-8mm]g.east);
+  \draw[flow] ([yshift=8mm]g.west)--(-60mm,8mm); \draw[flow] ([yshift=-8mm]g.west)--(-60mm,-8mm);
+  \draw[flow, draw=c2, line width=1.4pt] (0,-32mm)--(g.south) node[pos=.15, right] {برق $W_{\mathrm{el}}$};
+  \draw[flow, draw=c5, line width=1.0pt] (g.north)--(0,30mm) node[pos=.85, right] {هدررفت گرما $Q_{\mathrm{loss}}$};
+  \node[anchor=south] at (42mm,8.5mm) {آب جبرانی $m_w,\ h_w$};
+  \node[anchor=north] at (42mm,-8.5mm) {آب چگالیده برگشتی $m_k,\ h_k$};
+  \node[anchor=south] at (-42mm,8.5mm) {بخار $m_s,\ h_s$};
+  \node[anchor=north] at (-42mm,-8.5mm) {زیرآب‌زنی $m_b,\ h_b$};
+\end{tikzpicture}}
+\end{document}

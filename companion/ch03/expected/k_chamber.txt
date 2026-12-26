@@ -1,0 +1,9 @@
+metal and load 20520 kJ; loss 1800 kJ
+vapour left 1.003 kg, internal energy 2543.6 kJ/kg; surplus of filling 195 kJ
+h condensate at 134 C 563.5, at 20 C 84.3 kJ/kg
+condensate: 8.34 (leaves at 20 C) to 10.17 kg (leaves at 134 C); in steps 9.18
+steam in all: 11.18 kg; mean flow of condensate 61 kg/h, of steam 67 kg/h
+both transient balances, vapour growing: 9.19 kg
+upper limit with 3 % moisture 10.51 kg; with 0.47 kJ/(kg K) for steel 9.61 kg
+quick estimate, latent heat at 134 C only: 9.49 kg
+load alone 3420 kJ = 17 % of the metal and load

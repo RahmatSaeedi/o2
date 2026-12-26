@@ -1,0 +1,14 @@
+P_sat(134) = 304.20 kPa; P_sat(132) = 286.82; P_sat(121.1) = 205.69
+air fraction for 1 K: 0.0289, for 2 K: 0.0571
+air fraction   steam kPa   T (C)   depression (K)   lethal rate ratio
+   0.000        304.2    134.00       0.00           1.00
+   0.010        301.2    133.66       0.34           0.92
+   0.033        294.2    132.86       1.14           0.77
+   0.050        289.0    132.25       1.75           0.67
+   0.100        273.8    130.43       3.57           0.44
+   0.200        243.4    126.53       7.47           0.18
+   0.300        212.9    122.20      11.80           0.07
+   0.500        152.1    111.77      22.23           0.01
+slope d ln P/dT = 0.02826 1/K; so 1 % air lowers T by 0.354 K
+hfg 2162.0 kJ/kg, vg 0.5979 m3/kg, ideal-gas vg 0.6177
+air at 20 C, total 304 kPa: steam share at most 0.0077

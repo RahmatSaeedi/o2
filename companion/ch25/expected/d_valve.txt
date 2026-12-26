@@ -1,0 +1,35 @@
+n of the isentrope from 800 kPa, dry steam: 1.1409; critical ratio 0.5762
+  at 730 kPa: G steam tables 1062.7, power law 1062.8, Napier 1064.9 kg/(m2 s)
+  constant G/P1: 1.4522 kg/(s m2 kPa)
+speed in the throat 451 m/s; limit sqrt(B) 438 m/s
+peak, 800 at the generator: before the valve 729.7, 400/p 0.548, critical
+    0.577, G 1077, area 46.1 mm2, diameter 7.66 mm
+peak, 650 at the generator: before the valve 562.2, 400/p 0.711, critical
+    0.577, G 796, area 62.4 mm2, diameter 8.91 mm
+  wet steam 0.97 at 730 kPa: v = 0.97 vg = 0.2544 m3/kg, n 1.1382, power law
+    G 1078
+  wet steam 0.97 at 562 kPa: v = 0.97 vg = 0.3255 m3/kg, n 1.1387, power law
+    G 796
+chosen opening 9.5 mm, area 70.9 mm2; fully open passes 220 kg/h at 730 kPa,
+    241 at 800
+needed pressure for 143 kg/h: open valve passes 142 at 520, 139 at 515 kPa
+safety valve after it: 270 kg/h from 900 kPa; 360 kPa absolute = 269 gauge in
+    Herat, 278 in Kabul; 400 kPa absolute = 309.2 kPa gauge in Herat, 318.4
+    in Kabul; chamber design 300 kPa gauge
+  dryness before 0.950 -> after 0.9641; expanded to 90.75 kPa: superheat 0.0 C
+  dryness before 0.960 -> after 0.9738; expanded to 90.75 kPa: superheat 5.6 C
+  dryness before 0.970 -> after 0.9834; expanded to 90.75 kPa: superheat 15.7
+    C
+  dryness before 0.980 -> after 0.9931; expanded to 90.75 kPa: superheat 25.9
+    C
+  dryness before 0.985 -> after 0.9979; expanded to 90.75 kPa: superheat 31.1
+    C
+  dryness before 0.990 -> after superheat 2.5 C; expanded to 90.75 kPa:
+    superheat 36.3 C
+  dryness before 1.000 -> after superheat 11.6 C; expanded to 90.75 kPa:
+    superheat 46.6 C
+window before the valve: 0.9561 (gives 0.97 after) to 0.9872 (gives dry steam)
+  25 C of superheat at 90.75 kPa: hg 2670.7, cp 2.029, h 2721.4: dryness
+    before the valve at most 0.9791
+  cp just above saturation at 400 kPa 2.29 kJ/(kg K)
+  729.7 kPa: hf 704.5 hfg 2060.0; 400 kPa: hf 604.7 hfg 2133.3 hg 2738.1

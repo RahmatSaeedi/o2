@@ -1,0 +1,31 @@
+usable minutes of one machine 765.0
+longest occupied time, 4 duty 56.67 min, 5 duty 70.83; no margin 66.67
+steam for the load 2.601 kg, hfg 2162.0
+jacket steam in 70 min 1.915 kg
+cycles a year 13741, steam 0.075011 USD/kg, worth 9.8181
+as printed on the sheets
+ A 54 min 8.60 kg n=5 buy 310000 out 0 first 310000
+    cycle 0.6451 0.1900 0.1175 sum 0.9526 year 25589 total 561239
+ B 56 min 12.40 kg n=5 buy 370000 out 0 first 370000
+    cycle 0.9301 0.1900 0.1250 sum 1.2451 year 29109 total 655796
+ C 55 min 13.60 kg n=5 buy 340000 out 0 first 340000
+    cycle 1.0201 0.2200 0.0950 sum 1.3351 year 32846 total 662485
+on one basis
+ A 70.0 min 13.12 kg n=6 buy 372000 out 35000 first 407000
+    cycle 0.9838 0.1900 0.1175 sum 1.2913 year 32743 total 728474
+ B 56 min 12.40 kg n=5 buy 370000 out 0 first 370000
+    cycle 0.9301 0.1900 0.1250 sum 1.2451 year 29109 total 655796
+ C 55 min 13.60 kg n=5 buy 340000 out 11000 first 351000
+    cycle 1.0201 0.2200 0.0950 sum 1.3351 year 32846 total 673485
+B against C: worth factor 5.085, years 6.78
+USD for 1 kg more steam per cycle: 10120
+schedule 56 min, 4 machines: last load out 23.92 h, queue 37.5 units, 54
+      loads
+schedule 70 min, 4 machines: last load out 25.32 h, queue 81.6 units, 54
+      loads
+schedule 70 min, 5 machines: last load out 24.15 h, queue 37.5 units, 54
+      loads
+score A 79.74 C 91.20 B 90.92
+score A 69.28 C 79.06 B 79.41 Z 76.00
+left out of sheet A: 0.833 kWh, 70 L a cycle; present worth 15964
+guarantee B against the project estimate 12.817: 0.967

@@ -1,0 +1,14 @@
+example 1: 500 kPa abs, dryness 0.97, throttled to 200 kPa abs
+  500: hf 640.19 hfg 2107.92;  200: t 120.21 hf 504.68 hfg 2201.56
+  h1 2684.87  chi2 by hand 0.9903  program 0.9903 wet 120.21 C
+example 2: S 300, c_f 30, c_b 400
+  x 0.08108  B 24.32  in 9730  out 9730
+example 3: peak-day factor 1.4
+  hand: units 411.1, loads 60.46 -> 61, machines 4.47 -> 5
+  program: units 411.1, loads 61, machines 5
+exercise 1: 300.75 kPa abs, 133.61 C; 210 taken as absolute 121.76 C
+exercise 2: liquid: at t = 110.0 C water is not liquid at p = 101.325 kPa 
+exercise 4: 0.395; share for 5 percent: 0.00103
+exercise 5: tau 8.29 d, 95 percent after 24.5 d
+  follow gives 475.0 mg/L
+exercise 6: with droplets 410 mg/L; five machines can do 68.3 loads

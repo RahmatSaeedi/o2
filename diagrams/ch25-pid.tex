@@ -1,0 +1,38 @@
+% Chapter 25, lesson h: P&ID of the main and one branch.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, cond/.style={draw=c1, line width=1.1pt, dash pattern=on 5pt off 1.5pt},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=9mm, inner sep=0pt}, lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3mm,#2-1.9mm)--(#1+3mm,#2+1.9mm)--(#1+3mm,#2-1.9mm)--(#1-3mm,#2+1.9mm)--cycle;}
+\newcommand{\Chk}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3mm,#2-1.9mm) rectangle (#1+3mm,#2+1.9mm); \draw[cInk, line width=0.7pt] (#1+3mm,#2-1.9mm)--(#1-3mm,#2+1.9mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.4mm,#2-2.4mm) rectangle (#1+2.4mm,#2+2.4mm);
+  \fill[cInk] (#1-2.4mm,#2-2.4mm)--(#1+2.4mm,#2-2.4mm)--(#1+2.4mm,#2+2.4mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \y/\n in {0/۱,14/۲,28/۳} {\node[blkB, minimum width=20mm, minimum height=9mm] at (146mm,\y mm) {مولد \n}; \draw[pipe] (136mm,\y mm)--(110mm,\y mm);}
+  \Chk{128mm}{0mm}\Vh{118mm}{0mm} \Chk{128mm}{14mm}\Vh{118mm}{14mm} \Chk{128mm}{28mm}\Vh{118mm}{28mm}
+  \draw[pipe, line width=2.4pt] (110mm,-3mm)--(110mm,31mm); \draw[cond] (110mm,-3mm)--(110mm,-10mm); \Trap{110mm}{-12mm}
+  \draw[pipe] (110mm,22mm)--(6mm,22mm); \node[lab, anchor=south] at (74mm,22.5mm) {\T{ST-251}};
+  \draw[cInk, line width=0.6pt] (98mm,22mm)--(98mm,29mm); \In{98mm}{33.5mm}{PT\\251}
+  \Vh{104mm}{22mm} \draw[pipe, line width=0.9pt] (108.3mm,22mm)--(108.3mm,15.5mm)--(100mm,15.5mm)--(100mm,22mm); \Vh{104mm}{15.5mm} \node[lab, anchor=north] at (100mm,12.8mm) {شیر اصلی و\\شیر گرم کردن};
+  \draw[cInk, line width=0.6pt] (12mm,22mm)--(12mm,29mm); \In{12mm}{33.5mm}{PT\\252}
+  \draw[cInk, line width=0.6pt] (24mm,22mm)--(24mm,29mm); \node[lab, draw=cInk, inner sep=2pt] at (24mm,31mm) {هواگیر};
+  \draw[cond] (6mm,22mm)--(6mm,10mm); \Trap{6mm}{8mm}
+  % branch
+  \draw[pipe] (88mm,22mm)--(88mm,-24mm)--(8mm,-24mm); \node[lab, anchor=west] at (89mm,-6mm) {\T{ST-261}};
+  \Vh{80mm}{-24mm} \node[lab] at (80mm,-29.5mm) {شیر\\جداکننده};
+  \draw[cInk, line width=0.7pt, fill=white] (62mm,-28mm) rectangle (68mm,-19mm); \node[lab] at (65mm,-14mm) {جداکننده\\قطره}; \draw[cond] (65mm,-28mm)--(65mm,-33mm); \Trap{65mm}{-35.4mm}
+  \draw[cInk, line width=0.7pt, fill=white] (56mm,-24mm)--(53mm,-26mm)--(50mm,-24mm)--(53mm,-22mm)--cycle; \node[lab] at (53mm,-29.5mm) {صافی};
+  \Vh{42mm}{-24mm} \draw[cInk, line width=0.7pt] (42mm,-24mm)--(42mm,-19mm) (39mm,-19mm) arc (180:0:3mm)--cycle; \node[lab] at (40.5mm,-11.5mm) {شیر\\کاهنده};
+  \draw[cInk, line width=0.6pt] (58.8mm,-24mm)--(58.8mm,-5mm); \In{58.8mm}{-1mm}{PI\\261}
+  \draw[cInk, line width=0.6pt] (48.4mm,-24mm)--(48.4mm,-33mm); \node[inst, minimum size=5mm] at (48.4mm,-35.5mm) {\babelsublr{\scriptsize S}};
+  \draw[pipe, line width=1pt] (34mm,-24mm)--(34mm,-38mm)--(0,-38mm)--(0,-31mm); \node[lab, anchor=north] at (12mm,-38.5mm) {\T{ST-281}\,، ژاکت};
+  \Vh{12.5mm}{-24mm}
+  \draw[pipe] (29mm,-24mm)--(29mm,-15mm); \draw[cInk, line width=0.7pt, fill=white] (29mm,-15mm)--(27mm,-11mm)--(31mm,-11mm)--cycle; \draw[pipe] (29mm,-11mm)--(29mm,-3mm); \node[lab, anchor=south] at (29mm,-3mm) {شیر اطمینان\\به بیرون};
+  \draw[cInk, line width=0.6pt] (19mm,-24mm)--(19mm,-16mm); \In{19mm}{-12mm}{PI\\271}
+  \node[blkA, minimum width=16mm, minimum height=14mm] at (0,-24mm) {استریل‌کننده\\۱};
+  \node[lab, anchor=south] at (24mm,-30mm) {\T{ST-271}};
+  \draw[boundary] (45.4mm,-46mm)--(45.4mm,8mm); \node[note, anchor=east] at (44mm,-43mm) {ناحیه کم‌فشار}; \node[note, anchor=west] at (49mm,-43mm) {ناحیه پرفشار};
+\end{tikzpicture}}
+\end{document}

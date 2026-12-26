@@ -1,0 +1,43 @@
+% Chapter 21, pressure and open valves in one cycle.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.3pt}, water/.style={draw=c1, line width=1.2pt},
+  vac/.style={draw=c4, line width=1.3pt}, air/.style={draw=c3, line width=1.3pt},
+  sig/.style={draw=cInkB, line width=0.6pt, densely dashed}, tap/.style={draw=cInk, line width=0.6pt},
+  lab/.style={font=\footnotesize, text=cInk, align=center},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=9.5mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm+3.2mm) arc (180:0:2mm) -- cycle;}
+\newcommand{\Vv}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm-3mm)--(#1mm+2mm,#2mm+3mm)--(#1mm-2mm,#2mm+3mm)--(#1mm+2mm,#2mm-3mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm+3.2mm,#2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm+3.2mm,#2mm+2mm) arc (90:-90:2mm) -- cycle;}
+\newcommand{\Mh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.4mm) (#1mm-1.8mm,#2mm+3.4mm)--(#1mm+1.8mm,#2mm+3.4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.6mm) rectangle (#1mm+2.6mm,#2mm+2.6mm);
+  \fill[cInk] (#1mm-2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm+2.6mm)--cycle;}
+\newcommand{\Chk}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.2mm) rectangle (#1mm+2.6mm,#2mm+2.2mm);
+  \draw[cInk, line width=0.7pt, -{Stealth[length=1.6mm]}] (#1mm+2.6mm,#2mm+2.2mm)--(#1mm-2.6mm,#2mm-2.2mm);}
+\newcommand{\Pump}[2]{\draw[cInk, line width=0.7pt, fill=cFill] (#1mm,#2mm) circle (5mm); \draw[cInk, line width=0.7pt] (#1mm+0mm,#2mm+5mm)--(#1mm-5mm,#2mm)--(#1mm+0mm,#2mm-5mm);}
+\newcommand{\Tun}[2]{\draw[cInk, line width=0.8pt] (#1mm-9mm,#2mm+5mm)--(#1mm-3mm,#2mm-3mm)--(#1mm-3mm,#2mm-7mm) (#1mm+9mm,#2mm+5mm)--(#1mm+3mm,#2mm-3mm)--(#1mm+3mm,#2mm-7mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=2.75mm, y=0.13mm]
+    \foreach \p in {0,100,200,300} {\draw[cGridline] (0,\p)--(46,\p); \node[lab, anchor=east, text=cMuted] at (-0.4,\p) {\babelsublr{$\p$}};}
+    \draw[sLimit] (0,90.75)--(46,90.75); \node[lab, anchor=south] at (34,92) {فشار جو در هرات};
+    \draw[sInk] (0,90.75) .. controls (0.6,35) and (1.4,14) .. (2.5,10) -- (4,150) .. controls (4.3,40) and (5.4,14) .. (6.5,10) -- (8,150)
+      .. controls (8.3,40) and (9.4,14) .. (10.5,10) -- (12,150) -- (17,304) -- (21,304) .. controls (21.4,60) and (22.6,16) .. (24,10) -- (44,10) -- (46,90.75);
+    \node[rotate=90, lab] at (-4.6,150) {فشار مطلق ($\mathrm{kPa}$)};
+  \end{scope}
+  \begin{scope}[x=2.75mm, y=1mm, shift={(0,-10mm)}]
+    \newcommand{\Row}[2]{\draw[cGridline] (0,#1)--(46,#1); \node[lab, anchor=west] at (46.6,#1) {#2};}
+    \Row{0}{۱: بخار} \Row{-7}{۲: به چگالنده و پمپ} \Row{-14}{۳: تخلیه مستقیم} \Row{-21}{۴: تله بخار} \Row{-28}{۵: هوای فیلترشده}
+    \foreach \a/\b in {2.5/4,6.5/8,10.5/12,12/21} \fill[c2!80] (\a,-1.6) rectangle (\b,1.6);
+    \foreach \a/\b in {3.37/4,7.37/8,11.37/21} \fill[c1!70] (\a,-22.6) rectangle (\b,-19.4);
+    \foreach \a/\b in {0/2.5,4.25/6.5,8.25/10.5,21.4/44} \fill[c4!70] (\a,-8.6) rectangle (\b,-5.4);
+    \foreach \a/\b in {4/4.25,8/8.25,21/21.4} \fill[c5!85] (\a,-15.6) rectangle (\b,-12.4);
+    \fill[c3!80] (44,-29.6) rectangle (46,-26.4);
+    \foreach \t in {0,10,20,30,40} \node[lab, text=cMuted] at (\t,-34) {\babelsublr{$\t$}};
+    \node[lab] at (23,-40) {زمان از بسته شدن در (دقیقه)};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

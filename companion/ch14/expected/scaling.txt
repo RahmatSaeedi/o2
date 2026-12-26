@@ -1,0 +1,54 @@
+T (C)  silica solubility (mg/L)
+  5     77.7
+ 10     86.5
+ 15     95.9
+ 20    106.0
+ 25    116.7
+ 30    128.1
+
+Y     T   beta last  bulk SiO2  wall SiO2  solubility  ratio
+0.75   15   1.0735      80.0      85.9      95.9     0.895
+0.75   25   1.0614      80.0      84.9     116.7     0.728
+0.85   15   1.1062     133.3     147.5      95.9     1.538
+0.85   25   1.0776     133.3     143.7     116.7     1.232
+feed silica 20, 15 C, limit 95.9 (equation): Y max 0.7745, beta 1.0816,
+    concentrate 3.49
+feed silica 20, 25 C, limit 116.7 (equation): Y max 0.8156, beta 1.0756,
+    concentrate 2.71
+feed silica 20, 15 C, limit 106.0 (chart): Y max 0.7946, beta 1.0885,
+    concentrate 3.10
+feed silica 22, 15 C, limit 95.9 (equation): Y max 0.7535, beta 1.0747,
+    concentrate 3.93
+feed silica 25, 15 C, limit 95.9 (equation): Y max 0.7224, beta 1.0651,
+    concentrate 4.61
+feed silica 20, 5 C, limit 77.7 (equation): Y max 0.7237, beta 1.0739,
+    concentrate 4.58
+
+film model in the last element, silica 20 mg/L
+D of NaCl, 15 C: Y max 0.7558, beta 1.171, concentrate 3.88; wall at 0.70:
+    75.7, 0.75: 93.4, 0.85: 164.2
+D of NaCl, 25 C: Y max 0.8097, beta 1.110, concentrate 2.82; wall at 0.70:
+    71.8, 0.75: 87.5, 0.85: 148.1
+D of silica, 15 C: Y max 0.7451, beta 1.222, concentrate 4.11; wall at 0.70:
+    78.8, 0.75: 98.2, 0.85: 175.6
+D of silica, 25 C: Y max 0.8034, beta 1.147, concentrate 2.94; wall at 0.70:
+    73.5, 0.75: 90.1, 0.85: 153.2
+film (silica) and chart solubility 106, 15 C: Y max 0.7657
+70 %: feed 17.14, extra raw water 1.14 m3/h; solubility needed at 85 %: 144,
+    reached at 36.4 C
+flow limit, permeate 12 and concentrate 3.0 m3/h: Y = 0.800
+
+hard water: Ca 1.996, SO4 1.999, HCO3 3.999 mmol/L; log Ksp gypsum -4.549
+log Ksp calcite -8.448; log K2 -10.329
+CF  1.00: g1 0.894 g2 0.640  gypsum ratio 0.058  pH 7.60 (feed: activity)
+    SI calcite +0.38
+CF  2.00: g1 0.862 g2 0.552  gypsum ratio 0.172  pH 7.90 (feed: activity)
+    SI calcite +1.20
+CF  4.00: g1 0.824 g2 0.461  gypsum ratio 0.479  pH 8.20 (feed: activity)
+    SI calcite +2.01
+CF  5.00: g1 0.811 g2 0.433  gypsum ratio 0.660  pH 8.30 (feed: activity)
+    SI calcite +2.26
+CF  6.67: g1 0.794 g2 0.398  gypsum ratio 0.994  pH 8.42 (feed: activity)
+    SI calcite +2.59
+3 log CF at 4: 1.806; softened to Ca 2 mg/L: change -1.60
+SI feed +0.38; plain estimate at 4: +2.19; softened at 4: +0.58

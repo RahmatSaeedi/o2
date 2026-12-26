@@ -1,0 +1,33 @@
+% Chapter 2: the six parts of a calculation sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, every node/.append style={align=right}]
+  \draw[cInkB, line width=0.8pt, rounded corners=2pt] (0,0) rectangle (140mm,90mm);
+  \draw[cRule] (0,79mm)--(140mm,79mm) (70mm,79mm)--(70mm,0) (0,33mm)--(140mm,33mm);
+  \node[anchor=base east, inner sep=0pt] at (138mm,83.0mm) {\textbf{۱. پرسش و مبنا.} دبی بخار مولد کارگاه، حالت پایا؛ آیا به $15\ \mathrm{kg/h}$ می‌رسد؟ نسخه ۱};
+  \node[anchor=base east, inner sep=0pt] at (138mm,73.0mm) {\textbf{۲. ورودی‌ها} (نماد، مقدار، $u$، منبع)};
+  \node[anchor=base east, inner sep=0pt] at (138mm,67.4mm) {$\mathcal P_0$: $12.0$؛ $0.21\ \mathrm{kW}$؛ برگه مشخصات};
+  \node[anchor=base east, inner sep=0pt] at (138mm,61.8mm) {$V_0$: $400\ \mathrm V$؛ برگه مشخصات};
+  \node[anchor=base east, inner sep=0pt] at (138mm,56.2mm) {$V$: $390$؛ $3\ \mathrm V$؛ پنج خواندن};
+  \node[anchor=base east, inner sep=0pt] at (138mm,50.6mm) {$\dot Q_{\text{هدر}}$: $0.47$؛ $0.05\ \mathrm{kW}$؛ آزمایش};
+  \node[anchor=base east, inner sep=0pt] at (138mm,45.0mm) {$h_{\text{بخار}}$: $2723.4$؛ $1.0\ \mathrm{kJ/kg}$؛ جدول};
+  \node[anchor=base east, inner sep=0pt] at (138mm,39.4mm) {$h_{\text{آب تغذیه}}$: $63.0$؛ $8.4\ \mathrm{kJ/kg}$؛ جدول};
+  \node[anchor=base east, inner sep=0pt] at (68mm,73.0mm) {\textbf{۴. رابطه‌ها}};
+  \node[anchor=base east, inner sep=0pt] at (68mm,67.4mm) {$\mathcal P=\mathcal P_0\,(V/V_0)^2=11.41\ \mathrm{kW}$};
+  \node[anchor=base east, inner sep=0pt] at (68mm,61.8mm) {$\Delta h=h_{\text{بخار}}-h_{\text{آب تغذیه}}=2660.4\ \mathrm{kJ/kg}$};
+  \node[anchor=base east, inner sep=0pt] at (68mm,56.2mm) {$\dot m=3600\,(\mathcal P-\dot Q_{\text{هدر}})/\Delta h$};
+  \node[anchor=base east, inner sep=0pt] at (68mm,50.0mm) {\textbf{۵. پاسخ و سناریوها}};
+  \node[anchor=base east, inner sep=0pt] at (68mm,44.4mm) {پاسخ: $14.8\pm0.7\ \mathrm{kg/h}$};
+  \node[anchor=base east, inner sep=0pt] at (68mm,38.8mm) {ولتاژ $380$: $14.0\pm0.7$؛ مولد $15\ \mathrm{kW}$: $18.7\pm0.9$};
+  \node[anchor=base east, inner sep=0pt] at (138mm,27.0mm) {\textbf{۳. فرض‌ها}، با اثر احتمالی};
+  \node[anchor=base east, inner sep=0pt] at (138mm,21.4mm) {ولتاژ زیر بار خوانده شده؛ وگرنه دبی کمتر است.};
+  \node[anchor=base east, inner sep=0pt] at (138mm,15.8mm) {بخار خشک است؛ وگرنه بخار خشک کمتر است.};
+  \node[anchor=base east, inner sep=0pt] at (138mm,10.2mm) {مقاومت گرم‌کن ثابت است؛ اثر آن کوچک است.};
+  \node[anchor=base east, inner sep=0pt] at (138mm,4.6mm) {مقدار آب درون مولد ثابت است.};
+  \node[anchor=base east, inner sep=0pt] at (68mm,27.0mm) {\textbf{۶. وارسی‌ها}، با نام و تاریخ وارسی‌کننده};
+  \node[anchor=base east, inner sep=0pt] at (68mm,21.4mm) {یکا: $(\mathrm{kJ/s})\,(\mathrm{s/h})/(\mathrm{kJ/kg})=\mathrm{kg/h}$};
+  \node[anchor=base east, inner sep=0pt] at (68mm,15.8mm) {مرتبه بزرگی: $13$};
+  \node[anchor=base east, inner sep=0pt] at (68mm,10.2mm) {حالت حدی: $19.1$، برابر برگه مشخصات};
+  \node[anchor=base east, inner sep=0pt] at (68mm,4.6mm) {راه دیگر: وزن کردن آب تغذیه};
+\end{tikzpicture}}
+\end{document}

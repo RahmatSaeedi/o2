@@ -1,0 +1,16 @@
+% Chapter 11, lesson e: temperature across the pack 15 s into the exposure.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=110, ymin=120, ymax=136,
+      xtick={0,25,50,75,100}, ytick={120,124,128,132,134},
+      xlabel={فاصله از مرکز بسته (میلی‌متر)}, ylabel={دما (درجه سلسیوس)}]
+    \addplot[sLimit] coordinates {(0,132) (110,132)};
+    \addplot[s1] table[col sep=comma, x=r, y=t4] {data/ch11-pack.csv};
+    \addplot[s2] table[col sep=comma, x=r, y=t3] {data/ch11-pack.csv};
+    \node[anchor=south west] at (axis cs:2,134.0) {چهار تپ};
+    \node[anchor=west] at (axis cs:32,126.5) {سه تپ};
+    \node[anchor=north east] at (axis cs:110,131.8) {حد: ۲ درجه کمتر از محفظه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

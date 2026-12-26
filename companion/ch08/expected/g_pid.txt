@@ -1,0 +1,19 @@
+k' = 0.1139 C/s, theta = 30 s, Kc = 0.1464 1/C, tau_I = 240 s
+limit gain pi/(2 k' theta) = 0.4599 1/C, period 4 theta = 120 s
+P alone: rest error 1.34 C;  bound without loss 1.37 C
+PID, series: Kc 0.4392, tau_I 80, tau_D 30; parallel: 0.6039 110 21.8
+P    dip 1.56, rise 0.22 C; at 1800 s error 1.34 C; noise 0.05 C gives w +-0.8
+    %
+PI   dip 1.45, rise 1.45 C; at 1800 s error 0.00 C; noise 0.05 C gives w +-0.8
+    %
+PID  dip 0.48, rise 0.48 C; at 1800 s error 0.00 C; noise 0.05 C gives w
+    +-22.7 %
+PI + known load x 1.0: dip 0.36, rise 0.36 C
+  estimate from heater lag alone: 0.46 C
+PI + known load x 0.7: dip 0.59, rise 0.59 C
+PI + known load x 1.3: dip 0.51, rise 0.51 C
+PI + load, valve shuts early: dip 0.59, rise 0.75 C (open 140 s)
+PID limit gain with delay 10 s: 1.38 1/C; slope not filtered: w +-38 %
+  linear estimate, not filtered: 93 %
+start from 100 C, sum held: highest 134.14 C
+start from 100 C, sum runs on: highest 155.81 C

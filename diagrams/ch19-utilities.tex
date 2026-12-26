@@ -1,0 +1,21 @@
+% Chapter 19, lesson h: four utilities of one cycle on one time axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \pgfplotsset{strip/.style={bookplot, width=140mm, height=36mm, xmin=0, xmax=56, xtick={0,10,22,27,31,34,54,56}, xticklabels={}, ymin=0,
+     ylabel style={align=center, font=\footnotesize}}}
+  \begin{axis}[strip, name=a, ymax=160, ytick={0,70,143}, ylabel={بخار\\($\mathrm{kg/h}$)}]
+    \addplot[s2, solid, fill=c2!18] table[col sep=comma, x=t, y=q] {data/ch19-flow.csv} \closedcycle;
+  \end{axis}
+  \begin{axis}[strip, name=b, at={(a.below south west)}, anchor=above north west, yshift=-1mm, ymax=26, ytick={0,5,14,22}, ylabel={آب نرم\\($\mathrm{L/min}$)}]
+    \addplot[s1, fill=c1!18] table[col sep=comma, x=t, y=q] {data/ch19-water.csv} \closedcycle;
+  \end{axis}
+  \begin{axis}[strip, name=c, at={(b.below south west)}, anchor=above north west, yshift=-1mm, ymax=26, ytick={0,5,14,23}, ylabel={فاضلاب\\($\mathrm{L/min}$)}]
+    \addplot[s3, solid, fill=c3!18] table[col sep=comma, x=t, y=q] {data/ch19-drain.csv} \closedcycle;
+  \end{axis}
+  \begin{axis}[strip, name=d, at={(c.below south west)}, anchor=above north west, yshift=-1mm, ymax=4, ytick={0.5,3.5}, ylabel={برق (پمپ خلأ)\\($\mathrm{kW}$)},
+      xticklabels={0,10,22,27,31,34,54,56}, xlabel={زمان از آغاز بارگیری (دقیقه)}, x tick label style={font=\footnotesize}]
+    \addplot[s4, solid, fill=c4!18] table[col sep=comma, x=t, y=q] {data/ch19-power.csv} \closedcycle;
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

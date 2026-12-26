@@ -1,0 +1,10 @@
+set volume 56.95 m3, real 45.56 m3, bad share 0.20, bad volume 11.39 m3
+one run lasts 29.0 h on the design day
+index at hardness 5: -0.03
+index at hardness 27: 0.70
+index at hardness 100: 1.27
+index at hardness 268: 1.70
+1 random samples find it with chance 0.200
+5 random samples find it with chance 0.672
+10 random samples find it with chance 0.893
+14 random samples find it with chance 0.956

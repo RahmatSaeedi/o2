@@ -1,0 +1,22 @@
+% Chapter 41: control chart with a shift
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=74mm, xmin=0, xmax=61, ymin=134.90, ymax=135.50,
+      xtick={0,10,20,30,40,50,60}, ytick={134.9,135.0,135.1,135.2,135.3,135.4,135.5},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1},
+      xlabel={شماره چرخه}, ylabel={کمترین دمای حسگر دستگاه (درجه سلسیوس)}]
+    \draw[sLimit] (axis cs:0,135.43)--(axis cs:60,135.43);
+    \draw[cInkB, line width=0.6pt] (axis cs:0,135.25)--(axis cs:60,135.25);
+    \draw[sLimit] (axis cs:0,135.07)--(axis cs:60,135.07);
+    \draw[s5, solid] (axis cs:0,135.022)--(axis cs:60,135.022);
+    \addplot[color=c1, line width=0.7pt, mark=*, mark size=1.2pt] table[col sep=comma, x=i, y=t] {data/ch41-chart.csv};
+    \draw[cInkB, densely dotted, line width=0.8pt] (axis cs:30.5,134.92)--(axis cs:30.5,135.48);
+    \node[anchor=west] at (axis cs:31,135.465) {جابه‌جایی میانگین از این‌جا};
+    \node[anchor=west] at (axis cs:60.3,135.43) {حد بالا};
+    \node[anchor=west] at (axis cs:60.3,135.25) {میانگین};
+    \node[anchor=west] at (axis cs:60.3,135.08) {حد پایین};
+    \node[anchor=west] at (axis cs:60.3,135.00) {حد پذیرش: $135.02$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

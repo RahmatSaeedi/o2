@@ -1,0 +1,26 @@
+cover: least 5.62 h at 14 h, most 13.89 h at 18 h, mean 9.51
+  by hour 12.3 11.3 10.3 9.4 8.4 7.5 6.7 6.4 6.2 6.0 6.0 5.9 5.7 5.7 5.6 5.8
+    13.1 13.9 13.9 13.8 13.7 13.7 13.6 13.2
+  dialysis alone: least 8.19; one tank only: least 2.09; double tank: least
+    12.72
+  at 14 h: level 7.514 m3; draws 1.483 1.198 1.410 1.371 1.294 1.220
+P(repair > cover) mean of the day: pretreatment 8 h 0.332; 24 h 0.679; 12 h
+    0.471
+  at the least cover: 0.495; left of one 8 h repair 3.96 h
+dialysis, hours a year by cause     without tank   with tank
+  pretreatment                      11.66        3.87
+  first_pass                         4.88        3.17
+  second_pass                        3.97        3.97
+  power                              0.88        0.88
+  sum                               21.39       11.89
+between 6 and 21 h (dialysis draws water): 7.58 of 11.89 h/a; without tank
+    13.37
+  shares 0.657 (8 h) 0.644 (12 h) 0.633 (24 h)
+  first pass: independent 0.34, common 2.83
+  one tank: least cover at 17 h, level 2.772 m3
+simulation, 150 million hours: dry tank 7.14 h/a against 7.04
+  first_pass group down 4.95 h/a against 4.88
+  pretreatment group down 11.45 h/a against 11.66
+  fewer than four sterilizers 26.48 h/a against 25.91
+softened water that bypasses the tank: 22.82 m3/d, 1.43 m3/h in 16 h, for 8 h
+    11.4 m3

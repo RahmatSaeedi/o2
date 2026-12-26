@@ -1,0 +1,6 @@
+pair of trains, own failures only: hours a year with both down
+check every   formula   simulation
+day            1.01       0.97   hidden share 0.0048
+week           2.22       2.03   hidden share 0.0329
+30 days        6.86       5.70   hidden share 0.1311
+no hidden failure: 0.807

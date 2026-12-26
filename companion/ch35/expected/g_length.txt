@@ -1,0 +1,7 @@
+shrinkage 1.5: 1357.0 mm between raw faces, 3.50 mm to machine per face
+shrinkage 3.0: 1354.0 mm between raw faces, 2.00 mm to machine per face
+shrinkage 3.6: 1.40 mm to machine per face
+finished ring thickness 58.5 to 62.0 mm
+floor behind N2: 2.35 mm, 14 mL; neck 8 mm proud: 0.57 L
+slope 1:100 over 800 mm 8 mm
+loading-side support 14.75 kN

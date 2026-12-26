@@ -1,0 +1,21 @@
+% Chapter 20: plan of the machine wall (not to scale)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt] (0,0) rectangle (132mm,64mm);
+  \fill[c3!7] (0,42mm) rectangle (132mm,64mm);
+  \fill[c1!7] (0,0) rectangle (132mm,22mm);
+  \fill[cFill] (0,22mm) rectangle (132mm,42mm);
+  \draw[cInkB, line width=1.6pt] (0,22mm)--(132mm,22mm) (0,42mm)--(132mm,42mm);
+  \foreach \i in {1,...,5} {\draw[fill=white, draw=cInk, line width=0.8pt, rounded corners=1.5pt] ({(\i-1)*18mm+6.5mm},19.5mm) rectangle ++(11mm,25mm);
+     \node at ({(\i-1)*18mm+12mm},32mm) {$\i$};
+     \draw[flow] ({(\i-1)*18mm+12mm},12mm)--++(0,6mm); \draw[flow] ({(\i-1)*18mm+12mm},46mm)--++(0,6mm);}
+  \foreach \i in {6,7} {\draw[draw=cInkB, dashed, line width=0.8pt, rounded corners=1.5pt] ({(\i-1)*18mm+6.5mm},19.5mm) rectangle ++(11mm,25mm);
+     \node[text=cInkB] at ({(\i-1)*18mm+12mm},32mm) {$\i$};}
+  \node[anchor=center, text=cInk] at (66mm,5mm) {اتاق بارگیری (بسته‌های تمیز، هنوز نااستریل)؛ فضای آزاد جلوی دستگاه: $3.0\ \mathrm{m}$};
+  \node[anchor=center, text=cInk] at (66mm,58.5mm) {اتاق تخلیه و خنک شدن (بسته‌های استریل)};
+  \node[note, anchor=west] at (134mm,32mm) {فضای سرویس:\\بخار، خلأ، زهکش};
+  \draw[dimline] (17.5mm,26mm)--(24.5mm,26mm) node[midway, above, font=\footnotesize] {$1\,\mathrm{m}$};
+  \draw[dimline] (0,-5mm)--(132mm,-5mm) node[midway, below, font=\footnotesize] {$16.1\ \mathrm{m}$ با هفت جایگاه};
+\end{tikzpicture}}
+\end{document}

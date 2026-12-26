@@ -1,0 +1,48 @@
+availability of one machine 0.98425
+  4 of 4 work 0.9385; 4 of 5 0.9976; 4 of 6 0.99992; chapter 33 with common 
+      cause 0.9970
+  one machine out for service 11.4 % of the days (8 days a machine in a 
+      working year of 350): 4 work 0.9908
+
+input: value, machines needed, last out, largest queue | the same
+fill                        0.95  3.54 23:55   20.4  |  0.50  6.72 30:16  
+      137.4
+units_per_case              2.00  3.36 23:55   12.3  |  3.00  4.55 24:10   
+      73.4
+elective_cases_per_room     3.00  3.32 23:55   11.2  |  5.00  4.58 24:10   
+      76.1
+workload_growth_rate        0.01  3.58 23:55   20.2  |  0.03  4.36 23:55   
+      61.3
+occupied                   46.00  3.25 23:45    9.9  | 66.00  4.66 24:27   
+      70.1
+efficiency                  0.95  3.54 23:55   37.5  |  0.75  4.48 23:55   
+      37.5
+emergency_reserve_fraction  0.00  3.59 23:55   20.5  |  0.20  4.31 23:55   
+      58.4
+peak_day_factor             1.15  3.64 23:55   22.6  |  1.35  4.27 23:55   
+      55.7
+
+years until 4 (5) machines are just enough: 10.6 21.9
+
+steam of one cycle against filling (units: kg, kg/unit)
+   1.0:  10.95  10.95
+   2.0:  11.21   5.61
+   4.0:  11.75   2.94
+   6.8:  12.50   1.84
+   8.0:  12.82   1.60
+
+places loads duty steam/unit steam/day volume m3 mean wait end with one less, 
+      starts/h, end with 14 min; peak without overlap
+   4    108  8     2.47     1066   0.532    31.6    23:55  9  33:54  108.9 + 8
+       x 1.31 = 119.3
+   8     54  4     1.60      692   0.957    35.8    26:01  5  23:55  141.4 + 4
+       x 1.64 = 148.0
+  12     36  3     1.31      568   1.382    20.6    26:01  4  23:55  174.0 + 3
+       x 1.97 = 179.9
+
+front of the machine wall: 5 machines 11.77 m, 6 machines 13.92 m
+carriages: waiting 6, in machines 4, cooling 4
+  every turnaround 65.9 min: 4 machines (11, 4, 3); 5 machines (6, 5, 4)
+machines needed with filling 0.50 / 0.75: 6.72 / 4.48; with 58 min between two
+       loads of a machine 4.09
+loading crew: 9.0 h of the day; busiest hour 50 min

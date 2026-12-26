@@ -1,0 +1,34 @@
+{
+  "fixed_electric_energy_per_day": {
+    "value": 185.6031,
+    "unit": "kWh/d",
+    "note": "electric energy of a day that does not depend on the units",
+    "tag": "computed",
+    "source": "companion/ch44/ch44_cost.py",
+    "retrieved": "2026-12-25"
+  },
+  "variable_electric_energy_per_unit": {
+    "value": 1.5705,
+    "unit": "kWh/unit",
+    "note": "electric energy that one more unit adds",
+    "tag": "computed",
+    "source": "companion/ch44/ch44_cost.py",
+    "retrieved": "2026-12-25"
+  },
+  "equal_yearly_cost": {
+    "value": 164647.0618,
+    "unit": "USD/a",
+    "note": "life-cycle cost as an equal yearly amount",
+    "tag": "computed",
+    "source": "companion/ch44/ch44_cost.py",
+    "retrieved": "2026-12-25"
+  },
+  "saving_shorter_exposure": {
+    "value": 39.6402,
+    "unit": "USD/a",
+    "note": "upper limit of the saving of 1 min less exposure",
+    "tag": "computed",
+    "source": "companion/ch44/ch44_cost.py",
+    "retrieved": "2026-12-25"
+  }
+}

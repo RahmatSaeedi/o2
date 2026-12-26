@@ -1,0 +1,7 @@
+pieces 10, cuts 9: 287 mm of 300
+with spares: 386 mm
+400 mm: pass 267 s, wait 267 s; 300 mm: 200 s, wait 334 s
+tensile 25 x 8: 104 kN -> 520 MPa; 94 kN -> 470
+least force for 485: 97.0 kN; 95 %: 461 MPa, 92.1 kN
+macro limits: 1/32 in = 0.79 mm, 10 % of 8 = 0.8 mm; bend opening 1/8 in = 3.2
+    mm

@@ -1,0 +1,20 @@
+id,what,value,unit,needs,evidence,maker,checker,due,state
+DEC-01,decision in the design basis: interval between two starts,10,min,,,ebrahim,niloufar,,approved
+CAL-23,steam demand of the design day (condition of the interval),10,min,DEC-01,,ebrahim,samyar,,approved
+REQ-05,steam for four sterilizers,10,min,DEC-01 CAL-23,CX-01,ebrahim,niloufar,,approved
+IF-05,interface: steam to sterilizer,10,min,REQ-05,CX-05,ebrahim,samyar,,approved
+CAL-32,lowest generator pressure (interval is an input),14,min,DEC-01,CX-01,samyar,ebrahim,,approved
+CTL-01,setting in the controller,14,min,REQ-05 CAL-32,CX-02,samyar,samyar,,approved
+IF-10,interface: start request and permit,,,CTL-01,CX-02,samyar,ebrahim,,approved
+CX-01,integrated test: allowed peak,14,min,REQ-05 CTL-01,,samyar,niloufar,,approved
+CX-02,integrated test: power returns,14,min,REQ-05 CTL-01,,samyar,niloufar,,approved
+CX-03,integrated test: one of three generators lost,,,CTL-01,,samyar,niloufar,,approved
+CX-04,integrated test: one generator left,,,CTL-01,,samyar,niloufar,,approved
+BL-04,baseline of the generators (interval is a condition),14,min,CX-01,CX-01,samyar,mahtab,,approved
+TR-11,qualification claim: interval between two starts,14,min,REQ-05,,niloufar,ebrahim,,approved
+REQ-04,exposure temperature,134,C,,TR-05,ebrahim,niloufar,,approved
+TR-05,qualification claim: temperature of every point,134,C,REQ-04,RUN-01,niloufar,ebrahim,,approved
+CX-05,integrated test: pressure at the farthest sterilizer (with CX-01),14,min,IF-05 CX-01,,ebrahim,niloufar,,approved
+CX-12,integrated test: chamber leak,1.3,kPa,,,ebrahim,niloufar,,approved
+AS-01,assumption: silica of the well in winter,22,mg/L,,,mahtab,,40,open
+AS-08,assumption: floor and cooling are enough,,,,,,,90,open

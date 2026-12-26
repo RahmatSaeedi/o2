@@ -1,0 +1,27 @@
+% Appendix J: which works each word covers (sources: tables of the Dari supplement, companion/appJ/dari.yml)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % columns from right to left: cleaning, disinfection, sterilization; each 46 mm wide
+  \foreach \x in {0,-46,-92} \fill[cFill] (\x mm,8mm) rectangle ++(-45mm,-74mm);
+  \node[blkA, minimum width=43mm, text width=40mm, minimum height=15mm] at (-22.5mm,0) {\textbf{پاک‌سازی}\\cleaning};
+  \node[blkB, minimum width=43mm, text width=40mm, minimum height=15mm] at (-68.5mm,0) {\textbf{گندزدایی}\\disinfection};
+  \node[blkC, minimum width=43mm, text width=40mm, minimum height=15mm] at (-114.5mm,0) {\textbf{استریل‌سازی}\\sterilization};
+  \node[note, text width=42mm] at (-22.5mm,-15mm) {آلودگی از سطح جدا می‌شود};
+  \node[note, text width=42mm] at (-68.5mm,-15mm) {هاگ ممکن است زنده بماند};
+  \node[note, text width=42mm] at (-114.5mm,-15mm) {هاگ هم باید از بین برود};
+  \begin{scope}[blk/.append style={minimum height=9mm}]
+  \node[blk, minimum width=41mm] at (-22.5mm,-29mm) {پاک‌کاری};
+  \node[blk, minimum width=41mm] at (-68.5mm,-29mm) {ضد عفونی};
+  \node[blk, minimum width=41mm] at (-114.5mm,-29mm) {ستریلایزیشن};
+  \node[blkWarn, minimum width=87mm] at (-91.5mm,-43mm) {\textbf{تعقیم}};
+  \end{scope}
+  \draw[flowinfo] (-68.5mm,-54mm)--(-68.5mm,-48mm);
+  \draw[flowinfo] (-114.5mm,-54mm)--(-114.5mm,-48mm);
+  \node[note, text width=42mm] at (-68.5mm,-59mm) {«با ایتانول ۷۰ فیصد»};
+  \node[note, text width=42mm] at (-114.5mm,-59mm) {«توسط اتوکلاف»};
+  \node[note, anchor=west, text width=19mm] at (2mm,0) {واژه‌های این کتاب};
+  \node[note, anchor=west, text width=19mm] at (2mm,-36mm) {واژه‌های سندهای دری};
+  \node[note, anchor=west, text width=19mm] at (2mm,-59mm) {روشی که در همان سند آمده است};
+\end{tikzpicture}}
+\end{document}

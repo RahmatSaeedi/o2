@@ -1,0 +1,16 @@
+speed ratio winter 0.9468 (2746 rpm), summer 0.7315 (2121 rpm)
+summer, untouched: 1.763 m3/h, shaft 1.279 kW, 0.725 kWh/m3
+summer, outlet valve: shaft 1.133 kW, 0.944 kWh/m3; valve drop 0.565 MPa
+summer, slower pump: shaft 0.518 kW, 0.432 kWh/m3, saving 0.543
+electric, motor 0.88, drive 0.95 only with the slow pump: untouched 0.824,
+    outlet valve 1.073, slower pump 0.516 kWh/m3, saving 0.519
+winter, slower pump 0.992 kW, valve 1.136 kW
+summer: needed rise 0.5406 MPa; static share: 0.2
+summer concentrate pressure 0.6896 MPa; winter valves give drain 0.4014,
+    recycle 0.1346,
+  recovery 0.7493, last housing 0.536 m3/h, wall silica 99.3 of 119.2
+summer valves: drain Kv 0.1958, recycle Kv 0.0839
+summer valves in winter: drain 0.6589, recovery 0.6455, recycle 0.2562
+recovery allowed by silica: winter 0.721, summer 0.797
+gains (percent per percent): permeate/speed 1.757, permeate/valve -0.025,
+  drain/speed 0.783, drain/valve 0.958; relative gain 0.9885

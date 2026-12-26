@@ -1,0 +1,24 @@
+% Chapter 3: system at t and t+dt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \newcommand{\CV}{\draw[cInkB, line width=0.8pt] (0,0)--(0,24mm) (0,24mm) (40mm,0)--(40mm,24mm) (0,0)--(12mm,0) (12mm,0)--(40mm,0);
+    \draw[boundary] (0,0) rectangle (40mm,24mm);}
+  \begin{scope}[shift={(66mm,0)}]
+    \fill[c1!16] (0,0) rectangle (40mm,24mm); \fill[c1!55] (40mm,9mm) rectangle (52mm,15mm);
+    \draw[cInkB, line width=0.6pt] (40mm,9mm)--(54mm,9mm) (40mm,15mm)--(54mm,15mm);
+    \draw[boundary] (0,0) rectangle (40mm,24mm);
+    \node at (20mm,12mm) {$M(t)$}; \node at (46mm,12mm) {$\Delta m_{1}$};
+    \node[anchor=south, font=\small\bfseries] at (20mm,26mm) {لحظه $t$};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \fill[c1!16] (0,0) rectangle (40mm,24mm); \fill[c2!50] (-10mm,3mm) rectangle (0,9mm);
+    \draw[cInkB, line width=0.6pt] (0,3mm)--(-12mm,3mm) (0,9mm)--(-12mm,9mm);
+    \draw[boundary] (0,0) rectangle (40mm,24mm);
+    \node at (20mm,12mm) {$M(t+\Delta t)$}; \node at (-5mm,6mm) {$\Delta m_{2}$};
+    \node[anchor=south, font=\small\bfseries] at (20mm,26mm) {لحظه $t+\Delta t$};
+  \end{scope}
+  \draw[flow] (62mm,12mm)--(46mm,12mm);
+  \node[note, anchor=north] at (53mm,-3mm) {خط‌چین: مرز حجم کنترل. ناحیه رنگی: همان مقدار آب در دو لحظه.};
+\end{tikzpicture}}
+\end{document}

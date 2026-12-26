@@ -1,0 +1,48 @@
+OPTIONS (prices invented)
+  present-worth factor 9.8181, life factor 1.4909
+  none   price       0 life       0 off  15.96 saved  0.00 age  9.89 process 
+      off 11.66
+  train  price   45000 life   67091 off  15.45 saved  0.51 age  9.89 process 
+      off 11.66
+  line   price   30000 life   44727 off   9.25 saved  6.72 age  9.89 process 
+      off  0.60
+  tank   price    9000 life   13418 off  12.49 saved  3.47 age 15.82 process 
+      off 11.66
+  value cost    none 1.000  line 0.000  tank 0.700
+  value hours   none 0.000  line 1.000  tank 0.517
+  value age     none 1.000  line 1.000  tank 0.000
+  value service none 0.000  line 1.000  tank 0.000
+  value growth  none 0.000  line 1.000  tank 0.000
+  score none 0.400  line 0.750  tank 0.356
+  value of an hour: tank 394, line 678, line instead of tank 982 USD
+  with soft water at half value: tank 394, line 372, line instead of tank 363
+  score if the dominated option had stayed none 0.400  train 0.176  line 0.833
+        tank 0.381
+COVER HOUR BY HOUR: 10 m3 least 5.6 mean 9.5 h; 16 m3 least 9.9 mean 14.7 h
+  off none 11.89  train 11.55  line 8.21  tank 9.36   saved none 0.00  train 
+      0.33  line 3.68  tank 2.53
+  value of an hour, dialysis only: tank 541, line 1239, line instead of tank 
+      2773
+  with soft water at half value: tank 541, line 495, line instead of tank 477
+SOFT-WATER TANK 8 h: 14 m3 nominal, 21000 USD, saves 7.37 h/a of soft water; 
+      life cost 31309, value of an equal hour 865 USD/h
+  fewer than 4 of 5 sterilizers: 25.9 h/a and generators 3.5
+  cost weight at which 'none' equals 'line': 0.444
+  scores at that weight none 0.556  line 0.556  tank 0.445
+SENSITIVITY: saved hours train / line / tank
+  common share 0.00:   0.56    7.07    2.94
+  common share 0.02:   0.54    6.93    3.15
+  common share 0.05:   0.51    6.72    3.47
+  common share 0.10:   0.46    6.36    4.00
+  common share 0.20:   0.36    5.66    5.05
+  pretreatment up   3000 h:   0.51   13.40    6.25
+  pretreatment up   6000 h:   0.51    6.72    3.47
+  pretreatment up  12000 h:   0.51    3.36    2.08
+  pretreatment up  24000 h:   0.51    1.68    1.38
+  pretreatment up  48000 h:   0.51    0.84    1.03
+  pretreatment up  96000 h:   0.51    0.42    0.86
+  pretreatment up 12000 h, soft water at half value: line instead of tank 787,
+       line 743, tank 657 USD/h
+  pretreatment up 24000 h, soft water at half value: line instead of tank 
+      1893, line 1485, tank 988 USD/h
+  line = tank at 34451 h, line = train at 79471 h

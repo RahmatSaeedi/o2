@@ -1,0 +1,4 @@
+volume changes to 100 ppm: 7.64
+trough 0.72 L: 0.55 min at 10 L/min; chamber 957 L: 12.2 h, 7.3 m3 argon
+air leak that alone gives 100 ppm: 4.8 mL/min in 10 L/min
+chamber with 10 L/min argon let in: 19.5 % after 6.6 min; after 60 min 11.2 %

@@ -1,0 +1,18 @@
+% Chapter 21, pump-down with 60 m3/h.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=78mm, xmin=0, xmax=4, ymode=log, ymin=4, ymax=100, ytick={5,10,20,50,100}, yticklabels={$5$,$10$,$20$,$50$,$100$},
+      xlabel={زمان (دقیقه)}, ylabel={فشار مطلق ($\mathrm{kPa}$)}]
+    \addplot[sLimit] coordinates {(0,10) (4,10)};
+    \addplot[sLimit] coordinates {(2.5,4) (2.5,60)};
+    \addplot[sInk] table[col sep=comma, x=t, y=ideal, restrict y to domain=1.609:10] {data/ch21-pumpdown.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=winter] {data/ch21-pumpdown.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=summer] {data/ch21-pumpdown.csv};
+    \node[anchor=south, font=\footnotesize] at (axis cs:2.5,60) {زمان مجاز};
+    \node[anchor=south west, font=\footnotesize] at (axis cs:2.85,10.2) {آب تابستان};
+    \node[anchor=south west, font=\footnotesize] at (axis cs:2.86,4.15) {آب زمستان};
+    \node[anchor=east, font=\footnotesize] at (axis cs:2.32,6.5) {دبی مکش ثابت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

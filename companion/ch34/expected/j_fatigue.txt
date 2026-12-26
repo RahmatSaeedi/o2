@@ -1,0 +1,29 @@
+cycles 54963; small swings 109925; together 164888; ranges 0.29420 and 0.140
+    MPa
+edge bending / hoop = 1.8157; numerical 1.8157
+axial range with the jacket sharing the door force 6.2 MPa; free cylinder 10.1
+thickness factor on the range at 29 mm 1.0715, on the life 1.230
+lambda length sqrt(r t) = 57.9 mm
+hoop, long seam              D    20.2 and   9.6 MPa  life 1.30e+09  used
+    0.0000 x3 = 0.000
+end ring, both sides welded  F    46.7 and  22.2 MPa  life 6.20e+06  used
+    0.0096 x3 = 0.029
+end ring, one side, root     W    46.7 and  22.2 MPa  life 1.57e+06  used
+    0.0419 x3 = 0.126
+hole edge at a nozzle        F    54.3 and  25.8 MPa  life 3.94e+06  used
+    0.0152 x3 = 0.046
+door centre, plain plate     C   108.2 and  51.5 MPa  life 2.52e+06  used
+    0.0234 x3 = 0.070
+door centre, attached part   F   108.2 and  51.5 MPa  life 4.04e+05  used
+    0.1654 x3 = 0.496
+door centre, attached part   G   108.2 and  51.5 MPa  life 1.60e+05  used
+    0.4167 x3 = 1.250
+door centre, bars at 525 mm  F   118.7 and  56.5 MPa  life 3.06e+05  used
+    0.2181 x3 = 0.654
+door at 0.9 radius, attached F    57.8 and  27.5 MPa  life 2.66e+06  used
+    0.0231 x3 = 0.069
+allowed range for 54963 cycles x 3: C 253, D 210, F 156, W 99 MPa
+door centre class F, years with factor 3: 40.3
+six pulses instead of three, class F: x3 = 0.628
+start and end of a cycle, 10 to 91 kPa, class F: x3 = 0.0054
+door plate that brings class F to 0.5: 30.0 mm

@@ -1,0 +1,18 @@
+% Chapter 2: from the data sheet to the workshop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.6pt] (0,0)--(134mm,0);
+  \foreach \x/\q/\h/\c/\t in {
+     4/19.1/47.8/cInkB/{برگه مشخصات},
+     38/16.2/40.6/c1/{با آب ۱۵ درجه و\\بخار $291\ \mathrm{kPa}$},
+     72/15.4/38.6/c1/{و با ولتاژ $390$},
+     106/14.8/37.0/c2/{و با هدررفت}}{
+    \fill[\c!70] (\x mm,0) rectangle (\x mm+24mm,\h mm);
+    \node[anchor=north, font=\small\bfseries, text=white] at (\x mm+12mm,\h mm-5mm) {$\q$};
+    \node[anchor=north, align=center] at (\x mm+12mm,-1.5mm) {\t};}
+  \draw[cInk, line width=1pt] (118mm,35.2mm)--(118mm,38.8mm) (116mm,35.2mm)--(120mm,35.2mm) (116mm,38.8mm)--(120mm,38.8mm);
+  \draw[sLimit] (0,37.5mm)--(134mm,37.5mm); \node[anchor=west] at (134mm,37.5mm) {نیاز: $15$};
+  \node[anchor=south east, align=right] at (134mm,45mm) {دبی بخار (کیلوگرم بر ساعت)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 25, opening: the main from the generators to the farthest sterilizer.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, pipe/.style={draw=c2, line width=2pt}]
+  \foreach \y in {0,14,28} \node[blkB, minimum width=22mm, minimum height=10mm] (g\y) at (140mm,\y mm) {مولد بخار};
+  \foreach \y in {0,14,28} \draw[pipe] (129mm,\y mm)--(122mm,\y mm);
+  \draw[pipe] (122mm,0)--(122mm,28mm);
+  \draw[pipe] (122mm,14mm)--(8mm,14mm);
+  \foreach \x/\n in {80/۱,62/۲,44/۳,26/۴,8/۵} {
+    \draw[pipe, line width=1.3pt] (\x mm,14mm)--(\x mm,-10mm);
+    \draw[cInk, line width=0.7pt, fill=white] (\x mm-2.4mm,-7mm)--(\x mm+2.4mm,-1mm)--(\x mm-2.4mm,-1mm)--(\x mm+2.4mm,-7mm)--cycle;
+    \node[blkA, minimum width=15mm, minimum height=11mm] at (\x mm,-16mm) {\n};}
+  \draw[dimline] (122mm,20mm)--(8mm,20mm); \node[fill=white, inner sep=1.5pt] at (65mm,20mm) {خط اصلی، طول محاسبه ۴۰ متر};
+  \node[note, anchor=north] at (140mm,-7mm) {فشار مطلق $800\ \mathrm{kPa}$};
+  \node[note, anchor=west] at (84mm,-4mm) {شیر کاهنده فشار};
+  \draw[cRule] (83.5mm,-4mm)--(82.6mm,-4mm);
+  \node[note] at (44mm,-26mm) {پنج استریل‌کننده؛ فشار پس از شیر در طرح نخست $400\ \mathrm{kPa}$};
+  \node[text=c5, font=\bfseries] at (2mm,1mm) {؟}; \draw[c5, line width=1pt] (8mm,1mm) circle (1.6mm);
+\end{tikzpicture}}
+\end{document}

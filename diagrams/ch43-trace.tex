@@ -1,0 +1,15 @@
+% Chapter 43: generator pressure in three situations
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=130mm, height=80mm, xmin=0, xmax=50, ymin=430, ymax=830, xtick={0,10,20,30,40,50}, ytick={500,600,650,700,800},
+     xlabel={زمان از نخستین شروع (دقیقه)}, ylabel={فشار مولد ($\mathrm{kPa}$ مطلق)}]
+    \addplot[s1] table[col sep=comma, x=t, y=p, restrict x to domain=0:50] {data/ch43-trace-spaced.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=p, restrict x to domain=0:50] {data/ch43-trace-together.csv};
+    \addplot[s5] table[col sep=comma, x=t, y=p, restrict x to domain=0:36, restrict y to domain=450:830] {data/ch43-trace-oneheater.csv};
+    \addplot[sLimit] coordinates {(0,650)(50,650)};
+    \node[anchor=south west, text=cInkB] at (axis cs:50,642) {حد پایین};
+    \legend{یک شروع در هر ۱۰ دقیقه, دو شروع با هم, یک گرم‌کن خاموش}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

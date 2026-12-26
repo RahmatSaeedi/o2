@@ -1,0 +1,46 @@
+% Appendix F: P&ID of the pretreatment. Right to left.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\small #1}}
+\tikzset{st/.style={draw=c2, line width=1.4pt}, wa/.style={draw=c1, line width=1.3pt}, pe/.style={draw=c3, line width=1.3pt},
+  dr/.style={draw=cInkB, line width=1pt, dash pattern=on 4pt off 2pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  vs/.style={draw=cInk, line width=0.7pt, fill=white}, ln/.style={draw=cInk, line width=0.6pt}, ar/.style={-{Stealth[length=2.3mm]}},
+  lab/.style={font=\footnotesize, text=cInk, align=center}, box/.style={draw=cInkB, line width=0.8pt, fill=cFill, align=center, font=\footnotesize, rounded corners=1.5pt},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10.6mm, inner sep=0pt, align=center},
+  smp/.style={circle, draw=c4, line width=0.8pt, fill=white, minimum size=10.6mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[vs] (#1mm-2.8mm,#2mm-1.8mm)--(#1mm+2.8mm,#2mm+1.8mm)--(#1mm+2.8mm,#2mm-1.8mm)--(#1mm-2.8mm,#2mm+1.8mm)--cycle;}
+\newcommand{\Vv}[2]{\draw[vs] (#1mm-1.8mm,#2mm-2.8mm)--(#1mm+1.8mm,#2mm+2.8mm)--(#1mm-1.8mm,#2mm+2.8mm)--(#1mm+1.8mm,#2mm-2.8mm)--cycle;}
+\newcommand{\Act}[2]{\draw[ln] (#1mm,#2mm)--(#1mm,#2mm+3.6mm); \draw[vs] (#1mm-2mm,#2mm+3.6mm) rectangle (#1mm+2mm,#2mm+7mm);}
+\newcommand{\Actv}[2]{\draw[ln] (#1mm,#2mm)--(#1mm+3.6mm,#2mm); \draw[vs] (#1mm+3.6mm,#2mm-2mm) rectangle (#1mm+7mm,#2mm+2mm);}
+\newcommand{\ChkL}[2]{\draw[vs] (#1mm+2.6mm,#2mm-2mm)--(#1mm+2.6mm,#2mm+2mm)--(#1mm-2.6mm,#2mm)--cycle; \draw[cInk, line width=1pt] (#1mm-2.6mm,#2mm-2mm)--(#1mm-2.6mm,#2mm+2mm);}
+\newcommand{\ChkR}[2]{\draw[vs] (#1mm-2.6mm,#2mm-2mm)--(#1mm-2.6mm,#2mm+2mm)--(#1mm+2.6mm,#2mm)--cycle; \draw[cInk, line width=1pt] (#1mm+2.6mm,#2mm-2mm)--(#1mm+2.6mm,#2mm+2mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\small\shortstack{#3}}};}
+\newcommand{\Sm}[3]{\node[smp] at (#1mm,#2mm) {\babelsublr{\small\shortstack{#3}}};}
+\newcommand{\ChkD}[2]{\draw[vs] (#1mm-2mm,#2mm+2.6mm)--(#1mm+2mm,#2mm+2.6mm)--(#1mm,#2mm-2.6mm)--cycle; \draw[cInk, line width=1pt] (#1mm-2mm,#2mm-2.6mm)--(#1mm+2mm,#2mm-2.6mm);}
+\newcommand{\Trap}[2]{\draw[vs] (#1mm-2.4mm,#2mm-2.4mm) rectangle (#1mm+2.4mm,#2mm+2.4mm); \fill[cInk] (#1mm-2.4mm,#2mm-2.4mm)--(#1mm+2.4mm,#2mm-2.4mm)--(#1mm+2.4mm,#2mm+2.4mm)--cycle;}
+\newcommand{\PumpL}[2]{\draw[cInkB, line width=0.9pt, fill=c1!12] (#1mm,#2mm) circle (4.5mm); \draw[cInkB, line width=0.8pt] (#1mm,#2mm+4.5mm)--(#1mm-4.5mm,#2mm)--(#1mm,#2mm-4.5mm);}
+\newcommand{\PumpR}[2]{\draw[cInkB, line width=0.9pt, fill=c1!12] (#1mm,#2mm) circle (4.5mm); \draw[cInkB, line width=0.8pt] (#1mm,#2mm+4.5mm)--(#1mm+4.5mm,#2mm)--(#1mm,#2mm-4.5mm);}
+\newcommand{\Rel}[2]{\draw[vs] (#1mm-2.3mm,#2mm+4mm)--(#1mm+2.3mm,#2mm+4mm)--(#1mm,#2mm)--cycle;}
+\newcommand{\Lb}[4][]{\node[lab,#1] at (#2mm,#3mm) {#4};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[wa] (194mm,0)--(20mm,0); \draw[wa,ar] (20mm,0)--(-2mm,0); \Lb[anchor=west]{195}{0}{آب\\خام} \Vh{190}{0} \Lb{189.5}{-5}{\T{HV-3101}} \Vh{182.5}{0} \Lb{184.5}{5}{\T{PCV-3101}}
+  \draw[ln] (175.5mm,0)--(175.5mm,12mm); \Sm{175.5}{17}{SN\\3101} \Vh{170}{0} \Act{170}{0} \Lb{170}{-7.8}{\T{XV-}\\\T{3101}\\\T{A–B}}
+  \node[box, minimum width=14mm, minimum height=18mm] at (156mm,0) {\T{V-3101A–B}\\دو فیلتر}; \draw[ln] (156mm,9mm)--(156mm,12mm); \In{156}{17}{PDT\\3101A}
+  \node[box, fill=c1!10, minimum width=18mm, minimum height=11mm] at (172mm,-31mm) {\T{T-3101}}; \draw[wa,ar] (163mm,-31mm)--(153mm,-31mm)--(153mm,-9.2mm); \PumpL{157}{-31} \Lb{157}{-38}{\T{P-3101}} \Lb[anchor=west]{153.5}{-23}{\T{RW-3103}}
+  \draw[dr,ar] (159mm,-9mm)--(159mm,-18mm)--(181mm,-18mm); \Lb[anchor=west]{182}{-18}{\T{DR-3103}}
+  \draw[ln] (141mm,0)--(141mm,12mm); \Sm{141}{17}{SN\\3102}
+  \node[box, minimum width=20mm, minimum height=18mm] at (124mm,0) {\T{V-3102A/B}\\سختی‌گیر}; \Act{124}{5.4} \Lb{124}{15.5}{\T{XV-3102A/B}}
+  \draw[wa] (137.5mm,0)--(137.5mm,-24mm)--(110.5mm,-24mm)--(110.5mm,0); \Vh{132}{-24} \Vh{116}{-24} \draw[dr,ar] (124mm,-24mm)--(124mm,-36mm); \Vv{124}{-30} \Lb{134}{-28.5}{\T{HV-3103A}} \Lb{113}{-28.5}{\T{HV-3103B}} \Lb{124}{-38.5}{\T{HV-3104}}
+  \node[box, minimum width=14mm, minimum height=8mm] at (124mm,-13.5mm) {\T{T-3102}}; \draw[wa, line width=0.8pt] (124mm,-9.5mm)--(124mm,-9mm);
+  \draw[ln] (106mm,0)--(106mm,12mm); \In{106}{17}{FQ\\3102} \draw[ln] (100mm,0)--(100mm,-9mm); \In{100}{-14}{AS\\3103} \draw[ln] (92.3mm,0)--(92.3mm,12mm); \Sm{92.3}{17}{SN\\3103}
+  \draw[wa,ar] (89mm,0)--(89mm,-54mm); \fill[c1] (89mm,0) circle (0.8mm); \ChkD{89}{-26} \Lb[anchor=west]{91.5}{-26}{\T{CV-3104}} \Lb[anchor=north]{89}{-54.5}{\T{SW-3104}\\آب نرم فرایند} \Lb[anchor=south]{99.2}{0.6}{\T{SW-3103}} 
+  \node[box, minimum width=14mm, minimum height=18mm] at (77mm,0) {\T{V-3104A}\\کربن ۱}; \draw[ln] (66mm,0)--(66mm,12mm); \Sm{66}{17}{SN\\3104} \node[box, minimum width=14mm, minimum height=18mm] at (55mm,0) {\T{V-3104B}\\کربن ۲};
+  \draw[ln] (44mm,0)--(44mm,12mm); \Sm{44}{17}{SN\\3105} \draw[ln] (66mm,0)--(66mm,-9mm); \In{66}{-14}{HS\\3104}
+  \PumpL{34}{0} \Lb{32.5}{-7.5}{\T{P-3105}} \ChkL{24.5}{0} \Lb{20}{-5}{\T{CV-3105}} \draw[ln] (18mm,0)--(18mm,12mm); \In{18}{17}{PSL\\3105}
+  \draw[pe,ar] (10mm,-24mm)--(10mm,-0.8mm); \Lb[anchor=north]{10}{-24.5}{\T{CN-5109}\\از گذر دوم} \Lb[anchor=south]{6}{0.8}{\T{TW-3107}} \Lb[anchor=east]{-3}{0}{\T{F-3301}\\\T{F-3401}}
+  % bypass of filtered water, and the tee behind the carbon for a second line
+  \draw[wa] (144.8mm,0)--(144.8mm,-46mm)--(89mm,-46mm); \fill[c1] (144.8mm,0) circle (0.8mm) (89mm,-46mm) circle (0.8mm); \Vh{106}{-46} \Lb{106}{-50}{\T{HV-3105}} \Lb{130}{-49.5}{\T{RW-3104}}
+  \draw[wa] (40mm,0)--(40mm,-17mm); \fill[c1] (40mm,0) circle (0.8mm); \Vv{40}{-12.5} \draw[cInk, line width=1.2pt] (37.8mm,-17mm)--(42.2mm,-17mm); \Lb{40}{-20.5}{\T{HV-3106B}}
+  \draw[wa] (179mm,0)--(179mm,-12mm); \fill[c1] (179mm,0) circle (0.8mm); \Vv{179}{-8} \draw[cInk, line width=1.2pt] (176.8mm,-12.5mm)--(181.2mm,-12.5mm); \Lb[anchor=west]{181}{-9.5}{\T{HV-3106A}}
+\end{tikzpicture}}
+\end{document}

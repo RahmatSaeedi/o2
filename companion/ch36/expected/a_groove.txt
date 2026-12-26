@@ -1,0 +1,10 @@
+groove V 52.95 mm2; double V 34.48; with 10 % overfill 58.25; per fill pass
+    10.15 mm2
+W1: filler 0.556 kg, wire 15.5 m of 2.4 mm
+wire speed at 90 mm/min: 202 mm/min
+one pass in one go: melt 726.0 J/mm, arc power at 90 mm/min and efficiency
+    1/e: 3845 W, 320 A at 12 V
+arc time W1, root and fills 83 min
+root pass: melted 10.9 mm2 from 20 C, 9.1 with arc efficiency 0.70; wire at
+    most 7.65 and 6.39, chosen 7.5 mm2, wire speed 124 mm/min
+melted area at 90 mm/min: 20.4 mm2, plate share 0.50

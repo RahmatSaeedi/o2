@@ -1,0 +1,22 @@
+weaker element (7.735 m3/d, 99.0 %): J 44.76, A 32.87, B 0.375
+clinic: 0.30 m3/h; area at 20 15.0 m2; elements 2.08
+  Y 0.5: fresh 0.600, waste 0.300, recycle 0.400, pump 1.000
+    15 C age 1: p 0.7181, suction 1392 mg/L, permeate 19.77, conc 1980, y max
+      0.1192, J 14.60 to 13.16, drop 27.3
+    15 C age 0.8: p 0.8442, suction 1388 mg/L, permeate 29.36, conc 1971, y
+      max 0.1204, J 14.46 to 13.31, drop 27.3
+  Y 0.6: fresh 0.500, waste 0.200, recycle 0.500, pump 1.000
+    15 C age 1: p 0.7531, suction 1732 mg/L, permeate 24.60, conc 2463, y max
+      0.1183, J 14.71 to 13.05, drop 27.2
+    15 C age 0.8: p 0.8784, suction 1723 mg/L, permeate 36.45, conc 2445, y
+      max 0.1197, J 14.54 to 13.22, drop 27.3
+silica solubility at 5 C 78.0; limit with 30 mg/L 0.577, with 18 0.746
+silica solubility at 12 C 90.5; limit with 30 mg/L 0.635, with 18 0.781
+silica solubility at 20 C 106.3; limit with 30 mg/L 0.689, with 18 0.814
+TCF 5: 0.4827, 12: 0.6302, 18: 0.7839; chart 95 mg/L: limit 0.745
+recovery 0.75, 10 C: p 1.2012, cp 19.15, recycle 0.300, pump 1.900, cc 2806
+no second-pass concentrate, 10 C: cp 18.57, p 1.1979
+recovery 0.75, 26 C: p 0.7577, cp 33.43, recycle 0.300, pump 1.900, cc 2763
+no second-pass concentrate, 26 C: cp 32.51, p 0.7548
+high demand, 12 elements: p 1.2559, recycle 0.000, least 0.631, flux 19.68
+1.7 m3/h on 9 elements: flux 26.2, p 1.6107, least 0.637, ymax 0.229

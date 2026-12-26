@@ -1,0 +1,15 @@
+% Chapter 12, lesson i: share of free chlorine present as HOCl, pK 7.6
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=66mm, xmin=5, xmax=10, ymin=0, ymax=105, xtick={5,6,7,8,9,10}, ytick={0,25,50,75,100},
+      xlabel={pH}, ylabel={درصد $\mathrm{HOCl}$ در کلر آزاد}]
+    \addplot[s1] table[col sep=comma, x=ph, y=hocl] {data/ch12-hocl.csv};
+    \draw[sLimit] (axis cs:7.6,0)--(axis cs:7.6,50)--(axis cs:5,50);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(6.5,92.6) (7.6,50) (8.5,11.2)};
+    \node[anchor=west] at (axis cs:7.7,53) {نیمی از کلر آزاد در $\mathrm{pH}=7.6$};
+    \node[anchor=west] at (axis cs:6.6,95) {$93$ درصد};
+    \node[anchor=south west] at (axis cs:8.5,13) {$11$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 45: exposure pressure = air pressure + gauge pressure, for three settings. expected/c_kabul.txt, part A.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=0.2mm]
+  \draw[sLimit] (-8,304.2)--(112,304.2);
+  \node[anchor=west, text=cInkB, align=center] at (113,304.2) {فشار مطلق ۱۳۴ درجه\\\mbox{$304.2\ \mathrm{kPa}$}};
+  \foreach \x/\a/\g/\p/\t in {0/90.75/213.45/304.20/134.0, 42/81.58/213.45/295.03/133.0, 84/81.58/222.62/304.20/134.0}{
+    \draw[draw=c2, fill=c2!14, line width=0.7pt] (\x,0) rectangle (\x+22,\a);
+    \draw[draw=c1, fill=c1!16, line width=0.7pt] (\x,\a) rectangle (\x+22,\p);
+    \node[text=cInk] at (\x+11,\a/2) {\mbox{$\a$}};
+    \node[text=cInk] at (\x+11,\a/2+\p/2) {\mbox{$\g$}};
+    \node[text=cInk, anchor=south, fill=white, inner sep=1pt] at (\x+11,\p+8) {\mbox{$\t\ {}^{\circ}\mathrm C$}};
+  }
+  \draw[cRule, line width=0.6pt] (-8,0)--(112,0);
+  \node[text=cInk, anchor=north, align=center] at (11,-8) {هرات};
+  \node[text=cInk, anchor=north, align=center] at (53,-8) {کابل با عدد\\نسبی هرات};
+  \node[text=cInk, anchor=north, align=center] at (95,-8) {کابل با عدد\\نسبی اصلاح‌شده};
+  \node[text=cInkB, anchor=west] at (113,40) {فشار جو};
+  \node[text=cInkB, anchor=west] at (113,190) {فشار نسبی بخار};
+  \draw[cInkB, line width=0.4pt] (113,40)--(106.5,40);
+  \draw[cInkB, line width=0.4pt] (113,190)--(106.5,190);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+silica at the wall of the last element, winter, film model of chapter 14
+  Herat recovery 0.70 permeate 1.2 second pass on : factor 1.44, wall 89,
+    solubility 87, ratio 1.02
+  Herat recovery 0.65 permeate 1.2 second pass on : factor 1.44, wall 77,
+    solubility 87, ratio 0.89
+  Herat recovery 0.70 permeate 1.2 second pass off: factor 1.44, wall 105,
+    solubility 87, ratio 1.22
+  Herat recovery 0.60 permeate 1.2 second pass off: factor 1.39, wall 76,
+    solubility 87, ratio 0.88
+  Kabul recovery 0.60 permeate 1.2 second pass on : factor 1.43, wall 86,
+    solubility 83, ratio 1.04
+  Kabul recovery 0.55 permeate 1.2 second pass on : factor 1.35, wall 73,
+    solubility 83, ratio 0.88
+  Kabul recovery 0.60 permeate 1.2 second pass off: factor 1.43, wall 100,
+    solubility 83, ratio 1.20
+  Kabul recovery 0.50 permeate 1.0 second pass off: factor 1.28, wall 72,
+    solubility 83, ratio 0.86
+  Herat: limit 0.694; first winter drain 0.646, alarm 0.61, trip 0.54 m3/h
+    second pass off: drain 0.80, alarm 0.76, limit 0.692, trip 0.70
+  Kabul: limit 0.585; first winter drain 0.982, alarm 0.93, trip 0.86 m3/h
+    second pass off: drain 1.00, alarm 0.95, limit 0.822, trip 0.86

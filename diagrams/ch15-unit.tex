@@ -1,0 +1,25 @@
+% Chapter 15, lesson a: one sterilization unit, and the chamber that holds eight of them (2 x 2 x 2).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % box drawn in cavalier projection: width 30 cm, height 30 cm, depth 60 cm; #1 #2 lower left corner, #3 scale
+  \newcommand{\crate}[4]{%
+    \begin{scope}[shift={(#1,#2)}, scale=#3]
+      \fill[#4!14] (0,0) rectangle (30,30);
+      \fill[#4!26] (30,0)--(60,18)--(60,48)--(30,30)--cycle;
+      \fill[#4!8] (0,30)--(30,30)--(60,48)--(30,48)--cycle;
+      \draw[cInk, line width=0.6pt] (0,0) rectangle (30,30) (30,0)--(60,18)--(60,48)--(30,30) (0,30)--(30,48)--(60,48);
+    \end{scope}}
+  % chamber content: back row first
+  \foreach \yy in {0,9} {\foreach \xx in {0,9} {\crate{\xx+9+0}{\yy+5.4}{0.3}{c1}}}
+  \foreach \yy in {0,9} {\foreach \xx in {0,9} {\crate{\xx}{\yy}{0.3}{c1}}}
+  \node[note] at (14,-6) {هشت واحد در یک محفظه};
+  % the unit
+  \crate{70}{2}{0.8}{c2}
+  \draw[dimline] (70,-1)--(94,-1) node[midway, below] {$30\ \mathrm{cm}$};
+  \draw[dimline] (67,2)--(67,26) node[midway, left] {$30\ \mathrm{cm}$};
+  \draw[dimline] (96,0.2)--(120,14.6) node[midway, below right] {$60\ \mathrm{cm}$};
+  \node[note] at (94,47) {یک واحد استریل‌سازی: \mbox{$54\ \mathrm{L}$}};
+  \draw[flow] (60,27)--(46,27);
+\end{tikzpicture}}
+\end{document}

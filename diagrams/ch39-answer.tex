@@ -1,0 +1,24 @@
+% Chapter 39: greatest force of one foot in eight cases (kN), 1 kN = 5.5 mm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\u{5.5mm}
+  \foreach \y/\f/\c/\t/\l in {
+     0/4.44/c1/{خالی، چهار پایه برابر}/4.4,
+    -9/4.70/c1/{در حال کار، چهار پایه برابر}/4.7,
+    -18/7.20/c5/{پر از آب، چهار پایه برابر}/7.2,
+    -27/8.41/c3/{زلزله هرات، پایه‌های برابر}/8.4,
+    -36/8.88/c1/{روز ورود، خالی، دو پایه باربر}/8.9,
+    -45/9.40/c5/{در حال کار، دو پایه باربر}/9.4,
+    -54/9.91/c3/{زلزله هرات، با رواداری تنظیم}/9.9,
+    -63/14.40/c5/{پر از آب، دو پایه باربر}/14.4} {
+    \fill[\c!28, draw=\c] (0,\y mm) rectangle (\f*\u,\y mm+6mm);
+    \node[anchor=east] at (-2mm,\y mm+3mm) {\t};
+    \node[anchor=west] at (\f*\u+1mm,\y mm+3mm) {$\l$};
+  }
+  \draw[draw=cRule, line width=0.6pt] (0,8mm)--(0,-65mm);
+  \draw[flowinfo] (13.6*\u,-51mm)--(11.6*\u,-51mm);
+  \node[note, text=cInk, anchor=west] at (13.7*\u,-51mm) {عدد طرح};
+  \node[note, anchor=north] at (6*\u,-67mm) {بیشترین نیروی یک پایه (کیلونیوتن). سرخ: با تصمیم اجرایی حذف می‌شود};
+\end{tikzpicture}}
+\end{document}

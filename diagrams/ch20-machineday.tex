@@ -1,0 +1,16 @@
+% Chapter 20: the day of one sterilizer
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 16 h = 128 mm, 8 mm per hour
+  \draw[fill=cFill, draw=cInkB] (0,0) rectangle (8mm,9mm);
+  \foreach \k in {0,...,12} {\draw[fill=c1!70, draw=c1] ({8mm+\k*8.784mm},0) rectangle ++(1.333mm,9mm); \draw[fill=c1!22, draw=c1] ({8mm+\k*8.784mm+1.333mm},0) rectangle ++(6.133mm,9mm);}
+  \foreach \h/\t in {0/7,8/8,32/11,64/15,96/19,128/23} \draw[cInkB] (\h mm,0)--++(0,-2mm) node[below, font=\footnotesize, text=cInkB] {$\t$};
+  \node[note, anchor=west] at (131mm,-4mm) {ساعت روز};
+  \draw[dimline] (0,13mm)--(8mm,13mm) node[midway, above, font=\footnotesize] {آزمون روزانه};
+  \draw[dimline] (8mm,20mm)--(128mm,20mm) node[midway, above, font=\footnotesize] {زمان کار، $t_o=15$ ساعت};
+  \draw[cInkB, line width=0.4pt] (30mm,9mm)--(30mm,14mm) node[above, font=\footnotesize, text=cInk] {چرخه، ۴۶ دقیقه};
+  \draw[cInkB, line width=0.4pt] (61.4mm,9mm)--(61.4mm,14mm) node[above, font=\footnotesize, text=cInk] {تخلیه و بارگیری، ۱۰ دقیقه};
+  \draw[cInkB, line width=0.4pt] (95.2mm,9mm)--(95.2mm,14mm) node[above, font=\footnotesize, text=cInk] {بیکار (فاصله سفید)};
+\end{tikzpicture}}
+\end{document}

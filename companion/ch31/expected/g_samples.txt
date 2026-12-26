@@ -1,0 +1,9 @@
+zero colonies in 1 mL: below 3 per mL (95 %)
+zero colonies in 10 mL: below 0.3 per mL (95 %)
+zero colonies in 100 mL: below 0.03 per mL (95 %)
+zero colonies in 1000 mL: below 0.003 per mL (95 %)
+doublings from 1 to 50: 5.64
+doublings from 1 to 100: 6.64
+doublings from 1 to 200: 7.64
+doubling 6 h: 1 to 50 in 33.9 h, 50 to 100 in 6 h, 50 to 200 in 12 h
+treatments between monthly samples 2160, in two more days 144

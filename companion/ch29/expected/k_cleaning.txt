@@ -1,0 +1,5 @@
+empty housing 26.7 L, three 80 L, pipes 25 L, total 105 L
+stage 1: 2 x 2.0 = 4.0 m3/h, velocity in 40 mm 0.88 m/s; stage 2: 2.0 m3/h
+heater for 150 L, 15 to 35 C in one hour 3.48 kW
+both stages in series at 4.0: last housing 4.0 m3/h against the limit 3.6
+sharing: concentrate of the RO left in the housings 35 L

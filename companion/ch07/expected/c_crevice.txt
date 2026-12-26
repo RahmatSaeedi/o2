@@ -1,0 +1,18 @@
+i 0.1 uA/cm2 gap 0.020 mm: oxygen gone in 0.27 h; steady depth 1.96 mm (check
+    1.96)
+i 0.1 uA/cm2 gap 0.200 mm: oxygen gone in 2.68 h; steady depth 6.21 mm (check
+    6.21)
+i 0.1 uA/cm2 gap 2.000 mm: oxygen gone in 26.80 h; steady depth 19.65 mm
+    (check 19.65)
+i 0.025 uA/cm2 gap 0.020 mm: oxygen gone in 1.07 h; steady depth 3.93 mm
+    (check 3.93)
+i 0.025 uA/cm2 gap 0.200 mm: oxygen gone in 10.72 h; steady depth 12.42 mm
+    (check 12.42)
+i 0.025 uA/cm2 gap 2.000 mm: oxygen gone in 107.21 h; steady depth 39.29 mm
+    (check 39.29)
+puddle, c0 = 20 mg/L, drained 0.50: limit 40 mg/L, after 3000 cycles 40
+puddle, c0 = 20 mg/L, drained 0.10: limit 200 mg/L, after 3000 cycles 200
+puddle, c0 = 20 mg/L, drained 0.01: limit 2000 mg/L, after 3000 cycles 2000
+no drainage: 10 cycles 200, 50 cycles 1000, 3000 cycles 60000 mg/L
+cycles to reach 95 % of the limit at f = 0.01: 298
+saturated NaCl, 26.4 % by mass, 1.2 kg/L: 192 g/L chloride

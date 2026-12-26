@@ -1,0 +1,18 @@
+% Chapter 6: from the surface of the tank to the impeller inlet, flow from right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!18] (84mm,20mm) rectangle (110mm,40mm);
+  \draw[cInkB, line width=0.8pt] (84mm,46mm)--(84mm,20mm)--(110mm,20mm)--(110mm,46mm);
+  \draw[c1, line width=0.8pt] (84mm,40mm)--(110mm,40mm);
+  \draw[flow] (97mm,50mm)--(97mm,41mm); \node[anchor=south] at (97mm,50mm) {فشار مطلق روی سطح آب، $P_{\mathrm{surf}}$};
+  \draw[cInkB, line width=2pt] (97mm,20mm)--(97mm,8mm)--(46mm,8mm);
+  \draw[cInkB, line width=0.9pt, fill=c3!18] (38mm,8mm) circle (8mm); \draw[cInkB, line width=0.8pt] (38mm,8mm) circle (2.6mm);
+  \draw[cInkB, line width=2pt] (32mm,13.2mm)--(32mm,30mm); \draw[flow, draw=c1] (28mm,18mm)--(28mm,28mm);
+  \draw[flow, draw=c1] (80mm,11mm)--(66mm,11mm);
+  \draw[cRule, line width=0.5pt] (84mm,40mm)--(56mm,40mm) (46mm,8mm)--(60mm,8mm);
+  \draw[dimline] (58mm,8.5mm)--(58mm,40mm); \node[anchor=east] at (57mm,25mm) {$Z_{\mathrm{surf}}-Z_{\mathrm{pump}}$};
+  \draw[cInkB, line width=0.4pt] (76mm,7mm)--(80mm,1mm) node[anchor=north] {افت هد مکش، $H_{L,\mathrm{suc}}$};
+  \draw[cInkB, line width=0.4pt] (38mm,6mm)--(32mm,-4mm) node[anchor=north] {کمترین فشار، در ورودی پروانه};
+\end{tikzpicture}}
+\end{document}

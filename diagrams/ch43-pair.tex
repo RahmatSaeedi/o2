@@ -1,0 +1,21 @@
+% Chapter 43: one reading below the saturation line, two explanations
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=76mm, xmin=120, xmax=350, ymin=104, ymax=142, xtick={150,200,250,300,350}, ytick={105,110,120,130,140},
+     xlabel={فشار مطلق ($\mathrm{kPa}$)}, ylabel={دما (درجه سلسیوس)}]
+    \addplot[s1, restrict x to domain=120:350] table[col sep=comma, x=p, y=t] {data/ch43-saturation.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(304.2,132)};
+    \draw[flow, draw=c2] (axis cs:304.2,132.2)--(axis cs:304.2,133.9);
+    \draw[flow, draw=c4] (axis cs:303,132)--(axis cs:287,132);
+    \node[anchor=south east] at (axis cs:300,134.6) {حسگر ۲ درجه کم نشان می‌دهد};
+    \node[anchor=north west, align=center] at (axis cs:291,130.4) {۱۷ کیلوپاسکال از\\فشار، از هواست};
+    \addplot[only marks, mark=o, mark size=2.4pt, color=c4] coordinates {(150,107.70)};
+    \addplot[only marks, mark=o, mark size=2.4pt, color=c2] coordinates {(150,109.35)};
+    \node[anchor=west] at (axis cs:153,107.2) {پیش‌بینی توضیح «هوا»};
+    \node[anchor=west] at (axis cs:166,110.4) {پیش‌بینی توضیح «حسگر»};
+    \draw[cRule] (axis cs:166,110.2)--(axis cs:152,109.4);
+    \node[anchor=south east, text=cInkB] at (axis cs:215,123.5) {دمای اشباع};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

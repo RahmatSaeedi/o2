@@ -1,0 +1,16 @@
+% Chapter 10, map: the question each lesson adds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=31mm, minimum height=14mm}]
+  \node[blk]  (a) at (114mm,0) {هاگ:\\مقاوم‌ترین میکروب};
+  \node[blkA] (b) at (76mm,0)  {مرگ با زمان:\\\mbox{$D_T$}};
+  \node[blkA] (c) at (38mm,0)  {کمتر از یک\\بازمانده};
+  \node[blkA] (d) at (0,0)     {اثر دما:\\\mbox{$z$} و \mbox{$L$}};
+  \node[blkA] (e) at (0,-25mm)    {دمای متغیر:\\\mbox{$F_0$}};
+  \node[blkB] (f) at (38mm,-25mm) {ابزاری که دیر\\گرم می‌شود};
+  \node[blkD] (g) at (76mm,-25mm) {حد اعتبار\\مدل};
+  \node[blkD] (h) at (114mm,-25mm){نشانگرها\\و اعتبارسنجی};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+\end{tikzpicture}}
+\end{document}

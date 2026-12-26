@@ -1,0 +1,8 @@
+temperature step that yields a held strip: 53.1 K
+shrinkage per pass 0.432 mm; root or back pass 0.348; root and five fills
+    2.51, with the back pass 2.86 mm; with alpha 2.2e-5 3.57 mm
+diameter change 0.91 mm
+strain of the rolled plate 0.84 %
+proof 170 MPa: roll to radius 420.6 instead of 479.0 mm
+proof 280 MPa: roll to radius 389.8 instead of 479.0 mm
+free angle 0.0286 rad = 1.64 deg; over a 300 mm template 2.14 mm

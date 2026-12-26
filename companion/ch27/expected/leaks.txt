@@ -1,0 +1,10 @@
+bypass  0.0 %: hardness   5.0 mg/L, index -0.11
+bypass  0.5 %: hardness   6.3 mg/L, index -0.01
+bypass  1.0 %: hardness   7.6 mg/L, index +0.07
+bypass  2.0 %: hardness  10.3 mg/L, index +0.20
+bypass  5.0 %: hardness  18.2 mg/L, index +0.45
+bypass 10.0 %: hardness  31.3 mg/L, index +0.68
+bypass that gives 10 mg/L: 1.9 %; hardness carried at 2 % bypass: 250 g/d to
+      the RO
+antiscalant 3 mg/L on 24.3 m3/d: 73 g/d
+softener for process water only: 6.12 kg CaCO3/d, salt 14.7 kg/d

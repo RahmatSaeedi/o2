@@ -1,0 +1,41 @@
+corridor for 3.4 x 0.9 m: 1.838 m; by search 1.838
+  longest skid of 0.9 m in a corridor of 2.0 m: 3.86 m; with 0.1 m at each
+      side 3.29 m; this skid needs 2.04 m
+room length with elements drawn at both ends: 6.03 m
+mass 340 kg, xg 1.321 m (middle 1.7), zg 0.887 m
+lug pairs at 0.5 and 2.9: 2193 and 1141 N; share 0.658
+hook above the lugs m | angle pump end / other end | N per leg, pump / other
+      | one leg alone, pump / other
+  0.5 | 28.1 / 16.9 | 2328 / 1958 | 4657 / 3916
+  0.95 | 45.4 / 30.1 | 1540 / 1139 | 3080 / 2278
+  1.6 | 59.7 / 44.3 | 1271 / 817 | 2541 / 1635
+one quarter of the weight 834 N
+tip angle 26.9 deg; force at 1.6 m to tip it 938 N
+  frame: 150 kg, x 1.7, z 0.8; m x 255.0, m z 120.0
+  pump and motor: 35 kg, x 0.45, z 0.35; m x 15.8, m z 12.2
+  cartridge filter: 20 kg, x 0.95, z 0.7; m x 19.0, m z 14.0
+  three housings, empty: 30 kg, x 1.7, z 1.25; m x 51.0, m z 37.5
+  steel pipe and valves: 45 kg, x 1.5, z 0.95; m x 67.5, m z 42.8
+  plastic pipe: 10 kg, x 2.0, z 0.9; m x 20.0, m z 9.0
+  control panel: 40 kg, x 0.3, z 1.35; m x 12.0, m z 54.0
+  instruments and cable trays: 10 kg, x 0.9, z 1.2; m x 9.0, m z 12.0
+end thrust of a housing: 9.67 kN at 1.184 MPa, 13.07 kN at 1.6 MPa
+housing grows 2.25 mm; free length of a DN15 connection 528 mm
+velocity of 1.9 m3/h: DN15 2.30 m/s, DN20 1.33 m/s, DN25 0.87 m/s
+concentrate in DN15 at 0.70 m3/h: 0.85 m/s
+chloride of the concentrate, all rejected: 293 mg/L; TDS 2349
+plastic pipe 3 m, 10 to 26 C: 2.59 mm; steel 0.77 mm
+steel circuit test, first design 1.5 x 1.6 = 2.40 MPa; housing: design 2.07,
+      factory test 2.28
+revised steel circuit: design 1.9, test 2.85 (published 2.85); end thrust
+      15.5 kN = 1.58 t
+  winter feed pressure, revised: 1.27 Herat, 1.36 Kabul; suction at zero flow
+      at most 0.3
+water balance 1.7143 - 1.2000 - 0.5143 = 0.0000; u_c (2 % each) 0.0431; two
+      times 0.0862 m3/h = 5.0 % of the feed
+  meters read 1.70, 1.22, 0.43: residual 0.05; 1.70, 1.05, 0.50: 0.15, limit
+      0.082
+signal: 1.184 MPa on 0 to 2.5 MPa: 11.58 mA; on 0 to 1.6: 15.84; read back
+      wrongly on 0 to 1.6: 0.758 MPa
+ice: full pocket grows 8.8 %; safe filling 92 %
+test pack gaps: {'J07': ['heat 2'], 'J11': ['purge']}

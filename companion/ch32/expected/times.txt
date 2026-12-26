@@ -1,0 +1,35 @@
+frozen level reading, limit 0.3 m3:
+  train stopped, 13 h  net -1.486 m3/h -> 12 min
+  train running, 13 h  net -0.286 m3/h -> 63 min
+  train running, 20 h  net +0.263 m3/h -> 68 min
+  full tank at night   net +0.000 m3/h -> never
+flow meters 1 percent wrong, 4 h window: 0.107 m3 of 2.686 m3/h
+longest window for 0.2 m3: 7.4 h
+
+watchdog, one message a second, 1 percent lost:
+   2 lost in a row: 3.12e+03 per year
+   3 lost in a row: 3.12e+01 per year
+   5 lost in a row: 3.12e-03 per year
+  10 lost in a row: 3.12e-13 per year
+  check, p 0.2, n 3: formula 6400, counted 6424
+smallest net flow a 4 h window can find: 0.075 m3/h
+
+one generator from 22 C: 59.2 min; from 90 C: 32.4 min
+  control check            takes   5, ends at    5 min
+  generators hot           takes  60, ends at   65 min
+  steam main warm          takes  15, ends at   80 min
+  sterilizer tests         takes  60, ends at  140 min
+  second pass and loop     takes  20, ends at   25 min
+  water tests and release  takes  15, ends at   40 min
+  pretreatment             takes  10, ends at   15 min
+  train to tank            takes  15, ends at   30 min
+longest chain: control check > generators hot > steam main warm > sterilizer 
+tests
+first load 08:00 -> begin 05:40; dialysis 06:00 -> begin 05:20
+
+loads still in a machine at 23:00: 22:05 to 23:01, 22:59 to 23:55
+four restarts, 14 min apart: 88 min; one after another in one machine 184
+
+signals of the central controller: AI 17, DI 18, AO 0, DO 17, COM 5; wired 52
+with 20 percent spare: AI 21, DI 22, AO 0, DO 21
+mode combinations: 995328000

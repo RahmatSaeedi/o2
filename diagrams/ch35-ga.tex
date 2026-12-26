@@ -1,0 +1,67 @@
+% Chapter 35: sheet 1, longitudinal section, 1 mm = 10 mm
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.1mm, y=0.1mm]
+\draw[shell] (-600,475) rectangle (600,483); \draw[jack] (-600,523) rectangle (600,527);
+\draw[ring] (675,475)--(600,475)--(600,483)--(615,483)--(615,523)--(600,523)--(600,527)--(615,527)--(615,560)--(703,560)--(703,530)--(675,530)--(675,506.25)--(659,506.25)--(659,493.75)--(675,493.75)--cycle; \draw[ring] (736,530) rectangle (765,560);
+  \draw[gask] (662,494) rectangle (676,506);
+  \draw[door] (737,465) rectangle (756,525);
+  \draw[lbar] (706,160) rectangle (736,558);
+\draw[ring] (-675,475)--(-600,475)--(-600,483)--(-615,483)--(-615,523)--(-600,523)--(-600,527)--(-615,527)--(-615,560)--(-703,560)--(-703,530)--(-675,530)--(-675,506.25)--(-659,506.25)--(-659,493.75)--(-675,493.75)--cycle; \draw[ring] (-736,530) rectangle (-765,560);
+  \draw[gask] (-662,494) rectangle (-676,506);
+  \draw[door] (-737,465) rectangle (-756,525);
+  \draw[lbar] (-706,160) rectangle (-736,558);
+\draw[shell] (-600,-475) rectangle (600,-483); \draw[jack] (-600,-523) rectangle (600,-527);
+\draw[ring] (675,-475)--(600,-475)--(600,-483)--(615,-483)--(615,-523)--(600,-523)--(600,-527)--(615,-527)--(615,-560)--(703,-560)--(703,-530)--(675,-530)--(675,-506.25)--(659,-506.25)--(659,-493.75)--(675,-493.75)--cycle; \draw[ring] (736,-530) rectangle (765,-560);
+  \draw[gask] (662,-494) rectangle (676,-506);
+  \draw[door] (737,-465) rectangle (756,-525);
+  \draw[lbar] (706,-160) rectangle (736,-558);
+\draw[ring] (-675,-475)--(-600,-475)--(-600,-483)--(-615,-483)--(-615,-523)--(-600,-523)--(-600,-527)--(-615,-527)--(-615,-560)--(-703,-560)--(-703,-530)--(-675,-530)--(-675,-506.25)--(-659,-506.25)--(-659,-493.75)--(-675,-493.75)--cycle; \draw[ring] (-736,-530) rectangle (-765,-560);
+  \draw[gask] (-662,-494) rectangle (-676,-506);
+  \draw[door] (-737,-465) rectangle (-756,-525);
+  \draw[lbar] (-706,-160) rectangle (-736,-558);
+\draw[door] (676,-525) rectangle (706,525); \draw[lbar] (706,-160) rectangle (736,160);
+\draw[door] (-676,-525) rectangle (-706,525); \draw[lbar] (-706,-160) rectangle (-736,160);
+\draw[draw=cInk, fill=white, line width=0.6pt] (183.0,483) rectangle (217.0,640); \draw[cInk, line width=1pt] (168.0,640)--(232.0,640); \node[lab] at (200,682) {\Tt{N1}};
+\draw[draw=cInk, fill=white, line width=0.6pt] (-217.0,483) rectangle (-183.0,640); \draw[cInk, line width=1pt] (-232.0,640)--(-168.0,640); \node[lab] at (-200,682) {\Tt{N3}};
+\draw[draw=cInk, fill=white, line width=0.6pt] (-417.0,483) rectangle (-383.0,640); \draw[cInk, line width=1pt] (-432.0,640)--(-368.0,640); \node[lab] at (-400,682) {\Tt{N4}};
+\draw[draw=cInk, fill=white, line width=0.6pt] (383.0,483) rectangle (417.0,640); \draw[cInk, line width=1pt] (368.0,640)--(432.0,640); \node[lab] at (400,682) {\Tt{N5}};
+\draw[draw=cInk, fill=white, line width=0.6pt] (-480.0,-483) rectangle (-400.0,-640); \draw[cInk, line width=1pt] (-492.0,-640)--(-388.0,-640); \node[lab] at (-440,-682) {\Tt{N2}};
+\draw[draw=cInk, fill=white, line width=0.6pt] (-573.5,-527) rectangle (-546.5,-640); \draw[cInk, line width=1pt] (-588.5,-640)--(-531.5,-640); \node[lab] at (-560,-682) {\Tt{N8}};
+
+  \draw[axis] (-820,0)--(820,0); \draw[axis] (0,-600)--(0,600);
+  \foreach \z in {-300,600} {}
+  \draw[cInk, line width=0.7pt, fill=cFill] (-330,-528)--(-330,-712)--(-250,-712)--(-250,-528)--cycle;
+  \draw[cInk, line width=0.7pt, fill=cFill] (470,-528)--(470,-700)--(550,-700)--(550,-528)--cycle;
+  \draw[cInk, line width=0.7pt, fill=cInkB!30] (450,-712) rectangle (570,-700);
+  \draw[cInk, line width=1pt] (-800,-714)--(800,-714);
+  \draw[dm] (-675,-250)--(675,-250); \node[lab, fill=white, inner sep=1pt] at (150,-250) {\T{1350 \textpm 1}};
+  \draw[dm] (330,-475)--(330,475); \node[lab, fill=white, inner sep=1pt] at (330,110) {\T{\textit{\O} 950}};
+  \draw[dm] (-150,-523)--(-150,523); \node[lab, fill=white, inner sep=1pt] at (-150,110) {\T{\textit{\O} 1046}};
+  \draw[ext] (-290,-714)--(-290,-800) (510,-714)--(510,-800); \draw[dm] (-290,-775)--(510,-775); \node[lab, fill=white, inner sep=1pt] at (110,-775) {\T{800}};
+  \draw[ext] (-765,565)--(-765,800) (765,565)--(765,800); \draw[dm] (-765,775)--(765,775); \node[lab, fill=white, inner sep=1pt] at (0,775) {\T{1530}};
+  \node[lab, draw=cInk, fill=white, inner sep=2pt] (dA) at (640,250) {\T{A}}; \draw[ld] (dA.east)--(675,250);
+  \node[lab, draw=cInk, fill=white, inner sep=2pt] (dB) at (-600,0) {\T{B}};
+  \node[lab] at (-500,300) {سمت بارگذاری\\(پایین‌تر)};
+  \node[lab] at (510,340) {سمت استریل};
+  \node[bal] (p1) at (0,300) {\Tt{1}}; \draw[ld] (p1)--(40,479);
+  \node[bal] (p2) at (560,-120) {\Tt{2}}; \draw[ld] (p2)--(640,-485);
+  \node[bal] (p3) at (60,640) {\Tt{3}}; \draw[ld] (p3)--(80,525);
+  \node[bal] (p4) at (560,60) {\Tt{4}}; \draw[ld] (p4)--(690,30);
+  \node[bal] (p5) at (860,430) {\Tt{5}}; \draw[ld] (p5)--(747,480);
+  \node[bal] (p6) at (860,300) {\Tt{6}}; \draw[ld] (p6)--(725,320);
+  \node[bal] (p7) at (330,-620) {\Tt{7}}; \draw[ld] (p7)--(475,-620);
+\end{scope}
+\end{tikzpicture}}
+\end{document}

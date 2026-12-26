@@ -1,0 +1,7 @@
+limit 0.05 C above the mean, noise 0.10 C: p = 0.3085, p(1-p) = 0.2133,
+  expected in one hour 768
+counted: no dead band 763, dead band 0.5 C 1, five in a row 4
+  five in a row and dead band 1
+clock 40 s apart on a ramp of 0.0828 C/s: 3.3 C
+excursion of 20 s, record each 60 s: seen with probability 0.33
+one record each second, 8 channels, 8 bytes + 8 bytes time: 11.1 MB per day

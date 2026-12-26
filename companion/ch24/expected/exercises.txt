@@ -1,0 +1,13 @@
+700 kPa: t 165.0 hf 697.1 hfg 2065.6 hg 2762.7
+E1 flow 60.0: 5400 kJ/h, dryness 0.9364, separated 0.9933
+E1 flow 15.0: 5400 kJ/h, dryness 0.8057, separated 0.9765
+E2 700 -> Kabul: 25 K at 0.9776, 0 K at 0.9532
+   h at +25 K 2716.5; hg 2666.0; T_sat 94.01
+E3 600 kPa ts 158.8 hf 670.5 L 2085.6: D 0.9350
+   first 1.0970 second 0.1620
+   tube 110.0 C, Herat: superheat 13.1 h 2697.4 dryness 0.9718
+X dryness 0.92, eta 0.90: 0.9914; mass ratio 1.078
+X superheat 400 -> Herat of dryness 0.98: 12.1; h 2695.4
+X burette 9 mL, 240 mL: 3.75
+X salt 400 mg/L: 0.80, chloride 0.485
+X samples 10 %: 28.4; 5 x loss, mean flow: 0.774

@@ -1,0 +1,21 @@
+% Chapter 4, lesson j: air carried to a cold surface by the condensing steam. Schematic, no scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cFill] (0,0) rectangle (14mm,46mm);
+  \draw[cInkB, line width=0.8pt] (14mm,0)--(14mm,46mm);
+  \node[align=center] at (7mm,23mm) {ابزار\\سرد};
+  \fill[c4!30] (14mm,0) rectangle (18mm,46mm);
+  \draw[c4, line width=0.6pt] (18mm,0)--(18mm,46mm);
+  \draw[cInkB, line width=0.4pt] (16mm,46mm)--(16mm,51mm) node[anchor=south, font=\footnotesize] {آب چگالیده};
+  \draw[cInk, line width=0.7pt] (18mm,42mm)--(96mm,42mm);
+  \node[anchor=west] at (97mm,42mm) {فشار کل};
+  \draw[s1] (18mm,13mm) .. controls (30mm,33mm) and (40mm,35mm) .. (60mm,35mm)--(96mm,35mm);
+  \node[anchor=west] at (97mm,35mm) {فشار جزئی بخار};
+  \draw[s2] (18mm,29mm) .. controls (30mm,9mm) and (40mm,7mm) .. (60mm,7mm)--(96mm,7mm);
+  \node[anchor=west] at (97mm,7mm) {فشار جزئی هوا};
+  \foreach \y in {17,21,25}{\draw[flow, draw=c1] (92mm,\y mm)--(64mm,\y mm);}
+  \node[anchor=west] at (97mm,21mm) {بخار به سوی سطح};
+  \draw[dimline] (18mm,-3mm)--(56mm,-3mm) node[midway, anchor=north] {لایه پر از هوا};
+\end{tikzpicture}}
+\end{document}

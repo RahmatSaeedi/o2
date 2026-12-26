@@ -1,0 +1,17 @@
+% Chapter 2: tank with a small hole
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!16] (0,0) rectangle (42mm,36mm);
+  \draw[cInk, line width=1.2pt] (0,46mm)--(0,0)--(42mm,0)--(42mm,5mm); \draw[cInk, line width=1.2pt] (42mm,8mm)--(42mm,46mm);
+  \draw[c1, line width=1pt] (0,36mm)--(42mm,36mm);
+  \draw[c1, line width=2.6pt] (42mm,6.5mm) .. controls (56mm,6.5mm) and (64mm,0mm) .. (68mm,-9mm);
+  \draw[flow] (45mm,11mm)--(60mm,11mm) node[right] {$u$};
+  \draw[dimline] (-7mm,6.5mm)--(-7mm,36mm) node[midway, left] {$h$};
+  \draw[cRule] (-10mm,6.5mm)--(42mm,6.5mm); \draw[cRule] (-10mm,36mm)--(0,36mm);
+  \draw[flow] (21mm,28mm)--(21mm,14mm) node[midway, right] {$g$};
+  \node at (10mm,20mm) {$\rho$};
+  \node[anchor=west, align=right] at (72mm,34mm) {سه کمیت: $h$، $g$ و $\rho$};
+  \node[anchor=west, align=right] at (72mm,24mm) {نتیجه: \mbox{$u=C\sqrt{gh}$}};
+\end{tikzpicture}}
+\end{document}

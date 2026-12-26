@@ -1,0 +1,14 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \draw[flow, draw=cInkB] (0,-6mm)--(124mm,-6mm) node[right, text=cInk] {زمان};
+  \foreach \y/\a/\b in {27mm/4mm/58mm, 18mm/16mm/70mm, 9mm/28mm/82mm, 0mm/40mm/94mm}{
+    \draw[fill=c1!15, draw=c1] (\a,\y) rectangle (\b,\y+6mm);
+    \draw[fill=c5!25, draw=c5] (52mm,\y) rectangle (\b,\y+6mm);}
+  \foreach \y/\n in {27mm/۱, 18mm/۲, 9mm/۳, 0mm/۴} \node[anchor=east] at (-1mm,\y+3mm) {استریل‌کننده \n};
+  \fill[c5] (51.2mm,-6mm) rectangle (52.6mm,36mm); \node at (52mm,40mm) {۳ دقیقه بدون برق};
+  \node[anchor=west, align=right] at (97mm,20mm) {چهار چرخه ناتمام\\باید از آغاز\\تکرار شوند};
+
+\end{tikzpicture}}
+\end{document}

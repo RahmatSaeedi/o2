@@ -1,0 +1,19 @@
+% Appendix C: the path of one number from its input to the page
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=34mm] (in) at (0,0) {ورودی\\\footnotesize ثابت‌ها و فرض‌ها};
+  \node[blkD, minimum width=40mm] (pr) at (-5.4,0) {برنامه طرح یا فصل صاحب\\\footnotesize رابطه‌ها};
+  \node[blkC, minimum width=38mm] (ex) at (-11.2,1.5) {پرونده \mbox{expected}\\\footnotesize نتیجه چاپی};
+  \node[blkC, minimum width=38mm] (ho) at (-11.2,-1.5) {پرونده \mbox{handover.json}\\\footnotesize مقدار با شش ویژگی};
+  \node[blk, minimum width=34mm] (tx) at (-17,1.5) {متن، جدول و شکل\\\footnotesize همان فصل};
+  \node[blk, minimum width=34mm] (ot) at (-17,-1.5) {برنامه فصل‌های دیگر\\\footnotesize خواندن با نام};
+  \node[blkB, minimum width=34mm] (te) at (-5.4,-2.9) {آزمون‌ها\\\footnotesize راه دوم، حد، پایستگی};
+  \draw[flow] (in) -- (pr);
+  \draw[flow] (pr.west) -- ++(-0.6,0) |- (ex.east);
+  \draw[flow] (pr.west) -- ++(-0.6,0) |- (ho.east);
+  \draw[flow] (ex) -- (tx);
+  \draw[flow] (ho) -- (ot);
+  \draw[flowinfo] (te) -- (pr);
+\end{tikzpicture}}
+\end{document}

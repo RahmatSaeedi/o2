@@ -1,0 +1,22 @@
+flaw limit 0.02357
+gain at p=0.05 636.5, net 336.5
+escape 0.08 with .5 .8 .1: 0.00720; without the test before the jacket
+      0.03600
+120 bars, 6 wrong: 10 taken 0.586 (0.95^10 0.599), n for 5% 47, binomial
+      58.4
+plate need 7.2631, z 0.938, conform 0.826
+allowed outside at 7.0 mm 0.52959, 6.31 mm 0.40886, 6.2 mm 0.39132, needed
+      0.40132
+with yielding (elastic stress, stress, allowed): 7 mm 109.626 98.689 0.477;
+      6.31 mm 93.755 90.003 0.392; 8 mm 134.064 108.042 0.595
+plate need with yielding 7.3813; conform 7.31 0.077, 7.40 0.646; least
+      reading 7.481, with 0.02 7.421, elastic 7.303
+rule 2.5: 0.40857
+allowed outside, new plate 8 mm 0.7386, 7.31 mm 0.5900
+PS V chamber 2871 bar L, category III
+jacket space 171 L, 512 bar L, II
+test pressure 1.43 PS 0.4290 MPa, project 0.3900, 1.25 PS 0.3750
+door force at test 337 kN, centre 4.11 mm
+energy at 429 kPa: air 478 kJ, water 40 J, doors 636 J (corroded, hot)
+new cold doors at 429 kPa: centre 3.45 mm, energy 534 J
+mass of water 957 kg, steel 816 kg

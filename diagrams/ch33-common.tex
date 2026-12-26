@@ -1,0 +1,14 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, ybar, bar width=9mm, ymode=log, ymin=0.00003, ymax=1000, xmin=0.4, xmax=4.6, xtick={1,2,3,4},
+      ytick={0.0001,0.01,1,100}, xlabel={تعداد واحدهای اسمز معکوس}, ylabel={ساعت بدون تراوه در سال}, log origin=infty, width=122mm, height=72mm]
+    \addplot[draw=c1, fill=c1!25] table[col sep=comma, x=n, y=ind] {data/ch33-trains.csv};
+    \addplot[draw=c5, fill=c5!35, postaction={pattern=north east lines, pattern color=c5}] table[col sep=comma, x=n, y=com] {data/ch33-trains.csv};
+    \draw[sLimit] (axis cs:0.4,4.165) -- (axis cs:4.6,4.165);
+    \legend{فقط خرابی‌های مستقل, با ۵ درصد خرابی مشترک}
+  \end{axis}
+
+\end{tikzpicture}}
+\end{document}

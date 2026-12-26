@@ -1,0 +1,9 @@
+longer jacket hole (mm), at radius 523, neck cut at radius r
+N1 330 deg beta 30 640: 72.8 560: 22.4 545: 13.3 530: 4.4
+N6 330 deg beta 60 640: none 560: 82.0 545: 45.4 530: 14.1
+N1 315 deg beta 45 640: 146.0 560: 40.7 545: 23.9 530: 7.8
+N6 315 deg beta 45 640: 146.0 560: 40.7 545: 23.9 530: 7.8
+N2 150 deg beta 30 640: 75.8 560: 23.7 545: 14.4 530: 5.2
+N6 along 330: corner 564.4 from the centre line, jacket radius 523
+along 315: corners of N1, N6 466.9; edge clears the chamber by 22.2
+  overlap with strips on the ring lips 17.8; largest turn 22.6 deg

@@ -1,0 +1,16 @@
+% Chapter 23: four sources of steam and the boundary of each
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=27mm, minimum height=10mm, font=\footnotesize}}
+  \foreach \y/\n in {0/1,-17/2,-34/3,-51/4}{\node[blkC,b] (z\n) at (0,\y mm) {استریل‌کننده};}
+  \node[blkB,b, minimum width=40mm] (a) at (88mm,0) {دیگ مرکزی بیمارستان};
+  \node[blkB,b] (b0) at (88mm,-17mm) {دیگ مرکزی}; \node[blkA,b] (b1) at (44mm,-17mm) {مولد بخار با\\گرمای بخار};
+  \node[blkB,b] (c1x) at (88mm,-34mm) {سوخت و هوا}; \node[blkA,b] (c2x) at (44mm,-34mm) {مولد سوختی};
+  \node[blkB,b] (d0) at (88mm,-51mm) {برق}; \node[blkA,b] (d1) at (44mm,-51mm) {مولد برقی};
+  \draw[flow] (a)--(z1); \draw[flow] (b0)--(b1); \draw[flow] (b1)--(z2); \draw[flow] (c1x)--(c2x); \draw[flow] (c2x)--(z3);
+  \draw[flow] (d0)--(d1); \draw[flow] (d1)--(z4);
+  \draw[boundary] (66mm,8mm)--(66mm,-59mm);
+  \node[note, anchor=south] at (30mm,8mm) {مسئولیت طرح ما}; \node[note, anchor=south] at (90mm,8mm) {تأسیسات بیمارستان};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+example 1: sterilizers 106.7  steam 127.3  water 73.3  weakest water
+   water for 100 units 2.40 m3/d
+example 2: recovery 0.60 85.44 L, now 82.45
+example 3: 84 treatments 304.6 units; hours for 434.1 19.31
+ex 2: 0.7403  459.4
+ex 3: 28
+ex 4: steam +20 % 82.98, pump water halved 70.81
+ex 5: interval 15 min 346.8
+ex 6: 78 treatments 376.1; at 367.07 units 78.76
+ex 7: 0.9991  0.9891  0.9603
+ex 8: mean steam of 5 and 6 machines 72.7 86.4 kg/h
+      6 starts an hour 80.9 kg/h
+ex 9: 20000 J and 4000 J (kPa L = J)

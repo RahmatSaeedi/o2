@@ -1,0 +1,56 @@
+solubility at 10 C                   86.76 mg/L
+first design, factor 1.1
+  Y_max with 22 mg/L                  0.7211
+  Y_max with 26 mg/L                  0.6704
+  threshold for recovery 0.70          23.66 mg/L
+
+film model: silica at the wall / solubility, permeate 1.2 m3/h
+  c   second pass  recovery  beta   ratio  feed  contact 340 L
+  22  on           0.70    1.438  1.022  1.714
+  22  on           0.65    1.442  0.890  1.846
+  22  on           0.60    1.388  0.760  2.000
+  22  on           0.55    1.316  0.649  2.182
+  22  on           0.50    1.257  0.565  2.400
+  22  off          0.70    1.438  1.216  1.714   11.90 min
+  22  off          0.65    1.442  1.045  1.846   11.05 min
+  22  off          0.60    1.388  0.880  2.000   10.20 min
+  22  off          0.55    1.316  0.742  2.182    9.35 min
+  22  off          0.50    1.257  0.637  2.400    8.50 min
+  26  on           0.70    1.438  1.207  1.714
+  26  on           0.65    1.442  1.052  1.846
+  26  on           0.60    1.388  0.898  2.000
+  26  on           0.55    1.316  0.767  2.182
+  26  on           0.50    1.257  0.667  2.400
+  26  off          0.70    1.438  1.437  1.714   11.90 min
+  26  off          0.65    1.442  1.235  1.846   11.05 min
+  26  off          0.60    1.388  1.040  2.000   10.20 min
+  26  off          0.55    1.316  0.876  2.182    9.35 min
+  26  off          0.50    1.257  0.753  2.400    8.50 min
+
+26 mg/L, second pass off, recovery 0.55:
+  feed                                 2.182 m3/h
+  carbon for 10 min                    363.6 L
+  permeate that 340 L allows          1.122 m3/h
+  wall ratio at that flow              0.875
+  recovery 0.70: feed 1.714, drain 0.514 m3/h
+  recovery 0.65: feed 1.846, drain 0.646 m3/h
+  recovery 0.60: feed 2.000, drain 0.800 m3/h
+  recovery 0.55: feed 2.182, drain 0.982 m3/h
+
+last element: flux and k in L/(m2 h), beta = exp(flux/k), channel in m3/h
+  recovery 0.70: 16.51  45.43  1.438   channel 0.759
+  recovery 0.65: 16.64  45.46  1.442   channel 0.760
+  recovery 0.60: 16.62  50.65  1.388   channel 0.860
+  recovery 0.55: 16.45  59.87  1.316   channel 1.041
+
+recovery and drain at which the wall reaches the solubility
+  22 mg/L, second pass on : 0.693, drain 0.532 m3/h
+  22 mg/L, second pass off: 0.634, drain 0.692 m3/h
+  26 mg/L, second pass on : 0.630, drain 0.704 m3/h
+  26 mg/L, second pass off: 0.589, drain 0.837 m3/h
+
+largest standard uncertainty of the 26 mg/L (limit: wall ratio 1)
+  recovery 0.6, 2nd pass on: limit 28.95, u <= 1.80
+  recovery 0.55, 2nd pass off: limit 29.67, u <= 2.23
+
+26 mg/L, 0.60, silica rejection 0.98: ratio 0.908, returned 5.4 mg/L

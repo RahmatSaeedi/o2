@@ -1,0 +1,21 @@
+% Chapter 2: the thirteen lessons
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=27mm, minimum height=12mm, font=\footnotesize}, blkB/.append style={minimum width=27mm, minimum height=12mm, font=\footnotesize}, blkA/.append style={minimum width=27mm, minimum height=12mm, font=\footnotesize}]
+  \node[blkA] (a) at (128mm,0) {یکا};
+  \node[blkA] (b) at (96mm,0) {مرجع};
+  \node[blk]  (c) at (64mm,0) {تحلیل ابعادی};
+  \node[blkA] (d) at (32mm,0) {تابع توانی\\و درصد};
+  \node[blk]  (e) at (0,0) {لگاریتم};
+  \node[blkA] (f) at (0,-20mm) {درون‌یابی};
+  \node[blk]  (g) at (32mm,-20mm) {دستگاه معادله};
+  \node[blk]  (h) at (64mm,-20mm) {حل تکراری};
+  \node[blk]  (i) at (96mm,-20mm) {نرخ و انباشت};
+  \node[blkA] (j) at (128mm,-20mm) {معادله\\دیفرانسیل};
+  \node[blkA] (k) at (128mm,-40mm) {رقم بامعنا و\\عدم قطعیت};
+  \node[blkA] (l) at (96mm,-40mm) {انتشار\\عدم قطعیت};
+  \node[blkA] (m) at (64mm,-40mm) {برگه محاسبه};
+  \node[blkB] (z) at (32mm,-40mm) {کدام مولد؟};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i,i/j,j/k,k/l,l/m,m/z} \draw[flow] (\x)--(\y);
+\end{tikzpicture}}
+\end{document}

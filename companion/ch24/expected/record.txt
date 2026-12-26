@@ -1,0 +1,17 @@
+fault                                   T - T_sat(P) in the chamber, K
+steam entering, dryness 0.9986 before valve     18.2
+wet steam, dryness 0.90                       0.0
+gas, mole fraction 2.3e-05                -0.001
+gas, mole fraction 1.0e-02                -0.343
+gas, mole fraction 3.4e-02                -1.179
+gas, mole fraction 5.7e-02                -1.996
+slope 0.1124 K/kPa; u_c for 0.5 K and 3 kPa: 0.60 K; twice 1.21 K
+coefficient of y: ideal gas 35.4 K; slope x P 34.2 K
+holding phase, branch near jacket flow, separated 0.9525: h 2671.0 against hg 
+    2725.5 at 304.2
+smallest gas fraction seen: 0.0348
+samples for a fault present 5 % of the time, 95 % sure: 58.4
+three samples meet it with probability 0.143
+
+steam per cycle: kJ/kg given to condensate at 134 C
+design 2110.6, behind separator 2202.0, ratio 0.9585

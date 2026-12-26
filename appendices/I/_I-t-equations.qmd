@@ -1,0 +1,228 @@
+<!-- Written by companion/appI/appI_tables.py. Do not edit. -->
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۱: از ابزار آلوده تا بسته استریل**`\newline{}`{=latex}`<br/>`{=html}حد یک جزء، @eq-ch01-limit | $\displaystyle X_i=\frac{G_i-G_{0,i}}{g_i}$ | مصرف هر واحد ثابت باشد |
+| ظرفیت سامانه، @eq-ch01-min | $\displaystyle X_{\max}=\min_i X_i$ | همه جزءها لازم باشند |
+| دسترس‌پذیری چند جزء پشت سر هم، @eq-ch01-series | $\displaystyle A_v=\prod_i A_{v,i}$ | خرابی‌ها مستقل باشند |
+| **فصل ۲: یکا، محاسبه و عدم قطعیت**`\newline{}`{=latex}`<br/>`{=html}درون‌یابی خطی، @eq-ch02-interp | $\displaystyle y=y_0+(y_1-y_0)\,\frac{x-x_0}{x_1-x_0}$ | $x$ میان دو سطر جدول باشد |
+| سرد شدن یک جسم، @eq-ch02-cooling | $\displaystyle T=T_a+(T_0-T_a)\,e^{-t/\tau}$ | همه جسم یک دما دارد؛ دمای محیط ثابت است |
+| عدم قطعیت مرکب، @eq-ch02-propagation | $\displaystyle u_c(y)=\sqrt{\sum_i\left(\frac{\partial y}{\partial x_i}\,u(x_i)\right)^2}$ | ورودی‌های مستقل؛ خطاهای کوچک |
+| عدم قطعیت گسترده، @eq-ch02-expanded | $\displaystyle U=k_c\,u_c(y)$ | ضریب $k_c$ همراه نتیجه نوشته شود |
+| **فصل ۳: موازنه جرم و انرژی**`\newline{}`{=latex}`<br/>`{=html}حجم مخزن از نمودار تجمعی، @eq-ch03-capacity | $\displaystyle V_{\text{tank}}-V_h\ \ge\ G_{\max}-G_{\min}$ | تولید و مصرف در زمان معلوم باشند |
+| غلظت مخزن آمیخته، @eq-ch03-mixing | $\displaystyle c(t)=c_{\text{in}}+(c_0-c_{\text{in}})\,e^{-t/\tau}$ | آمیختگی کامل؛ حجم و دبی ثابت |
+| توان محور پمپ، @eq-ch03-pump | $\displaystyle \dot W=\frac{\dot V\,\Delta P}{\eta}$ | چگالی ثابت |
+| بخار تولیدی مولد برقی از موازنه انرژی، @eq-ch03-steamenergy | $m_s=\frac{W_{\mathrm{el}}-Q_{\text{loss}}-m_b(h_b-h_w)+m_k(h_k-h_w)}{h_s-h_w}$ | حالت پایا؛ زیرآب و آب چگالیده برگشتی اندازه‌گیری شده‌اند |
+| **فصل ۴: آب، بخار و فشار**`\newline{}`{=latex}`<br/>`{=html}فشار نسبی و فشار مطلق، @eq-ch04-gauge | $\displaystyle P_g=P-P_{\mathrm{atm}}$ | فشار جو همان محل و همان زمان |
+| فشار جو در ارتفاع $z_e$، @eq-ch04-atmosphere | $\displaystyle P_{\mathrm{atm}}=P_0\left(1-\frac{\Gamma z_e}{T_0}\right)^{M_a g/(R\Gamma)}$ | جو استاندارد؛ تا ۱۱ کیلومتر |
+| آنتالپی بخار مرطوب، @eq-ch04-mixture | $\displaystyle h=(1-\chi)\,h_l+\chi\,h_v=h_l+\chi\,h_{fg}$ | دو فاز اشباع در یک دما |
+| شیب فشار اشباع، @eq-ch04-clapeyron | $\displaystyle \frac{\mathrm dP_{\mathrm{sat}}}{\mathrm dT}=\frac{s_v-s_l}{v_v-v_l}=\frac{h_{fg}}{T\,(v_v-v_l)}$ | تعادل دو فاز |
+| دمای مخلوط بخار و هوا، @eq-ch04-air-temperature | $\displaystyle T=T_{\mathrm{sat}}\big((1-y_a)\,P\big)$ | بخار اشباع؛ مخلوط یکنواخت؛ گاز نزدیک به کامل |
+| **فصل ۵: انتقال گرما و پاسخ گرمایی**`\newline{}`{=latex}`<br/>`{=html}ضریب کلی انتقال گرما، @eq-ch05-overall | $\displaystyle \frac1U=\frac{1}{\alpha_{h,1}}+\sum_i\frac{\ell_i}{k_i}+\frac1{\alpha_c}+\frac{1}{\alpha_{h,2}}$ | دیواره تخت؛ مقاومت‌ها پشت سر هم |
+| هدررفت گرمای لوله عایق‌دار، @eq-ch05-pipe | $\displaystyle \frac{\dot Q}{L_p}=\frac{T_i-T_a}{\dfrac{\ln(r_2/r_1)}{2\pi k}+\dfrac{1}{2\pi r_2\,\alpha_h}}$ | حالت پایا؛ $k$ ثابت |
+| ضریب چگالش میانگین روی دیواره، @eq-ch05-film-mean | $\displaystyle \bar\alpha_h=\frac43\,\frac{k_l}{\delta(L)}$ | بخار خالص و ساکن؛ لایه آب آرام |
+| گرم شدن جسم کوچک، @eq-ch05-lumped | $\displaystyle \theta=\frac{T_\infty-T}{T_\infty-T_0}=e^{-t/\tau}$ | $\mathrm{Bi}<0.1$ |
+| عدد بیو، @eq-ch05-biot | $\displaystyle \mathrm{Bi}=\frac{L_c/k}{1/\alpha_h}=\frac{\alpha_h\,L_c}{k}$ | $L_c$ نسبت حجم به سطح است |
+| **فصل ۶: جریان در لوله و پمپ**`\newline{}`{=latex}`<br/>`{=html}افت فشار لوله، @eq-ch06-darcy | $\displaystyle \Delta P=f\,\frac{L}{d}\,\frac{\rho u^2}{2}$ | مایع؛ برای گاز فقط اگر افت کمتر از ۱۰ درصد فشار مطلق آغاز باشد |
+| عدد رینولدز، @eq-ch06-reynolds | $\displaystyle \mathrm{Re}=\frac{\rho u^2}{\mu u/d}=\frac{\rho\,u\,d}{\mu}$ | لوله پر |
+| نقطه کار پمپ، @eq-ch06-operating | $\displaystyle \dot V=\sqrt{\frac{H_0-H_{\mathrm{st}}}{a+k}}$ | حالت پایا؛ منحنی پمپ و لوله هر دو درجه دوم |
+| هد مثبت خالص مکش موجود، @eq-ch06-npsh | $\displaystyle \mathrm{NPSH_A}=\frac{P_{\mathrm{surf}}-P_{\mathrm{sat}}(T)}{\rho g}$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle +(Z_{\mathrm{surf}}-Z_{\mathrm{pump}})-H_{L,\mathrm{suc}}$ | هر دو فشار مطلق باشند |
+| دبی شیر از ضریب دبی، @eq-ch06-kv | $\displaystyle \dot V=K_v\sqrt{\frac{\Delta P}{100\ \mathrm{kPa}}\cdot\frac{1000}{\rho}}$ | مایعی که در شیر نمی‌جوشد |
+| **فصل ۷: مواد، خوردگی و شکست**`\newline{}`{=latex}`<br/>`{=html}تنش محیطی، @eq-ch07-hoop | $\displaystyle \sigma_\theta=\frac{P_g\,d}{2\,t_w}$ | دیواره نازک؛ دور از دهانه و حلقه |
+| تنش گرمایی، @eq-ch07-thermal | $\displaystyle \sigma_{\mathrm{th}}=-E_Y\,\alpha_T\,\Delta T$ | انبساط در یک راستا مهار شده؛ کشسان |
+| عدد مقاومت به خوردگی حفره‌ای، @eq-ch07-pren | $\displaystyle \mathrm{PREN}=w_{\mathrm{Cr}}+3.3\,w_{\mathrm{Mo}}+16\,w_{\mathrm N}$ | درصد جرمی؛ فقط برای مقایسه آلیاژها |
+| عمر خستگی جوش، @eq-ch07-sn | $\displaystyle N_f=\frac{A_f}{\Delta\sigma^{\,m}}$ | تا ده میلیون چرخه؛ در هوا؛ رده درست جوش |
+| جمع آسیب خستگی، @eq-ch07-miner | $\displaystyle \sum_j\frac{n_j}{N_{f,j}}=1$ | ترتیب بارها نادیده گرفته می‌شود |
+| **فصل ۸: اندازه‌گیری و کنترل**`\newline{}`{=latex}`<br/>`{=html}ترکیب خطاهای زنجیره، @eq-ch08-combine | $\displaystyle u_c=\sqrt{u_{c,1}^2+u_{c,2}^2+\cdots}$ | خطاها مستقل باشند |
+| عقب‌ماندگی حسگر، @eq-ch08-lag | $\displaystyle \tau\,\frac{\mathrm dT_m}{\mathrm dt}=T-T_m$ | دما در حسگر یکنواخت باشد |
+| کسر زمان بی‌حفاظ، @eq-ch08-dead | $\displaystyle q_d \approx\frac{\lambda_h\,t_p}{2}$ | $\lambda_ht_p\ll1$؛ آزمون همه خرابی‌ها را بیابد |
+| محدوده مقدار مطلوب دما، @eq-ch08-setpoint | $\displaystyle T_{\text{low}}+2u_c+\delta_-\ \le\ T_{\text{sp}}\ \le\ T_{\text{high}}-2u_c-\delta_+$ | انحراف‌های کنترل اندازه‌گیری شده باشند |
+| **فصل ۹: نقشه و مدرک مهندسی**`\newline{}`{=latex}`<br/>`{=html}شیب و طول لوله، @eq-ch09-slope | $\displaystyle \Delta z=s\,\ell_h,\qquad \ell=\ell_h\sqrt{1+s^2}$ | $\ell_h$ طول افقی است |
+| حد آماری رواداری، @eq-ch09-rss | $\displaystyle t_{\text{rss}}=\sqrt{\sum_i t_i^2}$ | خطاها مستقل؛ مرز قطعی نیست |
+| مقاومت مجاز حلقه جریان، @eq-ch09-loop | $\displaystyle R_c+\sum_j R_j\ \le\ \frac{V_s-V_{T,\min}}{I_{\max}}$ | همه گیرنده‌ها پشت سر هم |
+
+: رابطه‌ها، بخش ۱: مسئله و ابزارهای نخست {#tbl-app-i-eq1}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۱۰: مرگ میکروب و کشندگی چرخه**`\newline{}`{=latex}`<br/>`{=html}تعداد بازماندگان، @eq-ch10-survivor | $\displaystyle N=N_0\,10^{-t/D_T}$ | دمای ثابت؛ گرمای مرطوب |
+| زمان کاهش ده‌دهی در دمای دیگر، @eq-ch10-z | $\displaystyle D_T=D_{\mathrm{ref}}\;10^{-(T-T_{\mathrm{ref}})/z}$ | بازه محدود دما |
+| زمان معادل، @eq-ch10-f0 | $\displaystyle F_0(t)=\int_0^{t}10^{(T(t')-121.1)/10}\,\mathrm dt'$ | دمای همان نقطه‌ای که میکروب در آن است |
+| کاهش لگاریتمی از زمان معادل، @eq-ch10-link | $\displaystyle r=\log_{10}\frac{N_0}{N}=\frac{F_0}{D_{121.1}}\qquad(z=10)$ | $z$ برابر ۱۰ درجه |
+| زمان لازم برای سطح اطمینان استریل بودن، @eq-ch10-time | $\displaystyle t=D_T\left(\log_{10}N_0-\log_{10}\mathrm{SAL}\right)$ | خط راست، حتی زیر یک بازمانده |
+| **فصل ۱۱: تخلیه هوا و نفوذ بخار**`\newline{}`{=latex}`<br/>`{=html}کسر مولی هوا پس از $n_p$ تپ خلأ، @eq-ch11-pulses | $\displaystyle y_a=\left(\frac{P_{\mathrm{low}}}{P_{\mathrm{high}}}\right)^{n_p-1}\frac{P_{\mathrm{low}}}{P_{\mathrm{exp}}}$ | محفظه آمیخته؛ بخار بی‌هوا |
+| سهم نشت در کسر مولی هوا، @eq-ch11-leak | $\displaystyle y_{\mathrm{leak}}=\frac{r_{\mathrm{leak}}\,t_{\mathrm{sub}}}{P_{\mathrm{exp}}}$ | نشت پس از آخرین تخلیه |
+| کسر مولی گاز همراه بخار، @eq-ch11-ncg | $\displaystyle y_g\approx\frac{n_g}{n_w}=\frac{P_{\mathrm{atm}}V_g}{R\,T_g}\cdot\frac{M_w}{\rho_l V_c}$ | گاز بسیار کمتر از آب؛ $V_c$ حجم آب مایع است |
+| هوای مرکز بسته، @eq-ch11-centre | $\displaystyle y_{a,0}(t)=\frac{V_a}{\varepsilon\,(2\pi)^{3/2}\,w^3},\qquad$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle w^2=\frac{3D_e}{\Gamma}+2D_e\,t$ | بسته کروی؛ کسر مولی کوچک‌تر از ۱ |
+| **فصل ۱۲: شیمی آب**`\newline{}`{=latex}`<br/>`{=html}خطای موازنه بار یون‌ها، @eq-ch12-balance | $\displaystyle \varepsilon=100\times\frac{e_+-e_-}{e_++e_-}$ | همه یون‌های اصلی اندازه‌گیری شده باشند |
+| سختی کل، @eq-ch12-hardness | $\displaystyle \mathrm{TH}=M_{\mathrm{CaCO_3}}\left(c_{\mathrm{Ca}}+c_{\mathrm{Mg}}\right)$ | بر حسب کربنات کلسیم |
+| اندیس اشباع کلسیت، @eq-ch12-si-co2 | $\displaystyle \mathrm{SI}= \mathrm pK_1-\mathrm pK_2+\mathrm pK_{sp}$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle +\log_{10}\{\mathrm{Ca^{2+}}\}+2\log_{10}\{\mathrm{HCO_3^-}\}$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle -\log_{10}[\mathrm{CO_2}]$ | پیوند با $\mathrm{CO_2}$ حل‌شده؛ جفت‌یون ناچیز |
+| انحلال‌پذیری سیلیس، @eq-ch12-silica | $\displaystyle \log_{10}[\mathrm{H_4SiO_4}]_{\text{اشباع}}=-0.26-\frac{731}{T}$ | آب خنثی؛ بدون آلومینیم و آهن؛ $T$ بر حسب کلوین |
+| اندیس چگالی سیلت، @eq-ch12-sdi | $\displaystyle \mathrm{SDI}_{15}=\frac{100\,(1-t_i/t_f)}{T_t}$ | فشار و صافی استاندارد آزمون |
+| **فصل ۱۳: اسمز معکوس: عبور آب و نمک از غشا**`\newline{}`{=latex}`<br/>`{=html}شار آب از غشا، @eq-ch13-water | $\displaystyle J_w=A_w\,(\Delta P-\Delta\pi)$ | $V_w\Delta P\ll RT$ |
+| شار نمک از غشا، @eq-ch13-salt | $\displaystyle J_s=B_s\,(c_f-c_p)$ | فقط پخش؛ بدون نشتی |
+| پس‌زنی نمک، @eq-ch13-rejection | $\displaystyle R_s=1-\frac{c_p}{c_f}=\frac{J_w}{J_w+B_s}$ | برابری دوم فقط برای پخش |
+| فشار اسمزی محلول رقیق، @eq-ch13-vanthoff | $\displaystyle \pi\approx RT\,c_s$ | همه ذره‌های حل‌شده شمرده شوند |
+| ضریب تصحیح دما، @eq-ch13-tcf | $\displaystyle F_T=\exp\left[k\left(\frac1{298}-\frac1{273+T}\right)\right]$ | $T$ بر حسب درجه سلسیوس؛ ضریب $k$ دو مقدار دارد |
+| **فصل ۱۴: آرایش غشاها، رسوب و گرفتگی**`\newline{}`{=latex}`<br/>`{=html}بازیابی، @eq-ch14-recovery | $\displaystyle Y=\frac{\dot V_p}{\dot V_f}$ | تعریف |
+| ضریب تغلیظ، @eq-ch14-cf | $\displaystyle \mathrm{CF}= \frac{\dot V_f}{\dot V_c}=\frac{1}{1-Y}$ | پس‌زنی کامل؛ حد بالا |
+| ضریب قطبش غلظت، @eq-ch14-beta | $\displaystyle \beta=\frac{c_m}{c_b}\approx\exp\!\left(\frac{J_w}{k_c}\right)$ | نظریه لایه؛ $k_c$ از سرعت در کانال |
+| بیشترین بازیابی، @eq-ch14-ymax | $\displaystyle Y\le Y_{\max}=1-\frac{\beta\,c_f}{c_{\text{sat}}(T)}$ | ماده بی‌بار؛ بدون بازدارنده رسوب |
+| دبی هم‌شرط تراوه، @eq-ch14-normal | $\displaystyle \dot V_{p,N}=\dot V_{p,1}\;\frac{F_{T,0}}{F_{T,1}}\;\frac{\Delta P_{n,0}}{\Delta P_{n,1}}$ | همان مساحت غشا |
+
+: رابطه‌ها، بخش ۲: دانش استریل‌سازی و غشا {#tbl-app-i-eq2}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۱۵: بار کاری بخش استریل**`\newline{}`{=latex}`<br/>`{=html}بار کاری امروز، @eq-ch15-day | $\displaystyle M_0=n_{\mathrm{op}}\,w_{\mathrm{op}}+n_b\,\theta\,w_b+M_{\mathrm{other}}$ | میانگین وزن‌دار شمارش واقعی |
+| بار کاری روز طراحی، @eq-ch15-design | $\displaystyle M_d=M_0\,(1+g)^y\,\gamma_p\,(1+\gamma_e)$ | هر ضریب فقط برای یک خطر |
+| کمترین ضریب پر شدن، @eq-ch15-least-filling | $\displaystyle \eta_{f,\min}=\frac{M_d}{q_{\max}\,\lfloor m\,C_d\rfloor}$ | محموله کامل؛ همه دستگاه‌ها کار کنند |
+| بیشترین صف، @eq-ch15-queue | $\displaystyle B_{\max}=\sum_j(\lambda_j-r)$ | جمع روی ساعت‌هایی که رسیدن از آهنگ کار بیشتر است |
+| **فصل ۱۶: آب دیالیز: چرا خلوص بیشتر لازم است؟**`\newline{}`{=latex}`<br/>`{=html}آب درمان در شبانه‌روز، @eq-ch16-day | $\displaystyle V_{\text{روز}}=n_{tr}\,V_{tr}$ | همه تخت‌ها در همه نوبت‌ها پر |
+| غلظت هم‌دوز در آب دیالیز، @eq-ch16-equaldose | $\displaystyle c_d=c_{dr}\,\frac{V_{dr}}{V_w}\cdot\frac{f_g}{f_m}$ | برآورد مرتبه‌ای؛ بدون دفع از بدن |
+| پس‌زنی لازم برای اندوتوکسین، @eq-ch16-retain | $\displaystyle 1-\eta\ \ge\ 1-\frac{E_{\text{مجاز}}}{E_{\text{عرضه}}}$ | عرضه و دوز مجاز برای همان جلسه |
+| **فصل ۱۷: داده محل، استانداردها و مبنای طراحی**`\newline{}`{=latex}`<br/>`{=html}فشار محرک خالص، @eq-ch17-net | $\displaystyle \Delta P_n=P_f-\tfrac12\Delta P_c-P_p-(\pi_w-\pi_p)$ | میانگین‌ها روی مسیر غشا |
+| دبی تراوه در شرایط دیگر، @eq-ch17-output | $\displaystyle \dot V_p(T,\text{کارکرده})=\dot V_{p,\mathrm{ref}}\;F_T\;F_F$ | فشار محرک خالص یکسان |
+| هوای خنک‌کننده اتاق، @eq-ch17-air | $\displaystyle \dot V_{\mathrm{air}}=\frac{\dot Q}{\rho\,c_p\,(T_{\mathrm{room}}-T_{\mathrm{in}})}$ | هوای ورودی سردتر از اتاق |
+| تعداد نمونه بی‌خطا، @eq-ch17-samples | $\displaystyle n=\frac{\ln(1-\gamma)}{\ln(1-f)}$ | نمونه‌ها مستقل |
+| **فصل ۱۸: انتخاب آرایش سامانه و مرز اجزا**`\newline{}`{=latex}`<br/>`{=html}انرژی هر کیلوگرم بخار، @eq-ch18-heat | $e_s=\frac{(h_s-h_f)+b\,(h_l-h_f)+m^*\,(h_f-h_w)}{3600}$ | حالت پایا؛ آنتالپی‌ها بر حسب کیلوژول بر کیلوگرم |
+| دسترس‌ناپذیری یک گروه، @eq-ch18-group | $\displaystyle q_{\mathrm{group}}=\gamma q+\left(1-\gamma q\right)\,B\big((1-\gamma)\,q\big)$ | علت مشترک با ضریب $\gamma$ |
+| هزینه عمر، @eq-ch18-life | $\displaystyle C_L=C_0+C_a\,F_{pw}$ | هزینه سالانه ثابت |
+| زمان رسیدن غلظت مخزن به حد، @eq-ch18-limit | $\displaystyle t_{\lim}=-\tau\ln\!\left(1-\frac{c_{\lim}-c_0}{c_1-c_0}\right)$ | مخزن آمیخته؛ حجم ثابت |
+
+: رابطه‌ها، بخش ۳: نیاز بیمارستان و مبنای طراحی {#tbl-app-i-eq3}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۱۹: چرخه استریل‌سازی و مصرف لحظه‌ای**`\newline{}`{=latex}`<br/>`{=html}برآورد سریع بخار یک گرم کردن، @eq-ch19-quick | $\displaystyle m_s\approx\frac{V}{v_g(P_2)}-\frac{V}{v_g(P_1)}+\frac{Q}{h_e-h_l}$ | بدون هوا؛ دیواره گرم |
+| زمان چرخه، @eq-ch19-time | $\displaystyle t_{\mathrm{cycle}} =n\,(t_e+t_p)+t_h$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle +t_x+t_b+t_d+t_a$ | تعداد تخلیه و تپ برابر باشد؛ در چرخه بازنگری‌شده جمله نخست $4t_e+3t_p$ است |
+| بخار پرکننده محفظه، @eq-ch19-fill | $\displaystyle m_f= \frac{V}{v_{g}(P_2)}-\frac{V}{v_{g}(P_1)}$ | بخار اشباع؛ بدون هوا |
+| نسبت آب تبخیرشده به آب چگالیده، @eq-ch19-dry | $\displaystyle \psi=\frac{m_v}{m_c}=\left(1+\frac{h_e-h_l}{c_w\,(T_x-T_0)}\right)$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle \left(1-e^{-c_w(T_x-T_{\mathrm{low}})/\bar h_{fg}}\right)$ | گرما فقط از جسم و آب روی آن |
+| **فصل ۲۰: برنامه چرخه‌ها و تعداد استریل‌کننده**`\newline{}`{=latex}`<br/>`{=html}محموله در روز از یک استریل‌کننده، @eq-ch20-capacity | $\displaystyle C_d=\frac{60\,\eta_t\,t_o}{t_b}$ | میانگین روزهای بسیار |
+| تعداد استریل‌کننده لازم، @eq-ch20-needed | $\displaystyle n_s^{*}=\frac{n_u\,t_b}{60\;\eta_f\,n_p\;\eta_t\,t_o}$ | بدون دستگاه ذخیره؛ به بالا گرد شود |
+| فاصله آغازی که ظرفیت را کم نمی‌کند، @eq-ch20-interval-limit | $\displaystyle \Delta\le\frac{t_b}{n_s}$ | صف همیشه موجود |
+| مصرف بخار ناوگان، @eq-ch20-superposition | $\displaystyle G(t)=\sum_{k}g(t-t_k)+n_s\,g_J$ | مصرف دستگاه‌ها مستقل از هم |
+| **فصل ۲۱: لوله‌کشی، خلأ و تخلیه استریل‌کننده**`\newline{}`{=latex}`<br/>`{=html}دبی مکش پمپ حلقه‌مایع، @eq-ch21-ring | $\displaystyle \dot V_s(P)=\dot V_0\left(1-\frac{P_u}{P}\right),\qquad$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle P_u=P_{\mathrm{sat}}(T_{\mathrm{in}})+\delta$ | $\delta$ فاصله فشار نهایی پمپ از فشار بخار آب است، از منحنی سازنده |
+| زمان تخلیه با بخار آب حلقه، @eq-ch21-real | $\displaystyle t=\frac{V}{\dot V_0}\,\ln\frac{P_1-P_u}{P_2-P_u}$ | گاز خشک؛ بدون نشت؛ $P_2>P_u$ |
+| آب خنک‌کننده و سطح چگالنده، @eq-ch21-condenser | $\displaystyle \frac{m\,(h_v-h_l)}{t}=\dot m_w c_p\,(T_{\mathrm{out}}-T_w)$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle =U A\,\Delta T_{\mathrm{lm}}$ | دمای خروج کمتر از دمای اشباع |
+| جریان خفه، @eq-ch21-choked | $\displaystyle \dot m=\frac{C_\gamma\,A\,P_o}{\sqrt{R_aT_o}}$ | فشار پایین‌دست کمتر از حدود نصف بالادست |
+| **فصل ۲۲: ابزار دقیق و کنترل استریل‌کننده**`\newline{}`{=latex}`<br/>`{=html}اختلاف دمای فشار و دمای تخلیه، @eq-ch22-gap | $\displaystyle \Delta_T=T_{\mathrm{sat}}(P)-T_d$ | فشار مطلق؛ حسگر درست |
+| مقدار مطلوب نگه‌داری، @eq-ch22-setpoint | $\displaystyle T_{\mathrm{low}}+2u_T+\delta\ \le\ T_{\mathrm{sp}}\ \le\ T_{\mathrm{high}}-2u_T-\delta$ | $\delta$ اندازه‌گیری شده باشد |
+| زمان کاهش فشار از شکاف درِ محفظه، @eq-ch22-crack | $\displaystyle t_0=\frac{2V\sqrt{P_{g,0}}}{R'T\,C_dA_g\sqrt{2\rho}}$ | فشار کم؛ بدون آب داغ |
+| آهنگ حادثه، @eq-ch22-hazard | $\displaystyle \nu_{\text{hazard}}=\nu_r\,q$ | $q$ کسر زمان بی‌حفاظ است |
+| **فصل ۲۳: تولید بخار و اندازه مولد**`\newline{}`{=latex}`<br/>`{=html}گرمای یک کیلوگرم بخار، @eq-ch23-heat | $\displaystyle q= (h_s-h_f)+b\,(h_b-h_f)$ | حالت پایا |
+| نسبت زیرآب‌زنی، @eq-ch23-blowdown | $\displaystyle b=\frac{(1-r)\,c_w}{c_b-c_w}$ | حالت پایا؛ نمک قطره‌ها شمرده نشده |
+| ظرفیت هر مولد، @eq-ch23-capacity | $\displaystyle \dot m_G\ \ge\ \frac{f_m\,\bar{\dot m}_{15}}{n}$ | حدس نخست؛ سپس آزمون کمبود |
+| ذخیره بخار در آب مولد، @eq-ch23-reserve | $\displaystyle \frac{M\,(h_{l,1}-h_{l,2})}{q}\equiv m_r$ | گرم‌کن با تمام توان |
+| **فصل ۲۴: کیفیت بخار**`\newline{}`{=latex}`<br/>`{=html}کسر خشکی در طول لوله، @eq-ch24-line | $\displaystyle \chi(L_p)=\chi_0-\frac{\dot q\,L_p}{\dot m\,h_{fg}}$ | فشار ثابت؛ بدون تخلیه آب |
+| کسر خشکی پس از جداکننده، @eq-ch24-separator | $\displaystyle \chi_{\text{out}}=\frac{\chi}{\chi+(1-\eta_s)(1-\chi)}$ | بازده در همان دبی معلوم باشد |
+| درجه فوق‌گرمی پس از شیر، @eq-ch24-superheat | $\displaystyle \Delta T_{sh}=\frac{h_{l,1}+\chi_1\,h_{fg,1}-h_{v,2}}{c_p}$ | بدون هدررفت گرما؛ صورت کسر مثبت باشد |
+| مواد حل‌شده آب چگالیده، @eq-ch24-salt | $\displaystyle c_s=(1-\chi_g)\,(1-\eta_s)\,c_b$ | نمک فقط در قطره |
+| **فصل ۲۵: شبکه توزیع بخار**`\newline{}`{=latex}`<br/>`{=html}افت فشار بخار، @eq-ch25-pipe | $\displaystyle P_1^2-P_2^2=2B\,G^2\left(\Phi+\ln\frac{P_1}{P_2}\right)$ | $Pv$ و $f$ ثابت؛ لوله هم‌قطر |
+| سطح دهانه شیر اطمینان، @eq-ch25-throat | $\displaystyle A_t=\frac{\dot m}{C_d\,G}$ | $C_d$ از سازنده |
+| هدررفت گرمای هر متر لوله، @eq-ch25-loss | $\displaystyle q'=\frac{2\pi\,(T_s-T_{\mathrm{room}})}{\dfrac{1}{k}\ln\dfrac{r_2}{r_1}+\dfrac{1}{\alpha_h\,r_2}}$ | عایق خشک و پیوسته |
+| طول بازوی انبساط، @eq-ch25-leg | $\displaystyle L_b=\sqrt{\frac{3\,E_Y\,D\,\delta}{\sigma_{\max}}}$ | دو سر بازو نمی‌چرخند |
+| **فصل ۲۶: آب چگالیده، تله بخار و ضربه قوچ**`\newline{}`{=latex}`<br/>`{=html}آب چگالیده گرم کردن لوله، @eq-ch26-warmup | $\displaystyle m_c=\frac{M\,c\,(T_s-T_1)}{h_{fg}}$ | آب در دمای اشباع؛ بدون گرمای عایق |
+| سهم بخار ناگهانی، @eq-ch26-flash | $\displaystyle \chi_2=\frac{h_{l,1}-h_{l,2}}{h_{fg,2}}$ | آب اشباع؛ بدون تبادل گرما و کار با بیرون |
+| دبی روزنه تله بخار، @eq-ch26-orifice | $\displaystyle \dot m=C_d\,A_o\sqrt{2\rho_l\,\Delta P}$ | آبی که در روزنه نمی‌جوشد |
+| فشار ضربه قوچ، @eq-ch26-joukowsky | $\displaystyle \Delta P=\kappa\,\rho\,c_w\,\Delta u$ | توقف سریع‌تر از رفت و برگشت موج |
+
+: رابطه‌ها، بخش ۴: استریل‌کننده و بخار {#tbl-app-i-eq4}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۲۷: پیش‌تصفیه**`\newline{}`{=latex}`<br/>`{=html}افت فشار بستر دانه‌ای، @eq-ch27-ergun | $\displaystyle \frac{\Delta P}{L_b}=150\,\frac{\mu\,(1-\varepsilon)^2}{\varepsilon^3\,d_g^2}\,u$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle +1.75\,\frac{\rho\,(1-\varepsilon)}{\varepsilon^3\,d_g}\,u^2$ | دانه کروی هم‌اندازه؛ بستر تمیز |
+| آب نرم هر دوره رزین، @eq-ch27-run | $\displaystyle V_1=\frac{q_w\,V_r}{c_H}$ | نشت سختی ناچیز |
+| زمان تماس بستر خالی، @eq-ch27-ebct | $\displaystyle t_c=\frac{V_b}{\dot V}$ | حجم بستر، نه حجم ظرف |
+| کاهش کلر در کربن، @eq-ch27-carbon | $\displaystyle \frac{c_{\text{out}}}{c_{\text{in}}}=e^{-k_c t_c}$ | جریان یکنواخت؛ بدون کانال |
+| **فصل ۲۸: محاسبه واحد اسمز معکوس**`\newline{}`{=latex}`<br/>`{=html}فشار خوراک آرایه، @eq-ch28-pressure | $\displaystyle P_f=\underbrace{\frac{J_w}{A_w\,F_T\,F_F}}_{\text{گذراندن آب}}+\underbrace{\bar\pi_m-\bar\pi_p}_{\text{فشار اسمزی}}$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle +\underbrace{\frac{\Delta P}{2}}_{\text{افت کانال}}+\underbrace{P_p}_{\text{فشار تراوه}}$ | میانگین‌ها روی مسیر؛ غشای پیر و سردترین آب |
+| بیشترین بازیابی از سیلیس، @eq-ch28-ymax | $\displaystyle Y_{\max}=1-\frac{\beta\,c_{\mathrm{Si}}}{S(T_{\min})}$ | پس‌زنی کامل سیلیس؛ سردترین آب؛ $\beta$ از مدل لایه‌ای؛ با برگشت شورابه گذر دوم، @eq-app-i-wall |
+| انحلال‌پذیری سیلیس بر حسب میلی‌گرم بر لیتر، @eq-ch28-silica | $\displaystyle S(T)=10^{\,4.52-731/T}$ | آب خنثی؛ $T$ بر حسب کلوین |
+| تعداد المان، @eq-ch28-count | $\displaystyle n=\frac{\dot V_p}{J_w\,A_e}$ | شار طراحی، نه شار آزمون |
+| کمترین دبی ورودی یک طبقه، @eq-ch28-flow | $\displaystyle \dot V_{\text{in}}\ \ge\ n_h\,\big(\dot V_{\min}+n_e\,J_wA_e\big)$ | شار یکنواخت |
+| **فصل ۲۹: پمپ، لوله فشار و کنترل واحد**`\newline{}`{=latex}`<br/>`{=html}توان الکتریکی پمپ، @eq-ch29-power | $\displaystyle \dot W_e=\frac{\dot V_{\mathrm{pump}}\,(P_2-P_s)}{\eta}$ | $\eta$ بازده کل پمپ و موتور |
+| هد مثبت خالص مکش موجود، @eq-ch29-npsh | $\displaystyle \mathrm{NPSH_A}=\frac{P_s+P_{\mathrm{atm}}-P_{\mathrm{sat}}(T)}{\rho g}$ | $P_s$ نسبی، در ورودی پمپ |
+| نشتی از یک سطح باز، @eq-ch29-leak | $\displaystyle \dot V_{\ell}=C_d\,a_g\sqrt{\frac{2\,\Delta P}{\rho}}$ | $C_d$ تجربی |
+| عدم قطعیت بازیابی، @eq-ch29-yerror | $\displaystyle u_c(Y)=\sqrt2\;r\,Y(1-Y)$ | سنجش تراوه و دورریز با خطای نسبی برابر $r$ |
+| **فصل ۳۰: ذخیره و حلقه توزیع آب**`\newline{}`{=latex}`<br/>`{=html}حجم تعادل مخزن، @eq-ch30-balance | $\displaystyle V_b=\max_h X_h$ | $X_h$ کمبود انباشته است |
+| حجم ذخیره مخزن، @eq-ch30-reserve | $\displaystyle V_r=\max_{h}\sum_{k=0}^{3}\dot V_{D,\,h+k}\times1\ \mathrm h$ | چهار ساعت پرمصرف پشت سر هم |
+| زمان ماند مخزن، @eq-ch30-residence | $\displaystyle \tau=\frac{\psi V_n}{\dot V_{\mathrm{day}}}$ | مخزن پر؛ $\psi$ کسر حجم مفید |
+| کمترین قطر حلقه، @eq-ch30-tube | $\displaystyle d\ge\sqrt{\frac{4\,\dot V_{\mathrm{draw}}}{3.1416\,(u_{\max}-u_{\min})}}$ | لوله یک‌قطر |
+| زمان گندزدایی هم‌ارز در دمای دیگر، @eq-ch30-a0 | $\displaystyle t(T)=t_{80}\times10^{(80-T)/10}$ | $z$ برابر ۱۰ درجه |
+| **فصل ۳۱: سامانه آب دیالیز**`\newline{}`{=latex}`<br/>`{=html}دو گذر پشت سر هم، @eq-ch31-series | $\displaystyle c_2=\psi_2\,c_1=\psi_1\psi_2\,c_f$ | $\psi$ کسر عبوری هر یون، جدا |
+| دبی رفت حلقه، @eq-ch31-supply | $\displaystyle \dot V_s=\dot V_d+u_r\,A_t$ | بیشترین مصرف هم‌زمان |
+| فشار خوراک گذر دوم، @eq-ch31-pressure | $\displaystyle P_f=\frac{J_w}{A_w}+P_{\text{loop}}+\frac{\Delta P_f}{2}$ | فشار اسمزی ناچیز؛ آب سرد |
+| مقدار گندزدایی گرم، @eq-ch31-a0 | $\displaystyle A_0=\sum 10^{(T-80)/10}\,\Delta t$ | سردترین نقطه حلقه؛ $z$ برابر ۱۰ درجه |
+
+: رابطه‌ها، بخش ۵: تولید و توزیع آب خالص {#tbl-app-i-eq5}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۳۲: کنترل یکپارچه**`\newline{}`{=latex}`<br/>`{=html}ذخیره بخار هر مولد، @eq-ch32-reserve | $\displaystyle m_r=\frac{m_g\,[h_l(P_1)-h_l(P_2)]}{q_g}$ | ورود پیوسته آب تغذیه |
+| فاصله آغاز برای $n$ چرخه، @eq-ch32-burst | $\displaystyle \Delta t_s\ \ge\ \frac{1}{n-1}\left[\frac{n\,m_{ch}-m_r}{\dot m_G-\dot m_b}-t_c\right]$ | حد پایین؛ گرم‌کن با توان کامل |
+| شرط قطع مصرف‌های دیگر، @eq-ch32-shed | $\displaystyle V(t)\le V_c(t)+V_m$ | آب تعهدشده درمان معلوم باشد |
+| **فصل ۳۳: قابلیت اطمینان و گسترش خرابی**`\newline{}`{=latex}`<br/>`{=html}دسترس‌پذیری یک دستگاه، @eq-ch33-availability | $\displaystyle A_v=\frac{t_u}{t_u+t_r}$ | میانگین درازمدت |
+| زنجیره بلوک‌ها، @eq-ch33-chain | $\displaystyle q_{\text{chain}}=1-\prod_i(1-q_i)\approx\sum_i q_i$ | بلوک‌های مستقل؛ $q_i\ll1$ |
+| گروه با علت مشترک، @eq-ch33-common | $\displaystyle q_G=1-(1-q_{\text{ind}})(1-\gamma q)$ | علت مشترک همه واحدها را خراب می‌کند |
+| کسری از خرابی که به مصرف‌کننده می‌رسد، @eq-ch33-pass | $\displaystyle \psi=\frac1{24}\sum_{h=0}^{23}e^{-t_c(h)/t_r}$ | زمان تعمیر با توزیع نمایی |
+| دو واحد با آزمون دوره‌ای، @eq-ch33-hidden | $\displaystyle q_{\text{ind}}\approx \lambda^2t_r\Big(t_r+\frac{t_p}4\Big)$ | $\lambda t_p\ll1$ |
+
+: رابطه‌ها، بخش ۶: سامانه یکپارچه {#tbl-app-i-eq6}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۳۴: طراحی محفظه و در استریل‌کننده**`\newline{}`{=latex}`<br/>`{=html}ضخامت برای فشار درونی، @eq-ch34-inside | $\displaystyle t_w=\frac{P_d\,r}{S\,E-0.6\,P_d}+c_a$ | استوانه؛ $P_d$ نسبی |
+| فشار فروریزش استوانه بلند، @eq-ch34-long | $\displaystyle P_{\mathrm{cr}}=\frac{3D_p}{r^3}=\frac{2E_Y}{1-\nu^2}\left(\frac{t}{d}\right)^3$ | کشسان و گرد؛ برای استوانه کوتاه رابطه دیگری لازم است |
+| ضخامت درِ تخت، @eq-ch34-door | $\displaystyle t_d=d_g\sqrt{\frac{C\,P_d}{S}}+c_a$ | تکیه‌گاه روی دایره واشر |
+| نیروی فشار بر درِ محفظه و سهم هر زبانه، @eq-ch34-force | $\displaystyle F_d=P\,\frac{\pi d_g^2}{4},\qquad F_1=\frac{F_d}{N_b}$ | همه سطح درون واشر زیر فشار |
+| فشار آزمون، @eq-ch34-test | $\displaystyle P_t=1.30\,P_d\,\frac{S_{\text{آزمون}}}{S_{\text{طراحی}}}$ | قاعده یک متن مقررات؛ ویرایش محل نصب وارسی شود |
+| **فصل ۳۵: نقشه‌های ساخت محفظه**`\newline{}`{=latex}`<br/>`{=html}ضخامت سفارش ورق، @eq-ch35-order | $\displaystyle t_n-\Delta_--\Delta_m\ \ge\ t_{\text{req}}$ | بدترین ورق پذیرفتنی |
+| تنش پوسته ناگرد زیر فشار بیرونی، @eq-ch35-round | $\displaystyle \sigma_{\max}=\frac{P_{\text{ext}}\,r}{t}+\frac{6\,P_{\text{ext}}\,r}{t^2}\cdot\frac{w_0}{1-P_{\text{ext}}/P_{cr}}$ | کشسان؛ حلقه جداشده از بدنه |
+| کمترین شکاف میان درِ محفظه و حلقه انتهایی، @eq-ch35-gap-min | $\displaystyle g_0\ \ge\ g_f+\sum_i t_i+\alpha\,\Delta T\,(t_d+b)$ | بدترین حالت رواداری‌ها |
+| حد پذیرش با نوار اطمینان، @eq-ch35-guard | $\displaystyle x_{\min}+w_g\ \le\ x\ \le\ x_{\max}-w_g$ | خطای نرمال |
+| **فصل ۳۶: جوشکاری و دستورالعمل جوشکاری**`\newline{}`{=latex}`<br/>`{=html}گرمای ورودی جوش، @eq-ch36-heat-input | $\displaystyle q_\ell=\eta_a\,q_a=\frac{\eta_a V_a I}{u}$ | $\eta_a$ اندازه‌گیری شده باشد |
+| زمان سرد شدن جوش، @eq-ch36-cooling | $\displaystyle \Delta t=\frac{1}{4\pi k\rho c}$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle \left(\frac{q_\ell}{t_w}\right)^2\left[\frac{1}{(T_2-T_0)^2}-\frac{1}{(T_1-T_0)^2}\right]$ | ورق نازک‌تر از حدود ۲۰ میلی‌متر |
+| تعداد حجم گاز برای گازدهی، @eq-ch36-purge | $\displaystyle n_v=\frac{\dot V\,t}{V}=\ln\frac{y_0}{y}$ | آمیختگی کامل؛ بدون نشت |
+| عمر جوش خسته‌شونده، @eq-ch36-life | $\displaystyle N_f=\frac{1.60\times10^{11}}{(\Delta\sigma)^3}$ | همان رده جوش با همان بازرسی |
+| **فصل ۳۷: ساخت لوله‌کشی بخار و واحد اسمز معکوس**`\newline{}`{=latex}`<br/>`{=html}ضخامت لوله، @eq-ch37-wall | $\displaystyle t_w=\frac{P_d\,d_o}{2\,(S\,E+Y_c\,P_d)}$ | دیواره نازک نسبت به قطر؛ $P_d$ نسبی |
+| تنش بازوی انبساط، @eq-ch37-leg | $\displaystyle \sigma_b=\frac{3\,E_Y\,d_o\,\delta}{\ell^2}$ | دو سر بازو نمی‌چرخند |
+| فاصله تکیه‌گاه، @eq-ch37-span | $\displaystyle \ell_s<\left(\frac{24\,E_YI_p\,s}{q_w}\right)^{1/3}$ | دهانه ساده؛ لوله پر |
+| فشار آزمون لوله، @eq-ch37-ptest | $\displaystyle P_{\mathrm{test}}=1.5\,P_d\,\frac{S_c}{S_h}$ | حد تنش سرد و گرم از همان متن مقررات |
+| **فصل ۳۸: خرید، بازرسی و آزمون کارخانه**`\newline{}`{=latex}`<br/>`{=html}تعداد دستگاه در حال کار، @eq-ch38-duty | $\displaystyle n_d=\left\lceil\frac{N_c\,t_{\mathrm{occ}}}{t_u}\right\rceil$ | روز طراحی؛ $t_u$ با ضریب استفاده |
+| هزینه کل با ارزش فعلی، @eq-ch38-total | $\displaystyle C_{\mathrm{tot}}=C_1+F\,C_y$ | هزینه سالانه ثابت |
+| احتمال انطباق با یک حد، @eq-ch38-conform | $\displaystyle p_c=\Phi\!\left(\frac{x-x_{\text{حد}}}{u_c}\right)$ | توزیع نرمال؛ حد پایین |
+
+: رابطه‌ها، بخش ۷: ساخت تجهیزات {#tbl-app-i-eq7}
+
+| رابطه و محل آن | صورت | شرط درستی |
+|:----------------------------|:--------------------------------------------------|:------------------------|
+| **فصل ۳۹: آماده‌سازی محل و نصب**`\newline{}`{=latex}`<br/>`{=html}کشش پیچ مهار، @eq-ch39-pull | $\displaystyle T_b=\Omega_0\,C-\frac{0.9\,W-E_v}{4}$ | چهار پایه برابر |
+| کشش تسمه بالابر، @eq-ch39-sling | $\displaystyle T_s=\frac{\psi\,W}{n_s\sin\theta}$ | $n_s=2$ بدون متعادل‌کننده |
+| جریان خطای حلقه حفاظتی، @eq-ch39-loop | $\displaystyle I_f=\frac{c_{\min}U_0}{Z_s}$ | کابل نازک؛ شبکه با رسانای حفاظتی |
+| کاهش اکسیژن با ورود نیتروژن، @eq-ch39-oxygen | $\displaystyle y=y_0\,e^{-\dot V_g t/V_{ch}}$ | گاز کاملاً آمیخته |
+| **فصل ۴۰: راه‌اندازی**`\newline{}`{=latex}`<br/>`{=html}آب لازم برای شستن گندزدا، @eq-ch40-mixed | $\displaystyle V_{\mathrm{water}}= V\ln\frac{c_0}{c}$ | آمیختگی کامل |
+| تراوایی غشا از داده راه‌اندازی، @eq-ch40-aw | $\displaystyle A_w=\frac{\dot V_p}{A\,F_T\,\Delta P_n}$ | حالت پایا؛ همان مساحت |
+| موازنه دبی و عدم قطعیت آن، @eq-ch40-closure | $\displaystyle \varepsilon=\dot V_f-\dot V_p-\dot V_c,\qquad$`\newline{}`{=latex}`<br/>`{=html}$\displaystyle u(\varepsilon)=\sqrt{u_f^2+u_p^2+u_c^2}$ | خطای سه دبی‌سنج مستقل |
+| **فصل ۴۱: صلاحیت‌سنجی و اعتبارسنجی**`\newline{}`{=latex}`<br/>`{=html}حد بالای کسر ناموفق‌ها، @eq-ch41-bound | $\displaystyle \theta_u=1-(1-\gamma)^{1/n}$ | هیچ ناموفقی دیده نشده باشد |
+| تعداد اجرای بی‌خطا، @eq-ch41-runs | $\displaystyle n\ge\frac{\ln(1-\gamma)}{\ln(1-\theta_0)}$ | اجراهای مستقل |
+| پذیرش با حد رواداری آماری، @eq-ch41-margin | $\displaystyle \bar T-k_n\,s_T\ge T_a$ | توزیع نرمال؛ تعداد اجرا از پیش معلوم |
+| احتمال منفی شدن نشانگر زیستی، @eq-ch41-indicator | $\displaystyle q_0(t)=\exp\!\left(-N_0\,10^{-L\,t/D}\right)$ | دمای ثابت؛ بخار اشباع در تماس |
+| **فصل ۴۲: بهره‌برداری و نگه‌داری**`\newline{}`{=latex}`<br/>`{=html}آهنگ افزایش فشار از نشت، @eq-ch42-rate | $\displaystyle r=\frac{\mathrm dP}{\mathrm dt}=\frac{RT}{M_aV}\,\dot m_a$ | محفظه خشک و هم‌دما |
+| فاصله کالیبراسیون، @eq-ch42-interval | $\displaystyle t_i\le\frac{e_{\mathrm{tol}}-2u_c}{g_d}$ | رانش با آهنگ ثابت $g_d$ |
+| فاصله آزمون خرابی پنهان، @eq-ch42-testinterval | $\displaystyle t_i^{*}=\sqrt{\frac{2\,\tau_t}{\lambda}}$ | $\lambda t_i\ll1$ |
+| فاصله تعویض برنامه‌ای، @eq-ch42-best | $\displaystyle t_i^{*}=\theta_w\left[\frac{C_1}{(k_w-1)\,C_2}\right]^{1/k_w}$ | فقط برای $k_w>1$ |
+| **فصل ۴۳: عیب‌یابی**`\newline{}`{=latex}`<br/>`{=html}احتمال یک علت پس از آزمون، @eq-ch43-bayes | $\displaystyle \Pr(H_i\mid E)=\frac{\Pr(E\mid H_i)\,\Pr(H_i)}{\sum_j\Pr(E\mid H_j)\,\Pr(H_j)}$ | فهرست کامل علت‌ها؛ یک علت |
+| زمان یک مرحله بخار، @eq-ch43-phase | $\displaystyle t_i=\max\!\left(t_{i,0},\ \frac{60\,m_i}{\dot m_{\max}}\right)$ | دبی بیشینه ثابت |
+| عبور نمک هم‌شرط‌شده، @eq-ch43-passage | $\displaystyle S_n=\frac{c_p}{c_{p,0}}\cdot\frac{\mathrm{NDP}}{\mathrm{NDP}_0}$ | غلظت میانگین خوراک ثابت |
+| نشت خوراک به تراوه، @eq-ch43-leak | $\displaystyle q=Q_p\,\frac{c-c_0}{c_{\text{in}}-c_0}$ | بقیه غشا سالم باشد |
+| **فصل ۴۴: ایمنی، تداوم خدمت و هزینه چرخه عمر**`\newline{}`{=latex}`<br/>`{=html}بسامد حادثه با چند لایه، @eq-ch44-layers | $\displaystyle \nu=\nu_0\,q_1\,q_2\cdots q_m$ | لایه‌ها مستقل باشند |
+| هزینه چرخه عمر، @eq-ch44-lcc | $\displaystyle C_{\mathrm{LC}}=C_0+\Phi_n\,C_a$ | هزینه سالانه ثابت؛ بدون تعویض |
+| انرژی ذخیره‌شده در آب زیر فشار، @eq-ch44-water | $\displaystyle E_{\text{آب}}=\tfrac12\,\kappa_T\,P_g^2\,V$ | ظرف کاملاً پر؛ بدون هوا |
+| فاصله آزمون با زمان ازدست‌رفته، @eq-ch44-interval | $\displaystyle t_p^*=\sqrt{\frac{2\tau_e}{\lambda_h}}$ | $\lambda_ht_p\ll1$ |
+| **فصل ۴۵: طراحی کامل: هرات و کابل**`\newline{}`{=latex}`<br/>`{=html}تراوه لازم روز طراحی، @eq-ch45-permeate | $\displaystyle V_p=(1+\ell)\,(M+R+D+C)$ | همه مصرف‌ها در همان روز |
+| آب خام روزانه، @eq-ch45-raw | $\displaystyle V_{raw}=V_s\left(1+\frac{b_r\,c_H}{1000\,q_r}\right)+V_b$ | شورابه گذر دوم برمی‌گردد |
+| حساسیت نسبی، @eq-ch45-relative | $\displaystyle s_x=\frac{x}{y}\,\frac{\partial y}{\partial x}$ | تغییر کوچک |
+| پراکندگی نتیجه، @eq-ch45-combined | $\displaystyle u_{r}^2=\sum_x\left(s_x\,u_{r,x}\right)^2$ | ورودی‌های مستقل؛ تغییر کوچک |
+| فاصله نسبی تا آستانه، @eq-ch45-threshold | $\displaystyle \left(\frac{\Delta x}{x}\right)_{\!*}\approx\frac{\kappa-1}{s_x}$ | تغییر کوچک؛ بدون پله |
+
+: رابطه‌ها، بخش ۸: نصب، آزمون و بهره‌برداری {#tbl-app-i-eq8}

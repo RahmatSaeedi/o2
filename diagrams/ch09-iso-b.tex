@@ -1,0 +1,40 @@
+% Chapter 9, isometric drawing of the steam branch, issue B.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[x={(0.8660mm*0.042,0.5mm*0.042)}, y={(-0.8660mm*0.042,0.5mm*0.042)}, z={(0mm,0.042mm)}]
+
+  \draw[pipe, line width=3pt] (-350,0,3400)--(250,0,3400); \node[lab, anchor=north] at (-420,0,3360) {خط اصلی بخار};
+  \draw[pipe] (0,0,3400)--(0,0,3700)--(0,1500,3685)--(2000,1500,3665)--(2000,1500,1450) (2000,1500,1807)--(2840,1500,1807);
+  \foreach \p in {(0,0,3700),(0,1500,3685),(2000,1500,3665),(2000,1500,1807)}{\fill[cInk] \p circle (0.7mm);}
+  \draw[cond] (2000,1500,1450)--(2000,1500,1330)--(1500,1500,1330); \node[lab, anchor=east] at (1960,1500,1560) {\T{V-101}};
+  \draw[cInk, line width=0.7pt, fill=white] (1660,1500,1270)--(1800,1500,1270)--(1800,1500,1390)--(1660,1500,1390)--cycle; \fill[cInk] (1660,1500,1270)--(1800,1500,1270)--(1800,1500,1390)--cycle;
+  \node[lab, anchor=north west] at (1700,1500,1240) {\T{TRP-101}};
+  \draw[cInk, line width=0.7pt, fill=white] (2150,1500,1757)--(2265,1500,1857)--(2265,1500,1757)--(2150,1500,1857)--cycle; \node[lab, anchor=north west] at (2190,1500,1740) {\T{HV-101}};
+  \draw[cInk, line width=0.7pt, fill=white] (2715,1500,1877)--(2715,1500,1757)--(2780,1500,1757)--(2780,1500,1837)--cycle;
+  \draw[cInk, line width=1pt] (2840,1430,1807)--(2840,1570,1807) (2840,1500,1727)--(2840,1500,1887);
+  \draw[c1, line width=3pt] (2358,1500,1807)--(2713,1500,1807);
+  \foreach \v in {2475,2555,2635}{\draw[cInk, line width=0.9pt] (\v,1500,1807)--(\v,1500,1950); \fill[cInk] (\v,1500,1950) circle (0.5mm);}
+  \node[lab, anchor=south east] at (2600,1500,2010) {سه انشعاب ابزار};
+  \node[lab, anchor=west] at (2880,1500,1807) {\T{N1, DN 25}\\\T{EL 1800}};
+  \node[lab, anchor=north west] at (2540,1500,1760) {\T{357}};
+  \node[lab, anchor=west] at (30,0,3560) {\T{300}};
+  \node[lab, anchor=north east] at (0,750,3680) {\T{1500}};
+  \node[lab, anchor=south east] at (900,1500,3700) {\T{2000}};
+  \node[lab, anchor=east] at (1970,1500,2700) {\T{1858}};
+  \node[lab, anchor=south] at (2000,1500,3710) {\T{EL 3665}};
+  \node[lab, anchor=east] at (0,1540,3685) {\T{EL 3685}};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

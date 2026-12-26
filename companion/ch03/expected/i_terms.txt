@@ -1,0 +1,11 @@
+height, 10 m                    0.098 kJ/kg
+speed, water 2 m/s              0.002 kJ/kg
+speed, steam 30 m/s             0.450 kJ/kg
+pressure, water 1.5 MPa         1.500 kJ/kg
+heating water 10 K             41.800 kJ/kg
+evaporation at 400 kPa       2133.333 kJ/kg
+saturated steam 400 kPa: h 2738.1, p v 185.0, internal 2553.1 kJ/kg, v 0.4624
+boiler water: h 604.7, p v 0.433
+evaporation 2133.3 = molecules 1948.8 + push 184.5 (8.6 %)
+speed for 1 % of evaporation: 207 m/s
+speed from an enthalpy drop of 100 kJ/kg: 447 m/s

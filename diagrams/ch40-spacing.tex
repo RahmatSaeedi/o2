@@ -1,0 +1,19 @@
+% Chapter 40: lowest generator pressure against the time between two starts.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=0, xmax=20.5, ymin=400, ymax=810,
+      xtick={0,5,10,14,20}, ytick={400,500,600,650,700,800},
+      xlabel={فاصله دو آغاز پیاپی (دقیقه)}, ylabel={کمترین فشار مولد (کیلوپاسکال مطلق)}]
+    \draw[sLimit] (axis cs:0,650)--(axis cs:20,650);
+    \node[note, anchor=south west] at (axis cs:0.2,652) {کمترین فشار پذیرفتنی};
+    \addplot[s1] table[col sep=comma, x=gap, y=p] {data/ch40-spacing.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(14,724.4)};
+    \addplot[only marks, mark=square*, mark size=2.2pt, color=c2] coordinates {(10,693.8)};
+    \addplot[only marks, mark=diamond*, mark size=3pt, color=c5] coordinates {(0,432.3)};
+    \node[anchor=south] at (axis cs:14,742) {قاعده کنترل: ۱۴ دقیقه};
+    \node[anchor=north west] at (axis cs:10.1,688) {مقدار مانده در برنامه: ۱۰};
+    \node[anchor=south west] at (axis cs:0.5,440) {آغاز هم‌زمان};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

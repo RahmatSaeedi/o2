@@ -1,0 +1,19 @@
+factor at 8, 10, 18, 22, 26 C: 0.5417 0.5844 0.7837 0.9021 1.0301
+20 m3/d at 25 C, new: at 10 C 11.69, aged too 9.35; at 26 C new 20.60
+size at 25 C, new, for 20.626 m3/d: 44.12 m3/d, ratio 2.139
+one train: 28.8 m3 in 24 h, 17.19 h for the design day
+nine elements in the maker's test: 81.9 m3/d
+driving pressure at 1.2 m3/h, 10 C, aged: 1.0236 MPa
+test at 22 C, new, 1.2 m3/h: highest 0.5305 MPa; u: slope 0.0347 per C, u_r 0
+  .0332, 1-2u 0.9336
+  highest reading 0.4953 MPa; the nine new elements need 0.5305 MPa
+  reserve asked of the maker: 0.0711, driving pressure 1.0963 MPa (+0.0728)
+  0.68 MPa read at 22 C means 1.3120 MPa in winter, aged; at 1.024 MPa it giv
+  es 0.936 m3/h
+concentration at the wall 1522.5 mg/L, osmotic 0.0886 MPa
+134 C for 3 min: 58.50 min at 121.1 C
+132 C for 4 min: 49.21 min at 121.1 C
+132 C for 3 min: 36.91 min at 121.1 C
+134 C for 4 min: 77.99 min at 121.1 C
+121 C for 15 min: 14.66 min at 121.1 C
+121 C for 30 min: 29.32 min at 121.1 C

@@ -1,0 +1,7 @@
+hole, W/d = 10: Heywood's fit on the full section 3.032; very wide plate 3
+n =  3: hole 2.554 with 36 elements; corner 1.16 with 27 elements
+n =  6: hole 2.922 with 144 elements; corner 1.36 with 108 elements
+n = 12: hole 3.041 with 576 elements; corner 1.64 with 432 elements
+n = 24: hole 3.075 with 2304 elements; corner 2.03 with 1728 elements
+n = 48: hole 3.083; corner 2.56 with 6912
+growth of the corner stress at each halving: 1.172, 1.209, 1.237, 1.260

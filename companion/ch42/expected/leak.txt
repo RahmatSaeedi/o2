@@ -1,0 +1,37 @@
+limit 0.130 kPa/min; V 0.9569 m3; T 134.0 C; P_atm 90.75 kPa; room 22.0 C
+air flow at the limit 1.774e-05 kg/s = 1.064 g/min; psi 0.04041; hole 0.325 mm
+same hole at sea level: 0.1451 kPa/min
+a cooling of 1 K at 7 kPa: 0.0172 kPa
+air fraction: leak 0.000427, dilution 8.84e-05, ratio 4.83
+
+baseline mean 0.0422 MR 0.00576 s 0.00511 limits 0.0269 0.0575
+first above the upper limit: day 37; false alarms in the first 30: 0
+mean run without a change: 370 readings
+five machines every working day: 4.72 false alarms a year
+
+day:reading 31:0.035 32:0.045 33:0.052 34:0.045 35:0.052 36:0.055 37:0.061
+      38:0.056 39:0.064 40:0.073
+day:reading 41:0.057 42:0.063 43:0.072 44:0.068 45:0.067 46:0.083 47:0.083
+      48:0.086 49:0.088 50:0.088
+mean t 40.5 mean r 0.06465 Stt 665 Str 1.6505
+slope 0.002482 +- 0.000200; s 0.00515
+centre line reaches the limit on day 66.8; upper 95 % line on day 61.2
+action level 0.1122, reached on day 59.7
+day 50: 0.0882 +- 0.0118  upper 0.1000  slope doubled 0.0882
+day 54: 0.0982 +- 0.0125  upper 0.1106  slope doubled 0.1081
+day 61: 0.1155 +- 0.0140  upper 0.1296  slope doubled 0.1428
+day 68: 0.1329 +- 0.0160  upper 0.1489  slope doubled 0.1776
+day 75: 0.1503 +- 0.0182  upper 0.1685  slope doubled 0.2123
+chance that a reading has passed the action level by day: 54 0.02, 56 0.12, 58
+       0.39, 59 0.57, 60 0.74
+chance that a test was rejected by day: 61 0.033, 66 0.537; on day 66 alone
+      0.39
+rejected by day 61 although the action level stops the machine: 0.0019
+fit from day 33: line at the limit on day 67.8
+fit from day 35: line at the limit on day 67.6
+fit from day 40: line at the limit on day 64.7
+eight in a row on one side first on day 39; without a change once in 255
+      readings
+below the action level today, rejected tomorrow: 0.0169; pass chance 0.2 at a
+      true rate 0.1343
+gasket arrives on day 59

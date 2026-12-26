@@ -1,0 +1,28 @@
+% Chapter 41: places of the probes; side view, 2 deep x 2 high x 2 wide (front and back)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    slow/.pic={\fill[c5] (-1.3mm,-1.3mm) rectangle (1.3mm,1.3mm);},
+    fast/.pic={\fill[c2] (0,1.7mm)--(1.7mm,-1.2mm)--(-1.7mm,-1.2mm)--cycle;},
+    other/.pic={\fill[c1] (0,0) circle (1.2mm);}]
+  \draw[cInkB, line width=1.2pt, fill=cFill] (0,0) rectangle (100mm,72mm);
+  \draw[cInkB, line width=0.8pt] (10mm,7mm)--(90mm,7mm);
+  % front unit 24 x 18 mm; the unit behind it is shifted 11 mm to the right and 7 mm up
+  \foreach \a/\ka/\b/\kb/\x/\y in {1/fast/2/other/13/39, 3/fast/4/other/53/39, 5/fast/6/slow/13/8, 7/slow/8/slow/53/8}{
+    \draw[c1!70, line width=0.6pt, dashed, fill=white] (\x mm+11mm,\y mm+7mm) rectangle ++(24mm,18mm);
+    \draw[c1, line width=0.8pt, fill=white] (\x mm,\y mm) rectangle ++(24mm,18mm);
+    \pic at (\x mm+10mm,\y mm+6mm) {\ka}; \node[anchor=south] at (\x mm+10mm,\y mm+8mm) {$\a$};
+    \pic at (\x mm+30mm,\y mm+14mm) {\kb}; \node[anchor=south] at (\x mm+30mm,\y mm+16mm) {$\b$};}
+  \pic at (5mm,68mm) {other}; \node[anchor=west] at (7mm,68mm) {$9$};
+  \draw[cInkB, line width=1.2pt, fill=white] (59mm,0)--(59mm,-13mm) (66mm,0)--(66mm,-13mm);
+  \pic at (62.5mm,-5mm) {other}; \node[anchor=west] at (68mm,-6mm) {$10$: نقطه مرجع، در لوله تخلیه};
+  \draw[flow] (62.5mm,-9mm)--(62.5mm,-18mm);
+  \node[anchor=west, align=right] at (105mm,14mm) {نقطه ۷: سردترین نقطه،\\در پایین محفظه،\\نزدیک تخلیه};
+  \draw[cInkB, line width=0.5pt] (104.5mm,10mm)--(92mm,3.6mm)--(68mm,3.6mm)--(64.2mm,11.8mm);
+  \foreach \y/\k/\t in {64/slow/{قلم دیرگرم}, 57/fast/{قلم زودگرم}, 50/other/{نقطه دیگر}}{
+    \pic at (107mm,\y mm) {\k}; \node[anchor=west] at (110mm,\y mm) {\t};}
+  \draw[c1, line width=0.8pt] (105mm,43mm)--++(6mm,0); \node[anchor=west] at (112mm,43mm) {واحد جلویی};
+  \draw[c1!70, line width=0.6pt, dashed] (105mm,36mm)--++(6mm,0); \node[anchor=west] at (112mm,36mm) {واحد پشت آن};
+  \node[note, anchor=south] at (50mm,73mm) {نمای پهلو، بدون مقیاس: دو واحد در طول، دو در ارتفاع، دو در عمق نما};
+\end{tikzpicture}}
+\end{document}

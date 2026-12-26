@@ -1,0 +1,22 @@
+% Chapter 27, lesson c: expansion of the sand and anthracite layers against backwash velocity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=74mm, xmin=0, xmax=50, ymin=0, ymax=85, xtick={0,9.3,20,35,40,50}, xticklabels={0,9.3,20,35,40,50},
+      xlabel={سرعت آب رو به بالا (متر بر ساعت)}, ylabel={انبساط لایه (درصد ارتفاع نخستین)}]
+    \addplot[s1] table[col sep=comma, x=u, y=sand10] {data/ch27-expansion.csv};
+    \addplot[s4] table[col sep=comma, x=u, y=anth10] {data/ch27-expansion.csv};
+    \addplot[s2] table[col sep=comma, x=u, y=sand26] {data/ch27-expansion.csv};
+    \addplot[s3] table[col sep=comma, x=u, y=anth26] {data/ch27-expansion.csv};
+    \draw[cRule, line width=0.6pt] (axis cs:35,0)--(axis cs:35,85);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c1] coordinates {(35,34)};
+    \addplot[only marks, mark=square*, mark size=2.1pt, color=c2] coordinates {(35,21)};
+    \node[anchor=west, text=cInkB] at (axis cs:35.6,19) {ماسه، رابطه دوم};
+    \node[anchor=west] at (axis cs:50.3,80) {ماسه، ۱۰ درجه};
+    \node[anchor=west] at (axis cs:50.3,72) {آنتراسیت، ۱۰ درجه};
+    \node[anchor=west] at (axis cs:50.3,58) {ماسه، ۲۶ درجه};
+    \node[anchor=west] at (axis cs:50.3,50) {آنتراسیت، ۲۶ درجه};
+    \node[anchor=south east] at (axis cs:34.5,72) {سرعت فرض‌شده طرح};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+t   solubility of amorphous silica mg/L (neutral)  n for 24 mg/L
+  5    77.7   3.24
+ 10    86.5   3.60
+ 15    95.9   4.00
+ 25   116.7   4.86
+ 40   152.9   6.37
+ 60   211.1   8.80
+100   362.9  15.12
+pK of silicic acid at 25 C 9.83
+pH 7: factor 1.001, 117 mg/L
+pH 8: factor 1.015, 118 mg/L
+pH 9: factor 1.147, 134 mg/L
+pH 9.5: factor 1.466, 171 mg/L
+pH 10: factor 2.474, 289 mg/L
+share of 24 mg/L that is an ion at pH 7.9: 1.16 %; dry residue 24 g per m3,
+    3.3 % of 730 mg/L

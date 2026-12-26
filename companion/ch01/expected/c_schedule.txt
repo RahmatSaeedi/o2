@@ -1,0 +1,24 @@
+ 367.1 units 4 duty, start every 10: 54 loads, end 23.92 h, 61.1 kg/h
+     with pipes 65.2, highest minute 148, from stored heat 2.13 kg
+     permeate 20.63 m3/d, tank deficit 1.76 + reserve 5.90 m3 = 4.57 h
+ 434.1 units 4 duty, start every 10: 64 loads, end 24.35 h, 69.5 kg/h
+     with pipes 73.5, highest minute 203, from stored heat 3.04 kg
+     permeate 21.44 m3/d, tank deficit 2.49 + reserve 6.20 m3 = 3.87 h
+ 434.1 units 5 duty, start every 10: 64 loads, end 23.92 h, 85.7 kg/h
+     with pipes 89.7, highest minute 204, from stored heat 3.26 kg
+     permeate 21.44 m3/d, tank deficit 2.49 + reserve 6.20 m3 = 3.87 h
+ 434.1 units 5 duty, start every 11: 64 loads, end 23.92 h, 82.1 kg/h
+     with pipes 86.1, highest minute 204, from stored heat 3.10 kg
+ 434.1 units 5 duty, start every 12: 64 loads, end 23.92 h, 78.4 kg/h
+     with pipes 82.4, highest minute 204, from stored heat 3.10 kg
+ 434.1 units 5 duty, start every 13: 64 loads, end 23.92 h, 74.8 kg/h
+     with pipes 78.8, highest minute 204, from stored heat 3.10 kg
+ 434.1 units 5 duty, start every 14: 64 loads, end 24.37 h, 62.8 kg/h
+     with pipes 66.8, highest minute 150, from stored heat 2.19 kg
+ 434.1 units 4 duty, start every 14: 64 loads, end 24.37 h, 61.1 kg/h
+     with pipes 65.2, highest minute 148, from stored heat 2.13 kg
+ 434.1 units 6 duty, start every 10: 64 loads, end 23.92 h, 89.9 kg/h
+     with pipes 94.0, highest minute 206, from stored heat 11.31 kg
+     permeate 21.44 m3/d, tank deficit 2.49 + reserve 6.20 m3 = 3.87 h
+5 busy machines 68.7, with pipes 72.7; mean of the day with 434.1 units 58.6
+generators / margin 66.7 kg/h; tank usable 8.50 m3

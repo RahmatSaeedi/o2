@@ -1,0 +1,19 @@
+% Chapter 8: sensor on a ramp up and down
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=0, xmax=600, ymin=112, ymax=138,
+      xtick={0,120,240,360,480,600}, xticklabels={0,2,4,6,8,10}, ytick={115,120,125,130,134},
+      xlabel={زمان (دقیقه)}, ylabel={دما (درجه سلسیوس)}, restrict x to domain=0:600]
+    \addplot[sInk, restrict y to domain=112:138] table[col sep=comma, x=t, y=true] {data/ch08-lag.csv};
+    \addplot[s2, restrict y to domain=112:138] table[col sep=comma, x=t, y=read] {data/ch08-lag.csv};
+    \node[anchor=east] at (axis cs:205,123) {دمای واقعی};
+    \draw[cRule, line width=0.4pt] (axis cs:205,123)--(axis cs:230,123);
+    \node[anchor=west] at (axis cs:285,122) {عدد نمایشگر};
+    \draw[cRule, line width=0.4pt] (axis cs:285,122)--(axis cs:240,122);
+    \node[anchor=north, note] at (axis cs:375,118.8) {در گرم شدن: عدد نمایشگر کمتر از دمای واقعی};
+    \node[anchor=south, note] at (axis cs:470,135) {در سرد شدن: عدد نمایشگر بیشتر از دمای واقعی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

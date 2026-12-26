@@ -1,0 +1,10 @@
+point            P    gauge      t     chi        v        h       s
+source          500.0   409.2  151.84 0.9700   0.36359  2684.87 6.6718
+inlet           320.0   229.2  135.74 0.9801   0.55885  2684.87 6.8649
+chamber in      304.2   213.4  134.00 0.9812   0.58671  2684.87 6.8871
+condensate      304.2   213.4  134.00 0.0000   0.00107   563.49 1.6767
+chamber steam   304.2   213.4  134.00 1.0000   0.59794  2725.53 6.9869
+exhaust          90.8     0.0  123.98 superh   1.99928  2725.53 7.5345
+superheat of exhaust 27.06 K
+heat given per kg entering: 2121.38 kJ; steel needs 0.2687 kg
+condensate let down to Herat atmosphere: vapour share 0.0695

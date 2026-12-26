@@ -1,0 +1,20 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=25mm, minimum height=12mm, font=\footnotesize}}
+  \node[blkD,b] (p) at (128mm,0) {برق\\\mbox{1/1}};
+  \node[blkWarn,b] (f) at (98mm,0) {پیش‌تصفیه\\\mbox{1/1}};
+  \node[blkD,b] (r) at (68mm,0) {اسمز معکوس\\گذر نخست\\\mbox{1/2}};
+  \node[blkA,b] (s) at (34mm,12mm) {واحد گذر دوم\\\mbox{1/2}};
+  \node[blkB,b] (g) at (34mm,-12mm) {مولد بخار\\\mbox{2/3}};
+  \node[blkB,b] (a) at (4mm,-12mm) {استریل‌کننده\\\mbox{4/5}};
+  \node[anchor=east] (dd) at (0mm,12mm) {آب دیالیز};
+  \node[anchor=east] (ss) at (-16mm,-12mm) {خدمت استریل};
+  \draw[flow] (p)--(f); \draw[flow] (f)--(r); \draw[flow] (r.west) -- ++(-5mm,0) |- (s.east); \draw[flow] (r.west) -- ++(-5mm,0) |- (g.east);
+  \draw[flow] (g)--(a); \draw[flow] (s)--(dd); \draw[flow] (a)--(ss);
+  \draw[boundary] (52mm,-11mm) rectangle (144mm,11mm);
+  \node[note, anchor=south] at (98mm,11.5mm) {بخش مشترک دو خدمت};
+
+\end{tikzpicture}}
+\end{document}

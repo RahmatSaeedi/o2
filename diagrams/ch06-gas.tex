@@ -1,0 +1,20 @@
+% Chapter 6: error of the liquid formula for a gas
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=78mm, xmin=0, xmax=0.5, ymin=0, ymax=1, xtick={0,0.1,0.2,0.3,0.4,0.5},
+      yticklabel style={/pgf/number format/fixed}, xticklabel style={/pgf/number format/fixed},
+      xlabel={افت فشار از رابطه مایع، تقسیم بر فشار آغاز لوله}, ylabel={افت فشار، تقسیم بر فشار آغاز}]
+    \addplot[s1] table[col sep=comma, x=x, y=y] {data/ch06-gas.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=y] {data/ch06-gas-full.csv};
+    \addplot[only marks, mark=x, mark size=3.2pt, line width=1.2pt, color=c2] coordinates {(0.3952,0.769)};
+    \node[anchor=south east, align=center] at (axis cs:0.385,0.77) {حد دبی این لوله بخار};
+    \addplot[sLimit] coordinates {(0,0) (0.5,0.5)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(0.0227,0.0230) (0.0868,0.0909) (0.192,0.2151)};
+    \node[anchor=south east] at (axis cs:0.345,0.51) {با شتاب گاز};
+    \node[anchor=west] at (axis cs:0.418,0.535) {بدون شتاب};
+    \node[anchor=north west] at (axis cs:0.39,0.38) {رابطه مایع};
+    \node[anchor=north west, font=\footnotesize] at (axis cs:0.2,0.17) {بخار، $900\ \mathrm{kg/h}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

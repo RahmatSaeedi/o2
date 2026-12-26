@@ -1,0 +1,23 @@
+% Chapter 5, opening: two rods of the same size in one chamber, a sensor in the centre of each.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInkB, line width=1.2pt, rounded corners=8mm, fill=c1!4] (0,0) rectangle (120mm,58mm);
+  \node[text=cInkB] at (101mm,52mm) {بخار اشباع};
+  % rods
+  \draw[cInk, line width=0.7pt, fill=cMuted!45] (28mm,12mm) rectangle (38mm,46mm);
+  \draw[cInk, line width=0.7pt, fill=c2!25] (76mm,12mm) rectangle (86mm,46mm);
+  \draw[cInkB, line width=0.6pt] (12mm,12mm)--(108mm,12mm);
+  \foreach \x in {33,81}{\draw[c5, line width=0.9pt] (\x mm,29mm)--(\x mm,66mm); \fill[c5] (\x mm,29mm) circle (1.1mm);}
+  \node[blk, minimum width=20mm, minimum height=8mm] at (33mm,70mm) {؟};
+  \node[blk, minimum width=20mm, minimum height=8mm] at (81mm,70mm) {؟};
+  \node[anchor=west] at (39mm,24mm) {فولاد};
+  \node[anchor=west] at (87mm,24mm) {پلیمر};
+  \draw[dimline] (28mm,8.5mm)--(38mm,8.5mm); \node[note] at (33mm,5mm) {$30\ \mathrm{mm}$};
+  \draw[dimline] (76mm,8.5mm)--(86mm,8.5mm); \node[note] at (81mm,5mm) {$30\ \mathrm{mm}$};
+  % chamber sensor
+  \draw[c4, line width=0.9pt] (57mm,40mm)--(57mm,66mm); \fill[c4] (57mm,40mm) circle (1.1mm);
+  \node[blkD, minimum width=20mm, minimum height=8mm] at (57mm,70mm) {$134$};
+  \node[note] at (57mm,34mm) {حسگر محفظه};
+\end{tikzpicture}}
+\end{document}

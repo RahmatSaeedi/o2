@@ -1,0 +1,11 @@
+area ratio  0.0: carbon steel 0.45 mm/year
+area ratio  0.0: carbon steel 0.46 mm/year
+area ratio  1.0: carbon steel 0.90 mm/year
+area ratio 10.0: carbon steel 4.97 mm/year
+area ratio 50.0: carbon steel 23.05 mm/year
+demineralised, 2e-06 S/cm: reach at 0.5 V and 0.386 A/m2: 0.26 mm
+drinking, 5e-04 S/cm: reach at 0.5 V and 0.386 A/m2: 64.78 mm
+sea, 4e-02 S/cm: reach at 0.5 V and 0.386 A/m2: 5182.13 mm
+CO2  1 mg/kg: pH 5.53 (full), 5.50 (short formula)
+CO2  3 mg/kg: pH 5.28 (full), 5.26 (short formula)
+CO2 10 mg/kg: pH 5.01 (full), 5.00 (short formula)

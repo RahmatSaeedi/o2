@@ -1,0 +1,21 @@
+% Chapter 32: volume of the permeate tank after the trains stop at 13:00
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=78mm, xmin=13, xmax=21, ymin=0, ymax=8.4, xtick={13,14,15,16,17,18,19,20,21},
+      ytick={0,2,4,6,8}, xlabel={ساعت روز}, ylabel={حجم قابل برداشت (\mbox{$\mathrm{m^3}$})}]
+    \addplot[sLimit] table[col sep=comma, x=t, y=need] {data/ch32-tank-none.csv};
+    \addplot[s5] table[col sep=comma, x=t, y=v] {data/ch32-tank-none.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=v] {data/ch32-tank-level.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=v] {data/ch32-tank-forecast.csv};
+    \node[anchor=west, font=\footnotesize] at (axis cs:17.1,4.6) {قاعده پیش‌بینی};
+    \draw[cRule, line width=0.4pt] (axis cs:17.1,4.5)--(axis cs:16.75,3.95);
+    \node[anchor=east, font=\footnotesize] at (axis cs:15.7,1.6) {بدون قاعده};
+    \draw[cRule, line width=0.4pt] (axis cs:15.7,1.6)--(axis cs:17.4,1.72);
+    \node[anchor=west, font=\footnotesize] at (axis cs:18.5,3.2) {حد ثابت ۵ متر مکعب};
+    \draw[cRule, line width=0.4pt] (axis cs:18.5,3.1)--(axis cs:17.8,2.05);
+    \node[anchor=east, font=\footnotesize] at (axis cs:15.0,3.3) {آب تعهدشده};
+    \draw[cRule, line width=0.4pt] (axis cs:14.9,3.5)--(axis cs:15.35,4.85);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

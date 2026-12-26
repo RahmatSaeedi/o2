@@ -1,0 +1,13 @@
+1 psi = 6.8948 kPa; 15 psi = 103.4 kPa
+
+15 pounds read as        P abs, kPa   T sat, C   L (z = 10)
+absolute                     103.4      100.5        0.009
+gauge, sea level             204.7      121.0        0.967
+gauge, Herat                 194.2      119.3        0.658
+gauge, Kabul                 185.0      117.8        0.464
+
+gauge pressure for 121 C:
+  Herat: 114.3 kPa = 16.6 psi
+  Kabul: 123.5 kPa = 17.9 psi
+20 pounds, gauge, Kabul: 219.5 kPa absolute, 123.2 C
+320 kPa, gauge, Herat: 410.8 kPa absolute; at sea level 421.3

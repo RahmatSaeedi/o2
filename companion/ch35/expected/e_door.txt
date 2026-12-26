@@ -1,0 +1,24 @@
+lever 45.0  D 4.154e+08 N mm  edge moment 3375 N mm/mm
+I of the bridge 3.483e+06 mm4, half used; c_plate 1.08e+06 c_ring 1.322e+06
+plate, lever 0   slope 0.00868 edge       0 centre  15469 stress  110.4 w 2.88
+plate, lever 45  slope 0.01180 edge    3375 centre  18844 stress  134.4 w 3.66
+with guide ring  slope 0.00531 edge   -3642 centre  11827 stress   84.4 w 2.03
+whole bridge     slope 0.00342 edge   -5677 centre   9792 stress   69.9 w 1.56
+bridge counted 0.0: its stress 0 MPa, slope 0.01180
+bridge counted 0.5: its stress 129 MPa, slope 0.00531
+bridge counted 1.0: its stress 83 MPa, slope 0.00342
+weld of the guide ring: moment 7017 N mm/mm, 117 and 63, together 133 N/mm
+ring 50 high, half: 129 MPa, rim 4.81e+05, step 0.031 mm
+ring 60 high, half: 102 MPa, rim 7.26e+05, step 0.020 mm
+largest lever of the bare plate 8.67 mm
+door force 235619 N, bar 19635 N, bar stress 65.4 MPa
+rim I 2.24e+06 mm4, spring 4.813e+05 N/mm
+bar force at the allowable stress 34500 N
+height difference that unloads a bar 0.0408 mm
+rim free to turn: 14.35 EI/s3, 2.879e+05 N/mm, idle at 0.068 mm
+one bar away: neighbours 1.746 of their share
+height difference allowed 0.0309 mm
+stress in a bar 0.03 mm high 113.6 MPa
+on 1012.5 mm, bar 40 x 30: beside a lost bar 117.1 MPa, step 0.030 mm
+on 1012.5 mm, bar 50 x 30: beside a lost bar 93.7 MPa, step 0.048 mm
+bridge with pressure to 1012.5 mm 132 MPa

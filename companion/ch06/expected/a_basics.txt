@@ -1,0 +1,19 @@
+water 20 C: rho 998.21 kg/m3, mu 1.0016 mPa s, nu 1.0034 mm2/s
+water  5 C: rho 999.97, mu 1.5182; 60 C: rho 983.21, mu 0.4660
+rho g at 20 C = 9789 Pa/m; 1 atm = 10.35 m of water
+a. velocity of 6 m3/h
+  d 35 mm: A 9.621 cm2, u 1.732 m/s
+  d 52 mm: A 21.237 cm2, u 0.785 m/s
+  ratio 2.207
+  steam 100 kg/h in 35 mm: 300 kPa rho 1.651, u 17.5 m/s; 150 kPa rho 0.863,
+      u 33.5
+b. Bernoulli, 52 to 35 mm at 6 m3/h
+  u^2/2g: 0.0314 and 0.1530 m; fall 0.1216 m = 1190 Pa
+  Torricelli 2 m: 6.26 m/s; through 35 mm 21.7 m3/h
+c. sample tube 3 m long, 1 m of head
+  d 2 mm laminar: u 0.407 m/s, Re 812, flow 76.8 mL/min
+  d 4 mm laminar: u 1.629 m/s, Re 6494, flow 1228.2 mL/min
+  wall shear stress, 2 mm: 1.63 Pa
+  d 2 mm at 5 C: 50.7 mL/min, ratio 0.661
+  d 4 mm turbulent, smooth: u 0.779 m/s, Re 3107, f 0.0431, flow 588 mL/min
+  largest laminar u in 35 mm (Re 2300): 0.0659 m/s, 0.228 m3/h

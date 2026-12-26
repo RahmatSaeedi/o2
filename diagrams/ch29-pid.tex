@@ -1,0 +1,71 @@
+% Chapter 29: P&ID of train A of the reverse-osmosis skid. Flow from right to left.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{w/.style={draw=c1, line width=1.3pt}, br/.style={draw=c2, line width=1.3pt}, pe/.style={draw=c3, line width=1.3pt},
+  cl/.style={draw=c4, line width=1.1pt, dash pattern=on 4pt off 2pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  vs/.style={draw=cInk, line width=0.7pt, fill=white}, lab/.style={font=\footnotesize, text=cInk, align=center},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center}, ln/.style={cInk, line width=0.6pt}}
+\newcommand{\Vh}[2]{\draw[vs] (#1-2.8mm,#2-1.8mm)--(#1+2.8mm,#2+1.8mm)--(#1+2.8mm,#2-1.8mm)--(#1-2.8mm,#2+1.8mm)--cycle;}
+\newcommand{\Vv}[2]{\draw[vs] (#1-1.8mm,#2-2.8mm)--(#1+1.8mm,#2+2.8mm)--(#1-1.8mm,#2+2.8mm)--(#1+1.8mm,#2-2.8mm)--cycle;}
+\newcommand{\Act}[2]{\draw[ln] (#1,#2)--(#1,#2+3.6mm); \draw[vs] (#1-2mm,#2+3.6mm) rectangle (#1+2mm,#2+7mm);}
+\newcommand{\ChkL}[2]{\draw[vs] (#1+2.6mm,#2-2mm)--(#1+2.6mm,#2+2mm)--(#1-2.6mm,#2)--cycle; \draw[cInk, line width=1pt] (#1-2.6mm,#2-2mm)--(#1-2.6mm,#2+2mm);}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\footnotesize\shortstack{#3}}};}
+\newcommand{\Hou}[3]{\draw[draw=cInkB, line width=0.8pt, fill=cFill, rounded corners=1.5pt] (#1,#2) rectangle (#1+26mm,#2+6mm);
+  \draw[pe, line width=0.9pt] (#1+2mm,#2+4.4mm)--(#1+24mm,#2+4.4mm); \node[lab] at (#1+13mm,#2+2mm) {\babelsublr{\footnotesize #3}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % feed
+  \draw[w] (166mm,0)--(128mm,0); \Vh{157mm}{0mm} \Act{157mm}{0mm} \node[lab] at (158.5mm,-5mm) {\T{XV-301}};
+  \node[lab, anchor=south] at (170mm,2mm) {آب نرم};
+  \draw[ln] (147mm,0)--(147mm,12mm); \In{147mm}{15mm}{PT\\301} \draw[ln] (136mm,0)--(136mm,12mm); \In{136mm}{15mm}{TT\\301}
+  \draw[ln] (147mm,0)--(147mm,-9mm); \In{147mm}{-13mm}{PSL\\301}
+  \draw[cInkB, line width=0.9pt, fill=c1!12] (126mm,0) circle (5mm); \draw[cInkB, line width=0.8pt] (126mm,5mm)--(121mm,0)--(126mm,-5mm);
+  \node[lab] at (126mm,-8mm) {\T{P-301A}}; \node[lab, draw=cInkB, fill=white, minimum width=8mm, minimum height=5mm] (vfd) at (125mm,12mm) {\T{SC}};
+  \draw[ln] (125mm,9.5mm)--(125mm,5mm);
+  \draw[w] (121mm,0)--(96mm,0); \ChkL{115.2mm}{0mm} \Vh{109mm}{0mm} \node[lab] at (110mm,4.5mm) {\T{HV-302}};
+  \draw[ln] (103.5mm,0)--(103.5mm,12mm); \In{103.5mm}{15mm}{PT\\302} \draw[ln] (103.5mm,0)--(103.5mm,-9mm); \In{103.5mm}{-13mm}{PSH\\302}
+  % stage 1 and 2
+  \draw[w] (96mm,-7mm)--(96mm,7mm) (96mm,7mm)--(93mm,7mm) (96mm,-7mm)--(93mm,-7mm);
+  \Hou{67mm}{4mm}{V-301A} \Hou{67mm}{-10mm}{V-301B}
+  \draw[w] (67mm,7mm)--(63mm,7mm)--(63mm,-7mm)--(67mm,-7mm) (63mm,0)--(49mm,0);
+  \Hou{23mm}{-3mm}{V-301C} \Vh{53mm}{0mm} \node[lab] at (51mm,5mm) {\T{HV-303}};
+  \draw[ln] (58mm,0)--(58mm,-9mm); \In{58mm}{-13mm}{PT\\303}
+  % permeate, with a sampling valve on a short branch of every housing
+  \draw[pe] (80mm,10mm)--(80mm,34mm) (64.8mm,34mm)--(64.8mm,-5.6mm)--(67mm,-5.6mm) (40mm,3mm)--(40mm,34mm);
+  \draw[pe, -{Stealth[length=2.4mm]}] (80mm,34mm)--(-14mm,34mm);
+  \draw[pe, line width=0.8pt] (80mm,20mm)--(88mm,20mm) (64.8mm,26mm)--(73mm,26mm) (40mm,12mm)--(48mm,12mm);
+  \foreach \x/\y in {84/20,69/26,44/12}{\Vh{\x mm}{\y mm} \draw[cInk, line width=1.2pt] (\x mm+4mm,\y mm-1.6mm)--(\x mm+4mm,\y mm+1.6mm);}
+  \node[lab] at (88.5mm,25mm) {نمونه‌گیری};
+  \draw[ln] (68mm,34mm)--(68mm,40mm); \In{68mm}{44mm}{PI\\306}
+  \draw[ln] (56mm,34mm)--(56mm,40mm); \In{56mm}{44mm}{CT\\306} \draw[ln] (44mm,34mm)--(44mm,40mm); \In{44mm}{44mm}{FT\\306}
+  \draw[ln] (32mm,34mm)--(32mm,40mm); \In{32mm}{44mm}{PSV\\306}
+  \ChkL{20mm}{34mm} \Vh{8mm}{34mm} \Act{8mm}{34mm} \node[lab] at (8mm,29mm) {\T{XV-306}}; \node[lab, anchor=south] at (-9mm,36mm) {مخزن\\تراوه};
+  \draw[pe, -{Stealth[length=2.4mm]}] (25mm,34mm)--(25mm,18mm)--(-14mm,18mm); \Vh{8mm}{18mm} \Act{8mm}{18mm} \node[lab] at (8mm,13.5mm) {\T{XV-307}};
+  \node[lab, anchor=south] at (-9mm,19mm) {تخلیه};
+  % concentrate
+  \draw[br] (23mm,0)--(18mm,0)--(18mm,-32mm); \draw[ln] (18mm,-5mm)--(10mm,-5mm); \In{5.5mm}{-5mm}{PT\\304}
+  \draw[ln] (18mm,-17mm)--(10mm,-17mm); \In{5.5mm}{-17mm}{CT\\304}
+  \draw[br, -{Stealth[length=2.4mm]}] (18mm,-32mm)--(-44mm,-32mm); \Vh{0mm}{-32mm} \Act{0mm}{-32mm} \node[lab] at (0mm,-37mm) {\T{FCV-304}};
+  \draw[ln] (10mm,-34.5mm)--(10mm,-29.5mm) (11.5mm,-34.5mm)--(11.5mm,-29.5mm); \node[lab] at (10.5mm,-26.5mm) {\T{FO-304}};
+  \draw[ln] (-9mm,-34.5mm)--(-9mm,-29.5mm) (-10.5mm,-34.5mm)--(-10.5mm,-29.5mm); \node[lab] at (-11mm,-26.5mm) {\T{FO-305}};
+  \draw[br] (16mm,-32mm)--(16mm,-46mm)--(-15mm,-46mm)--(-15mm,-32mm); \Vh{0mm}{-46mm} \Act{0mm}{-46mm} \node[lab] at (0mm,-50.5mm) {\T{XV-308}};
+  \Vh{-22mm}{-32mm} \node[lab] at (-23mm,-37mm) {\T{HV-304}};
+  \draw[ln] (-30mm,-32mm)--(-30mm,-23mm); \In{-30mm}{-19mm}{FT\\304} \node[lab, anchor=north] at (-37mm,-39mm) {فاضلاب، با\\فاصله هوایی};
+  \draw[br] (18mm,-32mm)--(132.5mm,-32mm); \draw[br, -{Stealth[length=2.4mm]}] (132.5mm,-32mm)--(132.5mm,-0.6mm);
+  \Vh{44mm}{-32mm} \node[lab] at (44mm,-37mm) {\T{HV-305}}; \draw[ln] (62mm,-32mm)--(62mm,-26.5mm); \In{62mm}{-23.5mm}{FI\\305}
+  \draw[vs] (87.4mm,-34mm)--(87.4mm,-30mm)--(92.6mm,-32mm)--cycle; \draw[cInk, line width=1pt] (92.6mm,-34mm)--(92.6mm,-30mm); \node[lab] at (90mm,-37mm) {\T{CV-305}};
+  \fill[white] (108mm,-33mm) rectangle (120mm,-31mm); \draw[br, dash pattern=on 4pt off 2pt] (108mm,-32mm)--(120mm,-32mm);
+  \foreach \x in {108,120}{\draw[cInk, line width=1.2pt] (\x mm,-34.2mm)--(\x mm,-29.8mm);} \node[lab] at (114mm,-37mm) {\T{SP-305}};
+  % flush and cleaning
+  \draw[pe] (166mm,-24mm)--(119.2mm,-24mm)--(119.2mm,0); \Vh{156mm}{-24mm} \Act{156mm}{-24mm} \node[lab] at (150mm,-28.5mm) {\T{XV-309}}; \node[lab, anchor=south] at (168mm,-23mm) {تراوه برای\\آب‌شویی};
+  \draw[cl] (96mm,7mm)--(96mm,28mm); \draw[cl] (60mm,0)--(60mm,28mm); \draw[cl] (20.5mm,0)--(20.5mm,8mm)--(9mm,8mm); \draw[cl] (25mm,25mm)--(37mm,25mm);
+  \foreach \x/\y in {96/24,60/21}{\Vv{\x mm}{\y mm}} \Vh{14.5mm}{8mm} \Vh{32mm}{25mm}
+  \foreach \x/\y in {96/30,60/30}{\draw[cInk, line width=1.2pt] (\x mm-2.4mm,\y mm-2mm)--(\x mm+2.4mm,\y mm-2mm);}
+  \node[lab, anchor=west] at (98mm,28.5mm) {\T{C1}}; \node[lab, anchor=east] at (57.5mm,28mm) {\T{C2}};
+  \draw[cInk, line width=1.2pt] (9mm,6mm)--(9mm,10mm); \node[lab, anchor=east] at (8mm,8mm) {\T{C3}};
+  \draw[cInk, line width=1.2pt] (37mm,23mm)--(37mm,27mm); \node[lab] at (32mm,20.5mm) {\T{C4}};
+  % control lines
+  \draw[sig] (44mm,49mm)--(44mm,53mm)--(125mm,53mm)--(125mm,14.5mm);
+  \draw[sig] (-26mm,-22mm)--(0mm,-22mm)--(0mm,-25mm);
+\end{tikzpicture}}
+\end{document}

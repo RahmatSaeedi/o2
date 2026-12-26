@@ -1,0 +1,16 @@
+plate A         Cr_eq 18.900 Ni_eq 11.800 ratio 1.602 FN 5.3 ferrite first
+    True
+plate B         Cr_eq 18.520 Ni_eq 13.992 ratio 1.324 FN 0.1 ferrite first
+    False
+wire            Cr_eq 21.200 Ni_eq 13.325 ratio 1.591 FN 9.0 ferrite first
+    True
+weld A          Cr_eq 20.043 Ni_eq 12.558 ratio 1.596 FN 7.2 ferrite first
+    True
+weld B          Cr_eq 19.851 Ni_eq 13.661 ratio 1.453 FN 3.2 ferrite first
+    True
+weld A +0.06 N  Cr_eq 20.043 Ni_eq 13.758 ratio 1.457 FN 3.5 ferrite first
+    True
+plate share 0.503
+check: 18.83 12.45 printed FN 3.2, read 3.2
+check: 20.30 13.60 printed FN 4.6, read 4.7
+check: 20.04 13.39 printed FN 4.3, read 4.4

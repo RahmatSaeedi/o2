@@ -1,0 +1,45 @@
+permeability slope A Aw TCF ageing = m3/h per MPa: winter 1.1730, summer
+    2.0663; TCF 0.5847, 1.0300
+valves set in winter: Kv outlet 1.6979, drain 0.1529, recycle 0.0608
+  drop of the outlet valve 0.1252 MPa, concentrate pressure 1.1320 MPa
+osmotic pressure per mg/L 5.8175e-05 MPa
+t 10.0, aged: feed 1.1837 MPa, pump 1.900, permeate 1.200,
+  drain 0.5143, recycle 0.1857, recovery 0.7000, permeate 16.0 mg/L
+  highest element recovery 0.198, drop 0.0517 MPa
+  first flux 19.3, mean 18.5, last housing 0.700, shaft 1.136 kW
+  last element recovery 0.150, factor 1.111: silica at the wall 81.4,
+    solubility 86.8 mg/L; shaft per m3 0.947 kWh
+t 18.0, aged: feed 1.1155 MPa, pump 2.157, permeate 1.481,
+  drain 0.4974, recycle 0.1783, recovery 0.7486, permeate 19.2 mg/L
+  highest element recovery 0.224, drop 0.0568 MPa
+  first flux 24.2, mean 22.9, last housing 0.676, shaft 1.212 kW
+  last element recovery 0.180, factor 1.134: silica at the wall 99.3,
+    solubility 102.2 mg/L; shaft per m3 0.818 kWh
+t 26.0, aged: feed 1.0397 MPa, pump 2.411, permeate 1.763,
+  drain 0.4780, recycle 0.1697, recovery 0.7867, permeate 23.2 mg/L
+  highest element recovery 0.249, drop 0.0616 MPa
+  first flux 29.3, mean 27.2, last housing 0.648, shaft 1.279 kW
+  last element recovery 0.207, factor 1.156: silica at the wall 119.3,
+    solubility 119.2 mg/L; shaft per m3 0.725 kWh
+t 10.0, new: feed 1.1341 MPa, pump 2.094, permeate 1.412,
+  drain 0.5020, recycle 0.1803, recovery 0.7377, permeate 9.9 mg/L
+  highest element recovery 0.218, drop 0.0556 MPa
+  first flux 23.0, mean 21.8, last housing 0.682, shaft 1.195 kW
+  last element recovery 0.172, factor 1.128: silica at the wall 94.6,
+    solubility 86.8 mg/L; shaft per m3 0.847 kWh
+t 26.0, new: feed 0.9703 MPa, pump 2.614, permeate 1.992,
+  drain 0.4599, recycle 0.1616, recovery 0.8125, permeate 15.0 mg/L
+  highest element recovery 0.268, drop 0.0650 MPa
+  first flux 33.7, mean 30.7, last housing 0.621, shaft 1.327 kW
+  last element recovery 0.227, factor 1.172: silica at the wall 137.5,
+    solubility 119.2 mg/L; shaft per m3 0.666 kWh
+summer over winter permeate 1.469; mean pressure 1.009 MPa
+design winter: area mean of the osmotic difference from the march 0.0895
+    MPa; by hand 1.173 x (1.158 - 0.05 - 0.0895) = 1.195 m3/h
+July, untouched: area mean of the osmotic difference from the march 0.1084
+    MPa; by hand 2.066 x (1.009 - 0.05 - 0.1084) = 1.757 m3/h
+pump head at 2.411 m3/h: 106.5 m = 1.041 MPa; drop of the outlet valve 0.202
+    MPa
+July, full speed, drain opened to recovery 0.70: Kv 0.240, permeate 1.685,
+    drain 0.722, last housing 0.884, silica at the wall 81.9,
+  shaft 1.317 kW, 0.781 kWh/m3, first flux 27.8; slow pump first flux 19.9

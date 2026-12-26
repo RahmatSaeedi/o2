@@ -1,0 +1,16 @@
+% Chapter 43: permeate salinity along the tube of one housing
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=0, xmax=3.1, ymin=0, ymax=235, xtick={0,1,2,3}, ytick={0,50,100,150,200},
+     xlabel={جای نمونه در لوله تراوه (تعداد المان از سر بسته)}, ylabel={شوری تراوه ($\mathrm{mg/L}$)}]
+    \addplot[s5, mark=*, mark options={solid, scale=0.7}] table[col sep=comma, x=x, y=leak] {data/ch43-probe.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=ox] {data/ch43-probe.csv};
+    \addplot[s1] table[col sep=comma, x=x, y=ok] {data/ch43-probe.csv};
+    \draw[cRule] (axis cs:1,0)--(axis cs:1,225); \draw[cRule] (axis cs:2,0)--(axis cs:2,225);
+    \node[anchor=west] at (axis cs:1.42,205) {نشت در اتصال المان ۱ و ۲};
+    \node[anchor=south west, text=cInkB] at (axis cs:0.05,205) {سر بسته};
+    \legend{نشت حلقه آب‌بند, آسیب کلر, سالم}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,42 @@
+lethal rate at 134.0: 19.50; D at 134: 4.62 s
+cycle: 4 min at 134 = 78.0 equivalent min
+indicator of 1e6 spores negative with probability:
+  0.05: after 25.5 s
+  0.5: after 28.4 s
+  0.95: after 33.6 s
+  0.999: after 41.5 s
+  share of 240 s: 0.140
+  at 121.1 C, 0.95: 10.93 min
+  lowest constant temperature with 0.95 in 4 min: 125.5 C
+equilibration time, tau 10 s, start gap 30 K:
+  margin 1.5: 30.0 s
+  margin 1.0: 34.0 s
+  margin 0.5: 40.9 s
+  margin 0.1: 57.0 s
+  start gap for 15 s with margin 1.5: 6.72 K
+  volume of a full load: 0.432 m3
+rate ratio 0.1 C below: 0.9772; 0.06 C: 0.9863
+p_sat(135.3) = 315.94 kPa abs; T_sat at 0.97 p = 134.25 C
+air fraction for a gap of 2 C at 135.3: 0.0567; of 0.5 C: 0.0144
+p_sat(133.3) = 298.0
+p_sat(134) 304.2, (135.5) 317.8, (137) 331.9 kPa abs
+  gauge at 137 C in Herat: 241.1 kPa
+chamber volume per unit: full 0.120, one unit 0.957 m3
+largest box in the round chamber: 0.609 m3
+steel of one unit 0.75 L
+gap left 60 s after the start, tau 10 s: 0.017 K
+steel in the load: full 48 kg
+control chart, limits 3 standard deviations:
+  shift 0: P = 0.00270, mean run length 370.4
+  shift 0.5: P = 0.00644, mean run length 155.2
+  shift 1: P = 0.02278, mean run length 43.9
+  shift 1.5: P = 0.06681, mean run length 15.0
+  shift 2: P = 0.15866, mean run length 6.3
+  shift 3: P = 0.50000, mean run length 2.0
+  simulated, shift 1.5: 15.1
+  cycles per sterilizer and day: 6.44; 15 cycles = 2.3 d
+  shift 0.5: 24 d; false alarm of all machines every 11.5 d
+  first cycle after shift 0.09 C seen: 15.0 cycles = 2.3 d
+leak test: seen 1.20, corrected p2 7.265, rise 1.265 kPa in 10 min
+  guard 1.645 x 0.05 = 0.082; limit 1.218
+  air: 0.437 mol in 10 min = 1.18 L/min at Herat, 22 C

@@ -1,0 +1,33 @@
+feed 16, permeate 12, concentrate 4.0 m3/h; Y = 0.75; salt in 16.0 kg/h
+
+Y      1/(1-Y)   path R=0.98   cp/cf path   mean ratio
+0.50     2.000       1.972       0.0275       1.386
+0.60     2.500       2.455       0.0303       1.527
+0.70     3.333       3.254       0.0340       1.720
+0.75     4.000       3.891       0.0365       1.848
+0.80     5.000       4.842       0.0396       2.012
+0.85     6.667       6.418       0.0438       2.232
+0.90    10.000       9.550       0.0500       2.558
+0.95    20.000      18.837       0.0612       3.153
+
+drop by drop at Y=0.75, R=0.98: 3.8906 0.0365
+box model with R_total = 1-cp/cf = 0.9635: 3.8906
+box model with 0.98: 3.9400
+
+elements in series   recovery of each at Y=0.75   at Y=0.85
+  1               0.7500               0.8500
+  6               0.2063               0.2711
+ 12               0.1091               0.1462
+ 18               0.0741               0.1000
+needed for 0.10 each at 0.75: 13.16
+needed for 0.10 each at 0.85: 18.01
+stage recovery, two equal stages at 0.75: 0.500; staging ratio 2.000
+three equal stages at 0.85: ratio 1.882
+area 18 elements: 666 m2; flux 18.02 L/(m2 h)
+saved raw water 75 -> 85 %: 1.88 m3/h; feed 14.12, concentrate 2.12
+75 -> 77 %: 0.42 m3/h; 85 -> 90 %: 0.78 m3/h
+
+recycle: fresh 6.0, permeate 4.5, to drain 1.5, recycled 4.5 m3/h
+vessel inlet 10.5, vessel outlet 6.0, vessel recovery 0.4286, inlet conc
+    2.2857 cf
+element recovery without 0.2063, with 0.0891

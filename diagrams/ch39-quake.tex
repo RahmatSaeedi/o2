@@ -1,0 +1,28 @@
+% Chapter 39: horizontal force at the centre of mass, weight, tension in the anchor and pressure under the other foot
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[cRule!55] (-20mm,-9mm) rectangle (72mm,0);
+  \draw[draw=cInkB, line width=0.8pt] (-20mm,0)--(72mm,0);
+  % frame and vessel: feet 45 mm apart (0.90 m), centre of mass 52.5 mm high
+  \draw[draw=cInkB, line width=1pt, fill=cFill] (0,5mm) rectangle (45mm,86mm);
+  \draw[draw=c1, line width=1.2pt, fill=c1!10] (22.5mm,52.5mm) circle (20mm);
+  \draw[draw=c1, line width=0.8pt, fill=white] (22.5mm,52.5mm) circle (17mm);
+  \fill[cInkB] (-2mm,0) rectangle (2mm,5mm) (43mm,0) rectangle (47mm,5mm);
+  \fill[cInk] (22.5mm,52.5mm) circle (1.1mm);
+  \draw[flow, draw=c5, line width=1.3pt] (22.5mm,52.5mm)--(62mm,52.5mm);
+  \node[anchor=south west] at (47mm,53mm) {نیروی زلزله، \mbox{$F_p$}};
+  \draw[flow, line width=1.1pt] (22.5mm,52.5mm)--(22.5mm,24mm);
+  \node[anchor=west] at (24mm,27mm) {وزن};
+  % anchor in tension, foot in pressure
+  \draw[flow, draw=c2, line width=1.2pt] (0,-1mm)--(0,-17mm);
+  \node[anchor=north] at (0,-18mm) {کشش پیچ مهار، \mbox{$T_b$}};
+  \draw[flow, draw=c3, line width=1.2pt] (45mm,-20mm)--(45mm,-1mm);
+  \node[anchor=north] at (50mm,-21mm) {نیروی کف بر پایه، \mbox{$F_{\max}$}};
+  \draw[dimline] (-9mm,0)--(-9mm,52.5mm); \node[anchor=east] at (-10mm,27mm) {$h_G$};
+  \draw[draw=cMuted, line width=0.3pt] (-11mm,52.5mm)--(21mm,52.5mm);
+  \draw[dimline] (0,91mm)--(45mm,91mm); \node[anchor=south] at (22.5mm,91mm) {$b_f$};
+  \draw[flowinfo] (51mm,84mm) arc[start angle=70, end angle=10, radius=16mm];
+  \node[note, anchor=west] at (58mm,84mm) {واژگونی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+ex 1: 450.0 kPa, column 29.37, line 420.6; u 1.443 0.088 1.000
+  combined 1.76, 2u 3.5 kPa
+ex 2: C 2090 kJ/K, up 0.00431, down 0.00048 C/s; rise 0.76, dip 0.53 C
+  heating 299 s, cooling 2690 s, both 50 min
+ex 3: k' 0.00478, Kc 1.74, tau_I 480 s, load 5.57 kW (56 %), P offset 0.32 C
+self b: Pt1000 0.27 C; 134 C on 50-150: 17.44 mA read as 168
+self f: up 0.0259, rise 0.98, spare with steam 0.165 kW
+self g: Kc 0.110, offset 1.78 C
+exercise 1: R(121.1) 146.48; reads 147.24 -> 123.1 C, slope 0.3768
+exercise 2: 12.11 mA -> 304.1 kPa, T_sat 134.0 C; 3.5 mA -> -18.8
+exercise 4: rho 983.2, dp 11.57 kPa, shown 1.182 m
+exercise 6: dip 1.01, rise 1.44, width 3.40 C
+  step by step: steady 2.69, valve at the worst moment 3.01 C
+exercise 8: q 0.0099, separate 0.0020, shared 0.0120, ratio 6
+exercise 9: p 0.159, per hour 481
+exercise 10: card share with 16 bits 0.0011

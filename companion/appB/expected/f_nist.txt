@@ -1,0 +1,20 @@
+saturated: 13 states, 0.03 to 205 C; superheated 400 kPa: 8
+p           largest difference 0.01767 % at 184.2 C
+vl          largest difference 0.00142 % at 74.2 C
+vv          largest difference 0.01270 % at 147.2 C
+cpl         largest difference 0.07679 % at 147.2 C
+cpv         largest difference 0.20505 % at 0.0 C
+mul         largest difference 0.00231 % at 199.7 C
+muv         largest difference 0.00033 % at 192.5 C
+kl          largest difference 0.21420 % at 199.7 C
+kv          largest difference 0.21611 % at 199.7 C
+hl          largest difference 0.13542 kJ/kg at 184.2 C
+hv          largest difference 0.05392 kJ/kg at 199.7 C
+sl          largest difference 0.00030 kJ/(kg K) at 184.2 C
+sv          largest difference 0.00014 kJ/(kg K) at 199.7 C
+v 400 kPa   largest difference 0.00197 % at 200.0 C
+h 400 kPa   largest difference 0.08758 kJ/kg at 240.0 C
+s 400 kPa   largest difference 0.00011 kJ/(kg K) at 240.0 C
+cp 400 kPa  largest difference 0.08862 % at 180.0 C
+pressure on liquid at 20 C, 1500 kPa against saturation: v -0.068 %
+liquid mu between rows: linear 0.81 % at 35 C; log 0.15 % at 35 C

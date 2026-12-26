@@ -1,0 +1,97 @@
+A  set-point: absolute, gauge Herat, copied gauge gives in Kabul, right gauge
+      in Kabul, T_sat of the copy
+   exposure_pressure        304.20   213.45   295.03   222.62   132.96
+   pulse_high_pressure      150.00    59.25   140.83    68.42   109.47
+   pulse_low_pressure        10.00   -80.75     0.83   -71.58     4.28
+   lethal rate 19.50 -> 15.33, ratio 0.786; 4 min: 78.0 -> 61.3
+B  suction from the air at 90 C: 2.17 m, 1.20 m, lost 0.97 m; same suction at
+      86.3 C
+   P_sat(90) 70.18 kPa, density 965.3
+C  first evacuation at 60 m3/h: 2.11 and 2.01 min
+   P_sat of the seal water at 26 and 22 C: 3.36, 2.65 kPa; 10 kPa at 45.8 C
+D  motor factor at 40 C, 1791 m: 0.953
+E  causes: recovery, feed m3/h, contact min, regenerations/d, raw m3/d,
+      pressure MPa
+   Herat             0.7    1.714    10.15   0.8437    52.24    1.184
+   elevation         0.7    1.714    10.15   0.8437    52.24    1.184
+   temperature       0.7    1.714    10.15   0.8334    51.64    1.264
+   silica            0.6        2      8.7   0.9314    57.32    1.168
+   ions              0.7    1.714    10.15     1.51    53.65    1.205
+   Kabul             0.6        2      8.7    1.648    58.26    1.266
+F  required Herat, required Kabul, installed, installed/required
+      sterilizers, units/d                         367.1   367.1   371.6
+      1.012  1.012
+      RO train, m3/d in 18 h                       20.63   20.63    21.6
+      1.047  1.047
+      second pass, m3/h                            1.549   1.549    1.55
+      1.001  1.001
+      tanks, m3 usable                              7.66    7.66     8.5
+      1.110  1.110
+      chamber wall, MPa outside                   0.4013  0.4013  0.5296
+      1.320  1.320
+      door force, kN                               167.6   174.8   235.6
+      1.406  1.348
+      vacuum pump, m3/h                            50.65    48.2      60
+      1.185  1.245
+      same, summer water, line and leak             67.9   61.05      60
+      0.884  0.983
+      filter, m3/h                                  5.28   5.477   5.675
+      1.075  1.036
+      carbon, L                                    285.7   333.3     290
+      1.015  0.870
+      softener, kg/d at one regeneration           12.66   24.72      15
+      1.185  0.607
+      high-pressure pump, m of head                100.3   108.7   113.1
+      1.127  1.030
+      steam generators, kg/h                       73.36   73.36      80
+      1.090  1.090
+   high-pressure pump, hydraulic kW: 0.519 and 0.592
+   vacuum pump: water C, air kPa, lowest kPa, needed m3/h, with line and leak
+      Herat, 60                 5.18   66.1   67.3
+      only altitude, 60         5.18   63.5   64.6
+      Kabul, 60                 4.33   60.0   61.0
+      Herat, 80                 5.51   67.6   68.7
+      Kabul, 80                 4.60   61.0   61.9
+   coldest water for the 19 impellers: Kabul 7.2 C, Herat 7.0 C
+G  recovery for the silica of the Kabul basin report (8 C)
+        21.0 mg/L: limit 0.722, step 0.70, contact 10.15 min, carbon for 10
+      min 286 L
+        25.4 mg/L: limit 0.664, step 0.65, contact 9.43 min, carbon for 10 min
+      308 L
+        28.0 mg/L: limit 0.630, step 0.60, contact 8.70 min, carbon for 10 min
+      333 L
+        30.0 mg/L: limit 0.603, step 0.60, contact 8.70 min, carbon for 10 min
+      333 L
+        34.0 mg/L: limit 0.550, step 0.55, contact 7.98 min, carbon for 10 min
+      364 L
+H  studio
+   p           74.21
+   gauge       230
+   copied      132.1
+   boil        91.48
+   suction     0.4259
+   t_feed      83.03
+   solubility  79.68
+   limit       0.7515
+   recovery    0.75
+   feed        1.6
+   contact     10.88
+   soft        45.19
+   regen       0.4519
+   raw         49.45
+   tcf         1.165
+   motor       0.896
+   pressure    1.345
+   head        116.8
+   raw_program 49.45
+   door        180.6
+   pressure_10 1.176
+   ring        4.209
+   vacuum      57.24
+I  first list against the revised design
+   head with 1:1:1: Herat 108.8, Kabul 118.2 m; 19 impellers 1.039 and 0.948
+   about 23 impellers in Kabul: margin 0.147
+   340 L in Kabul: recovery 0.55 10.7 min; second pass off 10.2 min
+   cold start, all metal of the drawings hot: 15.5 kg more for each machine
+      ratio for the wall with yielding counted 1.19, for the door lock at the
+      revised set-point 1.32

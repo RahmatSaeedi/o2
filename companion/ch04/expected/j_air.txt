@@ -1,0 +1,23 @@
+P = 293.75; card 134.01, no air 132.81, thermometer 128.0
+P_sat(128) = 254.48; y_a = 0.1337; p_a = 39.27 kPa
+air never removed, heated 20 -> 128 C: 124.2 kPa; share left 0.316
+air density in chamber 0.341, before 1.078 kg/m3
+y_a    p_s (kPa)   T Herat    fall (K)
+0.00    293.75    132.81     0.00
+0.01    290.81    132.47     0.34
+0.05    279.06    131.07     1.73
+0.10    264.38    129.27     3.54
+0.15    249.69    127.37     5.44
+0.20    235.00    125.39     7.42
+0.30    205.63    121.09    11.72
+small-air rule, 1 %: 0.34 K, slope 8.649 kPa/K
+dy/dT = 0.0262 1/K, dy/dP = 0.00295 1/kPa; for 0.5 K and 3 kPa: 0.0131,
+   0.0088, together 0.0158
+raise pressure until 134 C with the same air: p_a 39.86, total 344.1, gauge
+   253.3
+0.5 % air: fall 0.17 K
+0.5 % of the MASS is air: mole fraction 0.00312, fall 0.11 K
+near zero air: u(y) = 0.0179, twice 0.036
+steam moles from the IF97 density: 78.53, air 11.77 mol/m3: y_a 0.1304
+1 kPa of weather at 134 C: 0.112 K
+if no air: thermometer off by 4.81 K, or gauge 39.3 kPa

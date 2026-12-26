@@ -1,0 +1,27 @@
+% Chapter 37, figure spools: the main of chapter 25 cut into six spools, ten shop welds and five field welds.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  shop/.style={circle, fill=c1, draw=white, line width=0.5pt, inner sep=1.7pt}, field/.style={diamond, draw=c2, line width=1pt, fill=white, inner sep=1.6pt}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % riser drawn aslant
+  \draw[pipeline] (-10mm,-13mm)--(0,0)--(75mm,0)--(75mm,34mm)--(130mm,34mm);
+  \draw[pipeline] (75mm,8mm)--(86mm,8mm);
+  \node[shop] at (-10mm,-13mm) {}; \node[shop] at (-1.8mm,-2.4mm) {}; \node[shop] at (3mm,0) {};
+  \node[field] at (22.5mm,0) {}; \node[field] at (52.5mm,0) {};
+  \node[shop] at (71.5mm,0) {}; \node[shop] at (75mm,4mm) {}; \node[shop] at (78mm,8mm) {}; \node[shop] at (75mm,11.5mm) {};
+  \node[field] at (75mm,17mm) {};
+  \node[shop] at (75mm,30.5mm) {}; \node[shop] at (78.5mm,34mm) {};
+  \node[field] at (85mm,34mm) {}; \node[field] at (112mm,34mm) {}; \node[shop] at (130mm,34mm) {};
+  \node[lab, anchor=south] at (12mm,2mm) {\babelsublr{S1}}; \node[lab, anchor=south] at (37mm,2mm) {\babelsublr{S2}};
+  \node[lab, anchor=south] at (63mm,2mm) {\babelsublr{S3}}; \node[lab, anchor=east] at (73mm,24mm) {\babelsublr{S4}};
+  \node[lab, anchor=south] at (98mm,36mm) {\babelsublr{S5}}; \node[lab, anchor=south] at (121mm,36mm) {\babelsublr{S6}};
+  \node[lab, anchor=west] at (87mm,8mm) {جیب آب چگالیده};
+  \node[lab, anchor=north] at (121mm,31mm) {قطعه تنظیم طول،\\برای خطای شرقی‌ـغربی};
+  \node[lab, anchor=west] at (-6mm,-13mm) {کلکتور مولدها؛ ۱٫۳ متر رو به بالا};
+  \draw[dimline] (22.5mm,-6mm)--(52.5mm,-6mm); \node[lab, anchor=north] at (37mm,-6.5mm) {\babelsublr{$6\ \mathrm m$}};
+  \node[shop] at (62mm,-20mm) {}; \node[lab, anchor=west] at (64mm,-20mm) {جوش کارگاه: ۱۰};
+  \node[field] at (98mm,-20mm) {}; \node[lab, anchor=west] at (100mm,-20mm) {جوش محل: ۵};
+\end{tikzpicture}}
+
+\end{document}

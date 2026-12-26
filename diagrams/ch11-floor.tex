@@ -1,0 +1,13 @@
+% Chapter 11, lesson d: sources of air compared.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xbar, bar width=4.2mm, xmode=log, log origin=infty, xmin=1e-6, xmax=0.2, ymin=0.4, ymax=7.6,
+      ymajorgrids=false, xmajorgrids=true, axis y line*=none,
+      ytick={1,2,3,4,5,6,7}, yticklabels={یک تپ,دو تپ,سه تپ,چهار تپ,پنج تپ,نشت در حد مجاز,گاز بخار در حد مجاز}, y dir=reverse,
+      yticklabel style={text=cInk, font=\small, execute at begin node=\NodeRTL}, xlabel={کسر مولی هوا یا گاز، در فشار تماس}]
+    \addplot[draw=none, fill=c1!75, bar shift=0pt] coordinates {(3.287e-2,1)(3.287e-3,2)(3.287e-4,3)(3.287e-5,4)(3.287e-6,5)};
+    \addplot[draw=none, fill=c2!80, bar shift=0pt] coordinates {(4.27e-4,6)(2.62e-5,7)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

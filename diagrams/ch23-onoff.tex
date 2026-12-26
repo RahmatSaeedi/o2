@@ -1,0 +1,15 @@
+% Chapter 23: period of on-off control against load
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=60mm, xmin=0, xmax=40, ymin=0, ymax=20,
+      xtick={0,5.3,10,20,30,40}, ytick={0,5,10,15,20}, xlabel={بخار خواسته‌شده از یک مولد (کیلوگرم بر ساعت)},
+      ylabel={یک دوره روشن و خاموش (دقیقه)}]
+    \addplot[s1] table[col sep=comma, x=load, y=period] {data/ch23-onoff.csv};
+    \draw[sLimit] (axis cs:0,3.49)--(axis cs:40,3.49);
+    \node[anchor=south, font=\footnotesize] at (axis cs:20,4.2) {کوتاه‌ترین دوره: در نیمی از ظرفیت};
+    \fill[c2] (axis cs:5.31,7.59) circle (0.9mm);
+    \node[anchor=west, font=\footnotesize] at (axis cs:6.2,8.6) {فقط ژاکت‌ها و لوله‌ها};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

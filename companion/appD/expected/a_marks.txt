@@ -1,0 +1,19 @@
+girth of the shell: mid-surface 3009.6, outside 3034.8
+N1     0 deg: flat  2006.4 tape outside  2023.2 diff  16.8
+     flat number on the outside:  -1.99 deg, 18.2 mm at radius 525
+N2   180 deg: flat   501.6 tape outside   505.8 diff   4.2
+     flat number on the outside:  -0.50 deg, 4.6 mm at radius 525
+N6   270 deg: flat  1254.0 tape outside  1264.5 diff  10.5
+     flat number on the outside:  -1.24 deg, 11.4 mm at radius 525
+0.5 deg on the outside of the shell 4.2 mm
+girth jacket: mid 3298.7, outside 3311.2
+N1   upper half: flat  1099.6 tape  1103.7 from loading edge    800
+N2   lower half: flat  1099.6 tape  1103.7 from loading edge    160
+N3   upper half: flat  1099.6 tape  1103.7 from loading edge    400
+N4   upper half: flat  1099.6 tape  1103.7 from loading edge    200
+N5   upper half: flat  1099.6 tape  1103.7 from loading edge   1000
+N6   upper half: flat   274.9 tape   275.9 from loading edge    600
+N7   upper half: flat   549.8 tape   551.9 from loading edge   1000
+N8   lower half: flat  1099.6 tape  1103.7 from loading edge     40
+N9   upper half: flat  1374.4 tape  1379.7 from loading edge    200
+N10  upper half: flat   824.7 tape   827.8 from loading edge    600

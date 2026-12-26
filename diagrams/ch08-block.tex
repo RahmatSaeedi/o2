@@ -1,0 +1,20 @@
+% Chapter 8: feedback loop with a known load
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=26mm, minimum height=13mm}}
+  \node[draw=cInkB, circle, line width=0.6pt, minimum size=8mm] (s) at (112mm,0) {};
+  \node[font=\footnotesize] at (112mm,0) {$e$};
+  \node[blkA,b] (c) at (80mm,0) {کنترل‌کننده};
+  \node[blk,b] (v) at (40mm,0) {ظرف آزمایش\\و گرم‌کن};
+  \node[blk,b] (m) at (62mm,-24mm) {حسگر};
+  \draw[flow] (132mm,0)--(s) node[pos=0.1, above, font=\footnotesize, align=center] {مقدار\\مطلوب};
+  \draw[flow] (s)--(c); \draw[flow] (c)--(v) node[midway, above] {$w$};
+  \draw[flow] (v)--(2mm,0) node[pos=0.72, above] {دمای واقعی $T$};
+  \draw[flow] (14mm,0) |- (m); \draw[flow] (m) -| (s) node[pos=0.25, above] {عدد نمایشگر $T_m$};
+  \node[anchor=west, font=\footnotesize] at (113.5mm,-6mm) {$-$}; \node[anchor=south, font=\footnotesize] at (118.5mm,0.3mm) {$+$};
+  \draw[flow] (40mm,20mm)--(v) node[pos=0.0, above] {بار بخار};
+  \draw[flowinfo] (40mm,14mm)-|(c) node[pos=0.25, above, font=\footnotesize] {پیش‌خور};
+\end{tikzpicture}}
+\end{document}

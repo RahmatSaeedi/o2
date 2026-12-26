@@ -1,0 +1,14 @@
+standard test of the element
+  J = 45.045
+  qf = 11.111
+  loss = 44.988
+  cm = 2416.4
+  dpi = 193.95
+  ndp = 1334.9
+  A = 0.033745
+  B = 0.18718
+A_w = 33.74 L/(m2 h MPa); B_s = 0.187 L/(m2 h)
+osmotic pressure of 1000 mg/L at 25 C: 80.6 kPa; at 15 C: 77.9 kPa
+TCF: 5 C 0.482, 10 C 0.584, 15 C 0.703, 17 C 0.756, 20 C 0.841, 25 C 1.000,
+    30 C 1.157, 35 C 1.333
+channel loss coefficient: 0.857 kPa at 1 m3/h; at 8: 29.4

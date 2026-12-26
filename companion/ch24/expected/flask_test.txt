@@ -1,0 +1,22 @@
+published example: L 2132.2, D 0.9648
+first term 1.0883, second 0.1235
+dryness 0.97, 18 -> 80 C, water 0.65 kg, steam 170.4 C: 0.07735 kg
+  the test formula returns 0.9732
+  rounded to 77.4 g: D 0.9724
+  u(t0) = 0.2      -> 0.0037
+  u(t1) = 0.5      -> 0.0104
+  u(ts) = 1.0      -> 0.0004
+  u(mw) = 0.0003   -> 0.0005
+  u(mc) = 0.00015  -> 0.0022
+  u(a) = 0.05     -> 0.0196
+  combined 0.0226; without the flask term 0.0112
+  mean of three, C_f and thermometers repeat their error: 0.0225
+  C_f known to 0.01 kJ/K, same thermometers, mean of three: 0.0118; limits 
+    0.974 and 0.954
+  C_f 0.01 kJ/K and thermometers 0.1 K, one test: 0.0053; limits 0.961 and 
+    0.966
+  calibration: 0.65 kg at 80 C into the flask at 20 C ends at 75.13 C, fall 
+    4.87 K; u(C_f) 0.0364 with 0.5/0.2/0.5 K, 0.0073 with 0.1 K
+pitot 0.8 mm at 400 kPa: 0.306 g/s; 76 g in 4.1 min; 5 W takes away 8 K
+pitot 0.6 mm at 500 kPa: 0.213 g/s; 76 g in 5.9 min; 5 W takes away 11 K
+pitot 0.4 mm at 800 kPa: 0.148 g/s; 76 g in 8.5 min; 5 W takes away 16 K

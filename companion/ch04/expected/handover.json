@@ -1,0 +1,34 @@
+{
+  "atmospheric_pressure_herat": {
+    "value": 90.7503,
+    "unit": "kPa",
+    "note": "standard atmosphere at the elevation of Herat, absolute",
+    "tag": "computed",
+    "source": "companion/ch04/ch04_states.py",
+    "retrieved": "2026-12-25"
+  },
+  "atmospheric_pressure_kabul": {
+    "value": 81.5802,
+    "unit": "kPa",
+    "note": "standard atmosphere at the elevation of Kabul, absolute",
+    "tag": "computed",
+    "source": "companion/ch04/ch04_states.py",
+    "retrieved": "2026-12-25"
+  },
+  "boiling_temperature_herat": {
+    "value": 96.9151,
+    "unit": "C",
+    "note": "saturation temperature at the standard pressure of Herat",
+    "tag": "computed",
+    "source": "companion/ch04/ch04_states.py",
+    "retrieved": "2026-12-25"
+  },
+  "boiling_temperature_kabul": {
+    "value": 94.0126,
+    "unit": "C",
+    "note": "saturation temperature at the standard pressure of Kabul",
+    "tag": "computed",
+    "source": "companion/ch04/ch04_states.py",
+    "retrieved": "2026-12-25"
+  }
+}

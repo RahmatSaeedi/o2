@@ -1,0 +1,34 @@
+{
+  "queue_interval_limit": {
+    "value": 10,
+    "unit": "min",
+    "note": "shortest tested whole-minute interval between starts of a full queue that the stored heat of two generators covers (800 to 650 kPa abs, feed running)",
+    "source": "companion/ch23/ch23_generator.py",
+    "retrieved": "2026-12-25",
+    "tag": "computed"
+  },
+  "morning_steam_after_night": {
+    "value": 61.1,
+    "unit": "kg",
+    "note": "steam to warm four sterilizers and pipes after 7 h without steam and to run one test cycle each; not in the design-day steam",
+    "source": "companion/ch23/ch23_generator.py",
+    "retrieved": "2026-12-25",
+    "tag": "computed"
+  },
+  "generator_cold_start_time": {
+    "value": 64,
+    "unit": "min",
+    "note": "one generator from 22 C to 800 kPa abs at full heat",
+    "source": "companion/ch23/ch23_generator.py",
+    "retrieved": "2026-12-25",
+    "tag": "computed"
+  },
+  "relief_capacity_generator": {
+    "value": 48.5,
+    "unit": "kg/h",
+    "note": "steam that all electric power can make at 900 kPa abs",
+    "source": "companion/ch23/ch23_generator.py",
+    "retrieved": "2026-12-25",
+    "tag": "computed"
+  }
+}

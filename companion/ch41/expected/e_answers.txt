@@ -1,0 +1,13 @@
+exercise 1: 8 of 8: 0.3123; 3/n 0.375; 0.05^(1/8) 0.688
+exercise 2: 15 of 15: 0.1810
+exercise 3: u_c 0.1080, w 0.1777, limit 134.178
+exercise 4: mean 135.175 s 0.3862 k 5.144 limit 133.19
+exercise 5: D/L 6.154 s, t 38.7 s
+exercise 6: p_sat(135.3) 315.9, (134.8) 311.4, (134.3) 306.9; y 0.0144 0.0287
+exercise 7: mean trials at theta 0.5: 8.0; at 0.2: 1.95
+exercise 8: theta 0.05, n 92 and 93, at most 1 failure: 0.0521 0.0500
+self-test: tau 20 s, gap 6.7, margin 1.5: 29.9 s
+self-test: shift 2: 6.3
+two machines: mean 134.917 s 0.675 limit 129.75
+two machines: mean 135.010 s 0.036 limit 134.73
+leak: corrected 7.265, rise 1.265, seen 1.20, accept 1.218

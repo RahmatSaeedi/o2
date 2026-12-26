@@ -1,0 +1,19 @@
+% Chapter 11, lesson c: pressure record of four pulses, and the air left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=p, width=125mm, height=48mm, xmin=0, xmax=760, ymin=0, ymax=330,
+      xtick=\empty, ytick={0,100,200,304}, ylabel={فشار مطلق (\mbox{kPa})}]
+    \addplot[s1] coordinates {(0,101.3)(90,10)(135,100)(195,10)(240,100)(300,10)(345,100)(405,10)(645,304)(760,304)};
+    \foreach \x/\n in {90/1,195/2,300/3,405/4} {\edef\t{\noexpand\node[anchor=north, font=\noexpand\footnotesize] at (axis cs:\x,-6) {$\n$};}\t}
+    \node[anchor=south] at (axis cs:700,304) {تماس};
+  \end{axis}
+  \begin{axis}[bookplot, at={(p.below south west)}, anchor=north west, yshift=-7mm, width=125mm, height=54mm, xmin=0, xmax=760, ymode=log, ymin=1e-5, ymax=2,
+      xtick=\empty, ytick={1e-4,1e-3,1e-2,1e-1,1}, yticklabels={$10^{-4}$,$10^{-3}$,$10^{-2}$,$10^{-1}$,$1$},
+      xlabel={زمان}, ylabel={کسر مولی هوا}]
+    \addplot[s2] coordinates {(0,1)(90,1)(95,0.5)(105,0.25)(135,0.1)(195,0.1)(200,0.05)(210,0.025)(240,0.01)(300,0.01)(305,0.005)(315,0.0025)(345,0.001)(405,0.001)(409,4.8e-4)(425,1.7e-4)(465,7.0e-5)(525,4.3e-5)(645,3.29e-5)(760,3.29e-5)};
+    \node[anchor=south west] at (axis cs:140,0.1) {تخلیه: کسر هوا ثابت است};
+    \node[anchor=south west] at (axis cs:345,0.0012) {ورود بخار: کسر هوا کم می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,87 @@
+# The book's structure: the only source. After a change: python tools/gen_stubs.py
+# Restructured 2026-12-25 with the author's permission (decisions.md): 51 -> 45 chapters.
+# Every item of outline/original-plan.md is tracked in outline/coverage.yml.
+# status: planned | drafting | written | verified. There is no page target.
+
+parts:
+  - title_fa: "بخش ۱: مسئله و ابزارهای نخست"
+    chapters:
+      - {n: 1, slug: system, title_fa: "از ابزار آلوده تا بسته استریل", title_en: "From used instrument to sterile pack: the whole system and its life cycle", prereqs: [], status: verified}
+      - {n: 2, slug: quantities, title_fa: "یکا، محاسبه و عدم قطعیت", title_en: "Units, calculation, uncertainty", prereqs: [], status: verified}
+      - {n: 3, slug: balances, title_fa: "موازنه جرم و انرژی", title_en: "Mass and energy balances", prereqs: [2], status: verified}
+      - {n: 4, slug: water-and-steam, title_fa: "آب، بخار و فشار", title_en: "Properties of water, steam and gas mixtures; altitude", prereqs: [2, 3], status: verified}
+      - {n: 5, slug: heat-transfer, title_fa: "انتقال گرما و پاسخ گرمایی", title_en: "Heat transfer and thermal response", prereqs: [3, 4], status: verified}
+      - {n: 6, slug: flow-and-pumps, title_fa: "جریان در لوله و پمپ", title_en: "Flow in pipes and pumps", prereqs: [3], status: verified}
+      - {n: 7, slug: materials, title_fa: "مواد، خوردگی و شکست", title_en: "Materials, corrosion and failure", prereqs: [2], status: verified}
+      - {n: 8, slug: measurement-and-control, title_fa: "اندازه‌گیری و کنترل", title_en: "Measurement, instruments and control", prereqs: [2, 5], status: verified}
+      - {n: 9, slug: drawings, title_fa: "نقشه و مدرک مهندسی", title_en: "Engineering drawings and documents", prereqs: [1], status: verified}
+  - title_fa: "بخش ۲: دانش استریل‌سازی و غشا"
+    chapters:
+      - {n: 10, slug: lethality, title_fa: "مرگ میکروب و کشندگی چرخه", title_en: "Microbial death and the lethality of a cycle", prereqs: [2, 5], status: verified}
+      - {n: 11, slug: air-removal, title_fa: "تخلیه هوا و نفوذ بخار", title_en: "Air removal and steam penetration", prereqs: [4, 5, 10], status: verified}
+      - {n: 12, slug: water-chemistry, title_fa: "شیمی آب", title_en: "Water chemistry and the reading of a water analysis", prereqs: [2], status: verified}
+      - {n: 13, slug: membrane-transport, title_fa: "اسمز معکوس: عبور آب و نمک از غشا", title_en: "Reverse osmosis: transport of water and salt", prereqs: [3, 4, 12], status: verified}
+      - {n: 14, slug: membrane-arrays, title_fa: "آرایش غشاها، رسوب و گرفتگی", title_en: "Membrane arrays, polarisation, scaling and fouling", prereqs: [6, 12, 13], status: verified}
+  - title_fa: "بخش ۳: نیاز بیمارستان و مبنای طراحی"
+    chapters:
+      - {n: 15, slug: workload, title_fa: "بار کاری بخش استریل", title_en: "Workload of the sterile-service department", prereqs: [1, 2], status: verified}
+      - {n: 16, slug: dialysis-water, title_fa: "آب دیالیز: چرا خلوص بیشتر لازم است؟", title_en: "Dialysis water: why it must be purer, and how much is needed", prereqs: [12, 13], status: verified}
+      - {n: 17, slug: design-basis, title_fa: "داده محل، استانداردها و مبنای طراحی", title_en: "Site data, standards and the design basis", prereqs: [12, 15, 16], status: verified}
+      - {n: 18, slug: architecture, title_fa: "انتخاب آرایش سامانه و مرز اجزا", title_en: "System architecture, options and interfaces", prereqs: [14, 17], status: verified}
+  - title_fa: "بخش ۴: استریل‌کننده و بخار"
+    chapters:
+      - {n: 19, slug: cycles, title_fa: "چرخه استریل‌سازی و مصرف لحظه‌ای", title_en: "Sterilization cycles and their demand in time", prereqs: [10, 11], status: verified}
+      - {n: 20, slug: fleet, title_fa: "برنامه چرخه‌ها و تعداد استریل‌کننده", title_en: "Cycle schedule and the sterilizer fleet", prereqs: [15, 19], status: verified}
+      - {n: 21, slug: vacuum-and-piping, title_fa: "لوله‌کشی، خلأ و تخلیه استریل‌کننده", title_en: "Sterilizer piping, vacuum and drains", prereqs: [6, 11, 19], status: verified}
+      - {n: 22, slug: sterilizer-control, title_fa: "ابزار دقیق و کنترل استریل‌کننده", title_en: "Sterilizer instruments, control and records", prereqs: [8, 19, 21], status: verified}
+      - {n: 23, slug: steam-generation, title_fa: "تولید بخار و اندازه مولد", title_en: "Steam generation and sizing of the generator", prereqs: [5, 19, 20], status: verified}
+      - {n: 24, slug: steam-quality, title_fa: "کیفیت بخار", title_en: "Steam quality and conditioning", prereqs: [4, 11, 23], status: verified}
+      - {n: 25, slug: steam-distribution, title_fa: "شبکه توزیع بخار", title_en: "Steam distribution: compressible flow, sizing, insulation", prereqs: [5, 6, 23], status: verified}
+      - {n: 26, slug: condensate, title_fa: "آب چگالیده، تله بخار و ضربه قوچ", title_en: "Condensate, steam traps, two-phase flow and water hammer", prereqs: [6, 25], status: verified}
+  - title_fa: "بخش ۵: تولید و توزیع آب خالص"
+    chapters:
+      - {n: 27, slug: pretreatment, title_fa: "پیش‌تصفیه", title_en: "Pretreatment", prereqs: [12, 17], status: verified}
+      - {n: 28, slug: ro-sizing, title_fa: "محاسبه واحد اسمز معکوس", title_en: "Sizing the reverse-osmosis plant", prereqs: [14, 17, 27], status: verified}
+      - {n: 29, slug: ro-skid, title_fa: "پمپ، لوله فشار و کنترل واحد", title_en: "Pumps, membrane housings, instruments and control of the skid", prereqs: [6, 8, 28], status: verified}
+      - {n: 30, slug: storage-and-loops, title_fa: "ذخیره و حلقه توزیع آب", title_en: "Storage and distribution loops", prereqs: [6, 15, 28], status: verified}
+      - {n: 31, slug: dialysis-system, title_fa: "سامانه آب دیالیز", title_en: "The dialysis water system: second pass, loop, disinfection, monitoring", prereqs: [16, 28, 30], status: verified}
+  - title_fa: "بخش ۶: سامانه یکپارچه"
+    chapters:
+      - {n: 32, slug: integrated-control, title_fa: "کنترل یکپارچه", title_en: "Integrated controls and operating sequences", prereqs: [22, 23, 29, 31], status: verified}
+      - {n: 33, slug: reliability, title_fa: "قابلیت اطمینان و گسترش خرابی", title_en: "Reliability and failure propagation", prereqs: [18, 32], status: verified}
+  - title_fa: "بخش ۷: ساخت تجهیزات"
+    chapters:
+      - {n: 34, slug: chamber-design, title_fa: "طراحی محفظه و در استریل‌کننده", title_en: "Design of the sterilizer chamber, jacket and door", prereqs: [5, 7, 19], status: verified}
+      - {n: 35, slug: chamber-drawings, title_fa: "نقشه‌های ساخت محفظه", title_en: "Fabrication drawings of the chamber", prereqs: [9, 34], status: verified}
+      - {n: 36, slug: welding, title_fa: "جوشکاری و دستورالعمل جوشکاری", title_en: "Welding: metallurgy, procedure, qualification, examination", prereqs: [7, 34, 35], status: verified}
+      - {n: 37, slug: piping-and-skid, title_fa: "ساخت لوله‌کشی بخار و واحد اسمز معکوس", title_en: "Fabrication of steam piping and of the RO skid", prereqs: [25, 29, 36], status: verified}
+      - {n: 38, slug: procurement, title_fa: "خرید، بازرسی و آزمون کارخانه", title_en: "Procurement, supplier review, inspection plans and factory tests", prereqs: [18, 36, 37], status: verified}
+  - title_fa: "بخش ۸: نصب، آزمون و بهره‌برداری"
+    chapters:
+      - {n: 39, slug: installation, title_fa: "آماده‌سازی محل و نصب", title_en: "Site preparation, installation and construction records", prereqs: [38], status: verified}
+      - {n: 40, slug: commissioning, title_fa: "راه‌اندازی", title_en: "Pre-commissioning, start-up and integrated commissioning", prereqs: [32, 39], status: verified}
+      - {n: 41, slug: validation, title_fa: "صلاحیت‌سنجی و اعتبارسنجی", title_en: "Qualification, validation and acceptance", prereqs: [10, 40], status: verified}
+      - {n: 42, slug: operation, title_fa: "بهره‌برداری و نگه‌داری", title_en: "Operation, monitoring and maintenance", prereqs: [41], status: verified}
+      - {n: 43, slug: troubleshooting, title_fa: "عیب‌یابی", title_en: "Troubleshooting through system interactions", prereqs: [33, 42], status: verified}
+      - {n: 44, slug: safety-and-life-cycle, title_fa: "ایمنی، تداوم خدمت و هزینه چرخه عمر", title_en: "Safety, continuity, life-cycle cost and change", prereqs: [33, 42], status: verified}
+      - {n: 45, slug: herat-and-kabul, title_fa: "طراحی کامل: هرات و کابل", title_en: "The complete design, its verification and sensitivity: Herat, then Kabul", prereqs: [33, 41, 44], status: verified}
+
+appendices:
+  - {id: A, slug: mathematics-and-units, title_fa: "ریاضی و تبدیل یکاها", title_en: "Mathematics, units and symbols"}
+  - {id: B, slug: steam-tables, title_fa: "جدول‌های آب و بخار", title_en: "Water and steam tables with worked interpolation"}
+  - {id: C, slug: programs-guide, title_fa: "راهنمای برنامه‌ها", title_en: "Guide to the calculation programs"}
+  - {id: D, slug: chamber-drawing-set, title_fa: "مجموعه نقشه‌های محفظه", title_en: "Chamber drawing set"}
+  - {id: E, slug: weld-documents, title_fa: "مدارک جوش", title_en: "Weld procedure, qualification and examination documents"}
+  - {id: F, slug: process-documents, title_fa: "مدارک فرایند و کنترل", title_en: "PFD, P&ID, skid drawings, equipment, line and instrument lists, cause and effect"}
+  - {id: G, slug: forms, title_fa: "فرم‌ها و فهرست‌های وارسی", title_en: "Design, inspection, commissioning, validation and maintenance forms"}
+  - {id: H, slug: standards-register, title_fa: "دفتر استانداردها", title_en: "Standards register for Afghanistan, Iran and international"}
+  - {id: I, slug: data-and-equations, title_fa: "داده‌ها، منابع و دفتر معادله‌ها", title_en: "Data, sources and equation register"}
+  - {id: J, slug: glossary, title_fa: "واژه‌نامه فارسی، انگلیسی و دری", title_en: "Persian-English glossary with Dari supplement"}
+
+# Provisional: boundaries are fixed when the parts are written.
+volumes:
+  - {n: 1, chapters: "1-14", status: provisional}
+  - {n: 2, chapters: "15-26", status: provisional}
+  - {n: 3, chapters: "27-33", status: provisional}
+  - {n: 4, chapters: "34-38", status: provisional}
+  - {n: 5, chapters: "39-45 and appendices A-J", status: provisional}

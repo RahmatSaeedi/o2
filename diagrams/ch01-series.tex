@@ -1,0 +1,20 @@
+% Chapter 1: components in series, spare in parallel
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={blk, minimum width=25mm, minimum height=14mm, font=\footnotesize},
+           s/.style={blkA, minimum width=19mm, minimum height=7mm, font=\footnotesize}}
+  \node[b] (e) at (132mm,0) {برق\\$0.99990$};
+  \node[b] (p) at (100mm,0) {پیش‌تصفیه\\$0.99867$};
+  \node[b] (r) at (68mm,0) {اسمز معکوس\\$0.99944$};
+  \node[b] (g) at (36mm,0) {مولد بخار\\$0.99961$};
+  \foreach \i/\y in {1/18,2/9,3/0,4/-9} \node[s] (m\i) at (0,\y mm) {دستگاه \i};
+  \node[s, draw=c1, dash pattern=on 3pt off 2pt, fill=white] (m5) at (0,-18mm) {دستگاه 5};
+  \draw[flow] (152mm,0)--(e); \draw[flow] (e)--(p); \draw[flow] (p)--(r); \draw[flow] (r)--(g);
+  \coordinate (j) at (17mm,0); \coordinate (k) at (-15mm,0);
+  \draw[line width=.8pt, draw=cInk] (g.west)--(j);
+  \foreach \i in {1,2,3,4,5} {\draw[line width=.6pt, draw=cInk] (j)|-(m\i.east); \draw[line width=.6pt, draw=cInk] (m\i.west)-|(k);}
+  \draw[flow] (k)--(-28mm,0);
+  \node[note] at (0,-27mm) {دست‌کم ۴ از ۵: $0.99704$};
+\end{tikzpicture}}
+\end{document}

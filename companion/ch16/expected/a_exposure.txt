@@ -1,0 +1,63 @@
+A. water that meets one patient in a week
+  dialysate of one treatment         120.0 L
+  with rinse water                   140.0 L
+  dialysate of a week (3 x)          360.0 L
+  water of a week with rinse         420.0 L
+  drinking water of a week            14.0 L
+  ratio, dialysate / drinking         25.7
+  ratio, all water / drinking         30.0
+
+B. limits of drinking and of dialysis water, mg/L
+  substance            drinking   dialysis   ratio
+  aluminium                0.2       0.01    20.0
+  total chlorine             5        0.1    50.0
+  copper                     2        0.1    20.0
+  fluoride                 1.5        0.2     7.5
+  sodium                   200         70     2.9
+  nitrate as N            11.3          2     5.7
+  sulfate                  250        100     2.5
+  lead                    0.01      0.005     2.0
+  calcium                    -          2       -
+  magnesium                  -          4       -
+  potassium                  -          8       -
+
+C. a solute that moves into the patient, dialysate at the aluminium limit
+  dialysate                           10.0 ug/L
+  ceiling c_d / phi                   50.0 ug/L
+  after 1 treatment                   9.30 ug/L (lumped 10.29)
+  after 6 treatments                 35.45 ug/L (lumped 37.44)
+  after 12 treatments                45.76 ug/L (lumped 46.85)
+  reported toxicity above             60.0 ug/L
+  offered by the first treatment       360 ug
+  kept after the first treatment       325 ug
+  ceiling of f_m, K_D t / V_d         0.30
+
+D. endotoxin budget of one treatment
+  threshold dose 5 EU/(kg h)          1400 EU in 4 h
+  RD52 water 2 EU/mL        240000 EU   hold back >=  99.4 %
+  ISO water 0.25 EU/mL       30000 EU   hold back >=  95.3 %
+  ultrapure 0.03 EU/mL        3600 EU   hold back >=  61.1 %
+  strict reading, 5 EU/kg a dose       350 EU   hold back >=  98.8 %
+
+E. chlorine: oxidant offered to the blood side in one treatment
+  raw water of the site   0.50 mg/L ->    60.0 mg per treatment
+  dialysis limit          0.10 mg/L ->    12.0 mg per treatment
+
+F. rejection that the ILLUSTRATIVE Herat well demands, ion by ion
+  ion          raw mg/L  softened   limit   need raw  need softened
+  calcium          58.0       1.1    2.00    0.966        -
+  magnesium        30.0       0.6    4.00    0.867        -
+  sodium          124.0     245.0   70.00    0.435    0.714
+  sulfate         145.0     145.0  100.00    0.310    0.310
+  nitrate          18.0      18.0    8.85    0.508    0.508
+  fluoride          0.5       0.5    0.20    0.600    0.600
+
+G. ESTIMATE of one pass, same rejection for every ion (no quality claim)
+  system rejection of the first pass, summer: 0.9609
+  ion            permeate mg/L   limit   margin
+  calcium              0.042     2.00     47.3 x
+  magnesium            0.022     4.00    182.9 x
+  sodium               9.587    70.00      7.3 x
+  sulfate              5.674   100.00     17.6 x
+  nitrate              0.704     8.85     12.6 x
+  fluoride             0.020     0.20     10.2 x

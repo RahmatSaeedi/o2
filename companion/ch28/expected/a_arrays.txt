@@ -1,0 +1,18 @@
+winter
+2:1, project: recycle 0.186 pump 1.900 p 1.1837 drop 52 kPa least 0.541 ymax
+      0.1979 cf 875 cp 16.01 q*p 0.6247 kW
+2:1, no recycle: recycle 0.000 pump 1.714 p 1.1708 drop 38 kPa least 0.448
+      ymax 0.2296 cf 716 cp 14.55 q*p 0.5575 kW
+2:1, all above 0.70: recycle 0.506 pump 2.220 p 1.2024 drop 80 kPa least
+      0.700 ymax 0.1602 cf 1087 cp 17.69 q*p 0.7415 kW
+1:1:1, same recycle: recycle 0.186 pump 1.900 p 1.2671 drop 170 kPa least
+      0.700 ymax 0.1452 cf 876 cp 15.64 q*p 0.6688 kW
+summer
+2:1, project: recycle 0.186 pump 1.900 p 0.7406 drop 51 kPa least 0.534 ymax
+      0.1998 cf 873 cp 28.01 q*p 0.3909 kW
+2:1, no recycle: recycle 0.000 pump 1.714 p 0.7281 drop 37 kPa least 0.442
+      ymax 0.2322 cf 716 cp 25.55 q*p 0.3467 kW
+2:1, all above 0.70: recycle 0.521 pump 2.235 p 0.7596 drop 81 kPa least
+      0.700 ymax 0.1602 cf 1088 cp 30.94 q*p 0.4715 kW
+1:1:1, same recycle: recycle 0.186 pump 1.900 p 0.8226 drop 167 kPa least
+      0.700 ymax 0.1346 cf 873 cp 27.51 q*p 0.4342 kW

@@ -1,0 +1,17 @@
+minutes added by the revised cycle 2.75; limit for 5 machines 70.83 min
+ A 72.75 min, needs 5.135 -> 6
+ B 58.75 min, needs 4.147 -> 5
+ C 57.75 min, needs 4.076 -> 5
+A with five machines 629929, B 655796, difference 25867, with the water and
+      power left out 9903
+A at 65 min in the revised cycle: 4.782
+jacket test, chamber evacuated: 0.4708 MPa outside, 1.173 of the design load
+steel pipe test 2.850 MPa
+supply 400 kPa abs in Herat 309.2 kPa gauge, 360: 269.2
+jacket test 390 kPa gauge: chamber open 0.390, evacuated Herat 0.471, sea
+      level 0.481 MPa = 1.199 of the design load
+jacket test 429 kPa gauge: chamber open 0.429, evacuated Herat 0.510, sea
+      level 0.520 MPa = 1.297 of the design load
+jacket test 480 kPa gauge: chamber open 0.480, evacuated Herat 0.561, sea
+      level 0.571 MPa = 1.424 of the design load
+allowed on the test day, wall 7.6 mm, with yielding: 0.548 MPa

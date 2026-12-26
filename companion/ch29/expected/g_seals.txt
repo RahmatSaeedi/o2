@@ -1,0 +1,20 @@
+tail end: difference 1.082 MPa, concentrate 2349 mg/L, jet speed 46.5 m/s
+gap 0.05 mm2: 0.0050 m3/h (0.42 %), permeate 25.8 mg/L, 56 uS/cm
+gap 0.10 mm2: 0.0100 m3/h (0.84 %), permeate 35.5 mg/L, 77 uS/cm
+gap 0.50 mm2: 0.0502 m3/h (4.19 %), permeate 113.7 mg/L, 246 uS/cm
+gap 1.00 mm2: 0.1005 m3/h (8.37 %), permeate 211.4 mg/L, 457 uS/cm
+0.5 mm2 at the feed end: 52.8 mg/L
+summer 28.0 mg/L = 60.6 uS/cm; winter 16.0 = 34.6
+alarm at 1.5 x summer: 42.0 mg/L = 91 uS/cm; hidden leak in winter 0.0134
+    m3/h, 0.133 mm2, round hole 0.41 mm
+salt passage winter 0.0116, summer 0.0205
+alarm at 1.5 x the winter value: 52 uS/cm finds 0.041 mm2
+last housing, element 1: flux 18.2, permeate 18.6 mg/L, mixed so far 40.2
+    uS/cm
+last housing, element 2: flux 17.7, permeate 22.1 mg/L, mixed so far 43.9
+    uS/cm
+last housing, element 3: flux 17.1, permeate 26.8 mg/L, mixed so far 48.4
+    uS/cm
+gap 0.1 mm2 at the second connector: 43.9 -> 198.0 uS/cm; at the outlet
+    158.2 instead of 48.4
+  whole permeate then 72.1 uS/cm

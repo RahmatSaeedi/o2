@@ -1,0 +1,15 @@
+% Chapter 29: conductivity inside the permeate tube of the last housing, sound and with a leak of 0.1 mm2
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=0, xmax=3.05, ymin=0, ymax=230, xtick={0,1,2,3}, ytick={0,50,100,150,200},
+      xlabel={فاصله از سر خوراک (تعداد المان)}, ylabel={رسانایی تراوه (میکروزیمنس بر سانتی‌متر)}]
+    \addplot[s1] table[col sep=comma, x=x, y=good] {data/ch29-probe.csv};
+    \addplot[s5] table[col sep=comma, x=x, y=leak] {data/ch29-probe.csv};
+    \draw[cRule, line width=0.6pt] (axis cs:1,0)--(axis cs:1,215) (axis cs:2,0)--(axis cs:2,215);
+    \node[anchor=south, note] at (axis cs:1,215) {رابط یکم}; \node[anchor=south, note] at (axis cs:2,215) {رابط دوم};
+    \node[anchor=south] at (axis cs:0.55,52) {بدون نشتی};
+    \node[anchor=west, align=right] at (axis cs:2.25,208) {نشتی از رابط دوم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

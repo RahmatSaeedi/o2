@@ -1,0 +1,19 @@
+% Appendix E: cutting plan of the coupon, 300 mm long, 300 mm wide; widths and saw cut from companion/appE (CUTS, KERF)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=0.42mm, y=0.16mm]
+  \fill[c3!13] (0,-150) rectangle (150,150); \fill[c2!13] (150,-150) rectangle (300,150);
+  \draw[cInkB, line width=0.8pt] (0,-150) rectangle (300,150);
+  \fill[c1!45] (0,-7) rectangle (300,7);
+  % x0, width, label; saw cut 3 between the pieces, 13 mm left over
+  \foreach \a/\w/\l in {0/25/دورریز, 28/30/کشش, 61/30/خمش از رو, 94/30/خمش از ریشه, 127/15/مقطع, 158/15/مقطع, 176/30/خمش از رو, 209/30/خمش از ریشه, 242/30/کشش, 275/25/دورریز}
+    {\draw[cInkB, line width=0.6pt, fill=white, fill opacity=.55] (\a,-150) rectangle (\a+\w,150); \node[note, text=cInk, rotate=90] at (\a+\w/2,78) {\l};}
+  \fill[c1!45] (0,-7) rectangle (300,7);
+  \draw[dimline] (0,-172)--(300,-172) node[midway, below, note] {طول جوش ۳۰۰};
+  \draw[dimline] (-14,-150)--(-14,150) node[midway, left, note] {۳۰۰};
+  \draw[dimline] (28,165)--(58,165) node[midway, above, note] {۳۰};
+  \draw[dimline] (127,165)--(142,165) node[midway, above, note] {۱۵};
+  \node[note, anchor=west] (s) at (318,0) {خط جوش}; \draw[cRule, line width=0.5pt] (s.west)--(301,0);
+  \node[note] at (78,-240) {پاس‌های پرکننده با سرعت $90$}; \node[note] at (228,-240) {پاس‌های پرکننده با سرعت $95$};
+\end{tikzpicture}}
+\end{document}

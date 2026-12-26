@@ -1,0 +1,40 @@
+absolute pressure 291 kPa; h_g table 250: 2716.5, 300: 2724.9 -> 2723.38
+    (exact 2723.49)
+h_f(15 C) = 63.08; h_f(60 C) = 251.22
+h_fg at 101.325 kPa = 2256.5 kJ/kg at 99.97 C
+leaflet, from and at 100 C: 19.14 kg/h; 15 kW: 23.93
+dh = 2660.4 kJ/kg
+step 1, real feed and pressure 16.24 kg/h
+step 2, real voltage: 11.407 kW, 15.44 kg/h
+step 3, heat loss: 10.937 kW, 14.80 kg/h
+m = 14.800, u = 0.367 kg/h, U(k=2) = 0.734, relative u = 2.48 %
+   part of label    +0.267 kg/h  share of u^2  53.1 %
+   part of volt     +0.237 kg/h  share of u^2  41.9 %
+   part of loss     -0.068 kg/h  share of u^2   3.4 %
+   part of h_steam  -0.006 kg/h  share of u^2   0.0 %
+   part of h_feed   +0.047 kg/h  share of u^2   1.6 %
+random draws: mean 14.803, sd 0.367, 95 % from 14.11 to 15.51
+share of draws with at least 15 kg/h: 31 %; normal curve, z = 0.54: 29 %
+mean of an hour: u(V) = 2.05 V, u = 0.323 kg/h, at least 15: normal 27 %,
+    draws 29 %
+true heater 11.64 kW: m at 390 V 14.34 kg/h, 15 kg/h needs 398.5 V, share of
+    moments 0.02 %
+true heater 12.00 kW: m at 390 V 14.80 kg/h, 15 kg/h needs 392.5 V, share of
+    moments 15.24 %
+true heater 12.36 kW: m at 390 V 15.26 kg/h, 15 kg/h needs 386.8 V, share of
+    moments 90.74 %
+u of loss: logarithm 6.2 %, capacity 9.1 % -> 0.052 kW; u of h steam 1.01
+    kJ/kg
+condensed in the hour: 3.2 g, 6.9 kJ, against 1609 kJ
+c water 4.264 kJ/(kg K), C = 139.9 kJ/K, tau = 9.274 h = 33385 s
+loss at 132.5 C: 0.471 kW; from the straight line 0.447 kW
+warm-up: C = 138.1 kJ/K, UA = 4.19 W/K, T_inf = 2742 C, 23.71 min without
+    loss, 24.19 min with loss
+scenario base               m = 14.80  U = 0.73  low 14.07
+scenario V=380              m = 14.02  U = 0.71  low 13.31
+scenario V=400              m = 15.60  U = 0.76  low 14.84
+scenario feed 60 C          m = 15.93  U = 0.79  low 15.14
+scenario feed 60 C, V=380   m = 15.09  U = 0.76  low 14.33
+scenario 15 kW              m = 18.66  U = 0.91  low 17.75
+scenario 15 kW, V=380       m = 17.68  U = 0.88  low 16.81
+R = 13.333 ohm; p_sat(132.5) = 291.1 kPa; t_sat(291) = 132.49 C

@@ -1,0 +1,16 @@
+% Chapter 4, lesson d: the chord between two rows of the table lies above the curve.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=118, xmax=152, ymin=150, ymax=500,
+      xtick={120,130,134,140,150}, xlabel={دما (درجه سلسیوس)}, ylabel={فشار اشباع (کیلوپاسکال)}]
+    \addplot[s1] table[col sep=comma, x=t, y=p, restrict x to domain=119:151] {data/ch04-saturation.csv};
+    \addplot[s2] coordinates {(120,198.67) (150,476.10)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(120,198.67) (150,476.10)};
+    \draw[dimline, draw=cInk] (axis cs:134,304.2)--(axis cs:134,328.13);
+    \node[anchor=south east] at (axis cs:133.4,330) {خطا در $134$ درجه: $23.9$};
+    \node[anchor=west] at (axis cs:142,360) {فشار اشباع};
+    \node[anchor=south east] at (axis cs:147,452) {خط راست میان دو سطر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 27, lesson i: two carbon beds in series with a sampling port between them; a channel in the first bed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x in {74,18}{
+    \fill[cInkB!40] (\x mm,0) rectangle (\x mm+24mm,26mm);
+    \draw[cInkB, line width=0.8pt, rounded corners=3pt] (\x mm,-3mm) rectangle (\x mm+24mm,40mm);}
+  \fill[c1!35] (92mm,0) .. controls (89mm,9mm) and (94mm,17mm) .. (91mm,26mm)--(95mm,26mm) .. controls (98mm,17mm) and (92.5mm,9mm) .. (95.5mm,0)--cycle;
+  \draw[flow] (118mm,48mm)--(86mm,48mm)--(86mm,40.5mm);
+  \draw[flow] (86mm,-3mm)--(86mm,-10mm)--(58mm,-10mm)--(58mm,48mm)--(30mm,48mm)--(30mm,40.5mm);
+  \draw[flow] (30mm,-3mm)--(30mm,-10mm)--(2mm,-10mm);
+  \draw[c5, line width=1pt, fill=white] (58mm,20mm) circle (3mm); \draw[c5, line width=1pt] (61mm,20mm)--(66mm,20mm);
+  \node[anchor=east, align=center] at (54.5mm,20mm) {نمونه\\میانی};
+  \node[anchor=south] at (112mm,49mm) {آب نرم کلردار};
+  \node[anchor=north] at (8mm,-11mm) {آب بی‌کلر};
+  \node[align=center] at (30mm,13mm) {بستر دوم};
+  \node[anchor=west, align=right] at (100mm,13mm) {کانال: آب با کربن\\تماس کافی ندارد};
+  \node[anchor=center] at (82mm,13mm) {بستر اول};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+% Appendix F: one old name, three devices.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{#1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  inst/.style={circle, draw=cInk, line width=0.7pt, fill=white, minimum size=12mm, inner sep=0pt}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[draw=c5, line width=1.2pt, fill=white, rounded corners=2pt, minimum width=44mm, minimum height=14mm, align=center] (o) at (120mm,0) {برگه کار:\\\T{PT-301} را عوض کنید};
+  \foreach \y/\s/\n/\a in {20/c2/{فشار محفظه استریل‌کننده ۱\\شماره‌گذاری فصل ۲۱}/p, 0/c2/{فشار محفظه استریل‌کننده ۳\\قاعده فصل ۲۲}/q, -20/c1/{فشار مکش پمپ اسمز معکوس، رشته یکم\\شماره‌گذاری فصل ۲۹}/r}
+    {\node[blkB, draw=\s, fill=\s!10, minimum width=62mm, minimum height=13mm, align=center] (\a) at (22mm,\y mm) {\n}; \node[inst] (i\a) at (68mm,\y mm) {\T{\footnotesize\shortstack{PT\\301}}}; \draw[cInk] (i\a)--(\a); \draw[->, cInk, line width=0.8pt] (o.west)--(i\a.east);}
+  \node[lab, text=c5] at (92mm,-12mm) {کدام؟};
+\end{tikzpicture}}
+\end{document}

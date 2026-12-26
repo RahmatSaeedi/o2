@@ -1,0 +1,19 @@
+% Chapter 43: diagnostic flowchart of a slow or wet cycle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, dia/.style={blkA, diamond, aspect=2.1, inner sep=1pt, minimum width=36mm}, res/.style={blk, minimum width=43mm, minimum height=12mm}, yn/.style={font=\footnotesize, text=cInkB}]
+  \node[blkWarn, minimum width=50mm] (s) at (0,0) {چرخه کند است یا محموله تر است};
+  \node[dia] (a) at (0,-21mm) {همه دستگاه‌ها؟};
+  \node[dia] (n) at (0,-47mm) {فقط نخستین چرخه\\پس از توقف؟};
+  \node[dia] (b) at (0,-76mm) {زمان اضافی فقط در\\مرحله‌های بخار؟};
+  \node[dia] (c) at (0,-106mm) {فشار پیش از شیر کاهنده،\\با جریان، کم است؟};
+  \node[res] (ra) at (-69mm,-21mm) {مولد، خط اصلی، برق:\\روند فشار مولد};
+  \node[res] (rn) at (-69mm,-47mm) {تر: تله و تخلیه انشعاب\\کند: درهای سرد};
+  \node[res] (rb) at (-69mm,-76mm) {تر: فشار و زمان خشک کردن، چیدمان\\کند: پمپ خلأ، لوله تخلیه};
+  \node[res] (rc) at (-69mm,-106mm) {بالادست شیر:\\شیر دستی، سپس صافی توری};
+  \node[res] (rd) at (0,-130mm) {شیر کاهنده، شیر ورود بخار};
+  \draw[flow] (s)--(a);
+  \draw[flow] (a)--node[yn,right]{نه}(n); \draw[flow] (n)--node[yn,right]{نه}(b); \draw[flow] (n)--node[yn,above]{بله}(rn); \draw[flow] (b)--node[yn,right]{بله}(c); \draw[flow] (c)--node[yn,right]{نه}(rd);
+  \draw[flow] (a)--node[yn,above]{بله}(ra); \draw[flow] (b)--node[yn,above]{نه}(rb); \draw[flow] (c)--node[yn,above]{بله}(rc);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+U 851.7 W/(m2 K), A 1.8581 m2, 36 F -> 20 K: 31.65 kW
+  other road: 108000 Btu/h = 31.65 kW
+hardness 12 grain/gal 205.4, 10 dH 178.5 mg/L CaCO3
+  meq/L: 4.10, 3.57
+tank 1.2 m x 2.5 m: 2.827 m3; 10 %: 0.283 m3, theta 1.6268, depth 0.188 m
+1: 689.5 kPa gauge, 780.0 absolute
+3: 14.4 min, tau 0.782 min
+4: 1.208 m3
+5: 36.9 s
+6: step 1.29
+7: 3.61 %
+8: 4.47222, exact 4.47214
+9: slope -1.020 per min, intercept 6.03, D 0.98 min
+10: 0.99533
+tests: 20 gfd = 34.0 L/(m2 h)
+  100 joints 0.8674; e^-3 0.0498; 1 % and 3 %: 3.16 %; difference 2.83 kPa

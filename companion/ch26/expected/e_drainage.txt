@@ -1,0 +1,18 @@
+water 2.008 kg/h on slope 1:100: depth 0.95 mm, 0.107 m/s, 1.46 % of the
+      section, Re 1494, A 5.819 mm2, wetted 9.33 mm, hydraulic diameter 2.49
+      mm
+  surface 9.07 mm wide, mean depth 0.642 mm; by hand: u = rho g s Dh^2 / (32
+      mu) = 0.107 m/s; weight along the pipe 0.0565 Pa
+  steam mean 46.4 kg/h: 7.80 m/s, drag 0.8218 Pa
+  steam peak 148.0 kg/h: 24.85 m/s, drag 8.3490 Pa
+  steam jackets 6.6 kg/h: 1.10 m/s, drag 0.0164 Pa
+  steam speed that holds this depth on a counter slope: 2.04 m/s, 12.2 kg/h;
+      slope for the mean flow 1:6.9
+  opening: water 3 mm deep falls in 25 ms; at 1 m/s it needs 25 mm
+leg 0.278 L = 0.250 kg, 7.5 min; wedge 2.25 m, 0.447 L = 0.401 kg, 12.0 min;
+      together 19 min; half section x length 0.447 L
+  with 0.46 kg/h of carry-over 16 min; at the start load 3.5 min; whole pipe
+      of 30.8 m full after 5.5 h
+branch, valve closed 1 h: 0.402 kg = 0.45 L = 1.13 m of full pipe
+night: steam in 30.8 m of the main 51 g; cold water in the leg 0.278 kg;
+      saturation at 22 C 2.65 kPa; lift from the return 9.0 m

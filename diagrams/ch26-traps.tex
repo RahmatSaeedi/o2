@@ -1,0 +1,57 @@
+% Chapter 26, lesson c: three ways to tell water from steam: density, temperature, velocity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % --- float trap (right)
+  \begin{scope}[shift={(92mm,0)}]
+    \fill[c1!30] (0.4mm,0.4mm) rectangle (35.6mm,12mm);
+    \draw[cInk, line width=0.9pt, rounded corners=2pt] (0,0) rectangle (36mm,28mm);
+    \draw[c1, line width=0.7pt] (0.4mm,12mm)--(35.6mm,12mm);
+    \draw[fill=white, draw=cInk, line width=0.8pt] (12mm,13mm) circle (5mm);
+    \draw[line width=0.9pt] (16.8mm,12mm)--(31mm,5mm);
+    \fill[cInk] (31mm,5mm) circle (0.9mm);
+    \fill[cInk] (26.5mm,3.0mm) rectangle (28.5mm,6.6mm);
+    \draw[cRule, line width=0.4pt] (12mm,18mm)--(12mm,22mm) (31mm,5mm)--(31mm,22mm) (27.5mm,6.6mm)--(27.5mm,17.5mm);
+    \draw[dimline] (12mm,21mm)--(31mm,21mm); \node[fill=white, inner sep=1pt] at (21.5mm,21mm) {\footnotesize $\ell_1$};
+    \draw[line width=0.4pt] (27.5mm,16mm)--(31mm,16mm); \node[anchor=west] at (31mm,16mm) {\footnotesize $\ell_2$};
+    \draw[line width=1.2pt, draw=white] (27mm,0)--(29mm,0);
+    \draw[flow, draw=c1] (28mm,0)--(28mm,-8mm);
+    \draw[flow, draw=c2] (6mm,36mm)--(6mm,28mm);
+    \draw[line width=1.2pt, draw=white] (4.5mm,28mm)--(7.5mm,28mm);
+    \node[note] at (6mm,25mm) {بخار};
+    \node[note] at (4.8mm,5mm) {آب};
+    \node[anchor=south] at (22mm,31mm) {شناور: چگالی};
+  \end{scope}
+  % --- thermostatic trap (middle)
+  \begin{scope}[shift={(46mm,0)}]
+    \fill[c1!30] (0.4mm,0.4mm) rectangle (35.6mm,27.6mm);
+    \draw[cInk, line width=0.9pt, rounded corners=2pt] (0,0) rectangle (36mm,28mm);
+    \draw[fill=c2!25, draw=cInk, line width=0.8pt] (13mm,24mm)--(23mm,24mm)--(21mm,22mm)--(23mm,20mm)--(21mm,18mm)--(23mm,16mm)--(21mm,14mm)--(23mm,12mm)--(13mm,12mm)--(15mm,14mm)--(13mm,16mm)--(15mm,18mm)--(13mm,20mm)--(15mm,22mm)--cycle;
+    \draw[line width=1mm] (18mm,28mm)--(18mm,24mm);
+    \draw[line width=0.9pt] (18mm,12mm)--(18mm,5mm);
+    \fill[cInk] (15.6mm,5mm)--(20.4mm,5mm)--(18mm,1.4mm)--cycle;
+    \draw[line width=1.2pt, draw=white] (16.5mm,0)--(19.5mm,0);
+    \draw[flow, draw=c1] (18mm,-0.5mm)--(18mm,-8mm);
+    \draw[flow, draw=c1] (5mm,36mm)--(5mm,28mm);
+    \draw[line width=1.2pt, draw=white] (3.5mm,28mm)--(6.5mm,28mm);
+    \node[note] at (6mm,8mm) {آب};
+    \node[anchor=south] at (22mm,31mm) {ترموستاتی: دما};
+  \end{scope}
+  % --- disc trap (left)
+  \begin{scope}[shift={(0,0)}]
+    \draw[cInk, line width=0.9pt, fill=cFill, rounded corners=2pt] (0,0) rectangle (36mm,28mm);
+    \fill[white] (5mm,14mm) rectangle (31mm,24mm);
+    \draw[cInk, line width=0.6pt] (5mm,14mm) rectangle (31mm,24mm);
+    \fill[white] (15.5mm,0) rectangle (20.5mm,14mm);
+    \draw[cInk, line width=0.6pt] (15.5mm,0)--(15.5mm,14mm) (20.5mm,0)--(20.5mm,14mm);
+    \fill[white] (25mm,0) rectangle (28mm,14mm);
+    \draw[cInk, line width=0.6pt] (25mm,0)--(25mm,14mm) (28mm,0)--(28mm,14mm);
+    \fill[cInk] (7mm,17mm) rectangle (29mm,19mm);
+    \draw[flow, draw=c1] (18mm,-8mm)--(18mm,13mm);
+    \draw[flow, draw=c1] (20mm,15.5mm)--(25.6mm,15.5mm);
+    \draw[flow, draw=c1] (26.5mm,13mm)--(26.5mm,-8mm);
+    \node[note] at (18mm,21.5mm) {بخار ناگهانی};
+    \node[anchor=south] at (18mm,31mm) {ترمودینامیکی: سرعت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

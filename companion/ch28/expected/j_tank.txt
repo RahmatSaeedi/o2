@@ -1,0 +1,18 @@
+project value: (28.0 - 0.85 x 1.52) / 0.15 = 178.1 mg/L
+winter: second pass makes 29.06 m3/d, surplus 18.98; into the tank 39.61 m3/d
+  limit if all salt left with the concentrate: 64 mg/L; by hand 55.6
+  closed balance: tank 8.2, concentrate of pass 2 53.3 mg/L = 0.273 kg/d;
+      fresh feed 694.1, drain 2277, permeate 15.52 mg/L, p 1.1810 MPa (-2.7
+      kPa)
+  salt passage 0.02: concentrate of pass 2 53.5
+  salt passage 0.054: concentrate of pass 2 52.8
+summer: second pass makes 29.06 m3/d, surplus 18.98; into the tank 39.61 m3/d
+  limit if all salt left with the concentrate: 113 mg/L; by hand 97.3
+  closed balance: tank 14.5, concentrate of pass 2 94.2 mg/L = 0.483 kg/d;
+      fresh feed 701.2, drain 2273, permeate 27.44 mg/L, p 0.7388 MPa (-1.8
+      kPa)
+  salt passage 0.02: concentrate of pass 2 94.5
+  salt passage 0.054: concentrate of pass 2 93.3
+second pass concentrate 0.2735 m3/h for 18.75 h; 1.56 h longer than the first
+      pass: 0.43 m3
+carbon: second pass off 10.1 min, on 12.1 min at 1.44 m3/h

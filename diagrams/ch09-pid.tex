@@ -1,0 +1,52 @@
+% Chapter 9, P&ID of the steam branch and the water connections (issue B).
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\tikzset{boundary/.append style={line width=0.9pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[pipe] (142mm,16mm)--(142mm,-8mm); \node[lab] at (142mm,20mm) {خط اصلی بخار};
+  \draw[pipe] (142mm,8mm)--(96mm,8mm)--(96mm,-24mm);
+  \draw[pipe] (96mm,-8mm)--(38mm,-8mm);
+  \node[lab, above] at (120mm,8.5mm) {\T{ST-101-DN40}};
+  \draw[cInk, line width=0.7pt, fill=cFill] (94mm,-24mm) rectangle (98mm,-14mm); \node[lab, anchor=west] at (99mm,-18mm) {\T{V-101}};
+  \draw[cond] (96mm,-24mm)--(96mm,-30mm)--(142mm,-30mm); \Trap{112mm}{-30mm} \node[lab] at (112mm,-35.5mm) {\T{TRP-101}};
+  \node[lab, anchor=south] at (131mm,-29mm) {\T{CD-105-DN20}};
+  \Vh{84mm}{-8mm} \node[lab] at (84mm,-13mm) {\T{HV-101}};
+  \draw[cInk, line width=0.7pt, fill=white] (50mm,-5.4mm)--(50mm,-10.6mm)--(45mm,-10.6mm)--(45mm,-7.4mm)--cycle;
+  \node[lab] at (48mm,-14mm) {\T{40$\times$25}};
+  \draw[cInk, line width=0.6pt] (74mm,-8mm)--(74mm,-21mm); \In{74mm}{-26mm}{PI\\101}
+  \draw[cInk, line width=0.6pt] (56mm,-8mm)--(56mm,3mm); \In{56mm}{8mm}{PT\\101}
+  \draw[cInk, line width=0.6pt] (69mm,-8mm)--(69mm,3mm); \In{69mm}{8mm}{PSL\\101}
+  \draw[sig] (84mm,-4mm)--(84mm,15mm); \In{84mm}{20mm}{ZS\\101}
+  \draw[cInk, line width=0.9pt, fill=cFill] (0,-62mm) rectangle (38mm,2mm);
+  \node at (17mm,-34mm) {استریل‌کننده}; \node at (17mm,-40mm) {\T{STZ-101}};
+  \node[lab, anchor=east] at (37.5mm,-8mm) {\T{N1}};
+  \draw[water] (142mm,-45mm)--(38mm,-45mm); \Vh{70mm}{-45mm} \node[lab] at (70mm,-50mm) {\T{HV-103}};
+  \node[lab, anchor=south] at (125mm,-44.5mm) {\T{SW-103-DN20}}; \node[lab, anchor=east] at (37.5mm,-45mm) {\T{N2}};
+  \draw[cInk, line width=0.6pt] (56mm,-45mm)--(56mm,-39.5mm); \In{56mm}{-37.5mm}{PI\\103}
+  \draw[cond] (38mm,-57mm)--(142mm,-57mm); \Trap{56mm}{-57mm} \node[lab, anchor=east] at (37.5mm,-57mm) {\T{N4}};
+  \node[lab, anchor=south] at (125mm,-56.5mm) {\T{CD-102-DN20}}; \node[lab] at (56mm,-62.5mm) {\T{TRP-102}};
+  \draw[water] (19mm,-62mm)--(19mm,-70mm); \node[lab, anchor=south west] at (19.5mm,-62mm) {};
+  \node[lab, anchor=south] at (19mm,-61.5mm) {\T{N3}};
+  \draw[cInk, line width=0.7pt] (15mm,-73mm)--(17.5mm,-78mm)--(20.5mm,-78mm)--(23mm,-73mm); \draw[water] (19mm,-78mm)--(19mm,-84mm)--(142mm,-84mm);
+  \node[lab, anchor=south] at (125mm,-83.5mm) {\T{DR-104-DN50}}; \node[lab, anchor=west] at (25mm,-74.5mm) {فاصله هوایی};
+  \node[lab, draw=cInkB, fill=white, minimum width=22mm, minimum height=9mm] (cp) at (17mm,20mm) {تابلو فرمان\\\T{X1, X2}};
+  \draw[sig] (56mm,13mm)--(56mm,17.5mm)--(28.3mm,17.5mm);
+  \In{48.5mm}{17.5mm}{PR\\101} \draw[cInk, line width=0.6pt] (43.5mm,17.5mm)--(53.5mm,17.5mm);
+  \node[lab, draw=cInkB, fill=white, minimum size=7mm] (k) at (49mm,30mm) {\T{K1}};
+  \draw[sig] (84mm,25mm)--(84mm,31mm)--(52.5mm,31mm);
+  \draw[sig] (69mm,13mm)--(69mm,25mm)--(49mm,25mm)--(49mm,26.5mm);
+  \draw[sig] (45.5mm,30mm)--(17mm,30mm)--(17mm,24.7mm);
+  \draw[boundary] (-3mm,-68mm) rectangle (40.5mm,27mm); \node[note, anchor=south west] at (-3mm,8.5mm) {مرز فروشنده};
+\end{tikzpicture}}
+\end{document}

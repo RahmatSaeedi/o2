@@ -1,0 +1,14 @@
+Herat: to RO 26.70, process 23.50, softened 50.19 m3/d; regenerations 0.90
+  brine 1.89, backwash 4.71, first filtrate 0.90; raw water 57.69 (first
+    52.24)
+  carbon: 10.2 min second pass off, 14.2 on; both trains together 5.9
+  first winter: raw water 60.22 m3/d, regenerations 0.94, carbon 13.0 min
+  filters: 5.39 m3/h, 9.5 m/h, at night one filter 6.1 m/h
+Kabul: to RO 31.99, process 22.93, softened 54.92 m3/d; regenerations 1.05
+  brine 3.69, backwash 4.71, first filtrate 0.93; raw water 64.25 (first
+    58.26)
+  carbon: 10.2 min second pass off, 11.8 on; both trains together 5.1
+  first winter: raw water 67.85 m3/d, regenerations 1.12, carbon 10.7 min
+  filters: 5.58 m3/h, 9.9 m/h, at night one filter 7.1 m/h
+backwash of one filter 14.1 m3/h; in the drain with the rest 17.8
+carbon, Kabul at recovery 0.55: off 9.4, on 10.7 min

@@ -1,0 +1,11 @@
+mean 12.8000 s 0.1581 shift 0.1161 y 12.6839 ua 0.0707 u 0.1068
+U 0.2135 excess 0.2839 pc 0.0039 nu 20.7936
+worth of the excess 2873 USD, with factor 1.25 3591
+yearly 292.6 USD
+B over its life 655796 -> 658669
+leak: 0.13 kPa/min = 1.47 g/min, 0.08 = 0.90; Herat/sea level 0.896
+skid mean 1.7200 pi 0.0501 ndp 0.7241 flux 19.2901 tcf 0.7296 a 36.5145
+      expected 1.3247
+skid uncertainty 0.0200 0.0181 0.0138 -> 0.0303, twice 0.0606
+ratio 0.9436; winter driving pressure 1.0230 MPa, extra 0.0611, feed 1.1837
+      -> 1.2448; tcf10 0.5847

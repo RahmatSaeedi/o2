@@ -1,0 +1,39 @@
+% Chapter 35: sheet 3, section of the end ring through a window
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}[x=0.62mm, y=0.62mm, shift={(0,-515)}]
+\draw[ring] (0,475)--(-75,475)--(-75,483)--(-60,483)--(-60,523)--(-75,523)--(-75,527)--(-60,527)--(-60,560)--(28,560)--(28,530)--(0,530)--(0,506.25)--(-16,506.25)--(-16,493.75)--(0,493.75)--cycle; \draw[ring] (61,530) rectangle (90,560);
+  \draw[axis] (45,520)--(45,572);
+  \draw[c5, line width=1.5pt] (0,475)--(0,493.75) (0,506.25)--(0,530); \draw[c5, line width=1.5pt] (61,530)--(61,560);
+  % axial dimensions, top
+  \draw[ext] (-75,527)--(-75,612) (-60,560)--(-60,598) (0,530)--(0,626) (28,560)--(28,598) (61,560)--(61,612) (90,560)--(90,626);
+  \draw[dm] (-60,592)--(0,592); \node[lab, anchor=south] at (-30,592) {\T{60 +2/--1.5}};
+  \draw[dm] (0,592)--(28,592); \node[lab, anchor=south] at (14,592) {\T{28}};
+  \draw[dm] (0,606)--(61,606); \node[lab, anchor=south] at (34,606) {\T{\textbf{61.0 \textpm 0.1}}};
+  \draw[dm] (0,621)--(90,621); \node[lab, anchor=south] at (45,621) {\T{90}};
+  \draw[dm] (-75,606)--(-60,606); \node[lab, anchor=south] at (-67.5,606) {\T{15}};
+  % radial dimensions
+  \draw[ext] (90,560)--(152,560) (90,530)--(122,530) (0,475)--(-140,475) (0,475)--(137,475);
+  \draw[dm] (116,475)--(116,530); \node[lab, anchor=west, inner sep=1.5pt] at (117,508) {\T{\O\ 1060}};
+  \draw[dm] (146,475)--(146,560); \node[lab, anchor=west, inner sep=1.5pt] at (147,517) {\T{\O\ 1120}};
+  \draw[ext] (-75,483)--(-105,483) (-75,523)--(-105,523) (-75,527)--(-138,527);
+  \node[lab, anchor=east] at (-105,484) {\T{\O\ 966}}; \node[lab, anchor=east] at (-105,519) {\T{\O\ 1046}};
+  \node[lab, anchor=east] at (-138,529) {\T{\O\ 1054}}; \node[lab, anchor=north] at (-37,473) {\T{\O\ 950 \textpm 0.5}};
+  \draw[ld] (-9,500)--(14,484); \node[lab, anchor=west, fill=white, inner sep=1pt] at (12,480) {شیار واشر: پهنا \T{12.5}، عمق \T{16}،\\قطر میانی \T{\O\ 1000}؛ کورس واشر \T{3}};
+  \node[lab, draw=cInk, fill=white, inner sep=2pt] at (24,512) {\T{A}}; \draw[ld] (20,512)--(0,512);
+  \node[lab, anchor=west] at (-140,452) {خط سرخ: پس از جوش‌های \T{W2} تا \T{W7}، در یک بار بستن قطعه تراشیده شود. تختی \T{0.2}};
+  \node[lab, anchor=west] at (-140,441) {۱۲ پنجره \T{42 $\times$ 33}، با فاصله برابر روی محیط. تفاوت جای تماس ۱۲ زبانه، پس از گذاشتن لایی تنظیم، حداکثر \T{0.03}};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

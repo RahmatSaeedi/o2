@@ -1,0 +1,18 @@
+% Chapter 23: generator pressure with two and three units
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=70mm, xmin=12, xmax=14, ymin=640, ymax=810,
+      xtick={12,12.5,13,13.5,14}, xticklabels={12:00,12:30,13:00,13:30,14:00}, ytick={650,700,750,800},
+      xlabel={ساعت روز}, ylabel={فشار مطلق مولد (کیلوپاسکال)}]
+    \addplot[s1] table[col sep=comma, x=hour, y=three] {data/ch23-pressure.csv};
+    \addplot[s2] table[col sep=comma, x=hour, y=p] {data/ch23-pressure.csv};
+    \draw[sLimit] (axis cs:12,729.1)--(axis cs:14,729.1);
+    \draw[s5] (axis cs:12,650)--(axis cs:14,650);
+    \node[anchor=west, align=right, font=\footnotesize] at (axis cs:14.01,729) {افت ۱۰ درصد};
+    \node[anchor=west, align=right, font=\footnotesize] at (axis cs:14.01,651) {کمترین فشار\\پذیرفته};
+  \end{axis}
+  \draw[s1] (18mm,-14mm)--(28mm,-14mm); \node[anchor=west] at (29mm,-14mm) {سه مولد در مدار};
+  \draw[s2] (66mm,-14mm)--(76mm,-14mm); \node[anchor=west] at (77mm,-14mm) {دو مولد در مدار};
+\end{tikzpicture}}
+\end{document}

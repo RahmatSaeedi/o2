@@ -1,0 +1,11 @@
+TANK
+  repair    8 h: beyond 4 h 0.6065  beyond 8 h 0.3679
+  repair   12 h: beyond 4 h 0.7165  beyond 8 h 0.5134
+  repair   24 h: beyond 4 h 0.8465  beyond 8 h 0.7165
+  reserve 0 h: pre 11.664  first 4.879  second 3.974  power 0.876  sum 21.394
+  reserve 4 h: pre 7.075  first 4.037  second 3.974  power 0.876  sum 15.962
+  reserve 8 h: pre 4.291  first 3.351  second 3.974  power 0.876  sum 12.492
+  reserve 4 h: water 5.898 m3, nominal 10 m3, mean residence 9.89 h
+  reserve 8 h: water 11.171 m3, nominal 16 m3, mean residence 15.82 h
+  steam reserve 5.356 kg, mean flow 46.43 kg/h: 6.92 min
+  steam per kg of hot water 0.01785; 4 h of steam 185.7 kg need 10402 kg water

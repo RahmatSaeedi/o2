@@ -1,0 +1,37 @@
+% Chapter 9, control schematic of the steam-ready signal and the pressure loop.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInk, line width=0.8pt] (0,0)--(0,-46mm) (58mm,0)--(58mm,-46mm);
+  \node[lab, anchor=south] at (0,0) {\T{+24 V}}; \node[lab, anchor=south] at (58mm,0) {\T{0 V}};
+  \newcommand{\Ct}[3]{\draw[cInk, line width=0.8pt] (#1-2mm,#2-2.6mm)--(#1-2mm,#2+2.6mm) (#1+2mm,#2-2.6mm)--(#1+2mm,#2+2.6mm); \node[lab, anchor=south] at (#1,#2+3mm) {\T{#3}};}
+  \draw[cInk, line width=0.8pt] (0,-12mm)--(10mm,-12mm) (14mm,-12mm)--(26mm,-12mm) (30mm,-12mm)--(43mm,-12mm) (49mm,-12mm)--(58mm,-12mm);
+  \Ct{12mm}{-12mm}{ZS-101} \Ct{28mm}{-12mm}{PSL-101} \draw[cInk, line width=0.8pt] (46mm,-12mm) circle (3mm); \node[lab, anchor=south] at (46mm,-9mm) {\T{K1}};
+  \node[lab, anchor=north] at (12mm,-16mm) {شیر باز}; \node[lab, anchor=north] at (28mm,-16mm) {فشار کافی}; \node[lab, anchor=north] at (46mm,-16mm) {رله};
+  \draw[c5, line width=0.7pt, dash pattern=on 4pt off 2pt] (8mm,-28mm) rectangle (54mm,-42mm);
+  \draw[cInk, line width=0.8pt] (14mm,-35mm)--(29mm,-35mm) (33mm,-35mm)--(48mm,-35mm); \fill[white, draw=cInk] (14mm,-35mm) circle (0.9mm) (48mm,-35mm) circle (0.9mm);
+  \draw[cInk, line width=0.8pt] (29mm,-37.6mm)--(29mm,-32.4mm) (33mm,-37.6mm)--(33mm,-32.4mm); \node[lab, anchor=south] at (31mm,-32.6mm) {\T{K1:11-14}};
+  \node[lab, anchor=north] at (14mm,-36mm) {\T{X1:5}}; \node[lab, anchor=north] at (48mm,-36mm) {\T{X1:6}};
+  \node[lab] at (29mm,8mm) {\textbf{مدار فرمان «بخار آماده است»}};
+  \begin{scope}[shift={(78mm,0)}]
+  \node[lab] at (32mm,8mm) {\textbf{حلقه اندازه‌گیری فشار}};
+  \draw[cInk, line width=0.8pt] (0,-8mm) rectangle (64mm,-40mm);
+  \node[blk, minimum width=16mm, minimum height=10mm] at (0,-24mm) {\T{24 V}};
+  \node[inst] at (20mm,-8mm) {\babelsublr{\scriptsize\shortstack{PT\\101}}};
+  \node[draw=cInk, fill=c1!10, line width=0.7pt, minimum width=14mm, minimum height=6mm] at (46mm,-8mm) {\T{4.2 $\Omega$}}; \node[lab, anchor=north] at (46mm,-12mm) {کابل};
+  \node[draw=cInk, fill=c3!12, line width=0.7pt, minimum width=14mm, minimum height=6mm] at (64mm,-24mm) {\T{250 $\Omega$}}; \node[lab, anchor=east] at (56mm,-24mm) {تابلو\\استریل‌کننده};
+  \node[draw=cInk, fill=c3!12, line width=0.7pt, minimum width=14mm, minimum height=6mm] at (32mm,-40mm) {\T{250 $\Omega$}}; \node[lab, anchor=south] at (32mm,-36mm) {ثبات ساختمان \T{PR-101}};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

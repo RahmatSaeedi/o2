@@ -1,0 +1,25 @@
+softened water, dilute limit: ion, mg/L, mmol/L, uS/cm
+  sodium         245.00   10.657    533.9
+  potassium        4.00    0.102      7.5
+  calcium          1.08    0.027      3.2
+  magnesium        0.56    0.023      2.4
+  bicarbonate    305.00    4.999    222.4
+  sulfate        145.00    1.509    241.5
+  chloride        88.00    2.482    189.4
+  nitrate         18.00    0.290     20.7
+  fluoride         0.50    0.026      1.5
+together 1222.6 uS/cm, 1.4745 per mg/L (NaCl 2.163)
+CO2 12.371 mg/L = 0.2811 mmol/L; without bicarbonate H+ 1.098e-05 mol/L pH
+      4.96; 4.331 uS/cm
+after pass 1: salt 28.014 mg/L, ions 41.31, HCO3 0.000169, H+ 7.38e-07 mol/L
+      pH 6.13, gas 0.29, meter 41.60 uS/cm
+after pass 2: salt 1.521 mg/L, ions 2.24, HCO3 9.17e-06, H+ 7.38e-06 mol/L
+      pH 5.13, gas 2.91, meter 5.16 uS/cm
+leak 0.05: salt 2.846 mg/L, ions 4.20, HCO3 1.72e-05, H+ 5.45e-06 mol/L pH
+      5.26, gas 2.15, meter 6.34 uS/cm
+leak 0.10: salt 4.171 mg/L, ions 6.15, HCO3 2.51e-05, H+ 4.21e-06 mol/L pH
+      5.38, gas 1.66, meter 7.81 uS/cm
+rejection of salt 0.9457; seen by the meters 0.8761
+share of the gas after pass 2 0.565; reading with 5 % leak / healthy 1.231
+meter read as salt: 3.50 mg/L
+well pH 7.4 instead of 7.6: CO2 19.6 mg/L, healthy meter 6.22 uS/cm

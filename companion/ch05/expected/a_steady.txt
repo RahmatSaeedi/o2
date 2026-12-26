@@ -1,0 +1,94 @@
+[a] steel 6 mm and stone wool 50 mm, surfaces at 134 and 30 C
+k wool at 82 C = 0.04384; R steel = 4.000e-04, R wool = 1.1405 m2K/W
+q = 91.16 W/m2; drop in steel 0.0365 K, in wool 103.964 K
+contact: 1/hc = 3.33e-04 m2K/W = steel of 5.0 mm
+air gap 0.5 mm (k = 0.030): 0.0167 m2K/W = steel of 250 mm
+
+[b] network, h steam 8000, h air 8, k wool(85) = 0.0442
+steam film  R = 0.000125  share   0.010 %  T after  133.99 C
+steel       R = 0.000400  share   0.032 %  T after  133.95 C
+contact     R = 0.000333  share   0.027 %  T after  133.92 C
+wool        R = 1.131222  share  89.988 %  T after   31.34 C
+air         R = 0.125000  share   9.944 %  T after   20.00 C
+sum 1.2571, U = 0.7955, q = 90.69 W/m2
+without wool: sum 0.12552, U = 7.967, q = 908.2 W/m2; ratio 10.01
+h steam halved: q changes by -0.0099 %
+wool 100 mm: U = 0.4187, q = 47.73
+
+[c] outside of a horizontal cylinder of diameter 0.6 m, room 20 C
+ts (C)    Ra         h conv   h rad(0.12) h rad(0.93)
+   30  2.071e+08     2.07      0.72       5.59
+   35  2.988e+08     2.29      0.74       5.74
+   40  3.837e+08     2.45      0.76       5.88
+   60  6.608e+08     2.88      0.84       6.50
+   90  9.337e+08     3.26      0.97       7.54
+  134  1.130e+09     3.61      1.20       9.30
+emittance 0.12: passes of the surface temperature, start 40 C
+  1: h = 3.194, k = 0.04444, ts = 44.815, q = 79.27
+  2: h = 3.340, k = 0.04473, ts = 44.083, q = 80.44
+  3: h = 3.319, k = 0.04468, ts = 44.183, q = 80.27
+  4: h = 3.322, k = 0.04469, ts = 44.169, q = 80.29
+  5: h = 3.322, k = 0.04469, ts = 44.171, q = 80.29
+emittance 0.93: passes of the surface temperature, start 40 C
+  1: h = 8.318, k = 0.04444, ts = 31.005, q = 91.54
+  2: h = 7.730, k = 0.04390, ts = 31.627, q = 89.88
+  3: h = 7.777, k = 0.04394, ts = 31.574, q = 90.01
+  4: h = 7.773, k = 0.04393, ts = 31.579, q = 90.00
+  5: h = 7.773, k = 0.04393, ts = 31.578, q = 90.00
+bare wall at 133 C, emittance 0.12: h = 3.75 + 1.19, q = 558 W/m2
+bare wall at 133 C, emittance 0.93: h = 3.75 + 9.25, q = 1469 W/m2
+free convection at 80.6 kPa: 2.448 -> 2.185, ratio 0.8926
+
+[d] pipe of outer radius 17 mm at 134 C, room 20 C, emittance 0.12 (cladding)
+thickness mm   W/m    ts C     bare pipe: emittance 0.12
+     0.0    108.03    134.0   tube 6 mm:   30.83   134.0
+     2.5     76.68     99.4   tube 6 mm:   23.30    84.1
+     5.0     60.81     81.0   tube 6 mm:   19.86    65.1
+    10.0     44.82     61.9   tube 6 mm:   16.42    48.8
+    15.0     36.77     52.0   tube 6 mm:   14.61    41.4
+    20.0     31.86     46.0   tube 6 mm:   13.44    37.2
+    25.0     28.51     41.9   tube 6 mm:   12.61    34.4
+    30.0     26.07     38.9   tube 6 mm:   11.97    32.4
+    40.0     22.71     34.9   tube 6 mm:     nan     nan
+    50.0     20.49     32.3   tube 6 mm:     nan     nan
+    60.0     18.88     30.5   tube 6 mm:     nan     nan
+    80.0     16.70     28.2   tube 6 mm:     nan     nan
+   100.0     15.26     26.7   tube 6 mm:     nan     nan
+h 8, k .045, r1 17, wool 30 mm: Rk = 3.5967, Rh = 0.4233, loss 28.36 W/m
+h 8, k .045, r1 17, wool 0 mm: Rk = 0.0000, Rh = 1.1703, loss 97.41 W/m
+h 8, k .045, r1 3, wool 0 mm: Rk = 0.0000, Rh = 6.6315, loss 17.19 W/m
+h 8, k .045, r1 3, wool 2.625 mm: Rk = 2.2232, Rh = 3.5368, loss 19.79 W/m
+h 8, k .045, r1 3, wool 10 mm: Rk = 5.1861, Rh = 1.5303, loss 16.97 W/m
+bare surfaces, coefficient of lesson c (free convection + radiation):
+  steam pipe 34 mm, rusted: h = 7.67 + 8.00 = 15.67, 190.8 W/m; 30 m 5724 W;
+      10 m 1908 W
+  steam pipe 34 mm, painted: h = 7.67 + 9.30 = 16.97, 206.6 W/m; 30 m 6199 W;
+      10 m 2066 W
+  steam pipe 34 mm, shiny: h = 7.67 + 1.20 = 8.87, 108.0 W/m; 30 m 3241 W; 10
+      m 1080 W
+  water pipe 60 mm, painted: h = 5.75 + 7.18 = 12.93, 146.3 W/m; 30 m 4388 W;
+      10 m 1463 W
+  water pipe 60 mm, shiny: h = 5.75 + 0.93 = 6.68, 75.5 W/m; 30 m 2266 W; 10 m
+      755 W
+  tank wall 0.8 m, emittance 0.12, at 65 C: h = 3.61
+  tank wall 0.8 m, emittance 0.93, at 65 C: h = 9.42
+contact ten times worse in the wall of [b]: sum grows by 0.24 %
+plane formula, inner area: 18.27 W/m against cylinder 31.70 (wool alone)
+critical radius k/h = 5.625 mm
+tube 6 mm at 134 C, rubber sleeve k = 0.15, real outside coefficient, e =
+      0.93:
+   0 mm:  48.23 W/m, surface  134.0 C, h = 22.44
+   1 mm:  50.19 W/m, surface  118.7 C, h = 20.24
+   2 mm:  50.71 W/m, surface  106.5 C, h = 18.66
+   3 mm:  50.56 W/m, surface   96.8 C, h = 17.46
+   5 mm:  49.47 W/m, surface   82.5 C, h = 15.74
+   8 mm:  47.39 W/m, surface   68.7 C, h = 14.09
+  12 mm:  44.83 W/m, surface   57.4 C, h = 12.71
+  20 mm:  40.98 W/m, surface   45.4 C, h = 11.15
+  30 mm:  37.72 W/m, surface   38.0 C, h = 10.09
+jacket 134 C, chamber side at 60 C, h = 10: q = 736 W/m2, wall face at 133.61
+      C
+30 m of the pipe, 30 mm wool, h = 8: 851 W; bare 2922 W
+pipe r = 30 mm, wool 40 mm, 80 C over 20 C: 2.9967 + 0.2842, 18.29 W/m; bare
+      90.5 W/m
+tray on hot plate, 70 K: contact 3000: 96.6 kW/m2; air gap 0.2 mm: 9.92 kW/m2

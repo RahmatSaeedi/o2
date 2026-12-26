@@ -1,0 +1,8 @@
+chamber shell        1 x  230.6 =  230.6
+end ring             2 x  201.6 =  403.2
+jacket half shell    2 x   63.2 =  126.4
+door plate           2 x  207.3 =  414.6
+guide ring           2 x   67.2 =  134.3
+locking bar         24 x    3.8 =   91.9
+necks               10          =    9.3
+sum 1410 kg (without necks 1401)

@@ -1,0 +1,21 @@
+800 kPa: t 170.41 hf 721.0 hfg 2047.3 hg 2768.3 rho_l 897.0 rho_v 4.161
+main: steel 51.80 kg (1.2951 kg/m), heat 3844 kJ, condensate 1.8777 kg =
+      46.9 g/m
+  if it leaves at the metal temperature: 1.636 kg (13 % less)
+  steam that fills the main 0.0662 kg; volume of the main 15.90 L
+branch: steel 10.36 kg, condensate 0.3755 kg; all pipes 3.76 kg
+running: main 2.008, one branch 0.4017, all 4.0165 kg/h; main 33.5 g/min
+  cup of 250 g in 7.5 min
+  carry-over of 1 percent of 46.4 kg/h: 0.46 kg/h
+warm-up in 10 min: 11.27 kg/h = 5.6 times running; in 5 min 22.5 kg/h, in 30
+      min 3.76
+  branch in 10 min 2.25 kg/h
+insulation 40 mm in 10 min, percent of the heat of the steel (0.045 W/(m K),
+      0.84 kJ/(kg K), recalled), wall linear / sudden: 60 kg/m3 17 / 28, 80
+      kg/m3 19 / 31, 120 kg/m3 22 / 35
+pipe alone, 30.8 m: steel 39.9 kg, condensate 1.45, with insulation 1.72 kg;
+      40 m with insulation 2.23 kg
+from 96.9 C to 170.4 C only: 0.930 kg, in 10 min 5.6 kg/h
+after one night at 88 C a jacket and shell need 4.3 kg, in 20 min 13 kg/h
+jacket: steel 401.5 kg, condensate 10.40 kg from 22 to 134 C (hfg 2162.0);
+      in 20 min 31.2 kg/h; running 1.641; ratio 19

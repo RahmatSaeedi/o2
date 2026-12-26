@@ -1,0 +1,19 @@
+Vf      12.100  u  0.1210 ->    12.074  (-0.22 u)
+Vc       3.529  u  0.0706 ->     3.560  (+0.43 u)
+Vr       5.150  u  0.0515 ->     5.150  (-0.00 u)
+Vg       2.850  u  0.0285 ->     2.864  (+0.50 u)
+dVt      0.500  u  0.0500 ->     0.500  (-0.00 u)
+cf     100.000  u  2.0000 ->    99.086  (-0.46 u)
+cp       3.000  u  0.3000 ->     3.015  (+0.05 u)
+cc     326.000  u  6.5000 ->   328.848  (+0.44 u)
+mk       0.800  u  0.0160 ->     0.804  (+0.25 u)
+mb       0.200  u  0.0200 ->     0.194  (-0.28 u)
+El    9360.000  u 93.6000 ->  9302.347  (-0.62 u)
+Ql     216.000  u 54.0000 ->   235.189  (+0.36 u)
+Vp 8.514  ms 3.474  recovery 0.7052
+sum of squares 1.53 with 3 redundant balances; 95 % limit 7.81
+chloride: feed 1196 permeate 25.7 concentrate 1171 g/day
+to drain and exhaust from the sterilizers: 2.670 t
+energy above 20 C, kWh/day: electricity 2584; steam 2561, blowdown 28, loss
+    65, returned 70
+  out - returned = 2584 kWh; left at the sterilizers 2491

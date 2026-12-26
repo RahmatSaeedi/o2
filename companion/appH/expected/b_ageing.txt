@@ -1,0 +1,65 @@
+window: 5 years before 2026-12-25
+rows with a date n = 38, new editions seen K = 27
+rate lam = K/(nW) = 0.1421 per row and year (one in 7.0 years)
+relative standard uncertainty 1/sqrt(K) = 0.19
+rows without a new edition: 17, share 0.45; exp(-lam W) = 0.49
+
+contract with m = 8 designations, t = 1.5 years
+expected new editions E = 1.71
+chance of at least one P = 0.818
+time for P = 0.20: 0.196 years = 72 days
+
+m      t (years)   E      P
+1      1           0.14  0.132
+1      1.5         0.21  0.192
+1      5           0.71  0.509
+8      0.25        0.28  0.247
+8      0.5         0.57  0.434
+8      1           1.14  0.679
+8      1.5         1.71  0.818
+38     1           5.40  0.995
+38     1.5         8.10  1.000
+
+rate one standard uncertainty lower / higher: 0.115 / 0.169
+P of the contract with them: 0.75 / 0.87
+
+example: 12 designations, 14 months
+E = 1.99, P = 0.86, time for P = 0.10: 23 days
+
+exercise: own list, n = 20, W = 3, K = 5
+lam = 0.083, 1/sqrt(K) = 0.45, one year of the list: E = 1.67, P = 0.81
+exercise: 3 designations at 0.30, 5 at 0.10, one year
+E = 1.40, P = 0.753
+
+rate of each table, and the contract (8 designations, 1.5 years) at that rate
+table      rows  editions  rate    P
+steril     6     2         0.067   0.55
+water      7     7         0.200   0.91
+vessel     5     9         0.360   0.99
+weld       8     3         0.075   0.59
+control    10    6         0.120   0.76
+quality    2     0         0.000   0.00
+scatter of the unchanged share, sqrt(q(1-q)/n): 0.08
+
+rows with a new edition: 21
+  ISO 17665:2024                  1
+  ISO 15883-1:2024                1
+  ISO 23500-1:2024                1
+  ISO 23500-2:2024                1
+  ISO 23500-3:2024                1
+  ISO 23500-4:2024                1
+  ISO 23500-5:2024                1
+  ANSI/AAMI ST108:2023            1
+  ASTM D4189-23                   1
+  ASME BPVC VIII-1:2025           2
+  EN 13445-3:2026                 1
+  ASME B31.1-2026                 3
+  ASME B31.3-2024                 2
+  EN 13480-1:2024                 1
+  ASME BPVC IX:2025               2
+  ISO 5817:2023                   1
+  IEC 60751:2022                  1
+  IEC 60034-1:2026                2
+  IEC 60364-1:2025                1
+  ANSI/ISA-5.1-2024               1
+  EEMUA 191:2024                  1

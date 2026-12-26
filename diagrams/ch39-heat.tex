@@ -1,0 +1,18 @@
+% Chapter 39: heat given to the room by three sources (kW), 1 kW = 9 mm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\u{9mm}
+  \fill[c1!25, draw=c1] (0,0) rectangle (4.81*\u,9mm);
+  \fill[c3!35, draw=c3] (4.81*\u,0) rectangle (5.69*\u,9mm);
+  \fill[c2!35, draw=c2] (0,-24mm) rectangle (4.74*\u,-15mm);
+  \node at (2.4*\u,4.5mm) {بدنه پنج دستگاه، \mbox{$4.81$}};
+  \node at (2.37*\u,-19.5mm) {محموله داغ، \mbox{$4.74$}};
+  \draw[draw=cInkB, line width=0.4pt] (5.25*\u,0)--(5.25*\u,-3mm); \node[note, anchor=north] at (5.25*\u,-3mm) {انشعاب‌های بخار، \mbox{$0.88$}};
+  \node[anchor=west, align=center] at (6.0*\u,4.5mm) {\mbox{$5.69\ \mathrm{kW}$}\\\mbox{$2380\ \mathrm{m^3/h}$}};
+  \node[anchor=west, align=center] at (6.0*\u,-19.5mm) {\mbox{$4.74\ \mathrm{kW}$}\\\mbox{$1980\ \mathrm{m^3/h}$}};
+  \node[anchor=east] at (-2mm,4.5mm) {فضای سرویس};
+  \node[anchor=east] at (-2mm,-19.5mm) {سمت استریل};
+  \draw[draw=cRule, line width=0.6pt] (0,11mm)--(0,-26mm);
+\end{tikzpicture}}
+\end{document}

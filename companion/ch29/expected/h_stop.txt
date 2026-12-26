@@ -1,0 +1,10 @@
+0.03 MPa stands for 3.06 m of water; 0.05 MPa for 5.10 m
+feed-side water: 24.9 L in the channels, 34.9 L with ends and pipes
+osmotic difference at the last element 0.137 MPa: flow back if all were so
+    160 L/h
+  mean concentrate (stream, no layer at the wall) 1377 mg/L: 0.080 MPa, 94
+    L/h, 1.6 L/min
+flush with permeate to 100 mg/L: 116 L, 3.7 min at 1.9 m3/h
+flush with softened water to 900 mg/L: 107 L, 3.4 min at 1.9 m3/h
+silica left standing 73.3 mg/L, solubility 86.8
+one flush a day of the 619 L/d allowed for losses

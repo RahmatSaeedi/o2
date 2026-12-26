@@ -1,0 +1,19 @@
+% Chapter 26, lesson d: what a 2 mm orifice passes: water (two limits) and steam, log scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=76mm, ymode=log, xmin=0, xmax=725, ymin=0.6, ymax=400,
+      xtick={0,100,200,300,400,500,600,700}, ytick={1,2,5,10,20,50,100,200}, yticklabels={1,2,5,10,20,50,100,200},
+      xlabel={اختلاف فشار دو سوی روزنه ($\mathrm{kPa}$)}, ylabel={دبی روزنه ۲ میلی‌متری ($\mathrm{kg/h}$)}]
+    \addplot[name path=up, s1] table[col sep=comma, x=dp, y=frozen] {data/ch26-orifice.csv};
+    \addplot[name path=lo, s3] table[col sep=comma, x=dp, y=equilibrium] {data/ch26-orifice.csv};
+    \addplot[c1!12] fill between[of=up and lo];
+    \addplot[s2] table[col sep=comma, x=dp, y=steam] {data/ch26-orifice.csv};
+    \draw[sLimit] (axis cs:0,11.27)--(axis cs:709,11.27);
+    \node[anchor=north] at (axis cs:480,135) {آب، بدون بخار ناگهانی};
+    \node[anchor=south] at (axis cs:480,33) {آب، با بخار ناگهانی در تعادل};
+    \node[anchor=north] at (axis cs:480,6.0) {بخار (تله خراب و باز)};
+    \node[anchor=south, text=cInkB, font=\footnotesize] at (axis cs:590,11.4) {نیاز هنگام گرم شدن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Appendix H: four questions for one designation; a yes to one does not answer the next
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={text width=52mm, minimum height=13mm, align=center}]
+  \node[blkA] (a) at (0,0) {۱. ویرایش را در صفحه ناشر یا نهاد ملی دیده‌ایم؟};
+  \node[blkA] (b) at (0,-22mm) {۲. آن صفحه ویرایش را جاری نشان می‌دهد؟};
+  \node[blkB] (c) at (0,-44mm) {۳. متن کامل را خوانده‌ایم؟};
+  \node[blkB] (d) at (0,-66mm) {۴. قانون محل یا قرارداد آن را لازم می‌کند؟};
+  \node[blkC] (e) at (0,-88mm) {بندهای متن، نیازمندی الزام‌آور پروژه‌اند};
+  \end{scope}
+  \begin{scope}[blk/.append style={text width=58mm, minimum height=13mm, align=center}]
+  \node[blkWarn] (a1) at (-78mm,0) {نیازمند تأیید: از ناشر یا مرجع بپرسید};
+  \node[blk] (b1) at (-78mm,-22mm) {جانشین را پیدا کنید؛ قرارداد یا قانون شاید هنوز ویرایش پیشین را بخواهد};
+  \node[blkWarn] (c1) at (-78mm,-44mm) {وارسی نشده: متن را بخرید و بخوانید};
+  \node[blk] (d1) at (-78mm,-66mm) {فقط راهنمای انتخاب است؛ الزام‌آور نیست};
+  \end{scope}
+  \foreach \p/\q in {a/b,b/c,c/d,d/e} \draw[flow] (\p)--(\q) node[midway, right=1mm, note] {بله};
+  \foreach \p in {a,b,c,d} \draw[flow] (\p)--(\p1) node[midway, above, note] {نه};
+  \draw[decorate, decoration={brace, amplitude=2.5mm}, cInkB] (34mm,7mm)--(34mm,-29mm) node[midway, right=3.5mm, note, text width=20mm] {ستون «وضع» در این دفتر};
+\end{tikzpicture}}
+\end{document}

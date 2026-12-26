@@ -1,0 +1,318 @@
+key,name_fa,value,unit,tag,owner_chapter
+site_elevation,ارتفاع محل,920.0,m,document,17
+room_temperature,دمای اتاق,22.0,C,assumed,17
+raw_water_temperature_winter,سردترین آب خام,10.0,C,assumed,17
+raw_water_temperature_summer,گرم‌ترین آب خام,26.0,C,assumed,17
+raw_calcium,کلسیم,58.0,mg/L,assumed,17
+raw_magnesium,منیزیم,30.0,mg/L,assumed,17
+raw_sodium,سدیم,124.0,mg/L,assumed,17
+raw_potassium,پتاسیم,4.0,mg/L,assumed,17
+raw_bicarbonate,بی‌کربنات,305.0,mg/L,assumed,17
+raw_sulfate,سولفات,145.0,mg/L,assumed,17
+raw_chloride,کلرید,88.0,mg/L,assumed,17
+raw_nitrate,نیترات,18.0,mg/L,assumed,17
+raw_fluoride,فلوئورید,0.5,mg/L,assumed,17
+raw_silica,سیلیس,22.0,mg/L,assumed,17
+raw_ph,pH در 25 درجه,7.6,,assumed,17
+raw_free_chlorine,کلر آزاد,0.5,mg/L,assumed,17
+raw_silt_density_index,اندیس چگالی سیلت پیش از فیلتر,5.0,%/min,assumed,17
+osmotic_coefficient,ضریب اسمزی آب طبیعی,0.95,,assumed,13
+hospital_beds,تعداد تخت,800,beds,assumed,15
+bed_occupancy,ضریب اشغال تخت,0.85,,assumed,15
+elective_rooms,اتاق عمل برنامه‌ریزی‌شده,14,rooms,assumed,15
+emergency_rooms,اتاق عمل اضطراری,2,rooms,assumed,15
+elective_cases_per_room,عمل در هر اتاق در روز,4.0,cases/(room d),assumed,15
+emergency_cases_per_day,عمل اضطراری در روز,10.0,cases/d,assumed,15
+units_per_case,واحد استریل‌سازی در هر عمل,2.5,units/case,assumed,15
+ward_units_per_occupied_bed,واحد بخش‌ها برای هر تخت پر,0.05,units/(bed d),assumed,15
+other_units_per_day,واحد زایمان، درمانگاه و دندان‌پزشکی,20.0,units/d,assumed,15
+sterilization_unit_volume,حجم یک واحد,54.0,L,assumed,15
+workload_growth_rate,رشد سالانه بار,0.02,1/a,assumed,15
+workload_growth_years,سال‌های رشد در طرح,10,a,assumed,15
+peak_day_factor,ضریب روز اوج,1.25,,assumed,15
+emergency_reserve_fraction,ذخیره اضطراری,0.1,,assumed,15
+arrival_profile,الگوی ورود روزانه,"[0, 0, 0, 0, 0, 0, 0, 0.02, 0.03, 0.05, 0.07, 0.08, 0.09, 0.1, 0.1, 0.1, 0.09, 0.08, 0.07, 0.05, 0.03, 0.02, 0.02, 0]",,assumed,15
+working_days_per_year,روز کاری استریل‌کننده در سال,350,d/a,assumed,15
+dialysis_stations,ایستگاه دیالیز,24,stations,assumed,16
+dialysis_shifts_design,نوبت در روز طراحی,3,shifts/d,assumed,16
+dialysis_shifts_today,نوبت هنگام گشایش,2,shifts/d,assumed,16
+dialysis_treatment_time,زمان یک جلسه در موازنه آب,4.0,h,assumed,16
+dialysate_flow,دبی دیالیزات یک دستگاه,500.0,mL/min,assumed,16
+dialysis_rinse_per_treatment,آب شست‌وشوی دستگاه پس از هر جلسه,20.0,L,assumed,16
+dialysis_shift_starts,ساعت آغاز نوبت‌ها,"[6, 11, 16]",h,assumed,16
+chamber_units,واحد در محموله کامل,8,units,assumed,34
+chamber_inside_diameter,قطر درونی محفظه,950.0,mm,assumed,34
+chamber_inside_length,طول درونی محفظه,1350.0,mm,assumed,34
+chamber_design_pressure,فشار طراحی محفظه و ژاکت,0.3,MPa gauge,assumed,34
+chamber_design_temperature,دمای طراحی فلز,150.0,C,assumed,34
+chamber_material,جنس محفظه، ژاکت و درها,316L,,assumed,34
+chamber_allowable_stress,تنش مجاز 316L در 150 درجه,115.0,MPa,assumed,34
+chamber_joint_efficiency,ضریب اتصال جوش,0.85,,assumed,34
+chamber_corrosion_allowance,اضافه ضخامت خوردگی,1.0,mm,assumed,34
+chamber_elastic_modulus,مدول یانگ در 150 درجه,186000.0,MPa,assumed,34
+chamber_buckling_safety_factor,ضریب ایمنی کمانش,3.0,,assumed,34
+jacket_gap,فاصله محفظه و ژاکت,40.0,mm,assumed,34
+door_gasket_diameter,قطر دایره واشرِ درِ محفظه,1000.0,mm,assumed,34
+door_plate_factor,ضریب لبه برای درِ تخت,0.3,,assumed,34
+door_locking_bars,تعداد زبانه‌های قفل در هر درِ محفظه,12,bars,assumed,34
+sterilizer_doors,تعداد درهای هر استریل‌کننده,2,doors,assumed,34
+steel_density,چگالی 316L در طرح,7980.0,kg/m3,assumed,7
+sterilizer_design_life,عمر طراحی,20,a,assumed,34
+exposure_temperature,دمای مرحله تماس,134.0,C,assumed,19
+exposure_time,زمان نگه‌داری,4.0,min,assumed,19
+vacuum_pulses,تپ خلأ پیش از گرم کردن,3,,assumed,19
+pulse_low_pressure,فشار پایان تخلیه,10.0,kPa abs,assumed,19
+pulse_high_pressure,فشار پایان تپ بخار,150.0,kPa abs,assumed,19
+evacuation_time,زمان یک تخلیه,2.5,min,assumed,19
+pulse_time,زمان یک تپ بخار,1.5,min,assumed,19
+heating_time,زمان گرم کردن,5.0,min,assumed,19
+exhaust_time,زمان تخلیه بخار,3.0,min,assumed,19
+drying_time,زمان خشک کردن,20.0,min,assumed,19
+air_time,زمان ورود هوا,2.0,min,assumed,19
+loading_time,زمان تخلیه و پر کردن دستگاه,10.0,min,assumed,19
+load_steel_per_unit,فولاد در هر واحد,6.0,kg/unit,assumed,19
+load_textile_per_unit,پارچه و بسته‌بندی در هر واحد,1.0,kg/unit,assumed,19
+load_carriage_mass,جرم گاری,30.0,kg,assumed,19
+steel_heat_capacity,ظرفیت گرمایی ویژه فولاد,0.5,kJ/(kg K),assumed,5
+textile_heat_capacity,ظرفیت گرمایی ویژه پارچه,1.4,kJ/(kg K),assumed,5
+door_start_temperature,دمای درِ دستگاه هنگام آغاز چرخه,90.0,C,assumed,19
+pulse_approach_fraction,سهم نزدیک شدن دمای محموله در هر تپ,0.7,,assumed,19
+retained_condensate_fraction,سهم آب چگالیده مانده روی محموله,0.2,,assumed,19
+sterilizer_supply_pressure,فشار بخار پس از شیر کاهنده,400.0,kPa abs,assumed,25
+supply_dryness,کسر خشکی بخار در دستگاه,0.97,,assumed,24
+outside_film_coefficient,ضریب انتقال گرمای بیرون عایق,10.0,W/(m2 K),assumed,5
+insulation_conductivity,رسانندگی گرمایی عایق,0.045,W/(m K),assumed,5
+jacket_insulation_thickness,ضخامت عایق ژاکت,50.0,mm,assumed,19
+door_loss_coefficient,ضریب کلی هدررفت گرما از درها,3.0,W/(m2 K),assumed,19
+vacuum_pump_fresh_water,آب تازه پمپ خلأ,5.0,L/min,assumed,21
+vacuum_pump_power,توان پمپ خلأ,3.0,kW,assumed,21
+drain_temperature_limit,حد دمای آب تخلیه,60.0,C,assumed,21
+load_fill_fraction,ضریب پر شدن,0.85,,assumed,20
+sterilizer_day_start,ساعت آغاز کار,7,h,assumed,20
+sterilizer_day_end,ساعت پایان کار,23,h,assumed,20
+daily_test_time,زمان آزمون روزانه,1.0,h,assumed,20
+sterilizer_time_efficiency,سهم قابل استفاده از زمان کار,0.85,,assumed,20
+start_interval,فاصله آغاز,10,min,assumed,20
+sterilizers_standby,استریل‌کننده ذخیره,1,,assumed,20
+generator_pressure,فشار مولد,800.0,kPa abs,assumed,23
+generator_type,نوع مولد,electric,,assumed,23
+generator_margin,حاشیه ظرفیت مولد,1.2,,assumed,23
+generators_duty,مولد در حال کار,2,,assumed,23
+generators_standby,مولد ذخیره,1,,assumed,23
+steam_velocity_limit,حد سرعت بخار,25.0,m/s,assumed,25
+steam_main_length,طول معادل خط اصلی,40.0,m,assumed,25
+steam_branch_length,طول معادل هر انشعاب,8.0,m,assumed,25
+steam_pipe_insulation,ضخامت عایق لوله بخار,40.0,mm,assumed,25
+generator_water_tds_limit,حد مواد حل‌شده آب مولد,500.0,mg/L,assumed,23
+feed_tank_temperature,دمای مخزن آب تغذیه,90.0,C,assumed,23
+generator_electric_efficiency,بازده برقی مولد,0.97,,assumed,23
+fuel_boiler_efficiency,بازده گزینه سوختی,0.85,,assumed,23
+generator_water_content,آب درون هر مولد,150.0,kg,assumed,23
+softener_leakage,نشت سختی,5.0,mg/L as CaCO3,assumed,27
+resin_working_capacity,ظرفیت کاری رزین,50.0,g CaCO3/L,assumed,27
+salt_per_litre_resin,نمک هر احیا برای یک لیتر رزین,0.12,kg/L,assumed,27
+process_water_peak_factor,ضریب اوج آب فرایند,2.5,,assumed,27
+washer_soft_water_per_unit,آب نرم شوینده برای هر واحد,25.0,L/unit,assumed,27
+filter_velocity,سرعت در فیلتر چندلایه,10.0,m/h,assumed,27
+carbon_contact_time,زمان تماس بستر خالی کربن,10.0,min,assumed,27
+membrane_element_area,سطح یک المان 4040,7.2,m2,document,28
+membrane_test_flow,تراوه المان در آزمون سازنده,9.1,m3/d,document,28
+membrane_test_rejection,پس‌زنی نمک در آزمون سازنده,0.995,,document,28
+membrane_water_ageing,تراوایی آب غشای پیر به نو,0.8,,assumed,28
+membrane_salt_ageing,تراوایی نمک غشای پیر به نو,1.5,,assumed,28
+design_polarisation_factor,ضریب قطبش غلظت در وارسی سیلیس,1.1,,assumed,14
+first_pass_run_hours,ساعت کار گذر نخست در روز طراحی,18.0,h/d,assumed,28
+first_pass_trains,رشته‌های گذر نخست,2,,assumed,28
+first_pass_design_flux,شار طراحی گذر نخست,20.0,L/(m2 h),assumed,28
+second_pass_recovery,بازیابی گذر دوم,0.85,,assumed,31
+second_pass_design_flux,شار طراحی گذر دوم,25.0,L/(m2 h),assumed,31
+second_pass_units,واحدهای گذر دوم,2,,assumed,31
+permeate_loss_fraction,هدررفت تراوه,0.03,,assumed,28
+pump_suction_pressure,فشار پیش از پمپ فشار بالا,0.2,MPa gauge,assumed,29
+high_pressure_pump_efficiency,بازده کل پمپ فشار بالا,0.5,,assumed,29
+tank_reserve_hours,زمان پوشش مخزن,4.0,h,assumed,30
+tank_usable_fraction,کسر حجم قابل برداشت,0.85,,assumed,30
+permeate_tank_temperature_winter,دمای تراوه مخزن در زمستان,15.0,C,assumed,30
+final_rinse_per_unit,تراوه آبکشی هر واحد,10.0,L/unit,assumed,30
+manual_rinse_water,تراوه سینک‌ها در روز,0.5,m3/d,assumed,30
+small_pump_efficiency,بازده کل پمپ‌های کوچک,0.45,,assumed,30
+rinse_peak_draw,بیشترین برداشت حلقه آبکشی,2.0,m3/h,assumed,30
+loop_minimum_velocity,کمترین سرعت در برگشت حلقه,0.6,m/s,assumed,30
+rinse_loop_length,طول معادل حلقه آبکشی,120.0,m,assumed,30
+loop_end_pressure,فشار در آخرین مصرف‌کننده,200.0,kPa gauge,assumed,30
+dialysis_loop_length,طول معادل حلقه دیالیز,160.0,m,assumed,31
+common_cause_fraction,کسر علت مشترک,0.05,,assumed,33
+sterilizer_mtbf,زمان میان دو خرابی: استریل‌کننده,1500.0,h,assumed,33
+sterilizer_mttr,زمان تعمیر: استریل‌کننده,24.0,h,assumed,33
+generator_mtbf,زمان میان دو خرابی: مولد بخار,4000.0,h,assumed,33
+generator_mttr,زمان تعمیر: مولد بخار,24.0,h,assumed,33
+first_pass_mtbf,زمان میان دو خرابی: گذر نخست,2500.0,h,assumed,33
+first_pass_mttr,زمان تعمیر: گذر نخست,24.0,h,assumed,33
+second_pass_mtbf,زمان میان دو خرابی: گذر دوم,3000.0,h,assumed,33
+second_pass_mttr,زمان تعمیر: گذر دوم,24.0,h,assumed,33
+pretreatment_mtbf,زمان میان دو خرابی: پیش‌تصفیه,6000.0,h,assumed,33
+pretreatment_mttr,زمان تعمیر: پیش‌تصفیه,8.0,h,assumed,33
+power_mtbf,زمان میان دو خرابی: برق,500.0,h,assumed,33
+power_mttr,زمان تعمیر: برق,0.05,h,assumed,33
+electricity_price,قیمت برق,0.1,USD/kWh,assumed,44
+water_price,قیمت آب خام و تخلیه,0.5,USD/m3,assumed,44
+salt_price,قیمت نمک,0.25,USD/kg,assumed,44
+investment_cost,هزینه نصب همه سامانه,900000.0,USD,assumed,44
+maintenance_cost_fraction,هزینه نگه‌داری سالانه به سرمایه,0.05,1/a,assumed,44
+discount_rate,نرخ تنزیل,0.08,1/a,assumed,44
+units_design_day,واحد استریل‌سازی,367.07,units/d,computed,15
+cycles_design_day,محموله,54,1/d,computed,20
+dialysis_water_design_day,آب دیالیز,10.08,m3/d,computed,16
+rinse_water_design_day,تراوه آبکشی,4.1707,m3/d,computed,30
+permeate_design_day,تراوه گذر نخست,20.626,m3/d,computed,28
+softened_water_design_day,آب نرم,47.157,m3/d,computed,27
+raw_water_design_day,آب خام,52.239,m3/d,computed,27
+cycle_time,زمان چرخه,46.0,min,computed,19
+sterilizer_occupied_time,زمان اشغال,56.0,min,computed,19
+steam_per_cycle_chamber,بخار محفظه در هر چرخه,11.286,kg,computed,19
+steam_per_cycle,بخار هر چرخه با ژاکت,12.817,kg,computed,19
+soft_water_per_cycle,آب نرم هر چرخه,252.67,L,computed,19
+electric_energy_per_cycle,برق هر چرخه,1.9083,kWh,computed,19
+vacuum_pump_time_per_cycle,کار پمپ خلأ در هر چرخه,30.5,min,computed,19
+sterilizers_total,استریل‌کننده نصب‌شده,5,,computed,20
+sterilizer_group_availability,دسترس‌پذیری گروه، چهار از پنج,0.99704,,computed,33
+sterile_service_availability,دسترس‌پذیری خدمت استریل‌سازی,0.99467,,computed,33
+chamber_volume,حجم محفظه,0.95691,m3,computed,34
+chamber_design_external_pressure,فشار طراحی از بیرون,0.40132,MPa,computed,34
+chamber_wall_nominal,ورق محفظه,8.0,mm,computed,34
+door_thickness_nominal,ضخامت ورق درِ محفظه,30.0,mm,computed,34
+door_load_design,نیروی طراحی بر یک درِ محفظه,235.62,kN,computed,34
+chamber_test_pressure,فشار آزمون با آب,0.39,MPa gauge,computed,34
+steam_peak_minute,بیشترین میانگین یک‌دقیقه‌ای,147.99,kg/h,computed,23
+steam_peak_quarter_hour,بیشترین میانگین پانزده‌دقیقه‌ای,61.136,kg/h,computed,23
+generator_capacity,ظرفیت یک مولد,40,kg/h,computed,23
+generator_flash_reserve,ذخیره بخار مولدها,5.3561,kg,computed,23
+steam_design_day,بخار روز طراحی,789.3,kg/d,computed,23
+makeup_water_design_day,آب جبرانی,645.61,kg/d,computed,23
+blowdown_design_day,زیرآب,36.172,kg/d,computed,23
+steam_line_condensate,آب چگالیده خط,4.0165,kg/h,computed,26
+steam_electric_energy_design_day,برق بخار در روز طراحی,592.07,kWh/d,computed,23
+atmospheric_pressure,فشار جو محل,90.75,kPa,computed,17
+raw_hardness,سختی آب خام,268.38,mg/L as CaCO3,computed,17
+raw_conductivity,رسانایی آب خام,987.2,uS/cm,computed,17
+raw_carbon_dioxide,دی‌اکسید کربن حل‌شده,12.371,mg/L,computed,17
+raw_osmotic_pressure,فشار اسمزی آب خام,0.042038,MPa,computed,17
+silica_solubility_winter,انحلال‌پذیری سیلیس در زمستان,86.762,mg/L,computed,14
+first_pass_recovery_limit,حد بازیابی از سیلیس,0.72108,,computed,28
+first_pass_recovery,بازیابی گذر نخست,0.7,,computed,28
+first_pass_permeate_flow,تراوه یک رشته,1.2,m3/h,computed,28
+first_pass_feed_flow,خوراک یک رشته,1.7143,m3/h,computed,28
+first_pass_concentrate_flow,شورابه یک رشته,0.51429,m3/h,computed,28
+first_pass_elements,المان یک رشته,9,,computed,28
+first_pass_feed_pressure_winter,فشار خوراک در زمستان,1.1837,MPa gauge,computed,28
+first_pass_permeate_tds,مواد حل‌شده تراوه در تابستان,28.014,mg/L,computed,28
+first_pass_pump_power,توان پمپ فشار بالا,1.0383,kW,computed,29
+first_pass_run_hours_design_day,ساعت کار واقعی یک رشته,17.188,h/d,computed,28
+second_pass_permeate_tds,مواد حل‌شده آب دیالیز، فقط با محاسبه,1.5213,mg/L,computed,31
+second_pass_concentrate_design_day,شورابه گذر دوم در روز,5.1287,m3/d,computed,31
+permeate_tank_volume,حجم نامی مخزن تراوه,10.0,m3,computed,30
+softener_resin_volume,رزین یک ظرف,300,L,computed,27
+softener_regenerations_design_day,احیا در روز طراحی,0.84375,1/d,computed,27
+softener_salt_design_day,نمک روز طراحی,30.375,kg/d,computed,27
+filter_diameter,قطر فیلتر چندلایه,0.85,m,computed,27
+filter_design_flow,دبی طراحی فیلتر,5.28,m3/h,computed,27
+carbon_volume_total,حجم کربن,290,L,computed,27
+dialysis_water_availability,دسترس‌پذیری آب دیالیز,0.99756,,computed,33
+water_plant_energy_design_day,برق سامانه آب در روز طراحی,66.968,kWh/d,computed,44
+electric_energy_design_day,برق روز طراحی,762.09,kWh/d,computed,44
+electric_energy_per_year,برق سالانه,193990.0,kWh/a,computed,44
+running_cost_per_year,هزینه سالانه,72980.0,USD/a,computed,44
+life_cycle_cost,هزینه چرخه عمر,1616500.0,USD,computed,44
+gas_constant,ثابت گاز,8.314462618,J/(mol K),computed,
+standard_gravity,شتاب گرانش استاندارد,9.80665,m/s2,assumed,
+stefan_boltzmann_constant,ثابت استفان و بولتزمن,5.670374419e-08,W/(m2 K4),computed,
+faraday_constant,ثابت فاراده,96485.332,C/mol,computed,
+molar_mass_water,جرم مولی آب,18.01528,g/mol,assumed,
+molar_mass_dry_air,جرم مولی هوای خشک,28.9644,g/mol,document,
+molar_mass_sodium_chloride,جرم مولی نمک طعام,58.44,g/mol,assumed,
+standard_atmosphere_pressure,فشار جو استاندارد در سطح دریا,101.325,kPa,document,
+standard_atmosphere_temperature,دمای جو استاندارد در سطح دریا,288.15,K,document,
+standard_atmosphere_lapse_rate,آهنگ کاهش دما با ارتفاع,0.0065,K/m,document,
+elevation_herat,ارتفاع شهر هرات,920.0,m,document,
+elevation_kabul,ارتفاع شهر کابل,1791.0,m,document,
+lethality_reference_temperature,دمای مبنای زمان معادل,121.1,C,document,
+lethality_reference_z_value,مقدار z در تعریف زمان معادل,10.0,C,document,
+teaching_spore_d_value_121_1,زمان کاهش ده‌دهی هاگ مثال‌ها,1.5,min,assumed,
+cdc_wrapped_132_time,کوتاه‌ترین تماس در 132 درجه، پیش‌خلأ,4.0,min,document,
+cdc_wrapped_121_time,کوتاه‌ترین تماس در 121 درجه، جابه‌جایی گرانشی,30.0,min,document,
+cdc_dryness_fraction_min,کمترین کسر خشکی بخار,0.97,,document,
+steam_ncg_limit_ml_per_100ml,حد گاز چگالش‌ناپذیر بخار: حجم گاز در 100 میلی‌لیتر آب چگالیده,3.5,mL/(100 mL),document,
+leak_test_limit_10min,حد افزایش فشار در 10 دقیقه آزمون نشت,1.3,kPa,document,
+test_pack_temperature_limit,حد کاهش دما در مرکز بسته آزمون,2.0,K,document,
+test_pack_mass,جرم بسته آزمون,7.0,kg,document,
+test_pack_volume,حجم بسته آزمون,0.0165,m3,document,
+equilibration_time_small_chamber,بلندترین زمان تعادل، تا 800 لیتر,15.0,s,document,
+diffusivity_water_air_coefficient,ضریب $A$ در رابطه پخش بخار آب در هوا، $PD=AT^{s}$، با atm، cm2/s و کلوین,1.87e-06,atm cm2/(s K^2.072),document,
+diffusivity_water_air_exponent,نمای $s$ در همان رابطه,2.072,,document,
+pt100_coefficient_a,ضریب خطی دماسنج پلاتینی,0.0039083,1/C,document,
+pt100_coefficient_b,ضریب درجه دوم همان دماسنج,-5.775e-07,1/C2,document,
+stainless_304_density,چگالی فولاد 304,8000.0,kg/m3,document,
+stainless_304_conductivity,رسانندگی گرمایی فولاد 304,15.0,W/(m K),document,
+stainless_304_heat_capacity,ظرفیت گرمایی ویژه فولاد 304,470.0,J/(kg K),document,
+density_steel_304l,چگالی فولاد 304L,7900.0,kg/m3,document,
+density_316l_300k,چگالی فولاد 316L در 300 کلوین,7954.0,kg/m3,document,
+youngs_modulus_austenitic_steel,مدول یانگ فولاد 304L و 316L,200.0,GPa,document,
+youngs_modulus_carbon_steel,مدول یانگ فولاد کربنی,210.0,GPa,document,
+thermal_expansion_austenitic_steel,ضریب انبساط فولاد 304L و 316L، تا 100 درجه,1.6e-05,1/K,document,
+thermal_expansion_austenitic_steel_to_500c,ضریب انبساط فولاد آستنیتی، تا 500 درجه,1.76e-05,1/K,document,
+thermal_expansion_carbon_steel,ضریب انبساط فولاد کربنی,1.2e-05,1/K,document,
+proof_strength_304l_en,کمترین تنش تسلیم قراردادی 304L,200.0,MPa,document,
+proof_strength_316l_en,همان برای 316L، استاندارد اروپا,220.0,MPa,document,
+proof_strength_316l_minimum,همان برای 316L، راهنمای دیگر,170.0,MPa,document,
+mean_thermal_conductivity_316l_to_melting,رسانندگی میانگین 316L تا ذوب,24.96,W/(m K),document,
+mean_heat_capacity_316l_to_melting,ظرفیت گرمایی میانگین 316L تا ذوب,592.0,J/(kg K),document,
+enthalpy_of_molten_316l,گرمای لازم تا ذوب کامل 316L,1097000.0,J/kg,document,
+melting_temperature_316l,دمای ذوب 316L,1700.0,K,document,
+arc_efficiency_gtaw,بازده قوس جوشکاری تیگ,0.77,,document,
+mass_attenuation_iron_100kev,ضریب تضعیف جرمی آهن در 100 کیلوالکترون‌ولت,0.3717,cm2/g,document,
+chloride_guide_304_cold_water,راهنمای کلرید برای 304، آب سرد,200.0,mg/L,document,
+chloride_guide_316_cold_water,راهنمای کلرید برای 316، آب سرد,1000.0,mg/L,document,
+chloride_conservative_304,راهنمای محافظه‌کارانه کلرید برای 304,50.0,mg/L,document,
+chloride_conservative_316,راهنمای محافظه‌کارانه کلرید برای 316,250.0,mg/L,document,
+peek_density,چگالی پلاستیک PEEK,1310.0,kg/m3,document,
+peek_conductivity,رسانندگی گرمایی PEEK,0.25,W/(m K),document,
+peek_heat_capacity,ظرفیت گرمایی ویژه PEEK,1340.0,J/(kg K),document,
+stone_wool_conductivity_50C,رسانندگی پشم سنگ در 50 درجه,0.04,W/(m K),document,
+stone_wool_conductivity_100C,رسانندگی پشم سنگ در 100 درجه,0.046,W/(m K),document,
+stone_wool_conductivity_150C,رسانندگی پشم سنگ در 150 درجه,0.053,W/(m K),document,
+stainless_contact_conductance,رسانایی تماسی فولاد با فولاد,3000.0,W/(m2 K),document,
+emittance_stainless_polished,گسیلندگی فولاد صیقلی,0.12,,document,
+emittance_white_paint,گسیلندگی رنگ سفید,0.93,,document,
+cotton_fibre_conductivity_dry,رسانندگی گرمایی رشته پنبه,0.045,W/(m K),assumed,
+cotton_heat_capacity,ظرفیت گرمایی ویژه پنبه,1300.0,J/(kg K),assumed,
+heat_capacity_cotton_dry,همان، بر حسب کیلوژول,1.3,kJ/(kg K),assumed,
+density_cotton_fibre,چگالی رشته پنبه,1520.0,kg/m3,assumed,
+bw30_test_permeate_flow,تراوه المان BW30-400 در آزمون سازنده,40.0,m3/d,document,
+bw30_active_area,سطح فعال همان المان,37.0,m2,document,
+bw30_test_pressure,فشار خوراک همان آزمون، نسبی,1.55,MPa,document,
+bw30_test_feed_nacl,نمک خوراک همان آزمون,2.0,g/L,document,
+bw30_test_recovery,بازیابی همان آزمون,0.15,,document,
+bw30_salt_rejection,پس‌زنی نمک همان آزمون,0.995,,document,
+filmtec_tcf_above_25c,ثابت ضریب تصحیح دما، بالای 25 درجه,2640.0,K,document,
+filmtec_tcf_below_25c,ثابت ضریب تصحیح دما، زیر 25 درجه,3020.0,K,document,
+salt_permeability_ratio_5_to_30c,نسبت تراوایی نمک، 30 به 5 درجه,4.06,,document,
+water_permeability_ratio_5_to_30c,نسبت تراوایی آب، 30 به 5 درجه,2.62,,document,
+dialysis_water_aluminium_limit,حد آلومینیم در آب دیالیز,0.01,mg/L,document,
+dialysis_water_total_chlorine_limit,حد کلر کل در آب دیالیز,0.1,mg/L,document,
+dialysis_water_bacteria_limit,حد باکتری در آب دیالیز,100.0,CFU/mL,document,
+dialysis_water_endotoxin_limit,حد اندوتوکسین در آب دیالیز,0.25,EU/mL,document,
+endotoxin_threshold_dose,آستانه تب‌زایی، به صورت آهنگ,5.0,EU/(kg h),document,
+planning_chamber_volume_per_case,حجم استریل‌کننده برای هر عمل,0.065,m3/case,document,
+planning_chamber_volume_per_bed_week,حجم استریل‌کننده برای هر تخت در هفته,0.01,m3/(bed week),document,
+planning_pack_hours_per_case,کار بسته‌بندی برای هر عمل,1.0,h/case,document,
+planning_pack_hours_per_bed_week,کار بسته‌بندی برای هر تخت در هفته,0.1,h/(bed week),document,
+planning_workstation_use,ضریب بهره‌برداری میز بسته‌بندی,0.85,,document,
+planning_chamber_filling,ضریب پر شدن در مثال همان راهنما,0.5,,document,
+dutch_hospital_trays_per_week,سینی در هفته، یک بیمارستان هلندی,1770.76,trays/week,data,
+dutch_hospital_sterilizer_cycles_per_week,چرخه در هفته، همان بیمارستان,99.79,cycles/week,data,
+dutch_hospital_beds,تعداد تخت همان بیمارستان,500,beds,document,
+dutch_hospital_tray_stock,موجودی سینی همان بیمارستان,2925,trays,document,
+dutch_hospital_trays_per_chamber,سینی در هر استریل‌کننده همان بیمارستان,30,trays,document,
+same_day_cancellation_share,سهم عمل‌های لغوشده در همان روز,0.0288,,data,
+elective_admission_monday_excess_seven_day_mean,افزونی پذیرش دوشنبه نسبت به میانگین هفته,0.2,,document,
+elective_admission_highest_day_excess_five_day_mean,افزونی پرکارترین روز نسبت به میانگین پنج روز,0.13,,document,

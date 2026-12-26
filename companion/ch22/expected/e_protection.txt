@@ -1,0 +1,13 @@
+rate 0.02 1/a, beta 0.05, pressure left 0.5 1/a
+1 year: one 9.934e-03  two independent 1.314e-04  two with common 6.185e-04
+   dangerous openings per year 4.97e-03 6.57e-05 3.09e-04; one in 201, 15226,
+    3234 years
+1 month: one 8.329e-04  two independent 9.248e-07  two with common 4.250e-05
+   dangerous openings per year 4.16e-04 4.62e-07 2.13e-05; one in 2401,
+    2162701, 47059 years
+1 week: one 1.923e-04  two independent 4.930e-08  two with common 9.660e-06
+   dangerous openings per year 9.61e-05 2.46e-08 4.83e-06; one in 10401,
+    40571810, 207043 years
+approximations at 1 year: x/2 0.0100; x2/3 1.333e-04; (x/2)^2 1.000e-04;
+    common beta x/2 5.00e-04; ((1-b)x)2/3 1.20e-04
+cycles per sterilizer and year today 2351

@@ -1,0 +1,15 @@
+input                             book  threshold  band end       r
+units_per_case                     2.5     2.5012         3   0.002
+load_fill_fraction                0.85     0.8497      0.75   0.003
+dialysis_stations                   24    24.0477        30   0.008
+raw_silica                          22    24.7229        34   0.227
+raw_hardness                     268.4   298.8475     348.9   0.378
+raw_water_temperature_winter        10     6.9428         6   0.764
+vacuum_pump_fresh_water              5     8.1976         8   1.066
+washer_soft_water_per_unit          25    40.5232        35   1.552
+
+band ends: ledger A-120 (assumed);
+units and stations: high case of the design
+loads allowed on the design day    54
+softened water, revised            50.19 m3/d
+regenerations, revised             0.898 1/d

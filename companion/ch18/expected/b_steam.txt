@@ -1,0 +1,17 @@
+STEAM SOURCE
+  heat of the steam of the day         574.3 kWh, 0.7276 kWh/kg
+  line loss 28.55 W/m, 300 m: 8.566 kW, 205.6 kWh/d
+  loss / steam heat at 300 m            0.3580
+  electric beside users               0.0750 USD/kg
+  fired, 0 m / 300 m                   0.0685   0.0930 USD/kg
+  break-even length                     79.9 m
+  ratio 1+l at break-even             1.0954
+  air density Herat, Kabul / sea level, same T: 0.896 0.805
+  power of duty generators             54.68 kW
+  e_s = 0.6629 (generator, blowdown share 0.0458) + 0.0647 (feed tank) = 
+      0.7276 kWh/kg
+  heat loss from the formula, outside 26.7 / 33.4 / 42.2 mm: 28.55 32.24 36.91
+       W/m
+  this DN20 main loses all pressure at 148 kg/h after 284 m
+  pipe of 42.2 mm: loss ratio at 300 m 0.463, cost 0.1002 USD/kg, break-even 
+      62 m

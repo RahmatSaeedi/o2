@@ -1,0 +1,27 @@
+% Chapter 35: the acceptance zone is narrower than the tolerance zone
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[draw=c5, fill=c5!12] (19.999999999998863mm,0) rectangle (100.0mm,12mm);
+  \draw[draw=c3, fill=c3!35] (31.999999999999318mm,0) rectangle (87.99999999999955mm,12mm);
+  \node[lab] at (59.99999999999943mm,6mm) {بازه پذیرش};
+  \draw[ext] (19.999999999998863mm,12mm)--(19.999999999998863mm,26mm) (100.0mm,12mm)--(100.0mm,26mm); \draw[dm] (19.999999999998863mm,23mm)--(100.0mm,23mm); \node[lab, anchor=south] at (59.99999999999943mm,23mm) {بازه رواداری نقشه};
+  \draw[ext] (87.99999999999955mm,12mm)--(87.99999999999955mm,19mm); \draw[dm] (87.99999999999955mm,16mm)--(100.0mm,16mm); \node[lab, anchor=west] at (101.0mm,16mm) {نوار اطمینان: $U_{95}$};
+  \foreach \t/\l in {60.90/60.90,60.93/60.93,61.00/61.00,61.07/61.07,61.10/61.10} {\draw[ext] ({(\t-60.85)*400mm},0)--++(0,-2mm); \node[lab] at ({(\t-60.85)*400mm},-5mm) {\T{\l}};}
+  \fill[cInk] (79.9999999999983mm,-14mm) circle (1mm); \draw[cInk, line width=0.8pt, |-|] (68.00000000000068mm,-14mm)--(91.99999999999875mm,-14mm);
+  \fill[c5] (96.0000000000008mm,-22mm) circle (1mm); \draw[c5, line width=0.8pt, |-|] (84.00000000000034mm,-22mm)--(107.99999999999841mm,-22mm);
+  \node[lab, anchor=west] at (110.0mm,-14mm) {پذیرفته می‌شود}; \node[lab, anchor=west] at (110.0mm,-22mm) {پذیرفته نمی‌شود};
+  \node[lab, anchor=east] at (51.99999999999818mm,-14mm) {اندازه‌گیری ۱: \T{61.05}}; \node[lab, anchor=east] at (51.99999999999818mm,-22mm) {اندازه‌گیری ۲: \T{61.09}};
+  \node[lab] at (59.99999999999943mm,-30mm) {فاصله $L_1$ (میلی‌متر)};
+\end{tikzpicture}}
+\end{document}

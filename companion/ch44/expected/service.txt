@@ -1,0 +1,47 @@
+Reserve against repair time (single pretreatment line)
+  reserve   0.0 h, repair   8 h: 1.460/a x 1.0000 = 1.4600 stops/a, 11.680 h/a
+  reserve   4.0 h, repair   8 h: 1.460/a x 0.6065 = 0.8855 stops/a, 7.084 h/a
+  reserve   8.0 h, repair   8 h: 1.460/a x 0.3679 = 0.5371 stops/a, 4.297 h/a
+  reserve  21.4 h, repair   8 h: 1.460/a x 0.0689 = 0.1006 stops/a, 0.805 h/a
+  reserve   4.0 h, repair   2 h: 1.460/a x 0.1353 = 0.1976 stops/a, 0.395 h/a
+  reserve for 0.1 stops a year 21.45 h
+  random play, 20000 years: 0.883 stops/a, 7.219 h/a
+Backlog after one day without steam
+  3 machines: capacity 40.98/d, mean load 39.26/d, catch-up 22.77 d
+  4 machines: capacity 54.64/d, mean load 39.26/d, catch-up 2.55 d
+  5 machines: capacity 68.30/d, mean load 39.26/d, catch-up 1.35 d
+  design day 54 loads, 4 machines: 84 d; 5 machines 3.77 d
+  with a night shift, 4 machines 82.0/d, load 39.3: catch-up 0.92 d
+  with a night shift, 4 machines 82.0/d, load 54.0: catch-up 1.93 d
+  revised cycle, 4 machines 52.09/d, free 12.8/d: catch-up 3.06 d; with a
+    night shift 1.01 d; design day without it inf
+  loads filled to 0.95: 35.13/d, catch-up with 4 machines 1.80 d
+  start interval 14 min: 64 starts/d, catch-up 1.57 d
+  users without a tank: 11.7 h/a, repair 2 h 2.9 h/a
+  soft-water tank of 2 m3: 1.43 m3/h, covers 1.40 h, saves 1.88 of 11.7 h/a
+Fifth sterilizer
+  cost per year 18222 USD (price 120000)
+  u 0.01575; q5 0.1143; q4 0.0914
+  P(fewer than 4 of 3) 1.00000
+  P(fewer than 4 of 4) 0.06152
+  P(fewer than 4 of 5) 0.00296
+  fewer than 4: 825.0 h/a with 4 machines, 54.0 with 5; break-even 23.6 USD/h
+  P(fewer than 3 of 3) 0.04650
+  P(fewer than 3 of 4) 0.00210
+  P(fewer than 3 of 5) 0.00082
+  fewer than 3: 34.5 h/a with 4 machines, 5.4 with 5; break-even 626.3 USD/h
+  if only 4 days were planned: 585, 35, 23, 5 h/a; break-even 33 and 1005
+    USD/h; share 0.2 146
+Last purchase of controllers: 5 in use, 0.08 per year each, 8 years
+  mean 3.2; cover 0.5: stock 3, P = 0.6025
+  mean 3.2; cover 0.9: stock 6, P = 0.9554
+  mean 3.2; cover 0.95: stock 6, P = 0.9554
+  mean 3.2; cover 0.99: stock 8, P = 0.9943
+  P(N <= 3) = 0.6025
+Growth: design-day loads at opening 44.28, capacity of 4 machines 54.64
+  growth 0.01: full after 21.1 years; without the reserve share 30.7
+  growth 0.02: full after 10.6 years; without the reserve share 15.4
+  growth 0.03: full after 7.1 years; without the reserve share 10.3
+  revised cycle: capacity 52.09; growth 0.02: full after 8.2 years
+Loop: transit 143 s; in 60 s 67 m of 160.0 m
+Cold steam main and 5 branches: 3.76 kg water

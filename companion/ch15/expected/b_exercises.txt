@@ -1,0 +1,18 @@
+Small hospital: cases 15 surgery 33 wards 8 today 47
+  growth 1.267 year 59.54 peak 77.4 design 89.01
+  loads 14, sterilizers 1.025
+  one machine 7.286/h, arrival 8.901/h, queue 6.46, wait 0.89 h
+Groups: mean 2.490 inside 1.147 between 2.287 sd 1.853
+  count without groups 211.1, with 70.5
+
+1 full wards: 225.0
+2 design day / yearly mean: 1.748
+3 doubling at 2 %: 35.00 a
+4 all operations alike: sd 11.24 of 16.58
+5 five machines 36.43/h, peak 36.71/h, queue 0.84
+7 volume 34.0 m3 a week, half-full 0.6 m3 chambers 113.3
+8 claim: 46 loads, 19.12 a day each, 2.41 machines; with 56 min 3.37
+9 season 5 %: first 259.4, z 0.829, p 0.204, days 10.6
+10 reserve 33.37 units, need 60, cancel 10.7 operations
+Only units per operation 1.2: 223.3 units, loads and machines (33, 3)
+Box of 27 L and 12 kg: 0.80 units

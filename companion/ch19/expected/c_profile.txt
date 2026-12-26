@@ -1,0 +1,65 @@
+ONE STERILIZER
+  3.5357 kg in 1.5 min: 141.43 kg/h, with jacket 143.07
+  1.9491 kg in 1.5 min: 77.96 kg/h, with jacket 79.61
+  1.2491 kg in 1.5 min: 49.96 kg/h, with jacket 51.60
+  4.5520 kg in 5 min: 54.62 kg/h, with jacket 56.27
+mean 13.733 kg/h; peak 143.07 kg/h; ratio 10.42
+chamber takes steam in 9.5 of 56 min (17 %)
+check by adding the profile: 12.8175 kg
+highest mean over 1, 2, 5, 10, 15, 30 min: 143.1 107.7 59.7 45.4 46.8 24.2
+
+OTHER UTILITIES OF ONE CYCLE
+  run         30.500
+  seal       152.500
+  vapour       5.310
+  liquid       5.976
+  heat_v   12965.898
+  heat_l    1290.396
+  cool       100.168
+  water      252.668
+  pump         1.525
+  control      0.383
+  energy       1.908
+  drain      263.954
+
+BY PHASE: min, soft water L/min, drain L/min, power kW
+  loading      10.0    0.00    0.00   0.0
+  evacuation    2.5    5.00    5.00   3.5
+  pulse         1.5    2.25    3.73   0.5
+  evacuation    2.5   14.03   14.55   3.5
+  pulse         1.5    0.96    1.60   0.5
+  evacuation    2.5   11.85   12.25   3.5
+  pulse         1.5    0.40    0.66   0.5
+  heating       5.0    0.73    1.22   0.5
+  exposure      4.0    0.00    0.00   0.5
+  exhaust       3.0   22.14   23.14   3.5
+  drying       20.0    5.00    5.00   3.5
+  air           2.0    0.00    0.00   0.5
+  sums: water 252.67 L, drain 263.95 L, energy 1.908 kWh
+
+TWO STERILIZERS: start difference min, highest moment kg/h, highest 15 min
+    0.0   286.1   93.6
+    1.0   286.1   91.7
+    2.0   144.7   88.1
+    4.0   222.7   80.8
+    5.0   222.7   77.6
+    8.0   194.7   71.6
+   10.0   199.3   67.8
+   12.0   199.3   62.6
+   14.0   199.3   57.9
+   14.5   144.7   53.1
+   15.0   144.7   48.4
+   20.0   144.7   48.4
+
+FOUR STERILIZERS WITHOUT PAUSE: least interval, highest moment, highest 15 min
+    0.0   572.3  187.1
+    5.0   280.6  126.0
+   10.0   202.6   87.4
+   12.0   202.6   76.8
+   14.0   202.6   63.0
+   14.5   148.0   56.4
+   15.0   148.0   51.7
+four at work, 14 min: highest moving minute 175.3 kg/h
+one valve opening: window 9.79-9.98 min; two admissions 286.1 kg/h
+two starts 4 min apart: first pulse on second pulse 222.7 kg/h
+four starts exactly 10 min apart: 202.6 and 87.4 kg/h

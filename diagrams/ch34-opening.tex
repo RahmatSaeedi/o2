@@ -1,0 +1,19 @@
+% Chapter 34: metal around a hole; held expansion
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % left: hole with pad
+  \fill[cInkB!55] (0,0) rectangle (20mm,7mm); \fill[cInkB!55] (36mm,0) rectangle (56mm,7mm);
+  \fill[c3!70] (11mm,7mm) rectangle (20mm,15mm); \fill[c3!70] (36mm,7mm) rectangle (45mm,15mm);
+  \draw[cInkB] (20mm,0) rectangle (21.5mm,24mm) (34.5mm,0) rectangle (36mm,24mm);
+  \draw[c5, line width=1pt, densely dashed] (20mm,0) rectangle (36mm,7mm);
+  \draw[dimline] (20mm,-4mm)--(36mm,-4mm) node[midway, below] {قطر سوراخ $d_h$};
+  \node[anchor=east] at (10mm,12mm) {ورق تقویت}; \node at (8mm,3.5mm) {دیواره}; \node[anchor=south] at (28mm,25mm) {نازل};
+  % right: two walls held together
+  \fill[cInkB!55] (86mm,4mm) rectangle (128mm,8mm); \fill[c2!60] (86mm,16mm) rectangle (128mm,18mm);
+  \fill[c1!55] (82mm,0) rectangle (86mm,22mm); \fill[c1!55] (128mm,0) rectangle (132mm,22mm);
+  \node at (107mm,22mm) {ژاکت، گرم‌تر: تنش فشاری}; \node at (107mm,0) {محفظه، سردتر: تنش کششی};
+  \draw[flow, draw=c2] (100mm,13mm)--(88mm,13mm); \draw[flow, draw=c2] (114mm,13mm)--(126mm,13mm);
+  \node[anchor=north] at (107mm,-4mm) {حلقه‌های انتهایی دو دیواره را به هم می‌بندند};
+\end{tikzpicture}}
+\end{document}

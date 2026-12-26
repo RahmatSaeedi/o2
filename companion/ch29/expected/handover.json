@@ -1,0 +1,82 @@
+{
+  "pump_speed_ratio_winter": {
+    "value": 0.9468,
+    "unit": "",
+    "note": "speed / full speed of the 19-stage pump, winter, aged membranes",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "pump_speed_ratio_summer": {
+    "value": 0.7315,
+    "unit": "",
+    "note": "speed / full speed of the 19-stage pump, summer, aged membranes",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "summer_permeate_untouched_skid": {
+    "value": 1.7632,
+    "unit": "m3/h",
+    "note": "permeate in summer, winter valve settings, full speed",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "summer_recovery_untouched_skid": {
+    "value": 0.7867,
+    "unit": "",
+    "note": "recovery in summer, winter valve settings, full speed",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "highest_skid_pressure": {
+    "value": 1.4521,
+    "unit": "MPa gauge",
+    "note": "suction pressure + shut-off head, full speed",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_conductivity_alarm": {
+    "value": 90.888,
+    "unit": "uS/cm",
+    "note": "1.5 x summer permeate salinity as NaCl at 25 C",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "flush_volume_per_stop": {
+    "value": 116.016,
+    "unit": "L",
+    "note": "permeate to flush one train to 100 mg/L, mixed-volume model",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_trip": {
+    "value": 0.47,
+    "unit": "m3/h",
+    "note": "winter silica limit 0.721 at 1.2 m3/h permeate gives 0.464; rounded up; not for Kabul",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "cleaning_flow_stage_1": {
+    "value": 4.0,
+    "unit": "m3/h",
+    "note": "2.0 m3/h per housing x 2 housings",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "cleaning_tank_volume": {
+    "value": 150.0,
+    "unit": "L",
+    "note": "housings + pipes, rounded up",
+    "tag": "computed",
+    "source": "companion/ch29/ch29_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

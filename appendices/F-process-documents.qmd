@@ -1,0 +1,84 @@
+# مدارک فرایند و کنترل {#sec-app-f}
+
+<!-- Plan: outline/plans/app-f-plan.md. Programs and lists: companion/appF/. The files _F-gen-*.qmd are written by appF_tables.py. -->
+
+صبح شنبه برگه کاری به دست سامیار می‌رسد: «[PT-301]{.ltr} را عوض کنید». او کتاب را باز می‌کند و این نام را در سه جا می‌یابد. در نقشه یک فصل، این نام فرستنده فشار محفظه استریل‌کننده ۱ است. با قاعده فصلی دیگر، فرستنده فشار محفظه استریل‌کننده ۳ است. در فصل اسمز معکوس، فرستنده فشار مکش پمپ است.
+
+**کدام فرستنده را باید باز کرد؟**
+
+![یک نام و سه فرستنده. هر فصل شماره‌های خود را جداگانه آغاز کرده است، پس نام کوتاه در کل بیمارستان یکتا نیست.](/diagrams/appF-three.svg){#fig-app-f-three width=88%}
+
+هر فصل برای درس خود شماره‌های کوتاه به کار برده است. این کار در یک فصل روشن است، ولی در یک بیمارستان خطرناک است. این پیوست همه نقشه‌ها و فهرست‌های طرح را با **یک** نظام شماره‌گذاری کنار هم می‌گذارد. دلیل هر انتخاب در فصل مالک آن، یعنی فصلی که آن عدد یا دستگاه را طراحی کرده است، آمده و اینجا تکرار نمی‌شود.
+
+نقشه‌ها و فهرست‌ها **طرح بازنگری‌شده** را نشان می‌دهند. فقط نمودار جریان و جدول جریان‌ها با عددهای طرح نخست هستند، چون فصل‌ها با همان عددها حساب کرده‌اند.
+
+| چه می‌خواهید؟ | کجا؟ |
+|------------------------------------------|--------------------------------|
+| خواندن یک شناسه؛ تبدیل نام فصل به شناسه پروژه | @sec-app-f-tags |
+| دبی جریان‌های کل بیمارستان | @sec-app-f-pfd |
+| جای یک شیر یا ابزار در مدار | @sec-app-f-pid |
+| نام، تعداد و عدد اصلی یک دستگاه | @sec-app-f-equipment |
+| قطر، رده، مبدأ و مقصد یک خط | @sec-app-f-lines |
+| وضع یک شیر در کار عادی و هنگام خرابی | @sec-app-f-valves |
+| بازه و حد یک ابزار | @sec-app-f-instruments |
+| کانال‌های هر تابلو | @sec-app-f-io |
+| اینکه یک علت چه چیزی را متوقف می‌کند | @sec-app-f-matrix |
+| ابعاد و اتصال‌های واحد اسمز معکوس | @sec-app-f-skid |
+| اینکه با یک تغییر کدام مدرک عوض می‌شود | @sec-app-f-register |
+
+: راهنمای یافتن از روی پرسش {#tbl-app-f-map}
+
+اگر شناسه را دارید، از رقم‌های آن آغاز کنید:
+
+| شناسه با | نقشه | شیرها | ابزارها | علت و معلول |
+|:------------------:|------------------|------------------|------------------|------------------|
+| ۱ | @fig-app-f-sterilizer | @tbl-app-f-valves-sterilizer | @tbl-app-f-inst-sterilizer | @tbl-app-f-trips-stz |
+| ۲ | @fig-app-f-steam | @tbl-app-f-valves-steam | @tbl-app-f-inst-steam | @tbl-app-f-trips-gen |
+| ۳۱ | @fig-app-f-pretreatment | @tbl-app-f-valves-train | @tbl-app-f-inst-pretreatment | @tbl-app-f-trips-train |
+| ۳۳ و ۳۴ | @fig-app-f-train | @tbl-app-f-valves-train | @tbl-app-f-inst-train | @tbl-app-f-trips-train |
+| ۴ و ۵ | @fig-app-f-loops | @tbl-app-f-valves-loops | @tbl-app-f-inst-loops | @tbl-app-f-trips-pass2 |
+
+: راهنمای یافتن از روی رقم‌های آغاز شناسه؛ شرط‌های کنترل مرکزی در @tbl-app-f-central {#tbl-app-f-digits}
+
+##### یک کاربرد کامل: دنبال کردن یک ابزار {.unnumbered}
+
+روی تابلو هشدار [CT-3306]{.ltr} روشن است. این شناسه را در پنج مدرک دنبال می‌کنیم:
+
+1. **شناسه.** [CT]{.ltr} یعنی فرستنده رسانایی. رقم ۳ بخش تصفیه آب و [33]{.ltr} رشته یکم گذر نخست است (@sec-app-f-tags).
+2. **نقشه.** در @fig-app-f-train این ابزار روی خط تراوه است، پیش از جدا شدن راه مخزن و راه فاضلاب.
+3. **فهرست ابزار.** حد آن ۹۱ میکروزیمنس بر سانتی‌متر با ۳۰ ثانیه تأخیر است (@tbl-app-f-inst-train).
+4. **ماتریس.** پمپ خاموش نمی‌شود؛ فقط تراوه به فاضلاب می‌رود (@tbl-app-f-trips-train).
+5. **فهرست شیر.** [XV-3306]{.ltr} بسته و [XV-3307]{.ltr} باز می‌شود. هنگام قطع برق نیز همین وضع را دارند (@tbl-app-f-valves-train).
+
+پس از ۳۰ ثانیه تأخیر، راه مخزن بسته می‌شود. تا آن لحظه حدود ۱۰ لیتر ($1.2\ \mathrm{m^3/h}\times30\ \mathrm s$) وارد مخزن شده است. رشته هم از کار نیفتاده است. همین گام‌ها برای شناسه‌های دیگر هم به کار می‌آیند. شناسه‌ای که کار ایمنی ندارد، سطری در ماتریس ندارد.
+
+::: {.callout-warning}
+## این مدارک آموزشی‌اند
+هیچ نقشه و فهرستی در این پیوست برای ساخت، خرید یا کار با بیمار آزاد نشده است. جاهایی که فصل‌ها چیزی نگفته‌اند با «پیشنهاد» یا «تعیین نشده» مشخص شده‌اند.
+:::
+
+{{< include /appendices/F/_F-a-tags.qmd >}}
+
+{{< include /appendices/F/_F-b-pfd.qmd >}}
+
+{{< include /appendices/F/_F-c-pid.qmd >}}
+
+{{< include /appendices/F/_F-d-equipment.qmd >}}
+
+{{< include /appendices/F/_F-e-lines.qmd >}}
+
+{{< include /appendices/F/_F-f-valves.qmd >}}
+
+{{< include /appendices/F/_F-g-instruments.qmd >}}
+
+{{< include /appendices/F/_F-h-io.qmd >}}
+
+{{< include /appendices/F/_F-i-matrix.qmd >}}
+
+{{< include /appendices/F/_F-j-skid.qmd >}}
+
+{{< include /appendices/F/_F-k-register.qmd >}}
+
+{{< include /appendices/F/_F-m-examples.qmd >}}
+
+{{< include /appendices/F/_F-z-closing.qmd >}}

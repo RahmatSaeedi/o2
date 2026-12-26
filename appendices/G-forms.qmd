@@ -1,0 +1,133 @@
+# فرم‌ها و فهرست‌های وارسی {#sec-app-g}
+
+<!-- Plan: outline/plans/app-g-plan.md. Programs: companion/appG/. The form tables are made from companion/appG/forms.txt. -->
+
+نیلوفر یک هفته پیش از صلاحیت‌سنجی، چهار برگه پروژه را کنار هم می‌گذارد. هر چهار برگه امضا دارند. همه درباره یک کمیت حرف می‌زنند: **فاصله آغاز**، یعنی کوتاه‌ترین زمان مجاز میان آغاز چرخه در دو استریل‌کننده.
+
+| برگه | فاصله آغاز |
+|------------------------------------------|:------------:|
+| ماتریس ردیابی پروژه، سطر ۵ (@sec-ch17، بازنگری ۰) | دست‌کم ۱۰ دقیقه |
+| برگه مرز اتصال بخار و استریل‌کننده (@sec-ch18، بازنگری ۰) | دست‌کم ۱۰ دقیقه |
+| ماتریس راه‌اندازی، ردیف ۱ و ۲ (@sec-ch40) | ۱۴ دقیقه |
+| ماتریس ردیابی صلاحیت‌سنجی، سطر ۱۱ (@sec-ch41) | دست‌کم ۱۴ دقیقه |
+
+: یک کمیت و دو مقدار، روی چهار برگه امضاشده. بازنگری ۰ یعنی نخستین نسخه مصوب {#tbl-app-g-puzzle}
+
+**کدام عدد معتبر است، و کدام برگه‌ها باید عوض شوند؟**
+
+این پیوست ۳۳ فرم خالی پروژه را یک جا می‌آورد. ۲۴ فرم مثالی پرشده دارند؛ ۹ فرم دیگر فهرست‌اند و فقط ستون‌های خالی دارند. فرم‌ها از فصل‌های ۲، ۱۷، ۱۸ و ۳۸ تا ۴۴ گرد آمده‌اند. همان پرسش نیلوفر نشان می‌دهد فرم‌ها چگونه به هم وصل می‌شوند، و پاسخ آن در @sec-app-g-summary است.
+
+![گروه‌های فرم در مسیر پروژه. درخواست تغییر تنها فرمی است که از هر مرحله به همه مرحله‌های دیگر راه دارد.](/diagrams/appG-map.svg){#fig-app-g-map width=95%}
+
+| می‌خواهید | فرم |
+|----------------------------------------|--------------------------------------------|
+| بالای هر برگه را پر کنید | [HDR]{.ltr} (@sec-app-g-hdr) |
+| داده بخواهید؛ آنچه را نمی‌دانید ثبت کنید | [DR]{.ltr} (@sec-app-g-dr)، [AS]{.ltr} (@sec-app-g-as) |
+| نیازمندی بنویسید؛ مرز میان دو پیمانکار را ببندید | [REQ]{.ltr} (@sec-app-g-req)، [IF]{.ltr} (@sec-app-g-if) |
+| محاسبه را وارسی‌پذیر کنید | [CAL]{.ltr} (@sec-app-g-cal)، [CALX]{.ltr} (@sec-app-g-calx) |
+| مدرک فروشنده را بررسی کنید | [VDR]{.ltr} (@sec-app-g-vdr) |
+| ساخت را بازرسی کنید؛ درباره قطعه نامنطبق تصمیم بگیرید | [ITP]{.ltr} (@sec-app-g-itp)، [NCR]{.ltr} (@sec-app-g-ncr) |
+| نتیجه آزمون کارخانه را داوری کنید | [FAT]{.ltr} (@sec-app-g-fat) |
+| محل را آماده، خط را آزمایش و سامانه را تحویل کنید | [SR]{.ltr} (@sec-app-g-sr)، [TP]{.ltr} (@sec-app-g-tp)، [PRE]{.ltr} (@sec-app-g-pre)، [TO]{.ltr} (@sec-app-g-to) |
+| راه‌اندازی کنید؛ مقدار مبنا و نقص را ثبت کنید | [CX]{.ltr} (@sec-app-g-cx)، [BL]{.ltr} (@sec-app-g-bl)، [DEF]{.ltr} (@sec-app-g-def)، [AP]{.ltr} (@sec-app-g-ap) |
+| صلاحیت‌سنجی کنید | [PR]{.ltr} (@sec-app-g-pr)، [RUN]{.ltr} (@sec-app-g-run)، [DEV]{.ltr} (@sec-app-g-dev)، [TR]{.ltr} (@sec-app-g-tr) |
+| هر روز، هر هفته و هر ماه وارسی کنید | [DAY]{.ltr} (@sec-app-g-day)، [WK]{.ltr} (@sec-app-g-wk)، [SMP]{.ltr} (@sec-app-g-smp) |
+| به نتیجه بد پاسخ دهید | [OOL]{.ltr} (@sec-app-g-ool) |
+| تعمیر کنید و دستگاه را به کار برگردانید | [PM]{.ltr} (@sec-app-g-pm)، [LOTO]{.ltr} (@sec-app-g-loto)، [RTS]{.ltr} (@sec-app-g-rts) |
+| حفاظتی را برای مدتی کنار بگذارید | [BYP]{.ltr} (@sec-app-g-byp) |
+| چیزی را تغییر دهید؛ رویدادهای مهم را ثبت کنید | [CR]{.ltr} (@sec-app-g-cr)، [SC]{.ltr} (@sec-app-g-sc) |
+
+: کدام فرم برای کدام کار {#tbl-app-g-find}
+
+نسخه خالی هر فرم برای صفحه گسترده در پوشه `companion/appG/forms` است و نام فایل همان حرف‌های کوتاه بالای فرم است، مانند `IF.csv`.
+
+::: {.callout-warning}
+## پیش از آنکه فرمی را به کار ببرید
+همه فرم‌ها و عددهای مثال‌ها آموزشی‌اند. قانون محل، دستور سازنده و متن جاری استانداردها بر آن‌ها مقدم است. متن استانداردهای پولی را باز نکرده‌ایم؛ آنچه فقط در آن‌ها آمده «وارسی نشده» است. هیچ امضایی روی این فرم‌ها دستگاه، بسته یا آب را برای بیمار آزاد نمی‌کند. آن تصمیم روش قانونی و مسئول خود را دارد.
+:::
+
+{{< include /appendices/G/_G-a-use.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های طراحی {#sec-app-g-design}
+
+هفت فرم این گروه یک زنجیر می‌سازند: داده می‌رسد، آنچه نرسیده فرض می‌شود، نیازمندی و مرز از آن‌ها نوشته می‌شود و محاسبه عددشان را می‌دهد. شرح و دلیل در @sec-ch02، @sec-ch17 و @sec-ch18 است.
+
+{{< include /appendices/G/_G-form-a-design.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های خرید و ساخت {#sec-app-g-purchase}
+
+این فرم‌ها به قرارداد پیوست می‌شوند، پس متن هر کدام پیش از امضای قرارداد نهایی می‌شود (@sec-ch38).
+
+{{< include /appendices/G/_G-form-b-purchase.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های نصب و پیش‌راه‌اندازی {#sec-app-g-site}
+
+ترتیب کار در @sec-ch39 و پرسش‌های آمادگی در @sec-ch40 آمده است.
+
+{{< include /appendices/G/_G-form-c-site.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های راه‌اندازی {#sec-app-g-start}
+
+همه ردیف‌های پروژه، با معیار هر کدام، در @sec-ch40 است. اینجا فرم خالی یک ردیف را می‌بینید.
+
+{{< include /appendices/G/_G-form-d-start.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های صلاحیت‌سنجی {#sec-app-g-qualify}
+
+دلیل تعداد اجراها، نوار اطمینان و محموله‌ها در @sec-ch41 است.
+
+{{< include /appendices/G/_G-form-e-qualify.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های کار روزانه، هفتگی و ماهانه {#sec-app-g-routine}
+
+فاصله آزمون‌ها، نمودارها و سطح اقدام در @sec-ch42 به دست آمده‌اند.
+
+{{< include /appendices/G/_G-form-f-routine.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های نگه‌داری و کنارگذاری {#sec-app-g-maintain}
+
+برنامه نگه‌داری در @sec-ch42، راه یافتن علت در @sec-ch43 و اثر کنارگذاری بر بسامد حادثه در @sec-ch44 است.
+
+{{< include /appendices/G/_G-form-g-maintain.qmd >}}
+
+```{=latex}
+\bookneedspace{22\baselineskip}
+```
+
+## فرم‌های تغییر و تداوم {#sec-app-g-change}
+
+شرح این دو فرم در @sec-ch44 است.
+
+{{< include /appendices/G/_G-form-h-change.qmd >}}
+
+{{< include /appendices/G/_G-m-examples.qmd >}}
+
+{{< include /appendices/G/_G-z-closing.qmd >}}

@@ -1,0 +1,30 @@
+% Chapter 6: dye thread and velocity profile, laminar and turbulent, flow from right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cInkB, line width=0.9pt] (62mm,8mm)--(0,8mm) (62mm,-8mm)--(0,-8mm);
+    \draw[c2, line width=1.3pt] (62mm,0)--(0,0);
+    \draw[flow, draw=c1] (58mm,4.5mm)--(48mm,4.5mm);
+    \node[anchor=south, font=\small\bfseries] at (31mm,9mm) {جریان آرام};
+  \end{scope}
+  \begin{scope}[shift={(72mm,0)}]
+    \draw[cInkB, line width=0.9pt] (62mm,8mm)--(0,8mm) (62mm,-8mm)--(0,-8mm);
+    \draw[c2, line width=1.3pt] (62mm,0) .. controls (56mm,0) .. (50mm,1mm) .. controls (47mm,2.5mm) and (46mm,-3mm) .. (43mm,-1.5mm)
+       .. controls (40mm,0.5mm) and (41mm,5mm) .. (37mm,3.5mm) .. controls (33mm,2mm) and (36mm,-5mm) .. (31mm,-4.5mm);
+    \foreach \x/\y in {30/-2,28/3,26/-5,25/1,23/5.5,22/-2.5,20/3,19/-6,17/0,16/5,14/-3.5,12/2,11/-6,9/5.5,8/-1,6/3.5,5/-4.5,3/1,2/-2,1.5/6}
+       {\fill[c2!75] (\x mm,\y mm) circle (0.7mm);}
+    \draw[flow, draw=c1] (60mm,4.5mm)--(50mm,4.5mm);
+    \node[anchor=south, font=\small\bfseries] at (31mm,9mm) {جریان آشفته};
+  \end{scope}
+  \begin{axis}[bookplot, width=108mm, height=62mm, at={(14mm,-68mm)}, anchor=south west, xmin=-1, xmax=1, ymin=0, ymax=2.2,
+      xtick={-1,-0.5,0,0.5,1}, xticklabels={دیواره,$-0.5$,محور لوله,$0.5$,دیواره}, xlabel={فاصله از محور، تقسیم بر شعاع لوله}, ylabel={سرعت، تقسیم بر سرعت میانگین}]
+    \addplot[s1] table[col sep=comma, x=r, y=lam] {data/ch06-profile.csv};
+    \addplot[s2] table[col sep=comma, x=r, y=turb] {data/ch06-profile.csv};
+    \addplot[sLimit] coordinates {(-1,1) (1,1)};
+    \node[anchor=west] at (axis cs:0.34,1.85) {جریان آرام};
+    \node[anchor=south, fill=white, inner sep=1pt] at (axis cs:0,1.27) {جریان آشفته};
+    \node[anchor=north, text=cInkB] at (axis cs:0,0.98) {سرعت میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

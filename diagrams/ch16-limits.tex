@@ -1,0 +1,20 @@
+% Chapter 16: how many times tighter the dialysis-water limit is, substance by substance.
+% Data: diagrams/data/ch16-limits.csv (companion/ch16/ch16_exposure.py), column `ratio`.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, xbar, width=100mm, height=66mm,
+             xmin=0, xmax=58,
+             xlabel={حد آب آشامیدنی بخش بر حد آب دیالیز},
+             ytick={0,1,2,3,4,5,6,7},
+             yticklabels={آلومینیم, کلر کل, مس, فلوئورید, سدیم, نیترات (\mbox{$\mathrm N$}), سولفات, سرب},
+             y tick label style={font=\footnotesize, text=cInk},
+             y dir=reverse, ymajorgrids=false, xmajorgrids=true,
+             enlarge y limits=0.08, bar width=4.4mm,
+             nodes near coords={\pgfmathprintnumber[fixed, precision=1]{\pgfplotspointmeta}},
+             nodes near coords style={font=\footnotesize, text=cInk, anchor=west}]
+  \addplot[fill=c1!30, draw=c1, bar shift=0pt]
+      table[col sep=comma, x=ratio, y expr=\coordindex] {data/ch16-limits.csv};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

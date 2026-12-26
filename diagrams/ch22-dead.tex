@@ -1,0 +1,15 @@
+% Chapter 22: share of time without protection
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{loglogaxis}[bookplot, width=125mm, height=76mm, xmin=7, xmax=730, ymin=1e-8, ymax=1e-1, xtick={7,30,90,365,730}, xticklabels={7,30,90,365,730},
+      ytick={1e-8,1e-7,1e-6,1e-5,1e-4,1e-3,1e-2,1e-1}, xlabel={فاصله دو آزمون (روز)}, ylabel={کسر زمان بی‌حفاظ}, minor tick style={draw=none}]
+    \addplot[s2] table[col sep=comma, x=days, y=one] {data/ch22-dead.csv};
+    \addplot[s4] table[col sep=comma, x=days, y=two] {data/ch22-dead.csv};
+    \addplot[s1] table[col sep=comma, x=days, y=common] {data/ch22-dead.csv};
+    \node[note, anchor=south east] at (axis cs:150,6e-3) {یک کلید فشار}; \node[note, anchor=north west] at (axis cs:70,3e-6) {دو کلید فشار کاملاً مستقل};
+    \node[note, anchor=south east] at (axis cs:33,5.5e-5) {دو کلید فشار با \mbox{$\beta_c=0.05$}};
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

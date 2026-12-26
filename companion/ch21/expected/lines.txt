@@ -1,0 +1,74 @@
+R air 287.1, steam 461.5 J/(kg K)
+steam densities kg/m3: 304.20 kPa 1.6724, 150.00 kPa 0.8625, 90.75 kPa
+      0.5391, 10.00 kPa 0.0682
+condensed per admission kg: 2.776 1.189 0.489 3.017
+  second evacuation: above atm 0.310 kg, below 1.006 kg
+  third evacuation: above atm 0.310 kg, below 0.688 kg
+  last evacuation: above atm 1.084 kg, below 1.054 kg
+  volume of 1.006 kg at 10 kPa: 14.8 m3, pump alone needs 354 m3/h
+e. suction line 6 m, K 8: air 60 m3/h at 10 kPa, 22 C; steam of the second
+      evacuation
+  DN25 27.9 mm: air u  27.3 Re   4853 f 0.0402 loss  7.30 %; steam u 160.9 Re
+      29141
+       f 0.0277 drop 12.31 kPa, short line 4.84 kPa, T_sat behind it 33.4 C
+  DN40 42.7 mm: air u  11.6 Re   3171 f 0.0448 loss  1.14 %; steam u  68.7 Re
+      19041
+       f 0.0285 drop 1.93 kPa, short line 0.80 kPa, T_sat behind it 44.2 C
+  DN50 54.8 mm: air u   7.1 Re   2471 f 0.0483 loss  0.39 %; steam u  41.7 Re
+      14837
+       f 0.0295 drop 0.67 kPa, short line 0.29 kPa, T_sat behind it 45.2 C
+  DN65 66.9 mm: air u   4.7 Re   2024 f 0.0316 loss  0.14 %; steam u  28.0 Re
+      12153
+       f 0.0306 drop 0.29 kPa, short line 0.13 kPa, T_sat behind it 45.6 C
+  water pocket 0.5 m: 4.89 kPa; steam flow 6.70 g/s
+f. condenser of the second evacuation, 2.5 min
+  summer: P 9.71 kPa, Tsat 45.2, h 2435 kJ/kg, Q 16.3 kW, out 40.2 C, 16.4
+      L/min, 1.03 m2
+     water per kg steam 40.8; if it could leave at 60 C 17.1
+  winter: P 9.71 kPa, Tsat 45.2, h 2435 kJ/kg, Q 16.3 kW, out 40.2 C, 7.7
+      L/min, 0.70 m2
+     water per kg steam 19.2; if it could leave at 60 C 11.6
+  one cycle: below atm 2.75 kg, above 1.70 kg, drained water 5.98 kg
+  condenser water 112 L leaving at 40.2 C (would be 47 L at 60 C)
+  heat above 60 C of the rest 5450 kJ; the warm condenser water can take 9283
+      kJ
+  separate cooling of the rest: 38 L; total then 151 L
+  design value 100.17 L; seal water 152.5 L
+  in small pressure steps, water never above 60 C: 51 L if the retained water
+      boils off on the way, 78 L if it all boils at 10 kPa; with separate
+      cooling of the rest 89 to 116 L
+  last direct exhaust: 1.08 kg, 2683 kJ above 60 C, water of 40 C needed at
+      once: 32 L
+  ring water of one cycle 152.5 L leaves at 34.6 C, can take 16214 kJ up to
+      60 C
+  vapour that goes to the pump: 31 C, 4.50 kPa, share 0.46; at 28 m3/h 15
+      g/min
+g. drain
+  limit 60, water 26: per kg steam 17.0, per kg water of 150 kPa 1.52 kg
+  limit 60, water 10: per kg steam 11.6, per kg water of 150 kPa 1.03 kg
+  limit 43, water 26: per kg steam 35.0, per kg water of 150 kPa 4.03 kg
+  limit 43, water 10: per kg steam 18.0, per kg water of 150 kPa 2.08 kg
+  hg(atm) 2670.7, hf(150) 467.1, T 111.4
+  lift of water into an evacuated chamber: Herat 8.25 m, Kabul 7.31 m
+h. leak
+  rise 0.13 kPa/min: 0.0245 g/s, hole 0.38 mm; end pressure up by 0.124 kPa;
+      time 2.78
+  rise 0.26 kPa/min: 0.0489 g/s, hole 0.54 mm; end pressure up by 0.249 kPa;
+      time 2.80
+  rise 1.3 kPa/min: 0.2447 g/s, hole 1.21 mm; end pressure up by 1.244 kPa;
+      time 3.02
+  rise 2.6 kPa/min: 0.4894 g/s, hole 1.71 mm; end pressure up by 2.488 kPa;
+      time 3.42
+  rise 5.0 kPa/min: 0.9412 g/s, hole 2.37 mm; end pressure up by 4.785 kPa;
+      time 7.44
+i. valves
+  choke factor 1.3: 0.6673, 1.4: 0.6847; critical ratio 1.3 0.5457, 1.4 0.5283
+  inlet: 400 kPa, 143.6 C, flux 609 kg/(s m2), 39.3 g/s, area 65 mm2, d 9.1
+      mm; choked below 218 kPa
+  pressure rate in a pulse 1.56 kPa/s; 2 s late: 3.1 kPa, T 111.4 to 112.0 C
+  water leg 0.30 m: 2.94 kPa; at 134 C 0.33 K
+  filtered air 0.851 m3 in 2 min: 25.5 m3/h; mass share of pump time 0.545,
+      four machines need 2.18 pumps
+  direct exhaust 300 mm2 at 304.2 kPa: flux 468 kg/(s m2), 140 g/s, in DN50
+      36 m/s; area of DN50 2359 mm2
+  exhaust 300 mm2: tau 11.03 s, choked to 166 kPa in 6.7 s

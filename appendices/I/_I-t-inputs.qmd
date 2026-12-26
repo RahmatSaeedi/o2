@@ -1,0 +1,212 @@
+<!-- Written by companion/appI/appI_tables.py. Do not edit. -->
+
+| کمیت و نام آن در برنامه | هرات | کابل | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:----------------|:---------------------|:------|
+| ارتفاع محل `site_elevation` | $920\ \mathrm{m}$ | $1791\ \mathrm{m}$ | — | ۱۷ |
+| دمای اتاق `room_temperature` | $22\ \mathrm{^\circ C}$ | همان | — | ۱۷ |
+| سردترین آب خام `raw_water_temperature_winter` | $10\ \mathrm{^\circ C}$ | $8\ \mathrm{^\circ C}$ | — | ۱۷ |
+| گرم‌ترین آب خام `raw_water_temperature_summer` | $26\ \mathrm{^\circ C}$ | $22\ \mathrm{^\circ C}$ | — | ۱۷ |
+| کلسیم `raw_calcium` | $58\ \mathrm{mg/L}$ | $90\ \mathrm{mg/L}$ | — | ۱۷ |
+| منیزیم `raw_magnesium` | $30\ \mathrm{mg/L}$ | $62\ \mathrm{mg/L}$ | — | ۱۷ |
+| سدیم `raw_sodium` | $124\ \mathrm{mg/L}$ | $78\ \mathrm{mg/L}$ | — | ۱۷ |
+| پتاسیم `raw_potassium` | $4\ \mathrm{mg/L}$ | $6\ \mathrm{mg/L}$ | — | ۱۷ |
+| بی‌کربنات `raw_bicarbonate` | $305\ \mathrm{mg/L}$ | $470\ \mathrm{mg/L}$ | — | ۱۷ |
+| سولفات `raw_sulfate` | $145\ \mathrm{mg/L}$ | $115\ \mathrm{mg/L}$ | — | ۱۷ |
+| کلرید `raw_chloride` | $88\ \mathrm{mg/L}$ | همان | — | ۱۷ |
+| نیترات `raw_nitrate` | $18\ \mathrm{mg/L}$ | $32\ \mathrm{mg/L}$ | — | ۱۷ |
+| فلوئورید `raw_fluoride` | $0.5\ \mathrm{mg/L}$ | همان | — | ۱۷ |
+| سیلیس `raw_silica` | $22\ \mathrm{mg/L}$ | $28\ \mathrm{mg/L}$ | — | ۱۷ |
+| [pH]{.ltr} در ۲۵ درجه `raw_ph` | ۷٫۶ | ۷٫۵ | — | ۱۷ |
+| کلر آزاد `raw_free_chlorine` | $0.5\ \mathrm{mg/L}$ | همان | — | ۱۷ |
+| اندیس چگالی سیلت پیش از فیلتر `raw_silt_density_index` | $5\ \mathrm{\%/min}$ | همان | — | ۱۷ |
+| ضریب اسمزی آب طبیعی `osmotic_coefficient` | ۰٫۹۵ | همان | ۰٫۹۳ | ۱۳ |
+
+: ورودی‌های طرح نخست: محل و آب خام {#tbl-app-i-in1}
+
+| کمیت و نام آن در برنامه | هرات | فصل |
+|:----------------------------------------------|:------------------|:------|
+| تعداد تخت `hospital_beds` | ۸۰۰ | ۱۵ |
+| ضریب اشغال تخت `bed_occupancy` | ۰٫۸۵ | ۱۵ |
+| اتاق عمل برنامه‌ریزی‌شده `elective_rooms` | ۱۴ | ۱۵ |
+| اتاق عمل اضطراری `emergency_rooms` | ۲ | ۱۵ |
+| عمل در هر اتاق در روز `elective_cases_per_room` | ۴ عمل در روز | ۱۵ |
+| عمل اضطراری در روز `emergency_cases_per_day` | ۱۰ عمل در روز | ۱۵ |
+| واحد استریل‌سازی در هر عمل `units_per_case` | ۲٫۵ واحد | ۱۵ |
+| واحد بخش‌ها برای هر تخت پر `ward_units_per_occupied_bed` | ۰٫۰۵ واحد در روز | ۱۵ |
+| واحد زایمان، درمانگاه و دندان‌پزشکی `other_units_per_day` | ۲۰ واحد در روز | ۱۵ |
+| حجم یک واحد `sterilization_unit_volume` | $54\ \mathrm{L}$ | ۱۵ |
+| رشد سالانه بار `workload_growth_rate` | ۰٫۰۲ در سال | ۱۵ |
+| سال‌های رشد در طرح `workload_growth_years` | $10\ \mathrm{a}$ | ۱۵ |
+| ضریب روز اوج `peak_day_factor` | ۱٫۲۵ | ۱۵ |
+| ذخیره اضطراری `emergency_reserve_fraction` | ۰٫۱ | ۱۵ |
+| الگوی ورود روزانه `arrival_profile` | @sec-ch15 | ۱۵ |
+| روز کاری استریل‌کننده در سال `working_days_per_year` | ۳۵۰ روز در سال | ۱۵ |
+
+: ورودی‌های طرح نخست: بار کاری بیمارستان {#tbl-app-i-in2}
+
+| کمیت و نام آن در برنامه | هرات | فصل |
+|:----------------------------------------------|:------------------|:------|
+| ایستگاه دیالیز `dialysis_stations` | ۲۴ | ۱۶ |
+| نوبت در روز طراحی `dialysis_shifts_design` | ۳ نوبت در روز | ۱۶ |
+| نوبت هنگام گشایش `dialysis_shifts_today` | ۲ نوبت در روز | ۱۶ |
+| زمان یک جلسه در موازنه آب `dialysis_treatment_time` | $4\ \mathrm{h}$ | ۱۶ |
+| دبی دیالیزات یک دستگاه `dialysate_flow` | $500\ \mathrm{mL/min}$ | ۱۶ |
+| آب شست‌وشوی دستگاه پس از هر جلسه `dialysis_rinse_per_treatment` | $20\ \mathrm{L}$ | ۱۶ |
+| ساعت آغاز نوبت‌ها `dialysis_shift_starts` | ۶، ۱۱ و ۱۶ | ۱۶ |
+
+: ورودی‌های طرح نخست: دیالیز {#tbl-app-i-in3}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| واحد در محموله کامل `chamber_units` | ۸ | — | ۳۴ |
+| قطر درونی محفظه `chamber_inside_diameter` | $950\ \mathrm{mm}$ | — | ۳۴ |
+| طول درونی محفظه `chamber_inside_length` | $1350\ \mathrm{mm}$ | — | ۳۴ |
+| فشار طراحی محفظه و ژاکت `chamber_design_pressure` | $0.3\ \mathrm{MPa}$ نسبی | — | ۳۴ |
+| دمای طراحی فلز `chamber_design_temperature` | $150\ \mathrm{^\circ C}$ | — | ۳۴ |
+| جنس محفظه، ژاکت و درها `chamber_material` | [316L]{.ltr} | — | ۳۴ |
+| تنش مجاز [316L]{.ltr} در ۱۵۰ درجه `chamber_allowable_stress` | $115\ \mathrm{MPa}$ | — | ۳۴ |
+| ضریب اتصال جوش `chamber_joint_efficiency` | ۰٫۸۵ | — | ۳۴ |
+| اضافه ضخامت خوردگی `chamber_corrosion_allowance` | $1\ \mathrm{mm}$ | — | ۳۴ |
+| مدول یانگ در ۱۵۰ درجه `chamber_elastic_modulus` | $186\,000\ \mathrm{MPa}$ | — | ۳۴ |
+| ضریب ایمنی کمانش `chamber_buckling_safety_factor` | ۳ | — | ۳۴ |
+| فاصله محفظه و ژاکت `jacket_gap` | $40\ \mathrm{mm}$ | — | ۳۴ |
+| قطر دایره واشرِ درِ محفظه `door_gasket_diameter` | $1000\ \mathrm{mm}$ | @tbl-app-i-rev-vessel | ۳۴ |
+| ضریب لبه برای درِ تخت `door_plate_factor` | ۰٫۳ | — | ۳۴ |
+| تعداد زبانه‌های قفل در هر درِ محفظه `door_locking_bars` | ۱۲ | — | ۳۴ |
+| تعداد درهای هر استریل‌کننده `sterilizer_doors` | ۲ | — | ۳۴ |
+| چگالی [316L]{.ltr} در طرح `steel_density` | $7980\ \mathrm{kg/m^3}$ | — | ۷ |
+| عمر طراحی `sterilizer_design_life` | $20\ \mathrm{a}$ | — | ۳۴ |
+
+: ورودی‌های طرح نخست: محفظه و درها {#tbl-app-i-in4}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| دمای مرحله تماس `exposure_temperature` | $134\ \mathrm{^\circ C}$ | @tbl-app-i-rev-steam | ۱۹ |
+| زمان نگه‌داری `exposure_time` | $4\ \mathrm{min}$ | @tbl-app-i-rev-steam | ۱۹ |
+| تپ خلأ پیش از گرم کردن `vacuum_pulses` | ۳ | @tbl-app-i-rev-steam | ۱۹ |
+| فشار پایان تخلیه `pulse_low_pressure` | $10\ \mathrm{kPa}$ مطلق | — | ۱۹ |
+| فشار پایان تپ بخار `pulse_high_pressure` | $150\ \mathrm{kPa}$ مطلق | — | ۱۹ |
+| زمان یک تخلیه `evacuation_time` | $2.5\ \mathrm{min}$ | — | ۱۹ |
+| زمان یک تپ بخار `pulse_time` | $1.5\ \mathrm{min}$ | — | ۱۹ |
+| زمان گرم کردن `heating_time` | $5\ \mathrm{min}$ | — | ۱۹ |
+| زمان تخلیه بخار `exhaust_time` | $3\ \mathrm{min}$ | — | ۱۹ |
+| زمان خشک کردن `drying_time` | $20\ \mathrm{min}$ | — | ۱۹ |
+| زمان ورود هوا `air_time` | $2\ \mathrm{min}$ | — | ۱۹ |
+| زمان تخلیه و پر کردن دستگاه `loading_time` | $10\ \mathrm{min}$ | — | ۱۹ |
+| فولاد در هر واحد `load_steel_per_unit` | ۶ کیلوگرم بر واحد | — | ۱۹ |
+| پارچه و بسته‌بندی در هر واحد `load_textile_per_unit` | ۱ کیلوگرم بر واحد | — | ۱۹ |
+| جرم گاری `load_carriage_mass` | $30\ \mathrm{kg}$ | — | ۱۹ |
+| ظرفیت گرمایی ویژه فولاد `steel_heat_capacity` | $0.5\ \mathrm{kJ/(kg\,K)}$ | — | ۵ |
+| ظرفیت گرمایی ویژه پارچه `textile_heat_capacity` | $1.4\ \mathrm{kJ/(kg\,K)}$ | — | ۵ |
+| دمای درِ دستگاه هنگام آغاز چرخه `door_start_temperature` | $90\ \mathrm{^\circ C}$ | @tbl-app-i-rev-steam | ۱۹ |
+| سهم نزدیک شدن دمای محموله در هر تپ `pulse_approach_fraction` | ۰٫۷ | — | ۱۹ |
+| سهم آب چگالیده مانده روی محموله `retained_condensate_fraction` | ۰٫۲ | — | ۱۹ |
+| فشار بخار پس از شیر کاهنده `sterilizer_supply_pressure` | $400\ \mathrm{kPa}$ مطلق | $360\ \mathrm{kPa}$ مطلق | ۲۵ |
+| کسر خشکی بخار در دستگاه `supply_dryness` | ۰٫۹۷ | — | ۲۴ |
+| ضریب انتقال گرمای بیرون عایق `outside_film_coefficient` | $10\ \mathrm{W/(m^2\,K)}$ | — | ۵ |
+| رسانندگی گرمایی عایق `insulation_conductivity` | $0.045\ \mathrm{W/(m\,K)}$ | — | ۵ |
+| ضخامت عایق ژاکت `jacket_insulation_thickness` | $50\ \mathrm{mm}$ | — | ۱۹ |
+| ضریب کلی هدررفت گرما از درها `door_loss_coefficient` | $3\ \mathrm{W/(m^2\,K)}$ | — | ۱۹ |
+| آب تازه پمپ خلأ `vacuum_pump_fresh_water` | $5\ \mathrm{L/min}$ | — | ۲۱ |
+| توان پمپ خلأ `vacuum_pump_power` | $3\ \mathrm{kW}$ | — | ۲۱ |
+| حد دمای آب تخلیه `drain_temperature_limit` | $60\ \mathrm{^\circ C}$ | — | ۲۱ |
+
+: ورودی‌های طرح نخست: چرخه و محموله {#tbl-app-i-in5}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| ضریب پر شدن `load_fill_fraction` | ۰٫۸۵ | — | ۲۰ |
+| ساعت آغاز کار `sterilizer_day_start` | $7\ \mathrm{h}$ | — | ۲۰ |
+| ساعت پایان کار `sterilizer_day_end` | $23\ \mathrm{h}$ | — | ۲۰ |
+| زمان آزمون روزانه `daily_test_time` | $1\ \mathrm{h}$ | — | ۲۰ |
+| سهم قابل استفاده از زمان کار `sterilizer_time_efficiency` | ۰٫۸۵ | — | ۲۰ |
+| فاصله آغاز `start_interval` | $10\ \mathrm{min}$ | $14\ \mathrm{min}$ | ۲۰ |
+| استریل‌کننده ذخیره `sterilizers_standby` | ۱ | @tbl-app-i-rev-steam | ۲۰ |
+
+: ورودی‌های طرح نخست: برنامه ناوگان {#tbl-app-i-in6}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| فشار مولد `generator_pressure` | $800\ \mathrm{kPa}$ مطلق | — | ۲۳ |
+| نوع مولد `generator_type` | برقی | — | ۲۳ |
+| حاشیه ظرفیت مولد `generator_margin` | ۱٫۲ | — | ۲۳ |
+| مولد در حال کار `generators_duty` | ۲ | @tbl-app-i-rev-steam | ۲۳ |
+| مولد ذخیره `generators_standby` | ۱ | @tbl-app-i-rev-steam | ۲۳ |
+| حد سرعت بخار `steam_velocity_limit` | $25\ \mathrm{m/s}$ | — | ۲۵ |
+| طول معادل خط اصلی `steam_main_length` | $40\ \mathrm{m}$ | — | ۲۵ |
+| طول معادل هر انشعاب `steam_branch_length` | $8\ \mathrm{m}$ | — | ۲۵ |
+| ضخامت عایق لوله بخار `steam_pipe_insulation` | $40\ \mathrm{mm}$ | — | ۲۵ |
+| حد مواد حل‌شده آب مولد `generator_water_tds_limit` | $500\ \mathrm{mg/L}$ | $300\ \mathrm{mg/L}$ | ۲۳ |
+| دمای مخزن آب تغذیه `feed_tank_temperature` | $90\ \mathrm{^\circ C}$ | — | ۲۳ |
+| بازده برقی مولد `generator_electric_efficiency` | ۰٫۹۷ | — | ۲۳ |
+| بازده گزینه سوختی `fuel_boiler_efficiency` | ۰٫۸۵ | — | ۲۳ |
+| آب درون هر مولد `generator_water_content` | $150\ \mathrm{kg}$ | — | ۲۳ |
+
+: ورودی‌های طرح نخست: بخار {#tbl-app-i-in7}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| نشت سختی `softener_leakage` | $5\ \mathrm{mg/L}$ | — | ۲۷ |
+| ظرفیت کاری رزین `resin_working_capacity` | $50\ \mathrm{g/L}$ | — | ۲۷ |
+| نمک هر احیا برای یک لیتر رزین `salt_per_litre_resin` | $0.12\ \mathrm{kg/L}$ | — | ۲۷ |
+| ضریب اوج آب فرایند `process_water_peak_factor` | ۲٫۵ | — | ۲۷ |
+| آب نرم شوینده برای هر واحد `washer_soft_water_per_unit` | ۲۵ لیتر بر واحد | — | ۲۷ |
+| سرعت در فیلتر چندلایه `filter_velocity` | $10\ \mathrm{m/h}$ | $9.524\ \mathrm{m/h}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $9.871\ \mathrm{m/h}$ | ۲۷ |
+| زمان تماس بستر خالی کربن `carbon_contact_time` | $10\ \mathrm{min}$ | — | ۲۷ |
+
+: ورودی‌های طرح نخست: پیش‌تصفیه {#tbl-app-i-in8}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| سطح یک المان ۴۰۴۰ `membrane_element_area` | $7.2\ \mathrm{m^2}$ | — | ۲۸ |
+| تراوه المان در آزمون سازنده `membrane_test_flow` | $9.1\ \mathrm{m^3/d}$ | — | ۲۸ |
+| پس‌زنی نمک در آزمون سازنده `membrane_test_rejection` | ۰٫۹۹۵ | — | ۲۸ |
+| تراوایی آب غشای پیر به نو `membrane_water_ageing` | ۰٫۸ | — | ۲۸ |
+| تراوایی نمک غشای پیر به نو `membrane_salt_ageing` | ۱٫۵ | — | ۲۸ |
+| ضریب قطبش غلظت در وارسی سیلیس `design_polarisation_factor` | ۱٫۱ | @tbl-app-i-rev-water | ۱۴ |
+| ساعت کار گذر نخست در روز طراحی `first_pass_run_hours` | $18\ \mathrm{h/d}$ | — | ۲۸ |
+| رشته‌های گذر نخست `first_pass_trains` | ۲ | — | ۲۸ |
+| شار طراحی گذر نخست `first_pass_design_flux` | $20\ \mathrm{L/(m^2\,h)}$ | — | ۲۸ |
+| بازیابی گذر دوم `second_pass_recovery` | ۰٫۸۵ | — | ۳۱ |
+| شار طراحی گذر دوم `second_pass_design_flux` | $25\ \mathrm{L/(m^2\,h)}$ | — | ۳۱ |
+| واحدهای گذر دوم `second_pass_units` | ۲ | — | ۳۱ |
+| هدررفت تراوه `permeate_loss_fraction` | ۰٫۰۳ | — | ۲۸ |
+| فشار پیش از پمپ فشار بالا `pump_suction_pressure` | $0.2\ \mathrm{MPa}$ نسبی | @tbl-app-i-rev-water | ۲۹ |
+| بازده کل پمپ فشار بالا `high_pressure_pump_efficiency` | ۰٫۵ | ۰٫۴۴۲۶؛`\newline{}`{=latex}`<br/>`{=html}کابل ۰٫۴۴۳۶ | ۲۹ |
+| زمان پوشش مخزن `tank_reserve_hours` | $4\ \mathrm{h}$ | — | ۳۰ |
+| کسر حجم قابل برداشت `tank_usable_fraction` | ۰٫۸۵ | — | ۳۰ |
+| دمای تراوه مخزن در زمستان `permeate_tank_temperature_` `\newline{}`{=latex}`<br/>`{=html} `winter` | $15\ \mathrm{^\circ C}$ | — | ۳۰ |
+| تراوه آبکشی هر واحد `final_rinse_per_unit` | ۱۰ لیتر بر واحد | — | ۳۰ |
+| تراوه سینک‌ها در روز `manual_rinse_water` | $0.5\ \mathrm{m^3/d}$ | — | ۳۰ |
+| بازده کل پمپ‌های کوچک `small_pump_efficiency` | ۰٫۴۵ | — | ۳۰ |
+| بیشترین برداشت حلقه آبکشی `rinse_peak_draw` | $2\ \mathrm{m^3/h}$ | — | ۳۰ |
+| کمترین سرعت در برگشت حلقه `loop_minimum_velocity` | $0.6\ \mathrm{m/s}$ | — | ۳۰ |
+| طول معادل حلقه آبکشی `rinse_loop_length` | $120\ \mathrm{m}$ | — | ۳۰ |
+| فشار در آخرین مصرف‌کننده `loop_end_pressure` | $200\ \mathrm{kPa}$ نسبی | — | ۳۰ |
+| طول معادل حلقه دیالیز `dialysis_loop_length` | $160\ \mathrm{m}$ | — | ۳۱ |
+
+: ورودی‌های طرح نخست: اسمز معکوس، مخزن و حلقه {#tbl-app-i-in9}
+
+| کمیت و نام آن در برنامه | هرات | فصل |
+|:----------------------------------------------|:------------------|:------|
+| کسر علت مشترک `common_cause_fraction` | ۰٫۰۵ | ۳۳ |
+| زمان میان دو خرابی: استریل‌کننده `sterilizer_mtbf` | $1500\ \mathrm{h}$ | ۳۳ |
+| زمان تعمیر: استریل‌کننده `sterilizer_mttr` | $24\ \mathrm{h}$ | ۳۳ |
+| زمان میان دو خرابی: مولد بخار `generator_mtbf` | $4000\ \mathrm{h}$ | ۳۳ |
+| زمان تعمیر: مولد بخار `generator_mttr` | $24\ \mathrm{h}$ | ۳۳ |
+| زمان میان دو خرابی: گذر نخست `first_pass_mtbf` | $2500\ \mathrm{h}$ | ۳۳ |
+| زمان تعمیر: گذر نخست `first_pass_mttr` | $24\ \mathrm{h}$ | ۳۳ |
+| زمان میان دو خرابی: گذر دوم `second_pass_mtbf` | $3000\ \mathrm{h}$ | ۳۳ |
+| زمان تعمیر: گذر دوم `second_pass_mttr` | $24\ \mathrm{h}$ | ۳۳ |
+| زمان میان دو خرابی: پیش‌تصفیه `pretreatment_mtbf` | $6000\ \mathrm{h}$ | ۳۳ |
+| زمان تعمیر: پیش‌تصفیه `pretreatment_mttr` | $8\ \mathrm{h}$ | ۳۳ |
+| زمان میان دو خرابی: برق `power_mtbf` | $500\ \mathrm{h}$ | ۳۳ |
+| زمان تعمیر: برق `power_mttr` | $0.05\ \mathrm{h}$ | ۳۳ |
+| قیمت برق `electricity_price` | ۰٫۱ دلار بر کیلووات‌ساعت | ۴۴ |
+| قیمت آب خام و تخلیه `water_price` | ۰٫۵ دلار بر متر مکعب | ۴۴ |
+| قیمت نمک `salt_price` | ۰٫۲۵ دلار بر کیلوگرم | ۴۴ |
+| هزینه نصب همه سامانه `investment_cost` | $900\,000$ دلار | ۴۴ |
+| هزینه نگه‌داری سالانه به سرمایه `maintenance_cost_fraction` | ۰٫۰۵ در سال | ۴۴ |
+| نرخ تنزیل `discount_rate` | ۰٫۰۸ در سال | ۴۴ |
+
+: ورودی‌های طرح نخست: خرابی، قیمت و هزینه {#tbl-app-i-in10}

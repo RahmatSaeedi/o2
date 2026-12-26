@@ -1,0 +1,10 @@
+chamber shell        1 x   230.6 =   230.6 kg
+end ring             2 x   201.6 =   403.2 kg
+jacket half shell    2 x    63.2 =   126.4 kg
+door plate           2 x   207.3 =   414.6 kg
+guide ring           2 x    67.2 =   134.3 kg
+locking bar         24 x     3.8 =    91.9 kg
+sum 1401 kg; metal the energy balance of chapter 19 does not count 629 kg
+extra heat capacity 315 kJ/K; doors 207 kJ/K
+forged blank 404 kg, finished ring 202 kg
+water in the chamber test 957 kg

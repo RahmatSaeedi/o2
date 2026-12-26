@@ -1,0 +1,27 @@
+value                              2.5       3.0   ratio
+units_design_day                367.07    422.38   1.151
+cycles_design_day                54.00     63.00   1.167
+sterilizers_duty                  4.00      5.00   1.250
+sterilizers_total                 5.00      6.00   1.200
+steam_peak_quarter_hour          61.14     85.70   1.402
+generator_capacity               40.00     60.00   1.500
+permeate_design_day              20.63     21.31   1.033
+raw_water_design_day             52.24     57.44   1.100
+
+by hand, units of the design day: 367.1 and 422.4
+cycles: 53.98, 62.12 loads of 6.8 units
+machines: 54/13.661 = 3.95, 63/13.661 = 4.61
+one machine: 60 x 15.0 x 0.85 / 56.0 = 13.66 loads a day
+  without lost time 16.07, 63/16.07 = 3.92
+limit of four machines: 54 loads = 367.2 units: 2.501 units per operation
+generator: 1.2 x 61.1 / 2 = 36.7 kg/h, rounded up to 10
+generator: 1.2 x 85.7 / 2 = 51.4 kg/h, rounded up to 10
+
+published values that change by more than 0.1 %: 114 of 513
+  chapters that use the input itself: 6
+  chapters that read a changed value or run the design: 30
+
+revised design: occupied 58.75 min, one machine 13.02 loads a day
+  54/13.02 = 4.15 -> 5, 63/13.02 = 4.84 -> 5; published 5
+  starts: 64.3 a day at 14 min, 54.6 if 15 % is lost
+  steam 916.9 kg/d, limit 300, feed 21.88 mg/L, blowdown 72.1 kg/d

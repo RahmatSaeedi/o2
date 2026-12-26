@@ -1,0 +1,3 @@
+J 18.02; NDP 759; mean ratio 1.848; beta 1.0794; pi 155
+losses by hand 108 + 108; estimate 1023 kPa; program 1017 kPa (+0.5 %)
+with the losses of the program: 1014

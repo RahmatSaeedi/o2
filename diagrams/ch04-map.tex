@@ -1,0 +1,21 @@
+% Chapter 4, map: what each lesson adds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=13mm}]
+  \node[blk]  (a) at (114mm,0) {فشار مطلق\\و نسبی};
+  \node[blk]  (b) at (76mm,0)  {فشار جو\\و ارتفاع};
+  \node[blkA] (c) at (38mm,0)  {دمای اشباع};
+  \node[blkA] (d) at (0,0)     {خواندن\\جدول بخار};
+  \node[blkB] (e) at (0,-22mm)    {آنتالپی و\\گرمای نهان};
+  \node[blkB] (f) at (38mm,-22mm) {بخار مرطوب};
+  \node[blkB, densely dashed] (g) at (76mm,-22mm) {آنتروپی\\(تکمیلی)};
+  \node[blkB] (h) at (114mm,-22mm){اختناق در شیر};
+  \node[blkC, densely dashed] (i) at (114mm,-44mm) {حد قانون گاز\\کامل (تکمیلی)};
+  \node[blkC] (j) at (76mm,-44mm) {بخار همراه هوا};
+  \node[blkD] (k) at (38mm,-44mm) {جدول\\نقطه‌های حالت};
+  \node[blkWarn] (l) at (0,-44mm) {۱۳۴ یا ۱۲۸\\درجه؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+  \draw[flow] (i)--(j); \draw[flow] (j)--(k); \draw[flow] (k)--(l);
+\end{tikzpicture}}
+\end{document}

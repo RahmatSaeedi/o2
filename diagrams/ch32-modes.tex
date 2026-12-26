@@ -1,0 +1,18 @@
+% Chapter 32: modes of the dialysis loop and the station valve
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=32mm, minimum height=15mm}}
+  \node[blkC,b] (p) at (100mm,0) {تولید\\شیر ایستگاه‌ها باز};
+  \node[blk,b]  (e) at (50mm,0) {تخلیه ایستگاه‌ها\\شیر بسته};
+  \node[blkWarn,b] (d) at (0,0) {گندزدایی\\شیر بسته};
+  \node[blk,b]  (r) at (0,-32mm) {شست‌وشو\\شیر بسته};
+  \node[blkA,b] (t) at (50mm,-32mm) {آزمون آب\\شیر بسته};
+  \draw[flow] (p)--(e) node[midway, above, font=\footnotesize] {درخواست};
+  \draw[flow] (e)--(d) node[midway, above, font=\footnotesize, align=center] {همه\\جدا};
+  \draw[flow] (d)--(r) node[midway, right, font=\footnotesize] {پایان زمان};
+  \draw[flow] (r)--(t) node[midway, above, font=\footnotesize] {پایان حجم};
+  \draw[flow] (t)-|(p) node[pos=0.25, above, font=\footnotesize] {کلید آزادسازی};
+  \draw[flowinfo] (t) to[bend left=28] node[midway, below=1mm, font=\footnotesize] {آزمون رد شد} (r);
+\end{tikzpicture}}
+\end{document}

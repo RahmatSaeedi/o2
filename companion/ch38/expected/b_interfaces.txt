@@ -1,0 +1,12 @@
+gauge at 134 C: sea level 202.87, Herat 213.45 kPa
+controller at 202.9 kPa gauge in Herat: 293.62 kPa abs, 132.79 C
+in Kabul: 131.72 C
+pump 58 m3/h at 60 Hz -> 48.33 at 50 Hz, needed 50.65
+evacuation 2.620 min, 2.183 min at 58
+three evacuations: +0.36 min, occupied 56.36
+branch at 165 kg/h: 27.70 m/s
+least diameter for 25 m/s: 23.69 mm
+four peaks 572, with the interval 148 kg/h
+pairs of 7 parties 21
+spares: mean 0.7, P(>1) 0.1558, P(>2) 0.0341, P(>3) 0.0058
+heat of one more machine 0.96 kW

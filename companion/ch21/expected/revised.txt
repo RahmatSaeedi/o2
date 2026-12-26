@@ -1,0 +1,12 @@
+revised design
+  inlet valve, first pulse in 90 s, eq choked: 64.6 mm2 at 400 kPa, 71.4 mm2
+      at 360 kPa (139.9 C); choked below 196 kPa
+  with a coefficient 0.8: 80.7 and 89.3 mm2
+  360 kPa absolute = 269 gauge in Herat, 278 in Kabul; 400 = 309 and 318
+  pump 33.0 min of 58.75: 4 machines 2.247 pumps, 5 machines 2.809
+  seal water 165.0 L per cycle (published 165.0)
+  evacuation from 150 kPa, all gas pumped: ideal 62.2 m3/h; pump 80 in summer
+      2.49 min
+  motor of the pump 80, scaled from the curve: 2.84 kW at the top, 2.47 kW at
+      10 kPa
+  corroded jacket collapses at 144 kPa: 1.59 x Herat, 1.42 x sea level

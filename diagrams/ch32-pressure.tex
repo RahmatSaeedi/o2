@@ -1,0 +1,15 @@
+% Chapter 32: pressure of the generators for two start rules
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=76mm, xmin=0, xmax=60, ymin=200, ymax=840, xtick={0,10,20,30,40,50,60},
+      ytick={250,400,520,650,800}, xlabel={زمان پس از نخستین آغاز (دقیقه)}, ylabel={فشار مطلق مولد (\mbox{kPa})}, restrict x to domain=0:60]
+    \addplot[s5] table[col sep=comma, x=t, y=p] {data/ch32-rule-no2.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=p] {data/ch32-rule-both2.csv};
+    \draw[sLimit] (axis cs:0,650)--(axis cs:60,650);
+    \node[anchor=south east, font=\footnotesize] at (axis cs:60,650) {حد فشار در کار عادی};
+    \node[anchor=west] at (axis cs:16,330) {چهار آغاز هم‌زمان};
+    \node[anchor=south] at (axis cs:46,805) {هر ۱۴ دقیقه یک آغاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

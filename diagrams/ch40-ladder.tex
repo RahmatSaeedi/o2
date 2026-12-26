@@ -1,0 +1,19 @@
+% Chapter 40: pressure from generator to chamber in the hardest minute that the installed program allows.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=0.5pt, cRule] (0,0)--(0,64mm);
+  \foreach \p in {300,400,500,600,700,800} {\draw[cRule] (-1mm,{(\p-250)*0.11mm})--(118mm,{(\p-250)*0.11mm}); \node[note, anchor=east] at (-2mm,{(\p-250)*0.11mm}) {$\p$};}
+  \node[note, rotate=90] at (-13mm,32mm) {فشار مطلق (کیلوپاسکال)};
+  \draw[sLimit] (0,29.7mm)--(118mm,29.7mm);
+  \draw[line width=1.4pt, c1] (112mm,48.84mm)--(98mm,48.84mm)--(70mm,33.22mm)--(56mm,31.57mm)--(28mm,31.57mm)--(28mm,5.94mm)--(6mm,5.94mm);
+  \node[anchor=south, font=\footnotesize] at (105mm,49.2mm) {مولد: $694$};
+  \node[anchor=north west, font=\footnotesize, fill=white, inner sep=1pt] at (87mm,37.2mm) {افت خط اصلی: $142$};
+  \draw[cRule] (63mm,32.2mm)--(60mm,21.5mm); \node[anchor=north, font=\footnotesize, fill=white, inner sep=1pt] at (60mm,21.5mm) {افت انشعاب: $15$};
+  \node[anchor=south, font=\footnotesize, fill=white, inner sep=1pt] at (42mm,32.8mm) {پیش از شیر کاهنده: $537$};
+  \node[anchor=east, font=\footnotesize, fill=white, inner sep=1pt] at (26.5mm,19mm) {افت شیر کاهنده: $233$};
+  \node[anchor=south, font=\footnotesize] at (14mm,6.4mm) {محفظه: $304$};
+  \node[anchor=north, font=\footnotesize, fill=white, inner sep=1pt] at (42mm,28.9mm) {حاشیه: $17$};
+  \node[note, anchor=north east] at (118mm,28.9mm) {کمترین فشار لازم پیش از شیر: $520$};
+\end{tikzpicture}}
+\end{document}

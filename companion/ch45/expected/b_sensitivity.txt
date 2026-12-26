@@ -1,0 +1,65 @@
+A  one input at a time; low / high result
+      units_per_case                 311.8  422.4     4.0    5.0    20.0
+      21.3    47.3   57.4   679.6  884.8
+      elective_cases_per_room        308.4  425.7     4.0    5.0    19.9
+      21.3    47.2   57.6   679.5  884.8
+      workload_growth_rate           332.6  404.7     4.0    5.0    20.2
+      21.1    49.0   55.5   711.6  852.8
+      peak_day_factor                337.7  396.4     4.0    5.0    20.3
+      21.0    49.5   54.9   722.3  842.0
+      emergency_cases_per_day        358.7  383.8     4.0    5.0    20.5
+      20.8    51.6   53.8   754.4  820.7
+      load_steel_per_unit            367.1  367.1     4.0    4.0    20.6
+      20.7    52.1   52.7   741.8  828.8
+      final_rinse_per_unit           367.1  367.1     4.0    4.0    19.1
+      22.5    50.0   55.1   760.6  761.0
+      dialysis_stations              367.1  367.1     4.0    4.0    16.2
+      23.9    47.2   56.4   753.4  761.6
+      dialysis_shifts_design         367.1  367.1     4.0    4.0    17.2
+      20.6    46.7   52.2   759.0  762.1
+      load_fill_fraction             367.1  367.1     5.0    4.0    20.7
+      20.6    54.5   50.8   873.6  709.0
+      washer_soft_water_per_unit     367.1  367.1     4.0    4.0    20.6
+      20.6    50.0   56.4   762.1  762.1
+      vacuum_pump_fresh_water        367.1  367.1     4.0    4.0    20.6
+      20.6    48.4   57.8   762.1  762.1
+      raw_silica                     367.1  367.1     4.0    4.0    20.6
+      20.6    48.4   61.0   766.2  762.8
+      raw_water_temperature_winter   367.1  367.1     4.0    4.0    20.6
+      20.6    54.6   52.2   764.0  759.5
+      hardness_factor                367.1  367.1     4.0    4.0    20.6
+      20.6    51.7   52.8   760.7  763.5
+   columns: units, duty sterilizers, permeate, raw water, kWh
+   base 367.07 4.00 20.63 52.24 762.09
+B  units of the design day: elasticity, relative u, share of variance
+   elective_cases_per_room      0.639  0.1021  0.390
+   emergency_cases_per_day      0.114  0.1247  0.019
+   units_per_case               0.753  0.0816  0.347
+   workload_growth_rate         0.196  0.2041  0.147
+   peak_day_factor              1.000  0.0327  0.098
+   relative standard uncertainty 0.1045
+C  low, expected, high: 215.2, 367.1, 610.7
+   independent  p5 p50 p90 p95 310 368 421 437  mean 369.9  sd 38.8
+      share above 372: 0.462, above 464: 0.0109, near high: 0.00000
+   together     p5 p50 p90 p95 257 369 490 524  mean 376.6  sd 79.9
+      share above 372: 0.486, above 464: 0.1537, near high: 0.00545
+D  elasticity of the raw water: units 0.58, dialysis water 0.29, recovery
+      -0.59
+   hardness 0.03, water per cycle 0.27
+E  worst minute: 141.43 + 54.62 + 6.56 = 202.62 kg/h
+   DN20: 24.8 m/s at 148, 34.0 m/s at worst minute
+   DN25: 16.2 m/s at 148, 22.1 m/s at worst minute
+      half-minute peak for start intervals 10 min: 203, 14 min: 203, 14.5 min:
+      148, 15 min: 148
+F  interval 10: project day quarter 61.1 minute 148.0 end 23.92 queue 37
+   400 days: quarter 61.1 69.5 76.8 84.1  minute 148.0 202.6 202.6
+      shortage 2.13 3.04 3.09  end 23.92 23.92  above 66.7: 0.838
+F  interval 14: project day quarter 61.1 minute 148.0 end 23.92 queue 37
+   400 days: quarter 61.1 61.1 61.1 61.1  minute 148.0 148.0 148.0
+      shortage 2.13 2.13 2.13  end 23.92 23.92  above 66.7: 0.000
+F  interval 15: project day quarter 51.7 minute 148.0 end 23.92 queue 51
+   400 days: quarter 51.7 51.7 51.7 51.7  minute 148.0 148.0 148.0
+      shortage 1.22 1.22 1.22  end 23.92 23.92  above 66.7: 0.000
+G  3 machines: last load out 26.02 h, longest queue 95 units
+G  4 machines: last load out 23.92 h, longest queue 37 units
+G  5 machines: last load out 23.92 h, longest queue 7 units

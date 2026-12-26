@@ -1,0 +1,30 @@
+PRESSURE BEFORE THE REDUCING VALVE, kPa absolute (steam density follows the 
+      pressure)
+  guide limit: 10 % of the gauge pressure 709.25: 729.08 kPa
+  no flow                             0.00 kg/h  gen 800.0  P5  800.0  fall   
+      0.0 =  0.0 % of gauge
+  design minute, generator at 800   147.99 kg/h  gen 800.0  P5  730.0  fall  
+      70.0 =  9.9 % of gauge
+  design minute, two generators     147.99 kg/h  gen 708.0  P5  627.8  fall 
+      172.2 = 24.3 % of gauge
+  design minute, three generators   147.99 kg/h  gen 757.6  P5  683.3  fall 
+      116.7 = 16.5 % of gauge
+  design minute, working limit      147.99 kg/h  gen 650.0  P5  561.5  fall 
+      238.5 = 33.6 % of gauge
+  two admissions, generator at 800  286.14 kg/h  gen 800.0  P5  534.5  fall 
+      265.5 = 37.4 % of gauge
+  two admissions, working limit     286.14 kg/h  gen 650.0  P5  261.0  fall 
+      539.0 = 76.0 % of gauge
+  (P0^2 - Plim^2)/(2 P0) = 67.78 kPa; main flow at the limit, generator at 
+      800: 149.0 kg/h
+  with density held constant: 733.0 and 578.5
+  end of the main, two admissions, generator at 800: 550.0; design minute 
+      741.4
+  end of the main, design minute, two generators: 641.1
+  main 27.9 instead of 22.5 mm: friction term 19.2; design minute with three 
+      generators 725 kPa
+  velocity at the start of the main 24.8 and 48.0 m/s
+  supply 400 abs = 309.25 gauge; 400 gauge = 490.75 abs; 800 abs = 709.25 
+      gauge
+  example 3: friction allowed in the main 57.2 of 210.9: diameter x 1.298; 
+      speed 25 m/s needs x 1.386

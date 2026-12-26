@@ -1,0 +1,23 @@
+% Chapter 37, figure zones.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  hot/.style={draw=c2, line width=1.4pt, dash pattern=on 5pt off 2pt, line join=round}}
+\newcommand{\Anchor}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1pt, fill=cInk!25] (-2mm,-3mm) rectangle (2mm,3mm);\draw[cInk] (-2mm,-3mm)--(2mm,3mm) (-2mm,3mm)--(2mm,-3mm);\end{scope}}
+\newcommand{\GuideH}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (-2.2mm,1.9mm)--(2.2mm,1.9mm) (-2.2mm,-1.9mm)--(2.2mm,-1.9mm);\end{scope}}
+\newcommand{\GuideV}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (1.9mm,-2.2mm)--(1.9mm,2.2mm) (-1.9mm,-2.2mm)--(-1.9mm,2.2mm);\end{scope}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=26mm, minimum height=17mm] (a) at (126mm,0) {فیلتر و پمپ کمکی\\[1pt] {\footnotesize پلاستیک}};
+  \node[blkB, minimum width=26mm, minimum height=17mm] (b) at (84mm,0) {پمپ پرفشار و\\لوله آن\\[1pt] {\footnotesize {\babelsublr{316L}}}};
+  \node[blkA, minimum width=30mm, minimum height=17mm] (c) at (36mm,0) {لوله‌های فشار\\و المان‌ها\\[1pt] {\footnotesize رزین و الیاف شیشه}};
+  \node[blkB, minimum width=26mm, minimum height=12mm] (d) at (36mm,-28mm) {شیر شورابه\\{\footnotesize {\babelsublr{316L}}}};
+  \node[blkC, minimum width=26mm, minimum height=12mm] (e) at (36mm,26mm) {تراوه\\{\footnotesize پلاستیک یا {\babelsublr{316L}}}};
+  \draw[flow] (142mm,0)--(a); \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (c)--(e);
+  \draw[c5, line width=2pt] (105mm,-6mm)--(105mm,6mm); \draw[c5, line width=2pt] (60mm,-6mm)--(60mm,6mm); \draw[c5, line width=2pt] (30mm,-14mm)--(42mm,-14mm);\draw[c5, line width=2pt] (30mm,14mm)--(42mm,14mm);
+  \node[lab, anchor=north] at (126mm,-10mm) {طراحی {\babelsublr{$0.6$}}\\آزمون {\babelsublr{$0.9\ \mathrm{MPa}$}}};
+  \node[lab, anchor=north] at (84mm,-10mm) {طراحی {\babelsublr{$1.9$}}\\آزمون {\babelsublr{$2.85\ \mathrm{MPa}$}}};
+  \node[lab, anchor=east] at (17mm,0) {طراحی {\babelsublr{$2.07$}}\\آزمون سازنده {\babelsublr{$2.28\ \mathrm{MPa}$}}};
+  \draw[c5, line width=2pt] (84mm,-33mm)--(84mm,-27mm); \node[lab, anchor=west] at (86mm,-30mm) {مرز آزمون: اتصال جدا یا مسدود می‌شود};
+\end{tikzpicture}}
+
+\end{document}

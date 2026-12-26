@@ -1,0 +1,8 @@
+dead share, 0.02 per year, test each year: 0.00993
+  half of rate x interval 0.0100; simulated 0.01004
+test every 5 years: 0.0484 (approx 0.050); each month 0.00083
+separate: 0.1 x 0.0099 = 9.93e-04 per year, once in 1007 years
+shared sensor adds 0.05 per year: total 0.0510, once in 20 years
+  ratio 51
+two thermometers, 2u 0.47 and 0.50: 2u of the difference 0.69 C
+difference limit 1.0 C is 2.9 standard uncertainties

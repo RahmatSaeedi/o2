@@ -1,0 +1,14 @@
+pump flow 1.2 + 0.5143 + 0.1857 = 1.9000 m3/h (design 1.9)
+Herat winter: rise 0.9837 MPa, density 999.8, head 100.3 m
+  hydraulic 0.5192 kW, electric at eta 0.5: 1.0384 kW, 0.8653 kWh/m3
+Herat summer: rise 0.5406 MPa, density 996.9, head 55.3 m
+  hydraulic 0.2853 kW, electric at eta 0.5: 0.5706 kW, 0.4755 kWh/m3
+Kabul winter: rise 1.0658 MPa, density 999.9, head 108.7 m
+  hydraulic 0.5921 kW, electric at eta 0.5: 1.1842 kW, 0.9869 kWh/m3
+design file: 1.0383 kW, 0.86529 kWh/m3; Kabul 1.1843, 0.98688
+read pump, speed 0.9468: efficiency 0.523, shaft 0.9919 kW
+  motor 0.88 and drive 0.95 (assumed): total 0.438, electric 1.187 kW, 0.989
+    kWh/m3
+head at full speed, 17 stages 101.3 m, 19 stages 113.1 m; at 2.0: 100.3,
+    112.0
+Kabul speed 0.987; margin of head at full speed 0.030

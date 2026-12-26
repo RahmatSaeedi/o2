@@ -1,0 +1,39 @@
+% Chapter 34: section along the axis
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % jacket steam
+  \fill[c2!14] (5mm,29mm) rectangle (85mm,33mm); \fill[c2!14] (5mm,-33mm) rectangle (85mm,-29mm);
+  % chamber wall, jacket wall
+  \fill[cInkB] (0,27.4mm) rectangle (90mm,29mm); \fill[cInkB] (0,-29mm) rectangle (90mm,-27.4mm);
+  \fill[cInkB!70] (5mm,33mm) rectangle (85mm,33.8mm); \fill[cInkB!70] (5mm,-33.8mm) rectangle (85mm,-33mm);
+  % end rings
+  \foreach \x in {0,85}{\fill[c1!55] (\x mm,29mm) rectangle (\x mm+5mm,38mm); \fill[c1!55] (\x mm,-38mm) rectangle (\x mm+5mm,-29mm);}
+  % doors
+  \fill[c4!45] (-5.2mm,-33mm) rectangle (-1.2mm,33mm); \fill[c4!45] (91.2mm,-33mm) rectangle (95.2mm,33mm);
+  % gaskets
+  \foreach \y in {33.2,-33.2}{\fill[c5] (-0.1mm,\y mm-1.3mm) circle (1.2mm); \fill[c5] (90.1mm,\y mm-1.3mm) circle (1.2mm);}
+  % bars
+  \foreach \y in {35,-35}{\fill[c3] (-9mm,\y mm-1.6mm) rectangle (-5.2mm,\y mm+1.6mm); \fill[c3] (95.2mm,\y mm-1.6mm) rectangle (99mm,\y mm+1.6mm);}
+  \foreach \y in {33.4,-33.4}{\fill[c3] (-9mm,\y mm-3mm) rectangle (-5.2mm,\y mm+3mm); \fill[c3] (95.2mm,\y mm-3mm) rectangle (99mm,\y mm+3mm);}
+  % load
+  \draw[cMuted, fill=cFill] (8mm,-19mm) rectangle (82mm,19mm); \node at (45mm,0) {محموله};
+  % drain, steam inlet
+  \fill[white] (28mm,-34.2mm) rectangle (34mm,-27mm); \draw[cInkB, line width=1pt] (28mm,-27.4mm)--(28mm,-44mm) (34mm,-27.4mm)--(34mm,-44mm);
+  \draw[flow] (31mm,-30mm)--(31mm,-47mm);
+  \draw[cInkB, line width=1pt] (60mm,33mm)--(60mm,42mm) (64mm,33mm)--(64mm,42mm); \draw[flow] (62mm,48mm)--(62mm,34mm);
+  \fill[white] (42.5mm,27mm) rectangle (46.5mm,34.4mm); \draw[cInkB, line width=1pt] (42.5mm,27.4mm)--(42.5mm,42mm) (46.5mm,27.4mm)--(46.5mm,42mm);
+  \draw[flow] (44.5mm,48mm)--(44.5mm,24mm); \node[anchor=south] at (44.5mm,48mm) {نازل بخار محفظه};
+  % supports
+  \fill[cInkB!40] (12mm,-46mm) rectangle (16mm,-33.8mm); \fill[cInkB!40] (74mm,-46mm) rectangle (78mm,-33.8mm);
+  % labels
+  \node[anchor=west] at (65mm,45mm) {نازل بخار ژاکت};
+  \draw[cInkB, line width=.4pt] (22mm,31mm)--(22mm,43mm) node[above] {ژاکت بخار};
+  \draw[cInkB, line width=.4pt] (12mm,28.2mm)--(12mm,24.5mm) node[below, anchor=north west, xshift=-3mm] {دیواره محفظه};
+  \draw[cInkB, line width=.4pt] (2.5mm,38mm)--(-4mm,45mm) node[above] {حلقه انتهایی};
+  \draw[cInkB, line width=.4pt] (-3.2mm,8mm)--(-12mm,8mm) node[left] {در};
+  \draw[cInkB, line width=.4pt] (-9mm,-33.4mm)--(-14mm,-33.4mm) node[left] {زبانه قفل};
+  \draw[cInkB, line width=.4pt] (91mm,31.9mm)--(104mm,22mm) node[right] {واشر آب‌بندی};
+  \node[anchor=west] at (35mm,-43mm) {نازل تخلیه}; \node[anchor=west] at (79mm,-43mm) {پایه};
+\end{tikzpicture}}
+\end{document}

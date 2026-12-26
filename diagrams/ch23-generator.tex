@@ -1,0 +1,18 @@
+% Chapter 23: streams of one generator
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}\clip[rounded corners=5mm] (0,0) rectangle (56mm,30mm); \fill[c1!14] (0,0) rectangle (56mm,17mm);\end{scope}
+  \draw[cInkB, line width=1pt, rounded corners=5mm] (0,0) rectangle (56mm,30mm);
+  \draw[c1, line width=0.8pt] (0,17mm)--(56mm,17mm);
+  \draw[c2, line width=1.6pt] (0,8mm)--(38mm,8mm) arc (90:-90:2mm)--(0,4mm);
+  \foreach \x/\y in {10/11,16/13,24/12,31/14,37/11}{\draw[c1] (\x mm,\y mm) circle (0.9mm);}
+  \node at (28mm,23.5mm) {بخار اشباع}; \node[font=\footnotesize] at (48mm,12mm) {آب جوشان};
+  \draw[flow] (28mm,30mm)--(28mm,43mm); \node[anchor=west, align=right] at (30mm,38mm) {بخار: $\dot m_s$، $h_s$};
+  \draw[flow] (78mm,10mm)--(57mm,10mm); \node[anchor=west, align=right] at (79mm,10mm) {آب تغذیه:\\$\dot m_f$، $h_f$، $c_f$};
+  \draw[flow] (44mm,0)--(44mm,-12mm); \node[anchor=west, align=right] at (46mm,-8mm) {زیرآب‌زنی: $\dot m_b$، $h_b$، $c_b$};
+  \draw[flow, draw=c2] (-20mm,6mm)--(-1mm,6mm); \node[anchor=east, align=right] at (-21mm,6mm) {گرمای برقی:\\[1mm]$\dot Q$};
+  \draw[boundary] (-8mm,-5mm) rectangle (66mm,34mm);
+  \node[note, anchor=south east] at (12mm,34.5mm) {مرز موازنه};
+\end{tikzpicture}}
+\end{document}

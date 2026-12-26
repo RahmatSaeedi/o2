@@ -1,0 +1,15 @@
+hole 52 mm: removed strip for inside pressure 76 mm2, spare 288 mm2
+for outside pressure 326 mm2, spare 38 mm2, missing 287 mm2 = 8 mm pad, 18.0
+    mm on each side
+hole in a cylinder: 3 hoop - axial = 2.5 hoop = 51.4 MPa (design), 50.4 MPa
+    (swing of one cycle)
+growth of the chamber 20 to 134 C: length 2.46 mm, diameter 1.73 mm
+largest lag: 0.2500 of the step at 1.386 time constants of the jacket: 28.5 K
+sections: chamber 24077, jacket 13195 mm2; share 0.3540
+E alpha dT 84.8 MPa; chamber +30.0, jacket -54.8 MPa
+conduction in the walls: film, Biot (8 mm), gap/step, gap, chamber stress
+      50 W/(m2 K)   0.03  0.251  28.6 K  30 MPa
+    1000 W/(m2 K)   0.53  0.276  31.4 K  33 MPa
+    5000 W/(m2 K)   2.67  0.326  37.1 K  39 MPa
+   20000 W/(m2 K)  10.67  0.364  41.5 K  44 MPa
+20 K instead: chamber 21.1, jacket 38.4 MPa

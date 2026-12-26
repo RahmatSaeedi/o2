@@ -1,0 +1,18 @@
+% Chapter 41: flow of the documents
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=26mm, minimum height=14mm}]
+  \node[blkA] (a) at (128mm,0) {نیازمندی‌های\\کاربر};
+  \node[blkA] (b) at (96mm,0)  {برنامه اصلی\\اعتبارسنجی};
+  \node[blkB] (c) at (64mm,0)  {پروتکل\\و معیار};
+  \node[blk]  (d) at (32mm,0)  {داده خام\\و گواهی‌ها};
+  \node[blkC] (e) at (0,0)     {گزارش\\و امضا};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \node[blkD, minimum width=154mm, minimum height=10mm] (m) at (64mm,24mm) {ماتریس ردیابی: از هر نیازمندی به آزمون، نتیجه و امضای آن};
+  \foreach \n in {a,b,c,d,e} \draw[cInkB, line width=0.5pt] (\n.north)--(\n.north |- m.south);
+  \node[blkWarn] (v) at (32mm,-25mm) {انحراف};
+  \node[blkWarn] (k) at (0,-25mm) {کنترل تغییر};
+  \draw[flowinfo] (d)--(v); \draw[flowinfo] (v)-|(c);
+  \draw[flowinfo] (e)--(k); \draw[flowinfo] (k.south)--++(0,-6mm)-|(a.south);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+t_sat          134.0001
+p_steam        286.8226
+air            17.3774
+share          0.0571
+shift          2.0001
+second_air     3.6551
+second_shift   2.0001
+rate           0.6309
+factor error: 1.0606, open door 96.2, gap at 150 kPa 1.76
+drying 10 kPa: T 45.8, condensed 2.436, can dry 1.943, limit 0.797
+drying 20 kPa: T 60.1, condensed 2.436, can dry 1.641, limit 0.674
+drying 30 kPa: T 69.1, condensed 2.436, can dry 1.448, limit 0.594
+drying 50 kPa: T 81.3, condensed 2.436, can dry 1.184, limit 0.486
+surplus 1.455 kg = 4.08 m; branch 0.402 kg/h, 3.62 h, 0.3567 kg/m

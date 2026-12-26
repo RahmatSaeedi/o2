@@ -1,0 +1,10 @@
+thickness (mm)                 needed   lower limit after the shop
+chamber 8, polished 0.2         7.381       7.50
+jacket 4                        2.611       3.70
+door from 30, 0.5 per face     28.975      28.70
+door from 35, 2.5 per face     28.975      29.70
+plate length pi (Di + t)              3009.65
+with root 2 and shrinkage 2.25        3009.90
+diameter if cut at pi Di               942.00
+jacket half shell                     1649.34
+offset 1.5 mm, wall 6.4: extra factor 0.703, axial stress 11.2 MPa

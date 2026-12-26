@@ -1,0 +1,22 @@
+pi of the feed 25 C 161.2 kPa
+t 10: fA 0.584 fB 0.432 A 19.14 B 0.0898 pi 153.1 kPa P(15 mg/L) 0.774
+    1.5 MPa: J_w 25.77  J_s 0.1790 g/(m2 h)  c_p 6.95 mg/L  R 99.65 %  0.361
+      L/h
+   0.75 MPa: J_w 11.42  J_s 0.1782 g/(m2 h)  c_p 15.61 mg/L  R 99.22 %  0.160
+      L/h
+t 25: fA 1.000 fB 1.000 A 32.74 B 0.2080 pi 161.2 kPa P(15 mg/L) 1.002
+    1.5 MPa: J_w 43.84  J_s 0.4140 g/(m2 h)  c_p 9.45 mg/L  R 99.53 %  0.614
+      L/h
+   0.75 MPa: J_w 19.28  J_s 0.4116 g/(m2 h)  c_p 21.35 mg/L  R 98.93 %  0.270
+      L/h
+t 35: fA 1.333 fB 1.673 A 43.66 B 0.3479 pi 166.6 kPa P(15 mg/L) 1.221
+    1.5 MPa: J_w 58.21  J_s 0.6917 g/(m2 h)  c_p 11.88 mg/L  R 99.41 %  0.815
+      L/h
+   0.75 MPa: J_w 25.47  J_s 0.6864 g/(m2 h)  c_p 26.95 mg/L  R 98.65 %  0.357
+      L/h
+halved pressure: J_w ratio 0.440, c_p ratio 2.260
+  J_w 43.84 -> 19.28; without osmosis c_p ratio 1.991
+10 C, J_w 43.84: pressure 2.44 MPa, c_p 4.09 mg/L
+viscosity 10, 25, 35 C: 1.3059 0.8900 0.7191 mPa s; ratios 0.682 1.238
+An et al.: water slope 3249 K = 27.0 kJ/mol, salt 4726 K = 39.3 kJ/mol
+FilmTec 5 to 30 C: 2.40 against 2.62; energies 22.0, 25.1 kJ/mol

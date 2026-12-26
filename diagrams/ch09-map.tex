@@ -1,0 +1,30 @@
+% Chapter 9, map: which question each lesson answers.
+\input{_preamble}
+\usetikzlibrary{shapes.symbols}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, water/.style={draw=c1, line width=1.2pt},
+  cond/.style={draw=c4, line width=1.2pt, dash pattern=on 5pt off 1.5pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10mm, inner sep=0pt, align=center},
+  lab/.style={font=\footnotesize, text=cInk, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1,#2)--(#1,#2+4mm) (#1-2mm,#2+4mm)--(#1+2mm,#2+4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm);
+  \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\In}[3]{\node[inst] at (#1,#2) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{blk/.append style={minimum width=30mm, minimum height=13mm}}
+  \node[blk]  (a) at (144mm,0) {جریان‌ها\\\T{PFD}};
+  \node[blk]  (b) at (108mm,0) {اجزا و اتصال‌ها\\\T{P\&ID}};
+  \node[blk]  (c) at (72mm,0)  {شناسه‌ها\\و فهرست‌ها};
+  \node[blkA] (d) at (36mm,0)  {نماها\\و مقیاس};
+  \node[blkA] (e) at (0,0)     {نقشه\\ایزومتریک};
+  \node[blkA] (f) at (0,-24mm) {طول برش};
+  \node[blkD] (g) at (36mm,-24mm) {سیم‌بندی\\و فرمان};
+  \node[blkD] (h) at (72mm,-24mm) {بازنگری};
+  \node[blkD] (i) at (108mm,-24mm){نقشه\\فروشنده};
+  \node[blkB] (j) at (144mm,-24mm){لوله را\\چند میلی‌متر ببریم؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+\end{tikzpicture}}
+\end{document}

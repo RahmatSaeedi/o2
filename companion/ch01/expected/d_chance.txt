@@ -1,0 +1,5 @@
+miss 0.001, 20 packs 0.9802; packs for 95 % 2994.2
+one sterilizer 0.98425; 4 of 4 0.9385; 4 of 5 0.99760
+5 of 5 0.9237; 5 of 6 0.99643
+series 0.99467; hours lost in 350 days of 16 h 29.9
+PV of the chamber 2871 bar L

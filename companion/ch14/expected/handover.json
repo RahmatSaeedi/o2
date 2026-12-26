@@ -1,0 +1,18 @@
+{
+  "element_water_permeability_25C": {
+    "value": 33.74,
+    "unit": "L/(m2 h MPa)",
+    "note": "A_w of the example 8-inch element from its standard test",
+    "tag": "computed",
+    "source": "companion/ch14/ch14_projection.py from the BW30-400 data sheet",
+    "retrieved": "2026-12-25"
+  },
+  "element_salt_permeability_25C": {
+    "value": 0.187,
+    "unit": "L/(m2 h)",
+    "note": "B_s of the example 8-inch element from its standard test",
+    "tag": "computed",
+    "source": "companion/ch14/ch14_projection.py from the BW30-400 data sheet",
+    "retrieved": "2026-12-25"
+  }
+}

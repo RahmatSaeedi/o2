@@ -1,0 +1,22 @@
+% Chapter 30: biofilm on the wall and organisms in the water
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (0,0) rectangle (112mm,30mm);
+  \fill[cInkB!55] (0,30mm) rectangle (112mm,33mm);
+  \fill[cInkB!55] (0,-3mm) rectangle (112mm,0);
+  \fill[c3!55] plot[smooth] coordinates {(8mm,0) (12mm,2.6mm) (18mm,3.4mm) (24mm,2.2mm) (31mm,4.6mm) (38mm,2.4mm) (45mm,3.2mm) (52mm,0)} -- cycle;
+  \fill[c3!55] plot[smooth] coordinates {(62mm,30mm) (67mm,27mm) (74mm,25.8mm) (82mm,27.6mm) (90mm,26.4mm) (98mm,27.8mm) (103mm,30mm)} -- cycle;
+  \foreach \x/\y in {13/1.3,18/2,23/1.2,30/2.6,33/1.5,38/1.2,45/1.7,68/28.5,74/27.6,79/28.4,85/28.2,90/27.8,96/28.6} \fill[c3!60!black] (\x mm,\y mm) circle (0.45mm);
+  \foreach \x/\y in {20/22.5,52/22,86/13,101/19,8/12} \fill[c3!60!black] (\x mm,\y mm) circle (0.55mm);
+  \fill[c3!55] (61mm,9mm) ellipse (3.4mm and 2mm);
+  \foreach \x/\y in {59.6/9.2,61/8.4,62.4/9.5,61.2/9.9} \fill[c3!60!black] (\x mm,\y mm) circle (0.45mm);
+  \draw[flow, draw=cInkB, densely dashed] (39mm,4mm) .. controls (46mm,8mm) .. (57mm,9mm);
+  \foreach \y/\l in {8/10,12/13,16/14,20/12} \draw[flow, draw=c1] (22mm,\y mm) -- ++(\l mm,0);
+  \node[anchor=west] at (66mm,8mm) {تکه جداشده};
+  \node[anchor=west] at (54mm,21mm) {باکتری شناور};
+  \node[anchor=north] at (30mm,-4mm) {زیست‌لایه روی دیواره};
+  \node[anchor=south] at (82mm,34mm) {زیست‌لایه روی دیواره};
+  \node[anchor=north, text=cInkB] at (84mm,-4mm) {نمونه آب: فقط باکتری‌های شناور و تکه‌های جداشده};
+\end{tikzpicture}}
+\end{document}

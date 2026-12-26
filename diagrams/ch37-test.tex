@@ -1,0 +1,29 @@
+% Chapter 37, figure test.
+\input{_preamble}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}, pipeline/.style={draw=c1, line width=2.4pt, line cap=round, line join=round},
+  hot/.style={draw=c2, line width=1.4pt, dash pattern=on 5pt off 2pt, line join=round}}
+\newcommand{\Anchor}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1pt, fill=cInk!25] (-2mm,-3mm) rectangle (2mm,3mm);\draw[cInk] (-2mm,-3mm)--(2mm,3mm) (-2mm,3mm)--(2mm,-3mm);\end{scope}}
+\newcommand{\GuideH}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (-2.2mm,1.9mm)--(2.2mm,1.9mm) (-2.2mm,-1.9mm)--(2.2mm,-1.9mm);\end{scope}}
+\newcommand{\GuideV}[1]{\begin{scope}[shift={(#1)}]\draw[cInk, line width=1.1pt] (1.9mm,-2.2mm)--(1.9mm,2.2mm) (-1.9mm,-2.2mm)--(-1.9mm,2.2mm);\end{scope}}
+\begin{document}
+\newcommand{\Vv}[3]{\draw[cInk, line width=0.7pt, fill=#3] (#1-3.2mm,#2-2.2mm)--(#1+3.2mm,#2+2.2mm)--(#1+3.2mm,#2-2.2mm)--(#1-3.2mm,#2+2.2mm)--cycle;}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % generators at the left, riser up, then the line falls with the steam towards the valves at the right
+  \draw[c1!30, line width=7pt, line join=round] (12mm,0)--(20mm,0)--(20mm,28mm)--(112mm,17mm);
+  \draw[cInk, line width=1.3pt, line join=round] (-14mm,0)--(20mm,0)--(20mm,28mm)--(138mm,13.9mm);
+  \draw[c5, line width=2.4pt] (12mm,-6mm)--(12mm,6mm) (112mm,11mm)--(112mm,23mm);
+  \Vv{-3mm}{0mm}{white}\Vv{126mm}{15.3mm}{white}
+  \node[lab, anchor=north] at (-3mm,-4mm) {شیر مولد};
+  \node[lab, anchor=north] at (132mm,10mm) {شیرهای کاهنده فشار\\بیرون از آزمون};
+  \node[lab, anchor=north] at (16mm,-7mm) {صفحه مسدودکننده}; \node[lab, anchor=south] at (114mm,24mm) {صفحه مسدودکننده};
+  \draw[cInk, line width=1pt] (20mm,28mm)--(20mm,42mm); \draw[cInk, line width=0.7pt, fill=white] (17.8mm,33mm)--(22.2mm,39mm)--(17.8mm,39mm)--(22.2mm,33mm)--cycle;
+  \node[lab, anchor=south] at (20mm,43mm) {هواگیری در بالاترین نقطه};
+  \draw[cInk, line width=1pt] (52mm,24.2mm)--(52mm,36mm); \node[circle, draw=cInk, fill=white, minimum size=8mm, inner sep=0pt] at (52mm,38mm) {\babelsublr{\scriptsize PI}};
+  \node[lab, anchor=south] at (56mm,43mm) {فشارسنج و دماسنج};
+  \draw[cInk, line width=1pt] (84mm,20.4mm)--(84mm,34mm); \node[lab, anchor=south, draw=c5, fill=c5!7, rounded corners=1.5pt] at (84mm,34mm) {شیر اطمینان};
+  \draw[cInk, line width=1pt] (104mm,18mm)--(104mm,-3mm)--(96mm,-3mm); \draw[cInk, line width=0.7pt, fill=white] (101.8mm,4mm)--(106.2mm,10mm)--(101.8mm,10mm)--(106.2mm,4mm)--cycle;
+  \node[blkA, minimum width=30mm, minimum height=9mm, anchor=east] at (96mm,-3mm) {پر کردن و پمپ دستی آب};
+  \draw[flow] (36mm,18mm)--(62mm,15mm); \node[note, anchor=north] at (48mm,14mm) {شیب ۱ به ۱۰۰ در جهت بخار (بزرگ‌نمایی شده)};
+\end{tikzpicture}}
+
+\end{document}

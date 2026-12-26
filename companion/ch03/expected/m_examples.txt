@@ -1,0 +1,4 @@
+feed for 8.0 m3 at 0.70: 11.43; with 10.40: permeate 7.28, short 0.72
+concentrate 3.43 m3 at 326.3 g/m3
+mixing: 36.4 C; return doubled 52.9 C
+covered hot tank: 0.464 kW

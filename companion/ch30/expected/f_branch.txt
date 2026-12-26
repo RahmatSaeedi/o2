@@ -1,0 +1,37 @@
+rig: conductance 4.846e-03 W m/K, side 1.587 W/(m K), 1/m 55.3 mm, cap 0.0200 
+      W/K
+6d u 0.19 stirred 2.3 still  185 mm mL 3.35 measured 21.7  fin 25.0  cap 24.3
+        166 min 22.9
+6d u 0.28 stirred 3.2 still  140 mm mL 2.53 measured 24.8  fin 30.0  cap 28.3
+        166 min 26.7
+6d u 0.56 stirred 4.2 still   90 mm mL 1.63 measured 34.4  fin 42.5  cap 38.8
+        166 min 37.7
+6d u 0.85 stirred 5.0 still   50 mm mL 0.90 measured 53.1  fin 60.6  cap 55.1
+        166 min 55.0
+6d u 1.03 stirred 5.1 still   45 mm mL 0.81 measured 69.6  fin 63.2  cap 57.6
+        166 min 57.6
+6d u 1.22 stirred 5.5 still   25 mm mL 0.45 measured 76.3  fin 72.6  cap 68.1
+        166 min 68.1
+6d u 1.50 stirred 5.8 still   10 mm mL 0.18 measured 76.0  fin 77.1  cap 74.9
+        166 min 74.9
+4d u 0.19 stirred 2.2 still   90 mm mL 1.63 measured 28.9  fin 42.5  cap 38.8
+        166 min 37.7
+4d u 0.28 stirred 3.4 still   30 mm mL 0.54 measured 57.3  fin 70.5  cap 65.5
+        166 min 65.5
+4d u 0.56 stirred 3.8 still   10 mm mL 0.18 measured 74.2  fin 77.1  cap 74.9
+        166 min 74.9
+4d u 0.85 stirred 3.8 still   10 mm mL 0.18 measured 72.6  fin 77.1  cap 74.9
+        166 min 74.9
+4d u 1.03 stirred 3.8 still   10 mm mL 0.18 measured 72.0  fin 77.1  cap 74.9
+        166 min 74.9
+4d u 1.22 stirred 3.8 still   10 mm mL 0.18 measured 70.8  fin 77.1  cap 74.9
+        166 min 74.9
+4d u 1.50 stirred 3.9 still    5 mm mL 0.09 measured 74.2  fin 77.8  cap 76.6
+        166 min 76.6
+our tube 34.8: 1/m 55 mm
+still length 0 d: end 80.0 C, time 10 min
+still length 1 d: end 64.1 C, time 388 min
+still length 2 d: end 45.8 C, time 26373 min
+still length 3 d: end 34.3 C, time 370203 min
+still length 4 d: end 28.2 C, time 1505218 min
+loop 78, end 74.21: 2.4 times longer; end 34.35: 23174 times

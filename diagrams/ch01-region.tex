@@ -1,0 +1,24 @@
+% Chapter 1: units and treatments share the permeate
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=125, ymin=0, ymax=600, xlabel={تعداد درمان دیالیز در روز، \mbox{$X_d$}},
+    ylabel={واحد استریل‌سازی در روز، \mbox{$X$}}, xtick={0,24,48,72,96,120}, ytick={0,100,200,300,400,500,600}, clip=false]
+    \addplot[draw=none, fill=c1!10] coordinates {(0,0) (0,371.6) (78.4,371.6) (109.6,0)} \closedcycle;
+    \addplot[s1] coordinates {(65.9,520.2) (109.6,0)};
+    \addplot[s2] coordinates {(0,371.6) (125,371.6)};
+    \addplot[sLimit] coordinates {(0,464.5) (125,464.5)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(72,367.1)};
+    \addplot[only marks, mark=o, mark size=2.4pt, color=cInk, line width=.8pt] coordinates {(72,434.1) (84,434.1)};
+    \node[font=\footnotesize, text=cInk, anchor=north east] at (axis cs:71,360) {روز طراحی};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:98,524) {نیاز آینده با ۲۸ ایستگاه};
+    \draw[draw=cInkB, line width=.4pt] (axis cs:94,524)--(axis cs:85,443);
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:14,374) {۴ دستگاه};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:14,467) {۵ دستگاه};
+    \node[font=\footnotesize, text=cInk, anchor=west] at (axis cs:98,150) {خط حد تراوه};
+    \node[font=\footnotesize, text=cInk, anchor=south] at (axis cs:44,524) {نیاز آینده با ۲۴ ایستگاه};
+    \draw[draw=cInkB, line width=.4pt] (axis cs:52,524)--(axis cs:70.8,440);
+    \node[font=\footnotesize, text=cInk] at (axis cs:36,170) {شدنی با طرح کنونی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

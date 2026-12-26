@@ -1,0 +1,9 @@
+door needed at S = 100: 31.00
+L1                             63.0
+window from                    30.0
+collar                         92.0
+end ring                       203.2
+overall                        1534.0
+door mass                      221.1
+left to machine from plate 35  2.7
+total mass change              30.9

@@ -1,0 +1,33 @@
+1 eq/L = 50.04 g CaCO3/L; smallest salt 1.168 g NaCl per g CaCO3
+project: 120/50 = 2.40 g/g = 2.06 times; used share 49 %
+Herat: water 24.34 + 22.82 = 47.16 m3/d; hardness 268.4; load 12.66 kg/d
+  resin for one regeneration a day 253 L; volume of one run 55.9 m3
+  regenerations 0.844 1/d, every 28.4 h; salt 30.4 kg/d; waste 1.77 m3/d
+  chloride in the waste 10.4 g/L from the salt alone
+Kabul: water 29.25 + 22.25 = 51.50 m3/d; hardness 480.1; load 24.72 kg/d
+  resin for one regeneration a day 494 L; volume of one run 31.2 m3
+  regenerations 1.648 1/d, every 14.6 h; salt 59.3 kg/d; waste 3.46 m3/d
+  chloride in the waste 10.4 g/L from the salt alone
+salt dose g/L, capacity g/L (UFC table), regenerations/d, salt kg/d, g/g,
+      waste m3/d
+    80   43.45   0.97   23.3  1.84  2.04
+   120   55.13   0.77   27.5  2.18  1.61
+   160   61.62   0.68   32.9  2.60  1.44
+   240   73.29   0.58   41.4  3.27  1.21
+vessel 0.60 m: area 0.2827 m2, bed 1.06 m, velocity 18.7 m/h, 17.6 BV/h,
+      height with 75 % free 1.86 m
+  drop at 10 C 21 kPa = 20 kPa/m
+  only the RO train: 5.7 BV/h, 6.1 m/h
+one regeneration: 36 kg salt, 336 L brine = 1.12 BV, slow rinse 600 L, final
+      rinse 1164 L = 3.88 BV
+  minutes: brine 22, slow 40, final 13, settle 5, backwash 2
+  backwash 225 L more: 7.75 BV
+  together 83 min = 1.4 h
+hardness 282 with the meter still at 268: last 5 % of the run hard, mean 18
+      mg/L
+hardness 295 with the meter still at 268: last 9 % of the run hard, mean 31
+      mg/L
+hardness 309 with the meter still at 268: last 13 % of the run hard, mean 45
+      mg/L
+hardness 322 with the meter still at 268: last 17 % of the run hard, mean 58
+      mg/L

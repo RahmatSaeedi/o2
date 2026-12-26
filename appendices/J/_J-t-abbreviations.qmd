@@ -1,0 +1,131 @@
+<!-- Written by companion/appJ/appJ_glossary.py; do not edit. -->
+
+| کوته‌نوشت | انگلیسی | فارسی | فصل |
+|----------:|----------------------------------:|:------------------------------|:------:|
+| [A0]{.ltr} | [A0 value]{.ltr} | مقدار [A0]{.ltr} | ۳۱ |
+| [AAMI]{.ltr} | [Association for the Advancement of Medical Instrumentation]{.ltr} | انجمن آمریکایی ابزار پزشکی | [H]{.ltr} |
+| [ABS]{.ltr} | [American Bureau of Shipping]{.ltr} | مؤسسه رده‌بندی کشتی آمریکا؛ راهنمای خستگی جوش | ۷ |
+| [AFNOR]{.ltr} | [Association française de normalisation]{.ltr} | نهاد استاندارد فرانسه | [H]{.ltr} |
+| [ANSI]{.ltr} | [American National Standards Institute]{.ltr} | نهاد ملی استاندارد آمریکا | [H]{.ltr} |
+| [ASCE]{.ltr} | [American Society of Civil Engineers]{.ltr} | انجمن مهندسان عمران آمریکا | ۳۹ |
+| [ASME]{.ltr} | [American Society of Mechanical Engineers]{.ltr} | انجمن مهندسان مکانیک آمریکا | ۳۴ |
+| [ASTM]{.ltr} | [ASTM International]{.ltr} | ناشر استاندارد مواد و آزمون در آمریکا | [H]{.ltr} |
+| [BEP]{.ltr} | [best efficiency point]{.ltr} | نقطه بیشترین بازده | ۶ |
+| [Bi]{.ltr} | [Biot number]{.ltr} | عدد بیو | ۵ |
+| [BOM]{.ltr} | [bill of materials]{.ltr} | فهرست قطعات و مواد | ۳۵ |
+| [BPVC]{.ltr} | [Boiler and Pressure Vessel Code]{.ltr} | آیین‌نامه دیگ و مخزن تحت فشار انجمن مهندسان مکانیک آمریکا | ۳۴ |
+| [BSI]{.ltr} | [British Standards Institution]{.ltr} | نهاد استاندارد بریتانیا | [H]{.ltr} |
+| [BV]{.ltr} | [bed volume]{.ltr} | حجم بستر | ۲۷ |
+| [CDC]{.ltr} | [Centers for Disease Control and Prevention]{.ltr} | مرکز پیشگیری و کنترل بیماری آمریکا | [H]{.ltr} |
+| [CFR]{.ltr} | [Code of Federal Regulations]{.ltr} | مجموعه مقررات فدرال آمریکا | [H]{.ltr} |
+| [CFU]{.ltr} | [colony-forming unit]{.ltr} | واحد تشکیل کلنی | ۳۱ |
+| [CIP]{.ltr} | [clean-in-place]{.ltr} | شست‌وشوی شیمیایی درجا | ۲۹ |
+| [CMS]{.ltr} | [Centers for Medicare and Medicaid Services]{.ltr} | مرکز خدمات بیمه درمانی دولتی آمریکا | [H]{.ltr} |
+| [CO2]{.ltr} | [carbon dioxide]{.ltr} | دی‌اکسید کربن | ۱۲ |
+| [Cr_eq]{.ltr} | [chromium equivalent]{.ltr} | کروم معادل | ۳۶ |
+| [CSSD]{.ltr} | [sterile-service department]{.ltr} | بخش استریل مرکزی ([central sterile services department]{.ltr}) | ۱ |
+| [DIN]{.ltr} | [Deutsches Institut für Normung]{.ltr} | نهاد استاندارد آلمان | [H]{.ltr} |
+| [DN]{.ltr} | [nominal size]{.ltr} | اندازه نامی | ۲۵ |
+| [EBCT]{.ltr} | [empty-bed contact time]{.ltr} | زمان تماس بستر خالی | ۲۷ |
+| [EEMUA]{.ltr} | [Engineering Equipment and Materials Users Association]{.ltr} | انجمن کاربران تجهیزات مهندسی | [H]{.ltr} |
+| [EL]{.ltr} | [elevation]{.ltr} | تراز ارتفاعی | ۹ |
+| [EN]{.ltr} | [European standard]{.ltr} | استاندارد اروپایی | [H]{.ltr} |
+| [EPA]{.ltr} | [Environmental Protection Agency]{.ltr} | اداره حفاظت محیط زیست آمریکا | ۱۲ |
+| [EPDM]{.ltr} | [ethylene propylene diene monomer]{.ltr} | لاستیک اتیلن‌پروپیلن | ۷ |
+| [EU]{.ltr} | [endotoxin unit]{.ltr} | واحد اندوتوکسین | ۱۶ |
+| [F0]{.ltr} | [F0 value]{.ltr} | زمان معادل | ۱۰ |
+| [FAT]{.ltr} | [factory acceptance test]{.ltr} | آزمون پذیرش کارخانه | ۳۸ |
+| [FEM]{.ltr} | [finite element method]{.ltr} | روش اجزای محدود | ۷ |
+| [FKM]{.ltr} | [fluorocarbon elastomer]{.ltr} | لاستیک فلوئوردار | ۷ |
+| [FMEA]{.ltr} | [failure mode and effects analysis]{.ltr} | تحلیل حالت‌های خرابی و اثرها | ۳۳ |
+| [FN]{.ltr} | [ferrite number]{.ltr} | عدد فریت | ۳۶ |
+| [Fo]{.ltr} | [Fourier number]{.ltr} | عدد فوریه | ۵ |
+| [GA]{.ltr} | [general arrangement drawing]{.ltr} | نقشه چیدمان کلی | ۹ |
+| [HAZ]{.ltr} | [heat-affected zone]{.ltr} | ناحیه متأثر از گرما | ۷ |
+| [HSE]{.ltr} | [Health and Safety Executive]{.ltr} | اداره ایمنی کار بریتانیا | [H]{.ltr} |
+| [HTM]{.ltr} | [Health Technical Memorandum]{.ltr} | راهنمای فنی مراکز درمانی بریتانیا | [H]{.ltr} |
+| [I/O list]{.ltr} | [input/output list]{.ltr} | فهرست ورودی و خروجی | ۳۲ |
+| [IAPWS]{.ltr} | [International Association for the Properties of Water and Steam]{.ltr} | انجمن جهانی خواص آب و بخار | ۴ |
+| [IEC]{.ltr} | [International Electrotechnical Commission]{.ltr} | کمیسیون جهانی الکتروتکنیک | [H]{.ltr} |
+| [IF97]{.ltr} | [IAPWS Industrial Formulation 1997]{.ltr} | معادله‌های خواص آب و بخار این کتاب | ۴ |
+| [INSO]{.ltr} | [Iranian National Standards Organization]{.ltr} | سازمان ملی استاندارد ایران | [H]{.ltr} |
+| [IQ]{.ltr} | [installation qualification]{.ltr} | صلاحیت‌سنجی نصب | ۴۱ |
+| [ISA]{.ltr} | [International Society of Automation]{.ltr} | انجمن جهانی اتوماسیون | ۹ |
+| [ISIRI]{.ltr} | [Institute of Standards and Industrial Research of Iran]{.ltr} | نام پیشین سازمان ملی استاندارد ایران | [H]{.ltr} |
+| [ISO]{.ltr} | [International Organization for Standardization]{.ltr} | سازمان جهانی استاندارد | [H]{.ltr} |
+| [ITP]{.ltr} | [inspection and test plan]{.ltr} | برنامه بازرسی و آزمون | ۳۸ |
+| [Kv]{.ltr} | [valve flow coefficient]{.ltr} | ضریب دبی شیر | ۶ |
+| [LAL]{.ltr} | [Limulus amebocyte lysate]{.ltr} | لیزات آمبوسیت لیمولوس، برای آزمون اندوتوکسین | ۱۶ |
+| [LCC]{.ltr} | [life-cycle cost]{.ltr} | هزینه چرخه عمر | ۴۴ |
+| [LOTO]{.ltr} | [lockout and tagout]{.ltr} | قفل‌گذاری و برچسب‌زنی | ۴۴ |
+| [LSI]{.ltr} | [Langelier index]{.ltr} | اندیس لانژلیه | ۱۲ |
+| [meq]{.ltr} | [milliequivalent]{.ltr} | میلی‌اکی‌والان | ۱۲ |
+| [MFI]{.ltr} | [modified fouling index]{.ltr} | اندیس گرفتگی اصلاح‌شده | ۱۲ |
+| [MHRA]{.ltr} | [Medicines and Healthcare products Regulatory Agency]{.ltr} | اداره دارو و تجهیزات پزشکی بریتانیا | [H]{.ltr} |
+| [MOC]{.ltr} | [management of change]{.ltr} | مدیریت تغییر | ۴۴ |
+| [MR]{.ltr} | [mean moving range]{.ltr} | میانگین دامنه متحرک | ۴۲ |
+| [MTBF]{.ltr} | [mean time between failures]{.ltr} | میانگین زمان میان دو خرابی | ۱۸ |
+| [MTTR]{.ltr} | [mean time to repair]{.ltr} | میانگین زمان تعمیر | ۱۸ |
+| [N+1]{.ltr} | [N+1 arrangement]{.ltr} | آرایش یک ذخیره | ۲۰ |
+| [NAMUR]{.ltr} | [User Association of Automation Technology in Process Industries]{.ltr} | انجمن کاربران اتوماسیون صنایع فرایندی | ۸ |
+| [NCR]{.ltr} | [nonconformity report]{.ltr} | گزارش عدم انطباق | [G]{.ltr} |
+| [NDE]{.ltr} | [nondestructive examination]{.ltr} | آزمون غیرمخرب | ۷ |
+| [NDP]{.ltr} | [net driving pressure]{.ltr} | فشار محرک خالص | ۱۳ |
+| [Ni_eq]{.ltr} | [nickel equivalent]{.ltr} | نیکل معادل | ۳۶ |
+| [NIST]{.ltr} | [National Institute of Standards and Technology]{.ltr} | مؤسسه ملی استاندارد و فناوری آمریکا | [B]{.ltr} |
+| [NPSH]{.ltr} | [net positive suction head]{.ltr} | هد مثبت خالص مکش | ۶ |
+| [NTU]{.ltr} | [nephelometric turbidity unit]{.ltr} | یکای کدورت | ۱۲ |
+| [Nu]{.ltr} | [Nusselt number]{.ltr} | عدد ناسلت | ۵ |
+| [OAT]{.ltr} | [one-at-a-time variation]{.ltr} | تغییر یک‌به‌یک | ۴۵ |
+| [OOL]{.ltr} | [out of limits]{.ltr} | نتیجه بیرون از حد | [G]{.ltr} |
+| [OQ]{.ltr} | [operational qualification]{.ltr} | صلاحیت‌سنجی عملیاتی | ۴۱ |
+| [ORP]{.ltr} | [oxidation-reduction potential]{.ltr} | پتانسیل اکسایش و کاهش | ۲۷ |
+| [P&ID]{.ltr} | [piping and instrumentation diagram]{.ltr} | نقشه لوله‌کشی و ابزار دقیق | ۹ |
+| [PE]{.ltr} | [protective conductor]{.ltr} | رسانای حفاظتی | ۳۹ |
+| [PEEK]{.ltr} | [polyether ether ketone]{.ltr} | پلاستیک پلی‌اتراترکتون | ۵ |
+| [PFD]{.ltr} | [process flow diagram]{.ltr} | نمودار جریان فرایند | ۹ |
+| [pH]{.ltr} | [pH value]{.ltr} | لگاریتم منفی فعالیت یون هیدروژن | ۱۲ |
+| [PID]{.ltr} | [proportional, integral, derivative]{.ltr} | کنترل تناسبی، انتگرالی و مشتقی | ۸ |
+| [PLC]{.ltr} | [programmable logic controller]{.ltr} | کنترل‌کننده برنامه‌پذیر | ۲۲ |
+| [ppm]{.ltr} | [parts per million]{.ltr} | قسمت در میلیون؛ در متن آب معمولاً نسبت جرمی | [A]{.ltr} |
+| [PQ]{.ltr} | [performance qualification]{.ltr} | صلاحیت‌سنجی عملکردی | ۴۱ |
+| [PQR]{.ltr} | [procedure qualification record]{.ltr} | گزارش صلاحیت دستورالعمل جوشکاری | ۳۶ |
+| [Pr]{.ltr} | [Prandtl number]{.ltr} | عدد پرانتل | ۵ |
+| [PR]{.ltr} | [pressure recorder]{.ltr} | ثبات فشار | ۹ |
+| [PREN]{.ltr} | [pitting resistance equivalent number]{.ltr} | عدد مقاومت به خوردگی حفره‌ای | ۷ |
+| [PRV]{.ltr} | [pressure reducing valve]{.ltr} | شیر کاهنده فشار | ۲۵ |
+| [psi]{.ltr} | [pound-force per square inch]{.ltr} | پوند-نیرو بر اینچ مربع، یکای فشار | [A]{.ltr} |
+| [psig]{.ltr} | [pound-force per square inch, gauge]{.ltr} | همان یکا، برای فشار نسبی | [A]{.ltr} |
+| [PT]{.ltr} | [liquid penetrant examination]{.ltr} | آزمون مایع نافذ | ۳۶ |
+| [PT]{.ltr} | [pressure transmitter]{.ltr} | فرستنده فشار؛ کد ابزار روی نقشه | ۹ |
+| [Pt100]{.ltr} | [platinum resistance thermometer]{.ltr} | دماسنج مقاومتی پلاتینی | ۸ |
+| [PTFE]{.ltr} | [polytetrafluoroethylene]{.ltr} | پلاستیک تفلون | ۷ |
+| [PVC]{.ltr} | [polyvinyl chloride]{.ltr} | پلاستیک پلی‌وینیل کلرید | ۳۷ |
+| [pWPS]{.ltr} | [preliminary weld procedure specification]{.ltr} | پیش‌نویس دستورالعمل جوشکاری | ۳۶ |
+| [Ra]{.ltr} | [Rayleigh number]{.ltr} | عدد ریلی | ۵ |
+| [Ra]{.ltr} | [surface roughness]{.ltr} | زبری سطح | ۷ |
+| [Re]{.ltr} | [Reynolds number]{.ltr} | عدد رینولدز | ۶ |
+| [RO]{.ltr} | [reverse osmosis]{.ltr} | اسمز معکوس | ۱ |
+| [Rp0.2]{.ltr} | [proof strength]{.ltr} | تنش تسلیم قراردادی | ۷ |
+| [RT]{.ltr} | [radiographic examination]{.ltr} | پرتونگاری | ۳۶ |
+| [SAL]{.ltr} | [sterility assurance level]{.ltr} | سطح اطمینان استریل بودن | ۱۰ |
+| [SCC]{.ltr} | [stress corrosion cracking]{.ltr} | ترک‌خوردگی تنشی | ۷ |
+| [SDI]{.ltr} | [silt density index]{.ltr} | اندیس چگالی سیلت | ۱۲ |
+| [SEI]{.ltr} | [Structural Engineering Institute]{.ltr} | بخش سازه انجمن مهندسان عمران آمریکا | [H]{.ltr} |
+| [SFPP]{.ltr} | [steam-flush pressure-pulse]{.ltr} | تپ بخار بالاتر از فشار جو | ۱۱ |
+| [SHTM]{.ltr} | [Scottish Health Technical Memorandum]{.ltr} | راهنمای فنی مراکز درمانی اسکاتلند | [H]{.ltr} |
+| [SI]{.ltr} | [saturation index]{.ltr} | اندیس اشباع | ۱۲ |
+| [SMBS]{.ltr} | [sodium metabisulfite]{.ltr} | متابی‌سولفیت سدیم | ۲۷ |
+| [StU]{.ltr} | [sterilization unit]{.ltr} | واحد استریل‌سازی | ۱ |
+| [TCF]{.ltr} | [temperature correction factor]{.ltr} | ضریب تصحیح دما | ۱۳ |
+| [TDS]{.ltr} | [total dissolved solids]{.ltr} | کل مواد حل‌شده | ۱۲ |
+| [TIG]{.ltr} | [gas tungsten arc welding]{.ltr} | جوشکاری تیگ ([tungsten inert gas]{.ltr}) | ۳۶ |
+| [TOC]{.ltr} | [total organic carbon]{.ltr} | کل کربن آلی | ۱۲ |
+| [TQ]{.ltr} | [technical query]{.ltr} | پرسش فنی | ۳۸ |
+| [TVC]{.ltr} | [total viable count]{.ltr} | شمار باکتری زنده | ۳۰ |
+| [TWI]{.ltr} | [The Welding Institute]{.ltr} | مؤسسه جوش بریتانیا | ۳۵ |
+| [UT]{.ltr} | [ultrasonic examination]{.ltr} | آزمون فراصوت | ۳۶ |
+| [VSD]{.ltr} | [variable-speed drive]{.ltr} | مبدل سرعت | ۲۹ |
+| [WPS]{.ltr} | [weld procedure specification]{.ltr} | دستورالعمل جوشکاری | ۳۶ |
+
+: کوته‌نوشت‌ها به ترتیب الفبای لاتین {#tbl-app-j-abbr}

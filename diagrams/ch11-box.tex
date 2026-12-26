@@ -1,0 +1,13 @@
+% Chapter 11, lesson f: pressure loss across the filter of a box.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt, fill=c1!6] (0,0) rectangle (70mm,30mm);
+  \fill[c3!50] (22mm,29mm) rectangle (48mm,31.5mm); \draw[cInkB] (22mm,29mm) rectangle (48mm,31.5mm);
+  \foreach \x in {28,35,42} \draw[flow, draw=c1] (\x mm,42mm)--(\x mm,24mm);
+  \fill[cInkB!45] (12mm,3mm) rectangle (58mm,6mm); \fill[cInkB!45] (18mm,7.5mm) rectangle (52mm,10mm);
+  \node[anchor=south] at (35mm,11mm) {ابزار فلزی: بخار می‌چگالد};
+  \node[anchor=west] at (52mm,38mm) {فشار بیرون: $P$}; \node[anchor=west] at (74mm,16mm) {فشار درون: $P-\Delta P$};
+  \node[anchor=east] (f) at (14mm,38mm) {فیلتر کاغذی}; \draw[cInkB] (f.east)--(24mm,31.5mm);
+\end{tikzpicture}}
+\end{document}

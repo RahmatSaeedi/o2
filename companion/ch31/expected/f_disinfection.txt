@@ -1,0 +1,25 @@
+bare: U' 0.7980 W/(m K), total 127.7 W/K, loss 8.04 kW, end 76.97 C
+   capacity 538.5 kJ/K, limit 92.5 C, time to 85 C 2.74 h
+   A0 rate at end 0.498, 600 needs 1206 s; 190 s gives 95; 10 min gives 299
+20 mm: U' 0.2610 W/(m K), total 41.8 W/K, loss 2.63 kW, end 82.25 C
+   capacity 538.5 kJ/K, limit 237.5 C, time to 85 C 1.35 h
+   A0 rate at end 1.680, 600 needs 357 s; 190 s gives 319; 10 min gives 1008
+rate at 85 3.162, 600 needs 190 s
+steel kg/m 0.982
+m 0.2230 kg/s, m cp 936.3 W/K, water at 85 C 968.8 kg/m3 4.199 kJ/(kg K); at
+      50 C 988.2 4.179
+growth of 40 m from 15 to 85 C: 44.8 mm
+side tube 50 mm, insulation 0 mm: m 19.51 1/m, end 61.6 C
+side tube 100 mm, insulation 0 mm: m 19.51 1/m, end 38.7 C
+side tube 200 mm, insulation 0 mm: m 19.51 1/m, end 24.4 C
+side tube 50 mm, insulation 20 mm: m 11.16 1/m, end 73.7 C
+side tube 100 mm, insulation 20 mm: m 11.16 1/m, end 57.5 C
+side tube 200 mm, insulation 20 mm: m 11.16 1/m, end 34.7 C
+side tube: kA 0.002096 W m/K, stores 2094 J/(m K), L2/a of 100 mm 2.77 h
+  after 10 min: bare 22.4, insulated 22.4 C
+  after 60 min: bare 35.6, insulated 44.2 C
+  after 240 min: bare 38.7, insulated 57.3 C
+diffusion L2/D: 5 mm 1.79e+04 s = 0.207 d
+diffusion L2/D: 20 mm 2.86e+05 s = 3.31 d
+diffusion L2/D: 100 mm 7.14e+06 s = 82.7 d
+rinse 2000 to 1 mg/L: 7.60 volumes, 33.8 min, 467 L

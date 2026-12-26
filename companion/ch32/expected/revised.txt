@@ -1,0 +1,15 @@
+revised cycle 48.75 min, occupied 58.75 min; four machines: a start every
+14.69 min
+first pulse 141.8, heating 57.9 kg/h; both and five jackets 208 kg/h
+no pulse on a heating from 17.0 min on; at 14 min together for 1.5 min
+
+2 generators, interval 14 min, five jackets: lowest 690 kPa
+3 generators, interval 14 min, five jackets: lowest 747 kPa
+1 generator, 14 min and 780 kPa, four jackets: starts 0.0 25.5 51.0 76.6,
+lowest 596 kPa
+generator pressure needed: 504 kPa for a supply of 400, 471 for 360
+
+first design day, 4 machines, 56.0 min: smallest gap without the rule 14 min;
+with 14 min 0 of 54 starts are later
+revised design day, 5 machines, 58.75 min: smallest gap without the rule 11
+min; with 14 min 38 of 54 starts are later

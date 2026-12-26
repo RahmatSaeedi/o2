@@ -1,0 +1,14 @@
+% Appendix A: calibration: readings minus the fitted line
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=62mm, xmin=-20, xmax=430, ymin=-125, ymax=125, xtick={0,100,200,300,400},
+      ytick={-100,-50,0,50,100}, xlabel={فشار مرجع (کیلوپاسکال)}, ylabel={باقی‌مانده (میکروآمپر)}]
+    \draw[cInk, line width=0.9pt] (axis cs:-20,0)--(axis cs:420,0);
+    \addplot[ycomb, c1, line width=1pt, mark=*, mark size=2pt] table[col sep=comma, x=x, y=r] {data/appA-cal.csv};
+    \draw[sLimit] (axis cs:-20,85.3)--(axis cs:420,85.3) (axis cs:-20,-85.3)--(axis cs:420,-85.3);
+    \node[anchor=south west, text=cInkB, fill=white, inner sep=1pt, yshift=1.5pt] at (axis cs:255,86) {$+s_r=85$};
+    \node[anchor=north west, text=cInkB, fill=white, inner sep=1pt, yshift=-1.5pt] at (axis cs:255,-86) {$-s_r=-85$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+example 1: h_in 2646.1; 8 kPa vg 18.099 hg 2576.2; 160 kPa t 113.30 vg 1.0914
+      hg 2696.0 hf 475.3
+  u1 2431.4 u2 2521.4; m1 0.0166 m2 0.2749; Q 559.8
+  fill 0.2583 cond 0.2437 total 0.5020 kg; in 1 min 30.1 kg/h; heat term
+      alone 0.2579
+example 2: 3 kPa, 125 g on 5 kg: steps 130.7 g, formula 130.7 g
+example 2: 5 kPa, 125 g on 5 kg: steps 121.7 g, formula 121.7 g
+example 2: 10 kPa, 125 g on 5 kg: steps 108.0 g, formula 108.0 g
+ex 2: chamber steam per unit, 4 units 2.554, 8 units 1.411 kg
+example 3: interval 13 min
+ex 1: 0.6 m3: 0.0213 -> 0.4527, fill 0.4314 kg (vg 28.186 1.3254)
+ex 3: h_in - hl 2110.6, hfg 2162.0, ratio 1.0244
+ex 4: ratio at 121 C and 10 kPa 0.798, formula 0.798
+ex 5: pulse in 1 min 213.8; in 3 min 72.4, second pulse 79.6 kg/h
+ex 6: 25 mm: R 0.1214 + 0.0214, side 784 W, loss 1312 W, flow 2.24 kg/h
+ex 7: heat 14256 kJ, water at 10 C 68.1 L
+ex 8: gauge 222.6 kPa; at 213.45 gauge: 132.96 C
+ex 9: four machines, 5 min: 280.6 126.0
+ex 10: 102.0 kJ/kg, hfg 2264.6

@@ -1,0 +1,2 @@
+85 %, 25 C: y 0.1462, vessel means 4.90 3.79, water 534, pi 199, loss 126;
+    estimate 796, program 831 (-4.2 %)

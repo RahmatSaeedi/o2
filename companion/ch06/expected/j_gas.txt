@@ -1,0 +1,26 @@
+dry saturated steam 300 kPa: t 133.53 C, rho 1.6507 kg/m3, mu 13.39 uPa s; d
+      53 mm, L 40 m, eps 0.045 mm
+  300 kg/h: u 22.9, Re 149461, f 0.0209, liquid formula 6.81 kPa, x 0.0227,
+      corrected 6.89 kPa, u out 23.4
+       with acceleration 6.91 kPa
+       ratio of kinetic term rho u2/P1 0.0029, outlet 0.0030
+  600 kg/h: u 45.8, Re 298923, f 0.0200, liquid formula 26.04 kPa, x 0.0868,
+      corrected 27.28 kPa, u out 50.3
+       with acceleration 27.65 kPa
+       ratio of kinetic term rho u2/P1 0.0115, outlet 0.0139
+  900 kg/h: u 68.6, Re 448384, f 0.0196, liquid formula 57.60 kPa, x 0.1920,
+      corrected 64.54 kPa, u out 87.5
+       with acceleration 67.06 kPa
+       ratio of kinetic term rho u2/P1 0.0259, outlet 0.0421
+   x     true dP/P1   error of the liquid formula
+ 0.01     0.0101        0.5 %
+ 0.05     0.0513        2.6 %
+ 0.10     0.1056        5.3 %
+ 0.20     0.2254       11.3 %
+ 0.30     0.3675       18.4 %
+ 0.40     0.5528       27.6 %
+ 0.45     0.6838       34.2 %
+error 5 % at x = 0.0950, dP/P1 = 0.1000
+limit of the flow, f L/2d = 7.41: x 0.3952, true drop 0.769 of P1, without
+      acceleration 0.542
+water at 133.5 C: rho 931.8; same 900 kg/h as water: u 0.1216 m/s

@@ -1,0 +1,20 @@
+% Appendix G: probability that the true pressure is above 650 kPa, for each reading (companion/appG/appG_limits.py)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=636, xmax=668, ymin=0, ymax=1.05,
+      xtick={640,645,650,655,660,665}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={خواندن فشارسنج، $\mathrm{kPa}$ مطلق}, ylabel={احتمال رسیدن فشار واقعی به ۶۵۰}]
+    \addplot[s1] table[col sep=comma, x=x, y=p] {data/appG-limit.csv};
+    \draw[sLimit] (axis cs:650,0)--(axis cs:650,1.05);
+    \draw[cInk, dashed, line width=0.8pt] (axis cs:660,0)--(axis cs:660,1.05);
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(650,0.5) (654,0.788) (660,0.977)};
+    \node[anchor=west] at (axis cs:650.4,0.47) {$0.50$};
+    \node[anchor=west] at (axis cs:654.4,0.75) {$0.79$};
+    \node[anchor=north west] at (axis cs:660.2,0.95) {$0.98$};
+    \node[anchor=east] at (axis cs:649.6,0.93) {حد نیازمندی، $650$};
+    \node[anchor=west, align=right] at (axis cs:660.2,0.2) {حد پذیرش، $660$};
+    \draw[<->, cInkB] (axis cs:650,0.1)--node[above]{$k\,u_c$}(axis cs:660,0.1);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

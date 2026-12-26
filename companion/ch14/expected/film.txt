@@ -1,0 +1,35 @@
+mean flow, flux, u, Re, Sc, Sh, k, film thickness, beta film, y, beta maker
+ 7.5  20.0  0.178  199.6   558  32.5  187.3 L/m2h  30.7 um  1.113  0.094
+    1.068
+ 5.0  16.0  0.119  133.0   558  22.8  131.4 L/m2h  43.8 um  1.130  0.112
+    1.081
+d_h 0.7 mm: k 137.4 L/(m2 h), beta at 16 1.124
+d_h 1.0 mm: k 131.4 L/(m2 h), beta at 16 1.130
+d_h 1.4 mm: k 126.0 L/(m2 h), beta at 16 1.135
+
+Jw/k    beta   beta for R=0.99   numeric
+0.00   1.000     1.000     1.000
+0.05   1.051     1.051     1.051
+0.10   1.105     1.104     1.104
+0.20   1.221     1.219     1.219
+0.50   1.649     1.638     1.638
+1.00   2.718     2.672     2.672
+
+y      exp(0.7 y)
+0.05   1.0356
+0.10   1.0725
+0.12   1.0876
+0.15   1.1107
+0.19   1.1422
+0.30   1.2337
+
+last element of the 75 % case (flow 4.22 m3/h, flux 12.2), film model at the
+    real temperature
+NaCl 15 C: nu 1.139e-06, D 1.21e-09, Re 88.1, Sc 941, k 78.9 L/(m2 h), beta
+    1.167
+NaCl 25 C: nu 8.927e-07, D 1.60e-09, Re 111.3, Sc 558, k 112.3 L/(m2 h),
+    beta 1.094
+silica 15 C: nu 1.139e-06, D 8.32e-10, Re 88.1, Sc 1369, k 59.6 L/(m2 h),
+    beta 1.227
+silica 25 C: nu 8.927e-07, D 1.10e-09, Re 111.3, Sc 812, k 84.8 L/(m2 h),
+    beta 1.126

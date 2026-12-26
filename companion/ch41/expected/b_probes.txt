@@ -1,0 +1,53 @@
+reference thermometer (2u = 0.10): u = 0.0500
+drift, half-width 0.20: u = 0.1155
+logger, half-width 0.10: u = 0.0577
+calibration bath: u = 0.0500
+u_c = 0.1472; guard band 1.645 u_c = 0.2421; acceptance limit 134.242
+  upper acceptance limit 136.758
+  risk with reading at 134.00: 0.500; at 134.10: 0.248
+lowest reading of each run: [134.52, 134.46, 134.41]
+probe: correction before, after, change; corrected run 1 to 3
+   1: +0.02 +0.05 +0.03 135.23 135.20 135.26 / 135.26 135.23 135.29
+   2: -0.03 -0.01 +0.02 135.09 135.12 135.06 / 135.11 135.14 135.08
+   3: +0.00 -0.04 -0.04 135.26 135.22 135.25 / 135.22 135.18 135.21
+   4: +0.04 +0.06 +0.02 135.08 135.14 135.11 / 135.10 135.16 135.13
+   5: -0.01 +0.02 +0.03 135.16 135.12 135.18 / 135.19 135.15 135.21
+   6: +0.05 +0.03 -0.02 135.03 134.99 135.06 / 135.01 134.97 135.04
+   7: -0.02 -0.47 -0.45 134.50 134.44 134.39 / 134.05 133.99 133.94  OVER
+   8: +0.01 -0.02 -0.03 135.10 135.03 135.07 / 135.07 135.00 135.04
+   9: -0.04 -0.05 -0.01 135.27 135.24 135.29 / 135.26 135.23 135.28
+  10: +0.02 +0.01 -0.01 135.26 135.22 135.29 / 135.25 135.21 135.28
+probe 7, correction before: 134.50 134.44 134.39; lethal rate ratio 1.0940
+probe 7, correction after: 134.05 133.99 133.94; lethal rate ratio 0.9863
+tolerance factor k_n (share 0.95, confidence 0.95):
+  n =  2: 26.260
+  n =  3: 7.656
+  n =  4: 5.144
+  n =  5: 4.203
+  n =  6: 3.708
+  n =  7: 3.399
+  n =  8: 3.187
+  n = 10: 2.911
+  n = 20: 2.396
+  n = 50: 2.065
+  by drawing: n = 3 7.70; n = 6 3.694
+  spread known, n = 3: 2.595
+  NIST examples: n = 43, 0.90, 0.99: 1.8740; n = 6: 4.4111
+three runs, before: mean 134.4433 s 0.0551 k 7.656 lower limit 134.022
+second protocol: mean 134.4730 s 0.0503 k 2.911 lower limit 134.326
+plan: margin 0.2012; margin / s = 3.65; runs 7
+  with the correction after the runs: mean 133.993, margin -0.249
+  chance to pass if the true ratio is this one:
+    n 3: 0.21, n 6: 0.56, n 7: 0.66, n 8: 0.74, n 10: 0.86, n 12: 0.93
+  by drawing, n = 10: 0.862
+  10 of 10 by counting only: theta < 0.259
+  machine time: 9.3 h
+  second protocol: (mean - limit)/s = 4.59
+  highest 135.90; spread at most 1.50 (allowed 2)
+  shortest holding time 228 s = 3.8 min
+  reference 135.25, offset to point 7 0.777; limit 135.022
+  if the offset is air: p_sat 315.5 and 308.4, y = 0.0224
+  after a shift of 0.09: share below the limit 0.0108
+    as a share of the signals 0.161
+example 2: mean 134.626 s 0.0619 limit 134.366
+exercise: mean 135.175 s 0.3862 limit 133.188

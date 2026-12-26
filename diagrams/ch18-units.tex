@@ -1,0 +1,23 @@
+% Chapter 18: units
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\tikzset{ttl/.style={font=\footnotesize\bfseries, text=cInk, align=center}, dead/.style={blk, draw=c5, fill=c5!7, dashed}}
+\node[ttl] at (0mm,9mm) {یک واحد کامل};
+\node[ttl] at (-34mm,9mm) {دو واحد کامل};
+\node[ttl] at (-68mm,9mm) {دو واحد نیمه};
+\node[ttl] at (-102mm,9mm) {سه واحد نیمه};
+\node[dead, minimum width=26mm, minimum height=9mm, font=\footnotesize] at (0mm,-1mm) {خراب};
+\node[note] at (0mm,-38mm) {ظرفیت مانده: $0$};
+\node[dead, minimum width=26mm, minimum height=9mm, font=\footnotesize] at (-34mm,-1mm) {خراب};
+\node[blkC, minimum width=26mm, minimum height=9mm, font=\footnotesize] at (-34mm,-13mm) {۱۰۰ درصد};
+\node[note] at (-34mm,-38mm) {ظرفیت مانده: $100\,\%$};
+\node[dead, minimum width=20mm, minimum height=9mm, font=\footnotesize] at (-68mm,-1mm) {خراب};
+\node[blkC, minimum width=20mm, minimum height=9mm, font=\footnotesize] at (-68mm,-13mm) {۵۰ درصد};
+\node[note] at (-68mm,-38mm) {ظرفیت مانده: $50\,\%$};
+\node[dead, minimum width=20mm, minimum height=9mm, font=\footnotesize] at (-102mm,-1mm) {خراب};
+\node[blkC, minimum width=20mm, minimum height=9mm, font=\footnotesize] at (-102mm,-13mm) {۵۰ درصد};
+\node[blkC, minimum width=20mm, minimum height=9mm, font=\footnotesize] at (-102mm,-25mm) {۵۰ درصد};
+\node[note] at (-102mm,-38mm) {ظرفیت مانده: $100\,\%$};
+\end{tikzpicture}}
+\end{document}

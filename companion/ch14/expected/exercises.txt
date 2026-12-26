@@ -1,0 +1,23 @@
+all 18 in parallel: feed 0.889, concentrate 0.222 m3/h
+all in series: first vessel mean flow 14, loss 456 kPa; 18 at mean 10: 773 kPa
+recycle: beta 1.0643, wall silica 85.1; without: beta 1.1554, 92.4; flux 20.3
+plan 30 m3/h, 80 %: series 15.3; elements 45.0; ratio 1.71; first stage
+    4.15; feed 37.5, per vessel 9.38
+1: CF 2.50, silica 50, ratio of rise 60 to 80 %: 2.00
+2: y 0.1091, beta 1.0794
+4: 5 C solubility 77.7; Y 0.7237
+5: 4000 h = 167 days; 2 mg/L for 5 h: 10 ppm h
+6: layer 0.00741 m2 h MPa/L, extra 148 kPa at 20 L/(m2 h)
+7: 10.0/TCF(20) = 11.89 (-0.9 %)
+8: y1 0.100, beta ratio at 0.10 and 0.20: 1.073, 1.150
+9: 72 %: feed 16.67, extra raw water 0.67 m3/h, wall silica at 75 % 107
+march 1-1: A 23.73, B 0.1317
+energies: 22.0 and 25.1 kJ/mol
+4:3:1 at 15 C: 1052 kPa, flux 16.9, largest element recovery 0.128,
+    concentrate per vessel 4.88, 3.17, 7.50; vessel loss at most 192 kPa
+4:3:1 at 25 C: 848 kPa, flux 16.9, largest element recovery 0.131,
+    concentrate per vessel 4.57, 2.97, 7.50; vessel loss at most 179 kPa
+4:2:2 at 15 C: 1088 kPa, flux 16.9, largest element recovery 0.129,
+    concentrate per vessel 4.70, 5.97, 3.75; vessel loss at most 162 kPa
+4:2:2 at 25 C: 878 kPa, flux 16.9, largest element recovery 0.141,
+    concentrate per vessel 4.36, 5.45, 3.75; vessel loss at most 140 kPa

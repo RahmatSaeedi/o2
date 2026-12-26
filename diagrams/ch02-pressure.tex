@@ -1,0 +1,20 @@
+% Chapter 2: absolute and gauge pressure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!14] (20mm,0) rectangle (75mm,18.2mm);
+  \fill[c2!14] (20mm,18.2mm) rectangle (75mm,58.2mm);
+  \draw[cInkB, line width=0.9pt] (12mm,0)--(98mm,0);
+  \draw[cInkB, line width=0.6pt, dashed] (12mm,18.2mm)--(98mm,18.2mm);
+  \draw[cInk, line width=1.1pt] (12mm,58.2mm)--(98mm,58.2mm);
+  \node[anchor=west, align=right] at (100mm,0) {خلأ کامل};
+  \node[anchor=west, align=right] at (100mm,18.2mm) {هوای کارگاه};
+  \node[anchor=west, align=right] at (100mm,58.2mm) {بخار مولد};
+  \draw[dimline, draw=c1, line width=0.9pt] (32mm,0)--(32mm,58.2mm);
+  \node[anchor=west, align=right, fill=white, inner sep=2pt] at (34mm,8.5mm) {فشار مطلق: $291\ \mathrm{kPa}$};
+  \draw[dimline, draw=c2, line width=0.9pt] (68mm,18.2mm)--(68mm,58.2mm);
+  \node[anchor=east, align=right, fill=white, inner sep=2pt] at (66mm,40mm) {فشار نسبی: $200\ \mathrm{kPa}$};
+  \draw[dimline] (90mm,0)--(90mm,18.2mm);
+  \node[anchor=east, fill=white, inner sep=2pt] at (89mm,12mm) {$91$};
+\end{tikzpicture}}
+\end{document}

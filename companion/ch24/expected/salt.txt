@@ -1,0 +1,11 @@
+chloride share of NaCl 0.6066
+boiler mg/L separator solids mg/L chloride mg/L uS/cm blowdown/steam
+     500      0.00       5.000       3.0331    10.81    0.0458
+     500      0.95       0.250       0.1517     0.54    0.0458
+     300      0.00       3.000       1.8199     6.49    0.0788
+     300      0.95       0.150       0.0910     0.32    0.0788
+boiler solids for 0.1 mg/L chloride: 330 mg/L
+blowdown kg/d at 500: 36.2; at 300: 62.2
+chloride if the separator takes only 0.90 / 0.50 of the salt, 300 mg/L: 0.18 /
+     0.91 mg/L
+separator needed at 500 mg/L: 0.9670

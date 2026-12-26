@@ -1,0 +1,12 @@
+1: -60 gauge Herat 30.75, Kabul 21.58; T_sat 69.66, 61.71
+2: z 2500: ratio 0.7371 P 74.68 T 91.65
+3: v(125) linear from 120,130: 0.7797, IF97 0.7701, geometric 0.7717
+4: 250 kPa, 135 C: T_sat 127.41; h 2733.1; 350 kPa, 135 C: T_sat 138.86
+5: 25 kg steel 25 -> 121.1: Q 1201.2 kJ, dry 0.546, chi .95 0.575 kg
+6: 0.5 m3 with 1 kg at 200 kPa: chi 0.5640, vv 0.8857, h 1746.3
+7: 800 -> 300, chi .97: h 2706.88, chi2 0.9917; dry: 19.78 K, t 153.31
+   800: hl 721.02 hfg 2047.28; 300: hl 561.46 hfg 2163.44 hv 2724.89 cp 2.262
+8: 200 kPa, y_a .1: T 116.91; pure 120.21; air in 0.5 m3 89.3 g
+9: air at 25 C compressed to 134: Herat all air left, y_a at total: p_a
+   123.93, total for 134 428.1, gauge 337.4
+10: slope at 121.1 6.473 kPa/K; Kabul-sea 3.05 K, direct 3.18 K

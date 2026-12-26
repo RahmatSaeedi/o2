@@ -1,0 +1,25 @@
+% Chapter 42: air through a hole, and the pressure line of the leak test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=1.2pt, draw=cInk, fill=c1!5] (0,0.75) -- (0,3) -- (4.2,3) -- (4.2,0) -- (0,0) -- (0,0.55);
+  \draw[flow, draw=c5] (-1.5,0.65) -- (0.9,0.65);
+  \node[align=center] at (2.1,2.35) {محفظه بسته، زیر خلأ};
+  \node[align=center] at (2.1,1.5) {$V,\ T,\ P\approx 7\ \mathrm{kPa}$};
+  \node[note, anchor=north] at (-1.0,0.45) {هوای بیرون\\$P_{\mathrm{atm}}$};
+  \node[note, anchor=west] at (0.95,0.65) {$\dot m_a$};
+  \begin{scope}[xshift=68mm]
+  \begin{axis}[bookplot, width=82mm, height=56mm, xmin=0, xmax=15.6, ymin=6.5, ymax=8.6,
+      xtick={0,5,10,15}, ytick={7,7.5,8,8.5}, xlabel={زمان پس از بستن شیرها (دقیقه)},
+      ylabel={فشار مطلق (کیلوپاسکال)}]
+    \addplot[s5, domain=5:15, samples=2] {7+0.13*(x-5)};
+    \addplot[s1, domain=5:15, samples=2] {7+0.042*(x-5)};
+    \addplot[sInk, domain=0:5, samples=20] {7-0.25*exp(-x/1.3)};
+    \draw[cRule] (axis cs:5,6.5) -- (axis cs:5,8.5);
+    \node[note] at (axis cs:2.5,8.3) {۵ دقیقه\\انتظار};
+    \node[anchor=south east] at (axis cs:12.6,8.05) {حد پذیرش};
+    \node[anchor=north west] at (axis cs:8.6,7.12) {دستگاه سالم};
+  \end{axis}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

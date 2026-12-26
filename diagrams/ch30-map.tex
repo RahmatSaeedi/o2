@@ -1,0 +1,19 @@
+% Chapter 30: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[blk/.append style={minimum width=32mm, minimum height=13mm}]
+  \node[blkA] (a) at (111mm,0) {مصرف و تولید\\در هر ساعت};
+  \node[blkA] (b) at (74mm,0)  {حجم تعادل};
+  \node[blkA] (c) at (37mm,0)  {حجم ذخیره\\و خرابی‌ها};
+  \node[blkC] (d) at (0,0)     {سن آب\\و رشد باکتری};
+  \node[blkD] (e) at (0,-22mm)    {حلقه و\\سرعت آب};
+  \node[blkD] (f) at (37mm,-22mm) {فشار، پمپ و\\شیر نگه‌دارنده فشار};
+  \node[blkC] (g) at (74mm,-22mm) {زیست‌لایه\\و گندزدایی};
+  \node[blkC] (h) at (111mm,-22mm){شاخه راکد};
+  \node[blkB] (i) at (111mm,-44mm){کیفیت تا\\نقطه مصرف};
+  \node[blkB] (j) at (74mm,-44mm) {پاسخ: حجم مخزن\\و برنامه وارسی};
+  \end{scope}
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i,i/j} \draw[flow] (\x)--(\y);
+\end{tikzpicture}}
+\end{document}

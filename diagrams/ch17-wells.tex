@@ -1,0 +1,14 @@
+% Chapter 17, lesson d: recovery limit by silica at 8 C for 186 wells, sorted (data/ch17-wells.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=0, xmax=100, ymin=0.45, ymax=0.87, xtick={0,20,34,60,80,100},
+      ytick={0.5,0.6,0.7,0.8}, yticklabels={0.50,0.60,0.70,0.80}, xlabel={درصد چاه‌ها با حدی دست‌کم برابر این مقدار}, ylabel={بیشترین بازیابی از نظر سیلیس}]
+    \addplot[s1] table[col sep=comma, x=share, y=y] {data/ch17-wells.csv};
+    \draw[sLimit] (axis cs:0,0.60)--(axis cs:79.6,0.60)--(axis cs:79.6,0.45);
+    \draw[s2] (axis cs:0,0.70)--(axis cs:34.4,0.70)--(axis cs:34.4,0.45);
+    \node[anchor=south west] at (axis cs:36,0.70) {بازیابی $0.70$: در ۳۴ درصد چاه‌ها};
+    \node[anchor=north west] at (axis cs:36,0.595) {بازیابی $0.60$: در ۸۰ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

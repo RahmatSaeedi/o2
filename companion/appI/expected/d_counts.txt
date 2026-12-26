@@ -1,0 +1,12 @@
+equations in the register          187, chapters 45
+rows first / revised               99
+inputs of the design               161
+main results printed               63
+constants                          93
+  data 3, document 79, assumed 8, computed 3
+assumptions                        168, changed later 21
+decisions                          7, with a later note 3
+open questions                     81, answered or replaced 20
+sources in references.bib          370, cited in chapters 277
+  with DOI / only URL / neither    25 / 338 / 7
+sources cited in 4 or more         14

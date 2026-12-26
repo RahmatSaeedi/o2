@@ -1,0 +1,16 @@
+% Appendix G: groups of forms along the project, right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    n/.style={blkA, minimum width=34mm, minimum height=19mm, text width=32mm},
+    l/.style={->, draw=cInkB, line width=0.8pt}]
+  \node[n] (a) at (0,0) {\textbf{طراحی}\\ داده، فرض، نیازمندی، مرز، محاسبه};
+  \node[n] (b) at (-4.6,0) {\textbf{خرید و ساخت}\\ بررسی مدرک، بازرسی، عدم انطباق، کارخانه};
+  \node[n] (c) at (-9.2,0) {\textbf{نصب}\\ محل، آزمون فشار، پیش از شروع، تحویل};
+  \node[n] (d) at (-9.2,-3.4) {\textbf{راه‌اندازی}\\ ماتریس، مبنا، نقص، اجازه مرحله بعد};
+  \node[n] (e) at (-4.6,-3.4) {\textbf{صلاحیت‌سنجی}\\ پروتکل، اجرا، انحراف، ردیابی};
+  \node[n] (f) at (0,-3.4) {\textbf{کار و نگه‌داری}\\ روزانه، نمونه، خارج از حد، جداسازی، بازگشت};
+  \draw[l] (a)--(b); \draw[l] (b)--(c); \draw[l] (c)--(d); \draw[l] (d)--(e); \draw[l] (e)--(f);
+  \node[blkB, minimum width=128mm, minimum height=9mm] (g) at (-4.6,-1.7) {درخواست تغییر: از هر مرحله به هر برگه‌ای که همان عدد را به کار برده است};
+\end{tikzpicture}}
+\end{document}

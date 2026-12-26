@@ -1,0 +1,546 @@
+{
+  "chamber_life_pressure_swings_first_cycle": {
+    "value": 164886.0,
+    "unit": "",
+    "note": "first value 219850 counted the last vacuum pulse and the heating of the first cycle as two swings; they are one: 1 large + 2 small a cycle",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_life_pressure_swings_revised_cycle": {
+    "value": 219848.0,
+    "unit": "",
+    "note": "four evacuations, set point 135.5 C: 1 large + 3 small a cycle; that it equals the first value 219850 is chance",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_centre_life_used_f_first_cycle": {
+    "value": 0.5,
+    "unit": "",
+    "note": "used share of the life with the factor 3, attached part of class F at the door centre, first cycle",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_centre_life_used_f_revised_cycle": {
+    "value": 0.6,
+    "unit": "",
+    "note": "the same, revised cycle; first cycle 0.50; with pressure up to 1012.5 mm 0.65",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_centre_life_used_g_first_cycle": {
+    "value": 1.25,
+    "unit": "",
+    "note": "used share of the life with the factor 3, class G at the door centre: more than 1, not allowed",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_centre_life_used_g_revised_cycle": {
+    "value": 1.51,
+    "unit": "",
+    "note": "the same, revised cycle; first cycle 1.25",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_outside_pressure_relief_open": {
+    "value": 0.421,
+    "unit": "MPa",
+    "note": "chamber empty while the relief valve after the reducing valve blows at 330 kPa gauge, Herat (0.431 at sea level); the first design case is 0.4013; in the thinnest corroded wall, 6.4 mm, the factor against collapse is then 2.9 instead of 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_required_revised": {
+    "value": 7.381,
+    "unit": "mm",
+    "note": "first value 7.263 was elastic collapse only; yielding (yield stress 150 MPa) asks for more; corrosion allowance included",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_required_yield_131": {
+    "value": 7.59,
+    "unit": "mm",
+    "note": "same, with the recalled yield stress 131 MPa: thicker than the thinnest polished plate 7.5, so the plate must be ordered with 150 MPa guaranteed at 150 C",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_drawing_limit": {
+    "value": 7.4,
+    "unit": "mm",
+    "note": "least wall after polishing on sheet 2; first value 7.3 came from 7.263",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_thinnest_corroded": {
+    "value": 6.4,
+    "unit": "mm",
+    "note": "drawing limit minus 1 mm; first value 6.3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_accept_after_polish": {
+    "value": 7.45,
+    "unit": "mm",
+    "note": "reading, gauge U95 0.05 mm; first value 7.4 with U95 0.1",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_accept_before_polish": {
+    "value": 7.65,
+    "unit": "mm",
+    "note": "reading in step 2, gauge U95 0.05 mm; first value 7.6 with U95 0.1",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_wall_grinding_reserve": {
+    "value": 0.25,
+    "unit": "mm",
+    "note": "all metal that may be taken from the thinnest plate 7.70, planned polish 0.2 included; first value 0.30",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_allowed_external_pressure_yield": {
+    "value": 0.4768,
+    "unit": "MPa",
+    "note": "corroded wall 7 mm, yielding counted; first value 0.5296 was elastic only",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_allowed_external_pressure_new_wall": {
+    "value": 0.5967,
+    "unit": "MPa",
+    "note": "new wall 8.0 mm, yielding counted",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_allowed_external_pressure_test_day": {
+    "value": 0.55,
+    "unit": "MPa",
+    "note": "wall 7.6 mm, the thinnest that can stand in the jacket test, yielding counted",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_roundness_limit": {
+    "value": 1.9,
+    "unit": "mm",
+    "note": "stays: at the thinnest wall 6.4 mm the calculated limit is larger",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35, checked here",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_roundness_calculated": {
+    "value": 2.063,
+    "unit": "mm",
+    "note": "radial deviation that brings the wall 6.4 mm to 115 MPa under the design outside pressure",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "nozzle_dn25_neck_required": {
+    "value": 7.03,
+    "unit": "mm",
+    "note": "wall of the DN25 necks, allowance included; drawn 7 mm is just short when yielding is counted: next revision 8 mm",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "nozzle_n2_neck_required": {
+    "value": 12.13,
+    "unit": "mm",
+    "note": "drawn 13 mm is enough; bore 54 mm, corroded 56",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_pressure_diameter_revised": {
+    "value": 1012.5,
+    "unit": "mm",
+    "note": "outer edge of the gasket groove; first value 1000 is the middle of the groove",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_load_design_revised": {
+    "value": 241.55,
+    "unit": "kN",
+    "note": "design pressure up to the outer edge of the groove; first value 235.62",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_thickness_required_revised": {
+    "value": 29.32,
+    "unit": "mm",
+    "note": "same rule as the first value 28.975, on 1012.5 mm; the plate finished at 30 +-0.1 mm stays enough",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_bar_share_one_lost_guide_ring": {
+    "value": 1.746,
+    "unit": "",
+    "note": "force on the bar beside a lost one / equal share, door with guide ring; bare plate 1.692 (chapter 34); half-half 1.5 is not used",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_bar_width_revised": {
+    "value": 50.0,
+    "unit": "mm",
+    "note": "next revision of sheet 4; drawn 40 mm has no reserve with one bar lost",
+    "tag": "assumed",
+    "source": "decision of rulings-vessel.md",
+    "retrieved": "2026-12-25"
+  },
+  "door_bar_thickness_revised": {
+    "value": 30.0,
+    "unit": "mm",
+    "note": "unchanged, so L1, slot height and gap chain stay",
+    "tag": "assumed",
+    "source": "decision of rulings-vessel.md",
+    "retrieved": "2026-12-25"
+  },
+  "door_bar_stress_one_lost_drawn": {
+    "value": 117.1,
+    "unit": "MPa",
+    "note": "bar 40 x 30, load on 1012.5 mm; above 115",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_bar_stress_one_lost_revised": {
+    "value": 93.7,
+    "unit": "MPa",
+    "note": "bar 50 x 30, load on 1012.5 mm",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "water_test_energy_water_and_shell": {
+    "value": 75.0,
+    "unit": "J",
+    "note": "chamber full of water between stiff covers",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "water_test_energy_with_doors": {
+    "value": 516.0,
+    "unit": "J",
+    "note": "chamber with its two new doors, cold steel; the 33 J of chapter 34 is the water alone",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_energy_test_day": {
+    "value": 442.0,
+    "unit": "J",
+    "note": "two doors, 30 mm, 200 GPa; 526 J in chapter 44 is for 29 mm and 186 GPa",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_test_outside_pressure_open": {
+    "value": 0.39,
+    "unit": "MPa",
+    "note": "jacket test, chamber open to the room: below the design outside pressure 0.4013",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_test_outside_pressure_evacuated": {
+    "value": 0.4708,
+    "unit": "MPa",
+    "note": "jacket test, chamber at 10 kPa absolute in Herat; revised second stage of the test",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_test_ratio_evacuated": {
+    "value": 1.173,
+    "unit": "",
+    "note": "outside pressure of the second stage / design outside pressure",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_dry_mass": {
+    "value": 1811.0,
+    "unit": "kg",
+    "note": "vessel 1401 + 410 assumed for frame, pump, valves, insulation, panel; first value 816 is shells and door plates only",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_water_test_mass": {
+    "value": 2358.0,
+    "unit": "kg",
+    "note": "vessel and water in the chamber; first value 1944 left out rings and bars",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "saddle_load_water_test": {
+    "value": 14.74,
+    "unit": "kN",
+    "note": "loading-side saddle of the vessel on its frame, chamber full, jacket empty; not a load on the floor",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_chamber_difference_limit": {
+    "value": 45.0,
+    "unit": "K",
+    "note": "either direction; weld jacket - end ring at 0.85 S gives 46.4 K",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_lag_share_corroded": {
+    "value": 0.454,
+    "unit": "",
+    "note": "jacket - chamber difference / sudden step, equal and perfect films, corroded walls; no bound: with a worse film on the chamber the share is larger",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_lag_share_unequal_films": {
+    "value": 0.65,
+    "unit": "",
+    "note": "the same, new walls, films 5000 (jacket) and 1000 W/(m2 K) (chamber)",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_warming_rate_limit": {
+    "value": 10.0,
+    "unit": "K/min",
+    "note": "largest rise of the jacket temperature in a cold start; to be proven at commissioning with two contact thermometers",
+    "tag": "assumed",
+    "source": "decision of rulings-vessel.md",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_difference_at_warming_limit": {
+    "value": 26.0,
+    "unit": "K",
+    "note": "steady difference at that rate with films 5000 and 200 W/(m2 K); limit 45",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_collapse_pressure_empty": {
+    "value": 0.144,
+    "unit": "MPa",
+    "note": "corroded jacket with no steam inside; only 1.6 times the pressure of the room in Herat, not 3: vacuum breaker on the jacket",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_cold_start_steam_bound": {
+    "value": 37.2,
+    "unit": "kg",
+    "note": "all 1401 kg of the vessel to 134 C, upper bound; first value 21.7 is for 816 kg",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_release_force": {
+    "value": 100.0,
+    "unit": "N",
+    "note": "one limit for the book; 200 N in chapter 34 was an illustration",
+    "tag": "assumed",
+    "source": "project decision of chapter 22",
+    "retrieved": "2026-12-25"
+  },
+  "door_release_pressure": {
+    "value": 124.0,
+    "unit": "Pa",
+    "note": "largest real difference chamber - room: 100 N on 1012.5 mm; first value 130 on 1000 mm was rounded to the unsafe side",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "door_release_setting": {
+    "value": 0.07,
+    "unit": "kPa",
+    "note": "setting of the door switch: 0.124 less its uncertainty 0.05, rounded down",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "guide_ring_steam_per_cycle_bound": {
+    "value": 2.4,
+    "unit": "kg",
+    "note": "upper bound of the steam that guide rings and bars take in a cycle when the doors fell to 90 C; 0.86 kg from 118 C; not in the 11.29 kg",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_support_span": {
+    "value": 2.1,
+    "unit": "m",
+    "note": "largest distance, DN20 and DN25, chapter 25",
+    "tag": "assumed",
+    "source": "decision of chapter 25, checked here",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_support_tolerance": {
+    "value": 3.0,
+    "unit": "mm",
+    "note": "height error of every support, up or down; +-4 of chapter 39 is replaced",
+    "tag": "assumed",
+    "source": "decision of rulings-vessel.md",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_support_tolerance_calculated": {
+    "value": 4.53,
+    "unit": "mm",
+    "note": "limit for the continuous pipe at 2.1 m, DN20",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_support_tolerance_calculated_dn25": {
+    "value": 5.22,
+    "unit": "mm",
+    "note": "limit for the continuous pipe at 2.1 m, DN25",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "steam_pipe_weight_stress_dn25": {
+    "value": 9.9,
+    "unit": "MPa",
+    "note": "continuous pipe, 2.1 m, insulated and full of water, without metal cover; guide value 10.3; as a simple span 11.5",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "ro_skid_corridor_width": {
+    "value": 2.04,
+    "unit": "m",
+    "note": "skid 3.40 x 0.90 m round a right-angled corner, 0.1 m free on each side",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "ro_skid_longest_in_2m_corridor": {
+    "value": 3.29,
+    "unit": "m",
+    "note": "same margin, corridor 2.0 m",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "ro_housing_cleaning_hours": {
+    "value": 43.0,
+    "unit": "h/year",
+    "note": "log-book limit below both papers: 43.5 on the drawing of the 40E30N, 43.2 in the guide of the 40S series",
+    "tag": "document",
+    "source": "Pentair, Codeline 40E30N, drawing 518016 rev. U; Pentair, CodeLine 40S user guide 96897 rev. B",
+    "retrieved": "2026-12-25"
+  },
+  "ro_housing_lowest_temperature": {
+    "value": -7.0,
+    "unit": "C",
+    "note": "20 F on the maker's drawing of the 40E30N",
+    "tag": "document",
+    "source": "Pentair, Codeline 40E30N, drawing 518016 rev. U; Pentair, CodeLine 40S user guide 96897 rev. B",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_1000um_first_cycle": {
+    "value": 1211.92,
+    "unit": "year",
+    "note": "butt weld open at the root in the 7 mm wall, two small swings a cycle (chapter 36 counted three); before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_1000um_revised_cycle": {
+    "value": 1030.67,
+    "unit": "year",
+    "note": "the same with the revised cycle: three small swings, top 317.8 kPa absolute; before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_2000um_first_cycle": {
+    "value": 200.3,
+    "unit": "year",
+    "note": "butt weld open at the root in the 7 mm wall, two small swings a cycle (chapter 36 counted three); before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_2000um_revised_cycle": {
+    "value": 165.82,
+    "unit": "year",
+    "note": "the same with the revised cycle: three small swings, top 317.8 kPa absolute; before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_3000um_first_cycle": {
+    "value": 31.81,
+    "unit": "year",
+    "note": "butt weld open at the root in the 7 mm wall, two small swings a cycle (chapter 36 counted three); before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_3000um_revised_cycle": {
+    "value": 26.33,
+    "unit": "year",
+    "note": "the same with the revised cycle: three small swings, top 317.8 kPa absolute; before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_3500um_first_cycle": {
+    "value": 11.43,
+    "unit": "year",
+    "note": "butt weld open at the root in the 7 mm wall, two small swings a cycle (chapter 36 counted three); before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_3500um_revised_cycle": {
+    "value": 9.46,
+    "unit": "year",
+    "note": "the same with the revised cycle: three small swings, top 317.8 kPa absolute; before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_4000um_first_cycle": {
+    "value": 3.69,
+    "unit": "year",
+    "note": "butt weld open at the root in the 7 mm wall, two small swings a cycle (chapter 36 counted three); before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  },
+  "open_root_life_4000um_revised_cycle": {
+    "value": 3.05,
+    "unit": "year",
+    "note": "the same with the revised cycle: three small swings, top 317.8 kPa absolute; before the factor 3",
+    "tag": "computed",
+    "source": "companion/revised_vessel/revised_vessel.py",
+    "retrieved": "2026-12-25"
+  }
+}

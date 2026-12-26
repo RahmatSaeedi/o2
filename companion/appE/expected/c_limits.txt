@@ -1,0 +1,9 @@
+arc energy: root 0.968, fill 1.200, at 75: 1.440, at 95: 1.137 kJ/mm
+weakest arc energy 1.130; power over the speed range: least 1789, most 1875 W
+if the model is 1.6 times too good: needed 1.39 kJ/mm, at 1800 W 78 mm/min
+nominal 1800 W; at 12 V: 149.1 to 156.2 A
+13 V 160 A at 75: 1.664; at 90: 1.387
+1200 mm: 12.63 to 16.00, at 90 13.33 min
+3009.6 mm: 31.7 to 40.1, at 90 33.4 min
+150 mm: 95 to 120 s
+wire per 1200 mm: root 1989, fill 2692 mm

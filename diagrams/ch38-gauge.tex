@@ -1,0 +1,27 @@
+% Chapter 38, gauge setting of sea level used in Herat.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{scope}[x=1mm, y=0.17mm]
+  \draw[cRule] (0,0)--(135,0);
+  \fill[c1!18] (12,0) rectangle (38,101.3); \draw[c1] (12,0) rectangle (38,101.3);
+  \fill[c2!22] (12,101.3) rectangle (38,304.2); \draw[c2] (12,101.3) rectangle (38,304.2);
+  \fill[c1!18] (54,0) rectangle (80,90.75); \draw[c1] (54,0) rectangle (80,90.75);
+  \fill[c2!22] (54,90.75) rectangle (80,293.6); \draw[c2] (54,90.75) rectangle (80,293.6);
+  \fill[c1!18] (96,0) rectangle (122,90.75); \draw[c1] (96,0) rectangle (122,90.75);
+  \fill[c2!22] (96,90.75) rectangle (122,304.2); \draw[c2] (96,90.75) rectangle (122,304.2);
+  \draw[sLimit] (4,304.2)--(132,304.2);
+  \node[lab, anchor=south] at (25,306) {$134.0\,^{\circ}\mathrm{C}$};
+  \node[lab, anchor=south] at (67,306) {$132.8\,^{\circ}\mathrm{C}$};
+  \node[lab, anchor=south] at (109,306) {$134.0\,^{\circ}\mathrm{C}$};
+  \node[lab] at (25,50) {$101.3$}; \node[lab] at (67,45) {$90.75$}; \node[lab] at (109,45) {$90.75$};
+  \node[lab] at (25,200) {$202.9$}; \node[lab] at (67,190) {$202.9$}; \node[lab] at (109,197) {$213.4$};
+  \node[lab] at (25,-36) {کارخانه در\\سطح دریا}; \node[lab] at (67,-36) {همان تنظیم\\در هرات}; \node[lab] at (109,-36) {تنظیم درست\\برای هرات};
+  \node[note, anchor=west] at (125,45) {فشار جو (\T{kPa})}; \node[note, anchor=west] at (125,197) {فشار نسبی (\T{kPa})};
+  \end{scope}
+
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 3: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{blk/.append style={minimum width=30mm, minimum height=13mm}}
+  \node[blkA] (a) at (114mm,0) {مرز و انباشت};
+  \node[blkA] (b) at (76mm,0)  {موازنه یک ماده\\حل‌شده};
+  \node[blkA] (c) at (38mm,0)  {چند دستگاه\\و جریان بازگشتی};
+  \node[blkA] (d) at (0,0)     {ذخیره و شستن\\مخزن};
+  \node[blkB] (e) at (0,-24mm)    {قانون اول\\و آنتالپی};
+  \node[blkB] (f) at (38mm,-24mm) {سرعت، ارتفاع\\و پمپ};
+  \node[blkB] (g) at (76mm,-24mm) {مولد بخار\\و محفظه};
+  \node[blkD] (h) at (114mm,-24mm){سازگارسازی\\داده‌ها};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \node[note, anchor=south] at (57mm,9mm) {موازنه جرم};
+  \node[note, anchor=north] at (38mm,-33mm) {موازنه انرژی};
+\end{tikzpicture}}
+\end{document}

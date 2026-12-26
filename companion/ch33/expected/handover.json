@@ -1,0 +1,66 @@
+{
+  "dialysis_dry_hours_without_tank": {
+    "value": 21.378,
+    "unit": "h/a",
+    "note": "dialysis without water, permeate tank not credited",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_dry_hours_with_tank": {
+    "value": 11.888,
+    "unit": "h/a",
+    "note": "the same with the permeate tank credited",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_dry_hours_second_pretreatment_line": {
+    "value": 8.2117,
+    "unit": "h/a",
+    "note": "with the tank and a second pretreatment line",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "sterile_reduced_hours": {
+    "value": 46.705,
+    "unit": "h/a",
+    "note": "fewer than four sterilizers can run, tank not credited",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "sterile_reduced_hours_second_pretreatment_line": {
+    "value": 34.001,
+    "unit": "h/a",
+    "note": "with a second pretreatment line; tank credited to the RO trains only",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "dialysis_dry_hours_with_tank_6_to_21": {
+    "value": 7.5806,
+    "unit": "h/a",
+    "note": "part of dialysis_dry_hours_with_tank between 6 and 21 h, when the stations draw water",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_least_cover": {
+    "value": 5.6212,
+    "unit": "h",
+    "note": "shortest time until the permeate tank is empty after production stops, design day",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  },
+  "loads_lost_by_power_interruptions": {
+    "value": 21.053,
+    "unit": "1/a",
+    "note": "loads interrupted by a power cut in the design year",
+    "tag": "computed",
+    "source": "companion/ch33/ch33_results.py, invented failure data",
+    "retrieved": "2026-12-25"
+  }
+}

@@ -1,0 +1,20 @@
+% Chapter 20: sensitivity of the number of sterilizers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=105mm, height=82mm, xmin=2.8, xmax=7.2, ymin=0.4, ymax=8.6, ymajorgrids=false, xmajorgrids=true,
+     xtick={3,4,5,6,7}, ytick={1,...,8}, yticklabel style={font=\footnotesize, text=cInk, align=right},
+     yticklabels={ضریب روز اوج: ۱٫۱۵ تا ۱٫۳۵, ذخیره اضطراری: ۰ تا ۰٫۲, رشد سالانه: ۰٫۰۱ تا ۰٫۰۳, بازده زمانی: ۰٫۹۵ تا ۰٫۷۵, واحد در هر عمل: ۲ تا ۳, عمل در هر اتاق: ۳ تا ۵, زمان اشغال: ۴۶ تا ۶۶ دقیقه, ضریب پر شدن: ۰٫۹۵ تا ۰٫۵۰},
+     xlabel={تعداد لازم، پیش از گرد کردن}]
+    \addplot[draw=none, forget plot] coordinates {(3,1)};
+    \pgfplotstableread[col sep=comma]{data/ch20-tornado.csv}\torn
+    \pgfplotsinvokeforeach{0,...,7}{%
+      \pgfplotstablegetelem{#1}{y}\of{\torn}\let\ty\pgfplotsretval
+      \pgfplotstablegetelem{#1}{low}\of{\torn}\let\tl\pgfplotsretval
+      \pgfplotstablegetelem{#1}{high}\of{\torn}\let\th\pgfplotsretval
+      \edef\gtemp{\noexpand\draw[fill=c1!30, draw=c1] (axis cs:3.9515+\tl,\ty-0.28) rectangle (axis cs:3.9515,\ty+0.28);
+        \noexpand\draw[fill=c2!35, draw=c2] (axis cs:3.9515,\ty-0.28) rectangle (axis cs:3.9515+\th,\ty+0.28);}\gtemp}
+    \draw[cInk, line width=0.8pt] (axis cs:3.9515,0.4)--(axis cs:3.9515,8.75) node[above, font=\footnotesize, text=cInk] {حالت پایه ۳٫۹۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

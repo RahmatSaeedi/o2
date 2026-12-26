@@ -1,0 +1,35 @@
+summer 28.01 mg/L: NaCl 60.6, NaHCO3 31.5 uS/cm
+winter 16.01 mg/L: NaCl 34.6, NaHCO3 18.0 uS/cm
+surplus 18.98 m3/d, passes 0.0543, rate 0.0880 1/h, k tau 0.870, time constant
+       5.29 h
+tank summer: mean balance 14.98 mg/L; by the hour 12.74 to 16.55 in 7-23 h, 
+      day 11.76 to 16.55 (h 19); at 12 h 14.99
+   14.98 mg/L: NaCl 32.4, NaHCO3 16.9 uS/cm, chloride if NaCl 9.1 mg/L
+   12.74 mg/L: NaCl 27.5, NaHCO3 14.3 uS/cm, chloride if NaCl 7.7 mg/L
+   16.55 mg/L: NaCl 35.8, NaHCO3 18.6 uS/cm, chloride if NaCl 10.0 mg/L
+tank winter: mean balance 8.56 mg/L; by the hour 7.28 to 9.46 in 7-23 h, day 
+      6.72 to 9.46 (h 19); at 12 h 8.56
+   8.56 mg/L: NaCl 18.5, NaHCO3 9.6 uS/cm, chloride if NaCl 5.2 mg/L
+   7.28 mg/L: NaCl 15.7, NaHCO3 8.2 uS/cm, chloride if NaCl 4.4 mg/L
+   9.46 mg/L: NaCl 20.5, NaHCO3 10.7 uS/cm, chloride if NaCl 5.7 mg/L
+step, tank after 1 h with the return: 0.092
+step, tank after 4 h with the return: 0.284
+step, tank after 10 h with the return: 0.454
+step, tank after 24 h with the return: 0.529
+second pass stands still: use 4.96 m3/d, tau 41.1 h, from 15.0 mg/L to 20.7 
+      after 24 h, 25.8 after 72 h
+step, final share: 0.535
+share of second-pass water in the rinse for 30 uS/cm: 0.179; with the smaller 
+      return 0.197 (tank 16.91 mg/L), 0.39 m3/h at the peak draw, spare 0.83; 
+      per day 0.82 m3
+30 uS/cm as NaCl: 13.87 mg/L; blend: first pass 0.466, second pass 0.534; of 
+      4.17 m3/d: 2.23
+CO2 0.281 mmol/L: H+ 1.10e-05, pH 4.96, 4.3 uS/cm
+step at the RO outlet, tank after 1 h: 0.096
+step at the RO outlet, tank after 4 h: 0.333
+step at the RO outlet, tank after 10 h: 0.636
+step at the RO outlet, tank after 24 h: 0.912
+no colony: 100 mL 3.00, 200 mL 1.50, 10 mL 30.0 per 100 mL
+fault in 10 % of the time, 12 samples: missed 0.2824
+fault in 10 % of the time, 26 samples: missed 0.0646
+fault in 10 % of the time, 52 samples: missed 0.0042

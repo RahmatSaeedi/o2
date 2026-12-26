@@ -1,0 +1,24 @@
+19 records; design value start_interval = 10 min
+forms that depend on DEC-01, by distance:
+  0: DEC-01
+  1: CAL-23 REQ-05 CAL-32
+  2: IF-05 CTL-01 CX-01 CX-02 TR-11
+  3: IF-10 CX-03 CX-04 BL-04 CX-05
+rewrite (4): DEC-01 CAL-23 REQ-05 IF-05
+confirm (7): CAL-32 CTL-01 CX-01 CX-02 TR-11 BL-04 CX-05
+read (3): IF-10 CX-03 CX-04
+no evidence (1): TR-11
+gaps in all records:
+  CAL-32 says 14, DEC-01 says 10 min
+  CTL-01: maker and checker are the same person
+  CTL-01 says 14, REQ-05 says 10 min
+  CX-01 says 14, REQ-05 says 10 min
+  CX-02 says 14, REQ-05 says 10 min
+  TR-11: no evidence
+  TR-11 says 14, REQ-05 says 10 min
+  CX-05 says 14, IF-05 says 10 min
+  AS-01: open, 12 days late
+  AS-08: no responsible name
+interface 5: supply 628-800 inside 530-1000: True; inside 729-1000: False
+starts every 10 min: supply 537-800 inside the promised 628-800: False
+soft water: supply 250-450 inside 300-600: False

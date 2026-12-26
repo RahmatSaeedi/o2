@@ -1,0 +1,13 @@
+per day: lines 68.3, jackets 111.6, together 179.9 kg = 0.2279 of the steam
+      (project 0.22788)
+enthalpies: lines 721.0, jackets 563.5, feed at 90 C 377.0, at room 92.4
+flash 17.3 kg/d; heat above 90 C: 12.31 kWh/d, of it with the flash steam
+      10.99; feed tank needs 51.0: 24 %
+  electric saving 12.7 kWh/d = 2.1 % of the steam energy
+1 kg returned at 90 C instead of cold make-up saves 285 kJ; per day 14.2 kWh
+flash steam in the vent would lose 17.3 kg of water a day
+chamber drain: 5.976 kg per cycle at 467.1 kJ/kg to 60 C with water of 26 C
+      (h 251.2, 109.1): 9.08 kg
+  if all of it left at the exposure pressure (563.5 kJ/kg): 13.1 kg
+  design day: 323 kg to the drain; all cooling water of a cycle 100.17 L
+1 kg of water at 96.9 C needs 1.09 kg

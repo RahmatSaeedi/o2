@@ -1,0 +1,12 @@
+<!-- Written by companion/appH/appH_register.py. Do not edit. -->
+
+| نام و ویرایش | عنوان ناشر | موضوع | تاریخ ویرایش و فهرست | فصل‌ها و پیوست‌ها | وضع |
+|----------------------------|------------------------|--------------------|------------------|--------------|------------|
+| [ASME BPVC IX:2025]{.ltr} | [Welding, Brazing, and Fusing Qualifications]{.ltr} | صلاحیت‌سنجی دستورالعمل جوشکاری و جوشکار | [2025-07]{.ltr}، [AFNOR]{.ltr} [-@afnor_asme9] | پیوست [E]{.ltr} | ویرایش جاری |
+| [ISO 15614-1:2017 +Amd 1:2019]{.ltr} | [Welding procedure test, Part 1: Arc and gas welding of steels]{.ltr} | آزمون دستورالعمل جوشکاری | [2020-05]{.ltr}، [DIN Media]{.ltr} [-@din15614] | پیوست [E]{.ltr} | ویرایش جاری |
+| [ISO 9606-1:2012]{.ltr} | [Qualification testing of welders, Fusion welding, Part 1: Steels]{.ltr} | آزمون صلاحیت جوشکار | [2017-12]{.ltr}، [DIN Media]{.ltr} [-@din9606] | پیوست [E]{.ltr} | ویرایش جاری |
+| [ISO 5817:2023]{.ltr} | [Fusion-welded joints, Quality levels for imperfections]{.ltr} | حد عیب‌های جوش | [2023-02]{.ltr}، [AFNOR]{.ltr} [-@afnor5817] | پیوست [E]{.ltr} | ویرایش جاری |
+| [ISO 2553:2019]{.ltr} | [Symbolic representation on drawings, Welded joints]{.ltr} | نماد جوش در نقشه | [2019-03]{.ltr}، [AFNOR]{.ltr} [-@afnor2553] | ۳۵ | ویرایش جاری |
+| [EN 10204:2004]{.ltr} | [Metallic products, Types of inspection documents]{.ltr} | نوع گواهی مواد | [2004-10]{.ltr}، [BSI]{.ltr} [-@bsi10204] | ۷، ۳۸ | ویرایش جاری |
+| [EN 10029:2010]{.ltr} | [Hot-rolled steel plates 3 mm thick or above, Tolerances]{.ltr} | رواداری ورق فولادی؛ دامنه: به فولاد زنگ‌نزن مربوط نیست | [2010-12]{.ltr}، [BSI]{.ltr} [-@bsi10029] | ۳۵ | ویرایش جاری |
+| [EN ISO 18286:2010]{.ltr} | [Hot-rolled stainless steel plates, Tolerances on dimensions and shape]{.ltr} | رواداری ورق زنگ‌نزن گرم‌نوردیده؛ دامنه: ضخامت ۴ تا ۲۵۰ میلی‌متر | [2010-08]{.ltr}، [AFNOR]{.ltr} [-@afnor18286] | ۳۵ | ویرایش جاری |

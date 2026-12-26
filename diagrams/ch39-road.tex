@@ -1,0 +1,32 @@
+% Chapter 39: machine on a truck under braking, one strap over the top (seen from the side; the strap plane is drawn turned)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % --- side view, travel to the left
+  \fill[cRule!60, draw=cInkB] (0,0) rectangle (78mm,4mm);
+  \foreach \x in {14,58,70} \draw[draw=cInkB, fill=cFill, line width=1pt] (\x mm,-5mm) circle (5mm);
+  \draw[draw=cInkB, fill=c2!18] (22mm,4mm) rectangle (62mm,7mm);
+  \draw[draw=c1, fill=c1!10, line width=1pt] (24mm,7mm) rectangle (60mm,37mm);
+  \node at (42mm,29mm) {دستگاه};
+  \fill[cInk] (42mm,22mm) circle (0.9mm);
+  \draw[flow, draw=c5, line width=1.2pt] (42mm,22mm)--(14mm,22mm);
+  \node[anchor=south] at (12mm,23mm) {\mbox{$c_x W$}};
+  \draw[flow, draw=c3, line width=1.2pt] (30mm,1.6mm)--(52mm,1.6mm);
+  \node[anchor=west] at (80mm,2mm) {اصطکاک کف بر پالت};
+  \draw[flowinfo] (70mm,46mm)--(42mm,46mm); \node[note, anchor=west] at (71mm,46mm) {جهت حرکت، هنگام ترمز};
+  \node[note] at (42mm,-15mm) {از پهلو};
+  % --- rear view with the strap
+  \begin{scope}[shift={(132mm,0)}]
+    \fill[cRule!60, draw=cInkB] (-8mm,0) rectangle (46mm,4mm);
+    \draw[draw=cInkB, fill=c2!18] (5mm,4mm) rectangle (33mm,7mm);
+    \draw[draw=c1, fill=c1!10, line width=1pt] (6mm,7mm) rectangle (32mm,37mm);
+    \draw[draw=c2, line width=1.6pt] (0.6mm,4mm)--(6mm,37mm)--(32mm,37mm)--(37.4mm,4mm);
+    \draw[flow, draw=c2, line width=1.1pt] (32mm,37mm)--(35.6mm,15mm);
+    \node[anchor=west] at (36mm,24mm) {$F_T$};
+    \draw[draw=cInkB] (31.4mm,4mm) arc[start angle=180, end angle=99, radius=6mm];
+    \node[anchor=west, font=\footnotesize] at (38mm,8mm) {$\theta$};
+    \node[note, anchor=south] at (19mm,39mm) {تسمه مهار};
+    \node[note] at (19mm,-15mm) {از پشت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

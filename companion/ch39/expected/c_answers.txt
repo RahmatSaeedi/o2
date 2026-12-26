@@ -1,0 +1,31 @@
+Chapter 39, worked examples and exercises
+
+ex1 herat: W 4.61, eh 1.114, ev 0.495, foot 2.30, pull 1.13, shear 0.72 kN
+ex1 kabul: W 4.61, eh 1.641, ev 0.729, foot 2.84, pull 2.16, shear 1.07 kN
+ex1 wide frame 0.9 x 0.9: pull 1.28 kN
+ex2 beta 1.866e-04, kappa 4.604e-10, pipe 6.998e-11, rate 261 kPa/K, x0.8 K
+    209 kPa, rest 291 kPa,
+    lost water 9.5 mL
+ex3 skid 2.60 long, corridors 1.60: greatest width 0.963
+1 tank 51.39 kN, one of three feet 17.13
+2 feet gap 0.4: 2.70 6.70 2.70 6.70
+3 uniform, span 3.6: 3.51 kPa
+e lesson, friction 0.5: 1.42, x1.25 1.77; exercise 4, 2600 kg (25.50 kN):
+    1.94, x1.25 2.43
+6 end with C = 9: 42, with I = 15: 40
+7 span at slope 0.005: 2.19 m
+8 dT 121.6 K, dL 23.3 mm, leg 1.93 m
+9 10 mm2, 70 m: core 0.1470, loop 0.444 ohm, 492 A
+9 16 mm2, 70 m: core 0.0919, loop 0.334 ohm, 655 A
+11 heating 20 to 30 C, mean rate at 25 C 379 kPa/K
+12 fan 200 L/min, 10 to 20 percent oxygen: 11.9 min
+13 0.99^30 = 0.740, of 20 packs 14.8
+
+numbers printed in the lessons and self-tests
+a3 dry with full chamber: 2766 kg, 27.1 kN
+p rinse loop: flow 4.05 m3/h, velocity 1.18 m/s; flushing at 1.5 m/s needs
+    5.1 m3/h
+m3 joint 0.05 ohm: loop 0.389 ohm, 562 A
+i heat of the rooms (machines, branches, loads) [4.81, 0.879, 4.741] kW
+o air energy lifts the machine 8.4 m; heating 20 to 22 C raises by 609 kPa
+ex3 centre 0.10 m off: 5.42 kN; n rate factor 0.18; s 0.97^20 0.54

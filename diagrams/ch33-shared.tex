@@ -1,0 +1,19 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=25mm, minimum height=12mm, font=\footnotesize}}
+  \node[blk,b] (w) at (128mm,0) {آب خام};
+  \node[blkWarn,b] (f) at (98mm,0) {پیش‌تصفیه};
+  \node[blkA,b] (r) at (68mm,14mm) {اسمز معکوس\\گذر نخست};
+  \node[blkC,b] (t) at (38mm,14mm) {مخزن تراوه};
+  \node[blkA,b] (s) at (8mm,26mm) {واحد گذر دوم\\و دیالیز};
+  \node[blkB,b] (g) at (8mm,4mm) {مولد بخار و\\آبکشی نهایی};
+  \node[blkB,b, minimum width=52mm] (v) at (22mm,-16mm) {پمپ خلأ، خنک کردن تخلیه، شوینده‌ها};
+  \draw[flow] (w)--(f); \draw[flow] (f.west) -- ++(-3mm,0) |- (r.east); \draw[flow] (r)--(t);
+  \draw[flow] (t.west) -- ++(-3mm,0) |- (s.east); \draw[flow] (t.west) -- ++(-3mm,0) |- (g.east);
+  \draw[flow, draw=c5] (f.west) -- ++(-3mm,0) |- (v.east);
+  \node[note] at (69mm,-21mm) {این مسیر مخزن ندارد};
+
+\end{tikzpicture}}
+\end{document}

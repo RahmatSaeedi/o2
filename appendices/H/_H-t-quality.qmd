@@ -1,0 +1,6 @@
+<!-- Written by companion/appH/appH_register.py. Do not edit. -->
+
+| نام و ویرایش | عنوان ناشر | موضوع | تاریخ ویرایش و فهرست | فصل‌ها و پیوست‌ها | وضع |
+|----------------------------|------------------------|--------------------|------------------|--------------|------------|
+| [ISO 13485:2016]{.ltr} | [Medical devices, Quality management systems]{.ltr} | سامانه کیفیت سازنده وسیله پزشکی | [2016-02]{.ltr}، [AFNOR]{.ltr} [-@afnor13485] | ۴۱ | ویرایش جاری |
+| [ISO 14971:2019]{.ltr} | [Medical devices, Application of risk management to medical devices]{.ltr} | مدیریت ریسک وسیله پزشکی | [2019-12]{.ltr}، [AFNOR]{.ltr} [-@afnor14971] | هیچ | ویرایش جاری |

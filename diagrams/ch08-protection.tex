@@ -1,0 +1,23 @@
+% Chapter 8: shared and separate protection
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{b/.style={minimum width=24mm, minimum height=11mm}}
+  \begin{scope}
+    \node[blkWarn,b] (s) at (48mm,-13mm) {یک حسگر};
+    \node[blk,b] (c) at (16mm,-4mm) {کنترل}; \node[blk,b] (p) at (16mm,-22mm) {حفاظت};
+    \draw[flow] (s.west)--(c.east); \draw[flow] (s.west)--(p.east);
+    \node[font=\small\bfseries] at (32mm,10mm) {حسگر مشترک};
+    \node[note] at (32mm,-34mm) {یک خرابی حسگر، هر دو را\\از کار می‌اندازد};
+  \end{scope}
+  \begin{scope}[shift={(74mm,0)}]
+    \node[blkA,b] (s) at (48mm,-4mm) {حسگر دما}; \node[blkC,b] (q) at (48mm,-22mm) {حسگر فشار};
+    \node[blk,b] (c) at (16mm,-4mm) {کنترل}; \node[blk,b] (p) at (16mm,-22mm) {حفاظت};
+    \draw[flow] (s)--(c); \draw[flow] (q)--(p);
+    \node[font=\small\bfseries] at (32mm,10mm) {حسگر جدا};
+    \node[note] at (32mm,-34mm) {خرابی حسگر کنترل،\\حفاظت را از کار نمی‌اندازد};
+  \end{scope}
+  \draw[cRule, line width=0.5pt] (67mm,12mm)--(67mm,-38mm);
+\end{tikzpicture}}
+\end{document}

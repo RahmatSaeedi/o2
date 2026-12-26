@@ -1,0 +1,58 @@
+{
+  "generator_outlet_dryness": {
+    "value": 0.99,
+    "unit": "",
+    "note": "dryness at the generator outlet, teaching assumption",
+    "tag": "assumed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "separator_efficiency": {
+    "value": 0.95,
+    "unit": "",
+    "note": "share of the water removed by a separator, teaching assumption",
+    "tag": "assumed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dryness_before_separator_mean": {
+    "value": 0.9175,
+    "unit": "",
+    "note": "end of the branch, mean flow, no drains",
+    "tag": "computed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dryness_before_separator_peak": {
+    "value": 0.9736,
+    "unit": "",
+    "note": "end of the branch, peak flow, no drains",
+    "tag": "computed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dryness_after_separator_mean": {
+    "value": 0.9955,
+    "unit": "",
+    "note": "before the reducing valve, mean flow",
+    "tag": "computed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "dryness_after_separator_peak": {
+    "value": 0.9986,
+    "unit": "",
+    "note": "before the reducing valve, peak flow",
+    "tag": "computed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "generator_tds_for_chloride_limit": {
+    "value": 330.0,
+    "unit": "mg/L",
+    "note": "generator water that gives 0.1 mg/L chloride in condensate, all solids NaCl",
+    "tag": "computed",
+    "source": "companion/ch24/ch24_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

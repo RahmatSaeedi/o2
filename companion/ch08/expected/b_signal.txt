@@ -1,0 +1,15 @@
+R(0) = 100.000, R(134) = 151.334 ohm, slope at 134 = 0.3754 ohm/C
+back: T(151.334) = 134.000 C
+two wires of 0.5 ohm each: T = 136.67 C, linear estimate +2.66 C
+slope at 0 C 0.3908, at 121.1 C 0.3768; 1 ohm gives 2.56 and 2.65 C
+class B at 121.1 C 0.91 C; 0.4 C at 0 C is 0.16 ohm
+134 C on a 12-bit card: 3015
+wires 0.35 to 0.65 ohm each, 0.5 assumed: +-0.80 C
+134 C on 0-200 C: 14.720 mA; 134.00 C
+current error 0.02 mA: 0.250 C on 0-200, 0.125 C on 50-150
+3.6 mA would read -5.0 C; 21 mA would read 212.5 C
+12 bit, 0-20 mA: 4.883 microampere, 0.0610 C per count
+8 bit: 0.977 C per count
+mean of   4: noise 0.20 -> 0.100 C
+mean of  16: noise 0.20 -> 0.050 C
+mean of 100: noise 0.20 -> 0.020 C

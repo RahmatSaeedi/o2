@@ -1,0 +1,35 @@
+% Chapter 19, lesson a: section of the sterilizer along its axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % insulation, jacket, chamber
+  \fill[pattern=north east lines, pattern color=cRule] (0,-5mm) rectangle (90mm,45mm);
+  \fill[c2!22] (0,0) rectangle (90mm,40mm);
+  \fill[white] (0,5mm) rectangle (90mm,35mm);
+  \fill[c2!7] (0,5mm) rectangle (90mm,35mm);
+  \draw[cInk, line width=1pt] (0,0) rectangle (90mm,40mm);
+  \draw[cInk, line width=1.4pt] (0,5mm)--(90mm,5mm) (0,35mm)--(90mm,35mm);
+  % doors
+  \fill[cInkB!55] (-4mm,3mm) rectangle (0,37mm); \fill[cInkB!55] (90mm,3mm) rectangle (94mm,37mm);
+  \draw[cInk, line width=0.8pt] (-4mm,3mm) rectangle (0,37mm) (90mm,3mm) rectangle (94mm,37mm);
+  % load
+  \foreach \x in {14,46} \foreach \y in {7.5,18} {
+    \draw[cInkB, line width=0.6pt, fill=cFill, rounded corners=1pt] (\x mm,\y mm) rectangle ++(28mm,9mm);}
+  \node at (48mm,31mm) {محفظه و محموله};
+  % pipes
+  \draw[flow, draw=c2, line width=1.2pt] (20mm,60mm)--(20mm,35mm);
+  \node[anchor=east] at (18mm,56mm) {بخار به محفظه};
+  \draw[flow, draw=c2, line width=1.2pt] (66mm,60mm)--(66mm,40mm);
+  \node[anchor=west] at (68mm,56mm) {بخار به ژاکت};
+  \draw[flow, draw=c1, line width=1.2pt] (45mm,5mm)--(45mm,-17mm);
+  \node[anchor=north] at (45mm,-18mm) {به پمپ خلأ و فاضلاب};
+  \draw[flow, draw=c1, line width=0.8pt] (80mm,0)--(80mm,-17mm);
+  \node[anchor=north] at (84mm,-18mm) {آب چگالیده ژاکت};
+  % labels
+  \draw[cInkB, line width=0.4pt] (94mm,28mm)--(102mm,28mm); \node[anchor=west] at (102mm,28mm) {در};
+  \draw[cInkB, line width=0.4pt] (88mm,37.5mm)--(102mm,41mm); \node[anchor=west] at (102mm,41mm) {ژاکت بخار};
+  \draw[cInkB, line width=0.4pt] (88mm,-2.5mm)--(102mm,3mm); \node[anchor=west] at (102mm,3mm) {عایق};
+  \draw[cInkB, line width=0.4pt] (92mm,14mm)--(92mm,14mm);
+  \draw[cInkB, line width=0.4pt] (8mm,35mm)--(-10mm,43mm); \node[anchor=east] at (-10mm,43mm) {دیواره محفظه};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,44 @@
+DOOR: share of the gap closed by the mean temperature of a 30 mm plate
+k 15.0 W/(m K), a 3.759e-06 m2/s, time 4L2/(pi2 a) 97.0 s
+  90 s: series 0.679, steps 0.679, with film 5000: 0.594, one term 0.679
+  300 s: series 0.963, steps 0.963, with film 5000: 0.932, one term 0.963
+  pressure rises evenly in the pulse: 0.369, with film 5000: 0.288
+  door C: film 10: boiled 128.9, next start 120.1; film 25: boiled 128.9,
+      next start 113.6
+
+DRYING: evaporated / condensed for one object that keeps its water
+    3 kPa: t 24.1 C, ratio 0.996 (formula 0.996; metal alone 0.899)
+    5 kPa: t 32.9 C, ratio 0.927 (formula 0.927; metal alone 0.830)
+   10 kPa: t 45.8 C, ratio 0.823 (formula 0.823; metal alone 0.729)
+   20 kPa: t 60.1 C, ratio 0.704 (formula 0.704; metal alone 0.616)
+  10 kPa, 121 C: 0.798 (0.798); start 35 C: 0.911 (0.911)
+  1 kg steel from 22 to 134 C: water 26.5 g; dries 19.3 g
+  mean hfg 2279 kJ/kg; hfg(134) 2162.0
+  load can evaporate 1.94 kg; retained after heating 0.60 kg
+
+VALVE: perfect nozzle, 400 kPa, dryness 0.97
+  largest flow 600.8 kg/(m2 s) at pressure ratio 0.577 (231 kPa)
+  area for 141.4 kg/h: 65.4 mm2, diameter 9.1 mm
+  3.536 kg at 141.4 kg/h: 1.50 min
+  1.949 kg at 141.4 kg/h: 0.83 min
+  1.249 kg at 141.4 kg/h: 0.53 min
+  4.552 kg at 141.4 kg/h: 1.93 min
+  chamber 10 kPa: 141.4 kg/h
+  chamber 150 kPa: 141.4 kg/h
+  chamber 231 kPa: 141.4 kg/h
+  chamber 270 kPa: 137.9 kg/h
+  chamber 304 kPa: 128.4 kg/h
+  ratio, p2 kPa, h2 kJ/kg, v2 m3/kg, u m/s, u/v2 kg/(m2 s)
+  0.900    360   2655.3  0.4920    194    394
+  0.800    320   2634.6  0.5456    281    515
+  0.700    280   2611.4  0.6135    354    577
+  0.577    231   2578.6  0.7271    437    601
+  0.450    180   2537.5  0.9051    523    577
+  0.300    120   2473.0  1.2948    634    490
+
+LIQUID at 121 C, pressure let down to the site atmosphere
+  boils at 96.9 C; share evaporated 0.0450
+
+FIRST HEATING IN THE MORNING
+  shells: 402 kg, 22486 kJ, 10.65 kg steam
+  doors: 415 kg, 23218 kJ, 11.00 kg steam

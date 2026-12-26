@@ -1,0 +1,13 @@
+healthy capacity 141.4 kg/h, restricted 34.14 kg/h
+phase masses  3.536  1.949  1.249  4.552
+slow times    6.21  3.43  2.20  8.00
+extra 10.33 min; cycle 56.33 min
+mass if pulses reach steam temperature 11.35 against 11.29 kg
+
+cause changed alone                      steam kg  extra min
+heavy sets, 12 kg steel per unit           12.74      0.29
+steam dryness 0.90                         12.25      0.11
+supply 350 instead of 400 kPa              11.29      0.21
+doors at 22 C, first cycle                 19.17      2.06
+all four together                          22.43      3.76
+restriction, 34 kg/h                       11.29     10.33

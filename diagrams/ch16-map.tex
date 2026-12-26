@@ -1,0 +1,16 @@
+% Chapter 16, map: the question each lesson adds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=32mm, minimum height=14mm}]
+  \node[blk]  (a) at (114mm,0)    {چقدر آب\\با خون روبه‌رو می‌شود؟};
+  \node[blkA] (b) at (76mm,0)     {حد مجاز\\به راه ورود بستگی دارد};
+  \node[blkA] (c) at (38mm,0)     {ماده از دیالیزات\\به بیمار می‌رود};
+  \node[blkB] (d) at (0,0)        {کلر و کلرامین:\\آسیب به یاخته سرخ};
+  \node[blkB] (e) at (0,-25mm)    {اندوتوکسین:\\تکه باکتری مرده};
+  \node[blkC] (f) at (38mm,-25mm) {تقاضای واحد\\در ساعت‌های روز};
+  \node[blkD] (g) at (76mm,-25mm) {کدام عدد را\\خودمان خوانده‌ایم؟};
+  \node[blk]  (h) at (114mm,-25mm){پاسخ به برگه\\آب آشامیدنی};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+% Chapter 39: network of the twelve tasks, right to left; number under a task is its float in days
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize]
+  \tikzset{t/.style={blk, minimum width=21mm, minimum height=10mm}, tc/.style={blkWarn, minimum width=21mm, minimum height=10mm, line width=1.2pt},
+           crit/.style={flow, draw=c5, line width=1.5pt}}
+  \node[tc] (A) at (150mm,0)      {وارسی سازه\\و راه، $5$};
+  \node[t]  (B) at (122mm,18mm)   {غلاف‌ها و\\چاله، $8$};
+  \node[tc] (C) at (125mm,-9mm)   {تقویت کف، $6$};
+  \node[tc] (E) at (99mm,-9mm)    {دهانه\\موقت، $3$};
+  \node[tc] (F) at (74mm,0)       {ورود و\\مهار، $4$};
+  \node[t]  (D) at (74mm,30mm)    {تهویه، $10$};
+  \node[t]  (G) at (48mm,16mm)    {نازک‌کاری، $6$};
+  \node[tc] (H) at (48mm,0)       {لوله‌کشی، $12$};
+  \node[t]  (I) at (48mm,-17mm)   {برق و\\سیگنال، $9$};
+  \node[tc] (J) at (23mm,0)       {آزمون و\\عایق، $6$};
+  \node[t]  (K) at (23mm,-17mm)   {آزمون\\برق، $4$};
+  \node[tc] (L) at (-3mm,0)       {تحویل، $3$};
+  \draw[crit] (A)--(C); \draw[crit] (C)--(E); \draw[crit] (E)--(F); \draw[crit] (F)--(H); \draw[crit] (H)--(J); \draw[crit] (J)--(L);
+  \draw[flow] (A)--(B); \draw[flow] (B)--(F); \draw[flow] (B)--(D); \draw[flow] (F)--(G); \draw[flow] (F)--(I);
+  \draw[flow] (I)--(K); \draw[flow] (K)--(L); \draw[flow] (D) to[out=180,in=75] (L); \draw[flow] (G) to[out=180,in=60] (L);
+  \foreach \n/\f in {A/0,C/0,E/0,F/0,H/0,J/0,L/0,B/1,D/13,G/12,I/5,K/5}
+    \node[note, anchor=north, inner sep=1.5pt] at (\n.south) {زمان شناور $\f$};
+\end{tikzpicture}}
+\end{document}

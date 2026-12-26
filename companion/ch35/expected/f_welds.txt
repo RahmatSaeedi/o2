@@ -1,0 +1,18 @@
+jacket: 101.2 MPa and 303.7 N/mm from 50 K, 11.5 N/mm from steam
+3 mm left: fillet throat 149 MPa, butt 105.1 MPa
+at 45 K: butt 95.0 MPa, limit 0.85 S = 97.75
+W1     1 x    1200 mm, t 8, area  52.95 mm2, metal  0.51 kg
+W2 W3  2 x    3010 mm, t 8, area  52.95 mm2, metal  2.54 kg
+W4 W5  2 x    1200 mm, t 4, area  17.24 mm2, metal  0.33 kg
+W6 W7  2 x    3299 mm, t 4, area  17.24 mm2, metal  0.91 kg
+filler metal in the four rows 4.29 kg
+opening inside, neck 13: t_r 1.244; need 70, wall 288.8, neck 384 mm2 enough
+opening inside, neck 12: t_r 1.244; need 70, wall 288.8, neck 352 mm2 enough
+opening inside, neck 10: t_r 1.244; need 70, wall 288.8, neck 288 mm2 enough
+opening inside, neck 3: t_r 1.244; need 70, wall 288.8, neck 20 mm2 enough
+opening outside, neck 13: t_r 6.381; need 357, wall 1.1, neck 384 mm2 enough
+opening outside, neck 12: t_r 6.381; need 357, wall 1.1, neck 352 mm2 short
+opening outside, neck 10: t_r 6.381; need 357, wall 1.1, neck 288 mm2 short
+opening outside, neck 3: t_r 6.381; need 357, wall 1.1, neck 20 mm2 short
+thinnest neck N2 12.13 mm, DN25 7.03 mm
+velocity in the 54 mm neck: 6.14 m/s at 50.65 m3/h, 9.70 at 80

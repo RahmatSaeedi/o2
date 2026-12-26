@@ -1,0 +1,41 @@
+TEST OF THE LAST ADMISSION (three evacuations in the timetable)
+heating from 10 kPa (project)  4.552 kg, chamber 11.286 kg
+heating from 150 kPa           3.742 kg, chamber 10.476 kg (7.2 % less)
+
+ONE INPUT CHANGED: chamber steam kg, first pulse kg, largest flow kg/h
+as in the project           11.286   3.536   143.1
+steel 4 kg/unit             10.800   3.309   134.0
+steel 12 kg/unit            12.743   4.216   170.3
+share 0.5                   11.177   2.728   110.8
+share 0.9                   11.338   4.343   175.4
+doors start at 60 C         14.766   5.508   222.0
+doors start at 110 C         8.966   2.221    90.5
+doors start at 118 C         8.111   2.132    86.9
+doors only: share 0.59      11.256   3.315   134.2
+doors only: share 0.37      11.162   2.874   116.6
+doors only: share 0.29      11.113   2.713   110.2
+doors half the mass          8.935   2.834   115.0
+no doors                     6.585   2.132    86.9
+empty chamber with doors     8.237   2.113    86.2
+retained 0.1                10.795   3.536   143.1
+retained 0.4                12.522   3.536   143.1
+dryness 0.90                12.246   3.792   153.3
+dryness 1.00                10.919   3.436   139.1
+pulse to 120 kPa            10.658   2.825   114.6
+pulse to 200 kPa            12.304   4.562   184.1
+2 pulses                    10.498   3.536   143.1
+4 pulses                    12.023   3.536   143.1
+
+SECOND ROUTE: condensate leaves at the pressure of the moment
+   10->150.0: 3.5357 and 3.4285 kg (-3.03 %)
+   10->150.0: 1.9491 and 1.9033 kg (-2.35 %)
+   10->150.0: 1.2491 and 1.2304 kg (-1.49 %)
+   10->304.2: 4.5520 and 4.4056 kg (-3.22 %)
+
+SWITCHED OFF: hours, temperature C, steam to reheat kg, steam to keep hot kg
+     3.0  111.2    4.4    4.9
+     7.0   87.9    8.9   11.5
+    13.2   63.2   13.7   21.7
+    24.0   40.2   18.1   39.4
+   168.0   22.0   21.7  275.7
+  heat capacity 408.1 kJ/K, time constant 13.2 h

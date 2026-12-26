@@ -1,0 +1,33 @@
+% Chapter 18: system
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\tikzset{blk/.append style={minimum width=25mm, minimum height=14mm, font=\footnotesize},
+  lab/.style={font=\scriptsize, text=cInk, align=center}}
+\node[blkA, draw=c5, line width=1.2pt] (pre) at (0,0) {پیش‌تصفیه\\یک خط};
+\node[blkA] (ro) at (-42mm,0) {گذر نخست\\۱ کاری، ۱ ذخیره};
+\node[blkA] (tk) at (-84mm,0) {مخزن تراوه\\دو مخزن ۵ متر مکعبی};
+\node[blkA] (sp) at (-126mm,0) {گذر دوم\\۱ کاری، ۱ ذخیره};
+\node[blkC] (di) at (-126mm,-37mm) {دیالیز\\۲۴ ایستگاه};
+\node[blkB] (ge) at (-84mm,-37mm) {مولد بخار\\۲ کاری، ۱ ذخیره};
+\node[blkB] (st) at (-42mm,-37mm) {استریل‌کننده\\۴ کاری، ۱ ذخیره};
+\node[blkB] (wa) at (0,-37mm) {دستگاه‌های شوینده};
+\draw[flow] (30mm,0)--(pre) node[lab, midway, above] {آب خام\\$52.24$};
+\draw[flow] (pre)--(ro) node[lab, midway, above] {$24.34$};
+\draw[flow] (ro)--(tk) node[lab, midway, above] {$20.63$};
+\draw[flow] (tk)--(sp) node[lab, midway, above] {$15.21$};
+\draw[flow] (sp)--(di) node[lab, midway, left] {$10.08$};
+\draw[flow] (tk)--(ge) node[lab, pos=.78, left] {$0.65$};
+\draw[flow] (ge)--(st) node[lab, midway, above] {بخار};
+\draw[flow] ([xshift=8mm]tk.south)-- ++(0,-7mm) -| ([xshift=-5mm]wa.north) node[lab, pos=.2, above] {آبکشی $4.17$};
+\draw[flow, draw=c5, line width=1.2pt] ([xshift=7mm]pre.south)--([xshift=7mm]wa.north);
+\draw[flow, draw=c5, line width=1.2pt] (7mm,-22mm)--(-42mm,-22mm)--(st.north);
+\node[lab, anchor=west] at (9mm,-15mm) {آب نرم، بدون مخزن\\$22.82$};
+\draw[flow] (wa)--(st) node[lab, midway, above] {ابزار};
+\draw[flow] (sp.north)-- ++(0,8mm) -| (ro.north) node[lab, pos=.25, above] {شورابه گذر دوم $5.13$، بازگشت به خوراک};
+\draw[flow] ([xshift=9mm]ro.north)-- ++(0,8mm) node[lab, above] {شورابه به\\فاضلاب $8.84$};
+\draw[flow] (pre.north)-- ++(0,8mm) node[lab, above] {پساب شست‌وشو\\و احیا $5.08$};
+\draw[flow] ([xshift=-9mm]tk.south)-- ++(0,-6mm) node[lab, below left=-1mm and -2mm] {نمونه و\\نشت $0.60$};
+\end{tikzpicture}}
+\end{document}

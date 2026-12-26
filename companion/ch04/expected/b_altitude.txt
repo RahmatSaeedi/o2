@@ -1,0 +1,7 @@
+exponent 5.2558; scale height 8435 m; rho at sea level 1.2250 kg/m3
+straight line, Herat: 11.05 kPa lost -> 90.27
+z (m)  1-Gz/T0   ratio    P (kPa)   isothermal
+     0 1.00000 1.0000   101.33   101.33
+   920 0.97925 0.8956    90.75    90.85
+  1791 0.95960 0.8051    81.58    81.94
+sea level 15 K warmer: Herat 91.25, Kabul 82.48 kPa

@@ -1,0 +1,7 @@
+two-point correction: reading 0.4 at 0.0, 122.2 at 121.1
+  slope 0.99425; reading 134.0 -> 132.83 C
+  correction at 134: -1.17 C
+class A: at 0 C 0.15, at 100 C 0.35, at 134 C 0.418 C
+class B: at 0 C 0.30, at 100 C 0.80, at 134 C 0.970 C
+readings 133.92 134.03 133.98 134.06 133.96: mean and standard deviation
+  133.990 0.056

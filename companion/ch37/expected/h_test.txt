@@ -1,0 +1,18 @@
+volume 12.22 L; water test 1.5 x 1.0 x 115.1/110.1 = 1.568 MPa; air test 1.10
+      MPa
+hoop stress in the water test 9.1 MPa
+water 22 C: kappa 4.543e-10 1/Pa, beta 2.285e-04 1/K; pipe 5.536e-11 1/Pa, 3
+      alpha 4.80e-05
+energy: water and pipe 7.7 J (water alone 6.8); air at 1.10 MPa 18.9 kJ;
+      ratio 2472
+  air at the pressure of the water test 28.6 kJ; ratio 3732
+  height of a 1 kg hammer: 0.78 m; of a 75 kg person: 25.8 m
+  the air swells 6.3 times and spends 5.9 kJ on the atmosphere; 13.1 kJ are
+      left, ratio 1707, person falls 17.8 m
+MPa/K at other temperatures: 5 C -0.05, 7 C 0.00, 10 C 0.08, 15 C 0.20, 22 C
+      0.35, 30 C 0.51
+pressure change of a full closed line: 0.354 MPa/K (rigid pipe 0.503)
+  1 K colder: 23 % of the test pressure
+  air line: 4.03 kPa/K
+water lost for a fall of 0.10 MPa: 0.62 mL
+  with 1 % air left (at test pressure): 7.37 mL more

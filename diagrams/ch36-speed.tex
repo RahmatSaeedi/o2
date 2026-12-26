@@ -1,0 +1,21 @@
+% Chapter 36: melted area against travel speed; data companion/ch36
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=50, xmax=205, ymin=0, ymax=34,
+     xlabel={سرعت مشعل ($\mathrm{mm/min}$)}, ylabel={سطح ذوب‌شده ($\mathrm{mm^2}$)}, xtick={60,80,...,200}]
+    \addplot[draw=none, fill=c3!18, forget plot] coordinates {(75,0) (95,0) (95,31) (75,31)} \closedcycle;
+    \addplot[s1, smooth] table[col sep=comma, x=u, y=melted] {data/ch36-speed.csv};
+    \addplot[s2] coordinates {(50,14.50) (200,14.50)};
+    \addplot[sLimit] coordinates {(72,0) (72,31)};
+    \addplot[only marks, mark=*, mark size=2.2pt, c1] coordinates {(90,20.4)};
+    \node[note, anchor=south west] at (axis cs:158,14.7) {سطح لازم: $14.5$};
+    \node[note, anchor=west] at (axis cs:168,10.2) {مدل گرما};
+    \node[note, anchor=south, align=center] at (axis cs:85,31) {بازه پیش‌نویس};
+    \node[note, anchor=east, align=center] at (axis cs:71,7) {انرژی\\بیش از\\حد};
+    \node[note, anchor=south west] at (axis cs:91,20.8) {$90$};
+    \draw[c5, line width=0.8pt] (axis cs:139.3,13.4)--(axis cs:139.3,15.6);
+    \node[note, anchor=north, align=center] at (axis cs:139,12.6) {تندترین در مدل\\$139$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

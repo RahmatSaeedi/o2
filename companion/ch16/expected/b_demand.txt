@@ -1,0 +1,36 @@
+A. water of one treatment
+  dialysate   120.0 L   rinse  20.0 L   together  140.0 L
+
+B. the day of the unit
+  case        stations  shifts  treatments   water m3/d
+  low              18       2          36         5.04
+  expected         24       3          72        10.08
+  high             30       3          90        12.60
+  at opening, two shifts, 24 stations:                    6.72
+
+C. hour by hour, design day (24 stations, 3 shifts)
+  hour     6     7     8     9    10    11    12    13
+  m3/h  0.72  0.72  0.72  0.72  0.48  0.72  0.72  0.72
+  hour    14    15    16    17    18    19    20    21
+  m3/h  0.72  0.48  0.72  0.72  0.72  0.72  0.48  0.00
+  sum of the hours  10.08 m3/d   largest hour  0.72 m3/h
+
+D. the same numbers from companion/design/, and the difference
+  key                              this program    design   difference
+  dialysate_per_treatment          120.000   120.000  +0.000 %
+  dialysis_water_per_treatment     140.000   140.000  +0.000 %
+  dialysis_treatments_design_day    72.000    72.000  +0.000 %
+  dialysis_water_design_day         10.080    10.080  +0.000 %
+  dialysis_water_today               6.720     6.720  +0.000 %
+  dialysis_station_flow_total        0.720     0.720  +0.000 %
+  dialysis_water_design_day_low      5.040     5.040  +0.000 %
+  dialysis_water_design_day_high    12.600    12.600  +0.000 %
+
+E. share of the plant
+  permeate of the design day       20.63 m3/d
+  drawn by dialysis                10.08 m3/d   = 48.9 % of it
+  with the second-pass concentrate  15.66 m3/d   = 75.9 % of it
+  revised: the second pass runs all night (chapter 31),
+  and the steam generators need more make-up
+    permeate  22.24 m3/d, dialysis with concentrate  17.14 m3/d = 77.1 %
+  steam make-up of the same day     0.646 m3/d   = 1/15.6 of the dialysis draw

@@ -1,0 +1,21 @@
+% Chapter 43: map of the lessons
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=13mm}]
+  \node[blk]  (a) at (114mm,0) {مسیر بخار};
+  \node[blk]  (b) at (76mm,0)  {اندازه هر علت};
+  \node[blk]  (c) at (38mm,0)  {ارزش هر شاهد};
+  \node[blk]  (d) at (0,0)     {آزمون با جریان};
+  \node[blkD] (e) at (0,-22mm)     {ترتیب وارسی‌ها};
+  \node[blkA] (f) at (38mm,-22mm)  {فشار و دما\\با هم};
+  \node[blkA] (g) at (76mm,-22mm)  {محموله تر};
+  \node[blkA] (h) at (114mm,-22mm) {رویدادهای\\هم‌زمان};
+  \node[blkB] (i) at (114mm,-44mm) {کنترل‌کننده و\\تراوه کم};
+  \node[blkB] (j) at (76mm,-44mm)  {محل نشت نمک};
+  \node[blkB] (k) at (38mm,-44mm)  {رسوب‌گذاری تکراری};
+  \node[blkD] (l) at (0,-44mm)     {درخت خطا و\\حد کار};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+  \draw[flow] (i)--(j); \draw[flow] (j)--(k); \draw[flow] (k)--(l);
+\end{tikzpicture}}
+\end{document}

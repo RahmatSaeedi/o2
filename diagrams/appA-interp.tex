@@ -1,0 +1,20 @@
+% Appendix A: linear interpolation on a convex curve
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=76mm, xmin=15, xmax=34, ymin=250, ymax=1050, xtick={15,20,25,30},
+      ytick={400,600,800,1000}, xlabel={$x$}, ylabel={$y$}]
+    \addplot[s1] table[col sep=comma, x=x, y=y] {data/appA-interp.csv};
+    \addplot[s2] coordinates {(20,400) (30,800)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(20,400) (30,800)};
+    \addplot[only marks, mark=square*, mark size=1.8pt, color=c2] coordinates {(25,600)};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c1] coordinates {(25,565.685)};
+    \node[anchor=south east] (a) at (axis cs:23.8,680) {درون‌یابی خطی: $600$};
+    \draw[cInkB, line width=0.5pt] (a.south east)--(axis cs:24.8,607);
+    \node[anchor=north west] (b) at (axis cs:26.4,520) {مقدار واقعی: $566$};
+    \draw[cInkB, line width=0.5pt] (b.north west)--(axis cs:25.2,558);
+    \node[anchor=north west] at (axis cs:20.2,390) {سطر $20$: $400$};
+    \node[anchor=north west] at (axis cs:30.3,790) {سطر $30$: $800$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+balancing 1.7622  (cumulative curves 1.7622)
+reserve 4 h 5.8978
+sum 7.6600  / 0.85 = 9.012  nominal 10  usable 8.5
+margin 0.840
+cumulative curve: S(8 h) -6.69, S(20 h) -4.93, S(24 h) -8.17; use from 8 to 20
+       h 16.16
+worst real outage of 4 h: 6.562 m3, starts at 16
+residence 9.891 h, changes a day 2.43
+autonomy two tanks       least  5.62 h (start 14), most 13.89 h; starts below 
+      8 h: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+autonomy two, 0.5 low    least  5.21 h (start 14), most 13.47 h; starts below 
+      8 h: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+autonomy one tank        least  2.09 h (start 17), most 10.34 h; starts below 
+      8 h: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+autonomy twice as large  least 12.72 h (start 7), most 20.98 h; starts below 8
+       h: []
+8 h outage: 11.36 m3 missing (start 12); nominal 14 m3; residence 13.8 h
+after an outage 6-10: missing 4.89; refill with one train 16.8 h, two 4.9 h
+after an outage 10-14: missing 5.79; refill with one train 12.9 h, two 5.5 h
+after an outage 16-20: missing 6.56; refill with one train 6.9 h, two 3.4 h
+night: band 0.5 m3 lasts 7.1 h, filled in 27 min
+night starts without a band: train 1.2 against use 0.0704: runs 3.5 min per 
+      hour

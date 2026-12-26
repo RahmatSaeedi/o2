@@ -1,0 +1,25 @@
+Herat, winter, aged membranes
+  2:1   p 1.184  least 0.541  highest recovery 0.198
+  1:1:1 p 1.267  least 0.700  highest recovery 0.145  pump 1.90 m3/h, recycle
+    0.186
+  1:1:1 at 0.72 of new: 1.381 MPa
+  head needed 108.8 m, at 0.72 120.4 m; 19 stages 113.1, 23 stages 136.9 m
+  loss of the housings 87 + 54 + 29 = 170 kPa
+  first winter: pump 1.90 m3/h, 1.255 MPa, at 0.72 1.369 MPa = 119.2 m; 23
+    stages 136.9 m; first housing 87 kPa
+  speed 0.902, total efficiency 0.443, 1.272 kW
+Kabul, winter, aged membranes
+  2:1   p 1.266  least 0.591  highest recovery 0.184
+  1:1:1 p 1.359  least 0.800  highest recovery 0.130  pump 2.00 m3/h, recycle
+    0.000
+  1:1:1 at 0.72 of new: 1.482 MPa
+  head needed 118.2 m, at 0.72 130.7 m; 19 stages 112.0, 23 stages 135.6 m
+  loss of the housings 96 + 61 + 35 = 193 kPa
+  first winter: pump 2.18 m3/h, 1.377 MPa, at 0.72 1.500 MPa = 132.6 m; 23
+    stages 132.7 m; first housing 113 kPa
+  speed 0.941, total efficiency 0.444, 1.452 kW
+closed valve: 1.716 MPa, booster shut 1.816; stop 1.55, pipe 1.9, housing 2.07
+largest suction: pipe 0.384, housing 0.554 MPa; raw water at 0.25 with a
+    booster that adds 0.142 gives at least 0.392 at zero flow: a limit is
+    needed
+end force of the pipe at 1.9 MPa on 102 mm: 15.5 kN

@@ -1,0 +1,12 @@
+ 800.0 kPa hf 721.0: x Herat 0.1391 Kabul 0.1440; volume of 1 kg 1.1148 ->
+      259 L, ratio 232; void 0.9965
+ 400.0 kPa hf 604.7: x Herat 0.0877 Kabul 0.0928; volume of 1 kg 1.0836 ->
+      164 L, ratio 151; void 0.9942
+ 304.2 kPa hf 563.5: x Herat 0.0695 Kabul 0.0747; volume of 1 kg 1.0736 ->
+      130 L, ratio 121; void 0.9925
+ 150.0 kPa hf 467.1: x Herat 0.0269 Kabul 0.0322; volume of 1 kg 1.0527 ->
+      51 L, ratio 48; void 0.9801
+90.75 kPa: t 96.92 hf 406.1 hfg 2264.6 vg 1.8550 rho_l 960.5 rho_v 0.5391
+Kabul 81.58 kPa: t 94.01 hf 393.9 hfg 2272.2
+void with slip 12: 0.960
+800 -> 200 kPa: x 0.0983; 800 -> 400: 0.0545

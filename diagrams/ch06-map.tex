@@ -1,0 +1,22 @@
+% Chapter 6: map of the lessons
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[every node/.append style={}, blk/.append style={minimum width=30mm, minimum height=13mm}]
+  \node[blk]  (a) at (111mm,0) {دبی و سرعت};
+  \node[blk]  (b) at (74mm,0)  {انرژی و هد};
+  \node[blkA] (c) at (37mm,0)  {جریان آرام\\و آشفته};
+  \node[blkA] (d) at (0,0)     {افت هد\\در لوله};
+  \node[blkA] (e) at (0,-22mm)    {افت هد در\\زانو و شیر};
+  \node[blkC] (f) at (37mm,-22mm) {پمپ};
+  \node[blkC] (g) at (74mm,-22mm) {نقطه کار};
+  \node[blkC] (h) at (111mm,-22mm){راه‌های تغییر دبی};
+  \node[blkD] (i) at (111mm,-44mm){مکش و کاواک‌زایی};
+  \node[blkD] (j) at (74mm,-44mm) {بخار و گاز:\\حد رابطه‌ها};
+  \node[blkB] (k) at (37mm,-44mm) {برگ محاسبه\\و تصمیم};
+  \end{scope}
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+  \draw[flow] (i)--(j); \draw[flow] (j)--(k);
+\end{tikzpicture}}
+\end{document}

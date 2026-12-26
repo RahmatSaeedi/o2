@@ -1,0 +1,7 @@
+DESIGN STUDIO
+  electric 0.0884  fired 0.1032 USD/kg  loss ratio 0.6857  break-even 77.6 m
+  tank reserve 5.10 h
+  RO 1, pretreatment 1: RO  134.43  pretreatment  13.12  sum  147.55 h/a
+  RO 2, pretreatment 1: RO    8.58  pretreatment  13.12  sum   21.70 h/a
+  RO 1, pretreatment 2: RO  134.43  pretreatment   0.67  sum  135.11 h/a
+  RO 2, pretreatment 2: RO    8.58  pretreatment   0.67  sum    9.26 h/a

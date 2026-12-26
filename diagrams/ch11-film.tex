@@ -1,0 +1,28 @@
+% Chapter 11, lesson b: air collects at the condensing surface.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!7] (0,0) rectangle (80mm,46mm);
+  \shade[left color=c1!7, right color=c2!45] (42mm,0) rectangle (80mm,46mm);
+  \fill[c1!45] (80mm,0) rectangle (84mm,46mm);
+  \fill[cFill] (84mm,0) rectangle (96mm,46mm); \draw[cInkB] (84mm,0)--(84mm,46mm);
+  \draw[densely dashed, cInkB] (42mm,0)--(42mm,46mm);
+  \foreach \y in {9,23,37} \draw[flow, draw=c1] (6mm,\y mm)--(38mm,\y mm);
+  \foreach \y in {16,30} \draw[flow, draw=c2] (76mm,\y mm)--(58mm,\y mm);
+  \node[anchor=south] at (21mm,38mm) {جریان بخار به سوی سطح};
+  \node[anchor=south, align=center, font=\footnotesize] at (61mm,31mm) {پخش هوا\\از سطح به گاز};
+  \node[anchor=south] at (21mm,47mm) {مخلوط درون محفظه};
+  \node[anchor=south] at (59mm,47mm) {لایه گاز};
+  \node[anchor=west] (w) at (100mm,38mm) {آب چگالیده}; \draw[cInkB] (w.west)--(82mm,38mm);
+  \node[anchor=west] (m) at (100mm,20mm) {جسم سرد}; \draw[cInkB] (m.west)--(91mm,20mm);
+  \draw[dimline] (42mm,-3mm)--(80mm,-3mm); \node[anchor=north] at (61mm,-4mm) {$\delta$};
+  \begin{scope}[shift={(0,-46mm)}]
+    \draw[flow, line width=0.6pt] (0,0)--(0,33mm); \draw[flow, line width=0.6pt] (0,0)--(96mm,0);
+    \draw[s2] (0,2.5mm)--(42mm,2.5mm) plot[domain=0:38, samples=40] ({42mm+\x mm},{2.5mm*exp(\x/38*2.3)});
+    \draw[densely dashed, cRule] (42mm,0)--(42mm,30mm) (80mm,0)--(80mm,30mm);
+    \node[anchor=south] at (20mm,4mm) {$y_{a,\infty}$}; \node[anchor=west] at (81mm,24.9mm) {$y_{a,i}$};
+    \node[rotate=90, anchor=south] at (-1mm,16mm) {کسر مولی هوا};
+    \node[anchor=north] at (48mm,-1mm) {مکان، به سوی سطح};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

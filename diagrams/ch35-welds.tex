@@ -1,0 +1,60 @@
+% Chapter 35: sheet 7, weld details and symbols
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+% a) W1, W2, W3
+\begin{scope}[shift={(0,0)}]
+  \draw[shell] (0,0)--(26mm,0)--(20mm,10mm)--(0,10mm)--cycle; \draw[ring] (28mm,0)--(54mm,0)--(54mm,10mm)--(34mm,10mm)--cycle;
+  \fill[cInkB!55] (26mm,0)--(28mm,0)--(34mm,10mm)--(20mm,10mm)--cycle; \fill[cInkB!80] (24.5mm,0) arc[start angle=180, end angle=360, radius=2.5mm]--cycle;
+  \draw[dm] (4mm,0)--(4mm,10mm); \node[lab, anchor=west] at (4mm,5mm) {\T{8}};
+  \draw[ext] (26mm,0)--(26mm,-8mm) (28mm,0)--(28mm,-8mm); \node[lab, anchor=north] at (27mm,-7mm) {\T{2}};
+  \draw[ext] (27mm,-2mm)--(35.4mm,12mm); \draw[ext] (27mm,-2mm)--(18.6mm,12mm); \node[lab] at (27mm,13.5mm) {\T{60\textdegree}};
+  \draw[-{Stealth[length=1.8mm]}, cInk, line width=0.7pt] (40mm,20mm)--(33mm,10.4mm);
+\draw[cInk, line width=0.7pt] (40mm,20mm)--(66mm,20mm); \draw[cInk, line width=0.7pt] (53mm,20mm)--++(-2.4mm,-4.2mm) (53mm,20mm)--++(2.4mm,-4.2mm); \draw[cInk, line width=0.7pt] (50.8mm,20mm) arc[start angle=180, end angle=0, radius=2.2mm];  \node[lab, anchor=south west, inner sep=1pt] at (57mm,20.4mm) {\T{W1--W3}}; 
+  \node[lab] at (27mm,-16mm) {\T{W1, W2, W3}: محفظه};
+\end{scope}
+% b) W6 W7 on the lip
+\begin{scope}[shift={(92mm,0)}]
+  \draw[jack] (0,0)--(24mm,0)--(20.5mm,6mm)--(0,6mm)--cycle; \draw[ring] (26mm,0)--(29.5mm,6mm)--(38mm,6mm)--(38mm,14mm)--(54mm,14mm)--(54mm,-8mm)--(38mm,-8mm)--(38mm,0)--cycle;
+  \draw[draw=cInk, fill=c3!40] (12mm,-3.4mm) rectangle (37mm,0);
+  \fill[cInkB!55] (24mm,0)--(26mm,0)--(29.5mm,6mm)--(20.5mm,6mm)--cycle;
+  \draw[dm] (4mm,0)--(4mm,6mm); \node[lab, anchor=west] at (4mm,3mm) {\T{4}};
+  \draw[ld] (16mm,-1.7mm)--(10mm,-9mm); \node[lab] at (10mm,-11mm) {تسمه پشت درز};
+  \draw[-{Stealth[length=1.8mm]}, cInk, line width=0.7pt] (30mm,20mm)--(26mm,6.4mm);
+\draw[cInk, line width=0.7pt] (30mm,20mm)--(56mm,20mm); \draw[cInk, line width=0.7pt] (43mm,20mm)--++(-2.4mm,-4.2mm) (43mm,20mm)--++(2.4mm,-4.2mm);  \node[lab, anchor=south west, inner sep=1pt] at (47mm,20.4mm) {\T{\ \ W4--W7}}; \draw[cInk, line width=0.7pt] (40.5mm,20mm) rectangle (45.5mm,21.8mm);
+  \node[lab] at (27mm,-18mm) {\T{W4--W7}: ژاکت بخار};
+\end{scope}
+% c) nozzle neck through the shell
+\begin{scope}[shift={(0,-62mm)}]
+  \draw[shell] (0,0)--(20mm,0)--(16mm,10mm)--(0,10mm)--cycle; \draw[ring] (22mm,0mm) rectangle (32mm,34mm);
+  \fill[cInkB!55] (20mm,0)--(22mm,0)--(22mm,10mm)--(16mm,10mm)--cycle; \fill[cInkB!80] (22mm,10mm)--(22mm,15mm)--(16mm,10mm)--cycle;
+  \draw[axis] (42mm,-9mm)--(42mm,36mm); \draw[dm] (22mm,30mm)--(32mm,30mm); \node[lab, anchor=south] at (27mm,34.6mm) {\T{7--13}};
+  \draw[dm] (4mm,0)--(4mm,10mm); \node[lab, anchor=west] at (4mm,5mm) {\T{8}};
+  \draw[-{Stealth[length=1.8mm]}, cInk, line width=0.7pt] (-12mm,24mm)--(17mm,11.5mm);
+  \draw[cInk, line width=0.7pt] (-12mm,24mm)--(-40mm,24mm);
+  \draw[cInk, line width=0.7pt] (-12mm,24mm) circle (1.3mm);
+  \draw[cInk, line width=0.7pt] (-24mm,24mm)--++(0,-4.2mm) (-24mm,24mm)--++(3.4mm,-4.2mm); \draw[cInk, line width=0.7pt] (-30mm,24mm)--++(0,-4mm)--++(4mm,4mm);
+  \node[lab, anchor=south east, inner sep=1pt] at (-14mm,24.4mm) {\T{W8--W13}}; \node[lab] at (-32.5mm,21.5mm) {\T{5}};
+  \node[lab] at (18mm,-13mm) {\T{W8--W13}: نازل محفظه};
+\end{scope}
+% d) reading of the symbol
+\begin{scope}[shift={(76mm,-54mm)}]
+  \draw[cInk, line width=0.9pt] (14mm,10mm)--(62mm,10mm); \draw[-{Stealth[length=2mm]}, cInk, line width=0.9pt] (14mm,10mm)--(4mm,-4mm);
+  \draw[cInk, line width=0.9pt] (38mm,10mm)--++(-3.4mm,-6mm) (38mm,10mm)--++(3.4mm,-6mm); \draw[cInk, line width=0.9pt] (35mm,10mm) arc[start angle=180, end angle=0, radius=3mm];
+  \draw[cInk, line width=0.9pt] (14mm,10mm) circle (1.6mm); \draw[cInk, line width=0.9pt] (62mm,10mm)--++(4mm,4mm) (62mm,10mm)--++(4mm,-4mm);
+  \node[lab, anchor=south] at (38mm,14mm) {بالای خط: طرف دیگر}; \node[lab, anchor=north] at (46mm,3mm) {زیر خط: طرف پیکان};
+  \node[lab, anchor=south] at (10mm,13mm) {دایره:\\دور تا دور}; \node[lab, anchor=west] at (67mm,10mm) {روش\\جوش}; \node[lab] at (12mm,-7mm) {محل درز};
+  \node[lab] at (34mm,-14mm) {خواندن نماد جوش};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

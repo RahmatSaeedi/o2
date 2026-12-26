@@ -1,0 +1,17 @@
+% Chapter 11, lesson g: condensate that stays with the load can evaporate again.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s/\l in {0/{آب چگالیده کنار ابزار مانده است},76/{آب چگالیده از ابزار جدا شده است}} {
+    \begin{scope}[shift={(\s mm,0)}]
+      \draw[cInkB, line width=0.8pt] (0,0) rectangle (62mm,24mm);
+      \fill[cInkB!45] (12mm,11mm) rectangle (50mm,17mm);
+      \node[anchor=north, font=\footnotesize] at (31mm,-1.5mm) {\l};
+    \end{scope}}
+  \fill[c1!60] (12mm,17mm) rectangle (50mm,18.3mm); \fill[c1!60] (12mm,9.7mm) rectangle (50mm,11mm);
+  \fill[c1!60] (78mm,0.5mm) rectangle (136mm,3mm);
+  \foreach \x in {19,31,43} \draw[flow, draw=c1] (\x mm,19mm)--(\x mm,31mm);
+  \foreach \x in {95,107,119} \draw[flow, draw=c1, densely dashed] (\x mm,10mm)--(\x mm,4mm);
+  \node[anchor=south] at (31mm,31mm) {گرمای ابزار آب را تبخیر می‌کند}; \node[anchor=south] at (107mm,26mm) {گرمای ابزار به آب نمی‌رسد};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,18 @@
+% Chapter 16: water drawn by the dialysis unit in each hour of the design day.
+% Every bar covers the hour that BEGINS at its number, so the first bar stands on 6.
+% Data: diagrams/data/ch16-profile.csv (companion/ch16/ch16_demand.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{axis}[bookplot, ybar, bar width=4.2mm, width=112mm, height=56mm,
+             xmin=0, xmax=24, ymin=0, ymax=0.85,
+             xtick={0,3,6,9,12,15,18,21,24},
+             xlabel={ساعت شبانه‌روز}, ylabel={\mbox{$\mathrm{m^3/h}$}}]
+  \addplot[fill=c1!30, draw=c1]
+      table[col sep=comma, x expr=\thisrow{hour}+0.5, y=m3_per_h] {data/ch16-profile.csv};
+  \draw[sLimit] (axis cs:0,0.42) -- (axis cs:24,0.42);
+  \node[note, anchor=south west] at (axis cs:0.3,0.44)
+       {میانگین شبانه‌روز: \mbox{$0.42\ \mathrm{m^3/h}$}};
+\end{axis}
+\end{tikzpicture}}
+\end{document}

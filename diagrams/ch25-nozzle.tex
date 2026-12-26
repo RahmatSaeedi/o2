@@ -1,0 +1,14 @@
+% Chapter 25, lesson e: flow of an ideal opening against the pressure after it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=1, ymin=0, ymax=1250, xtick={0,0.2,0.4,0.577,0.8,1}, xticklabels={0,0.2,0.4,0.58,0.8,1},
+      ytick={0,250,500,750,1000}, xlabel={فشار پس از شیر، تقسیم بر فشار پیش از آن ($r$)}, ylabel={شار جرمی ($\mathrm{kg/(m^2\,s)}$)}]
+    \addplot[s1] table[col sep=comma, x=r, y=g] {data/ch25-nozzle.csv};
+    \draw[sLimit] (axis cs:0.577,0)--(axis cs:0.577,1063);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(0.548,1062.7)};
+    \node[anchor=south, align=center] at (axis cs:0.548,1080) {شیر ما: $400/730$};
+    \node at (axis cs:0.27,930) {جریان خفه: ثابت}; \node[anchor=center, align=center] at (axis cs:0.755,430) {جریان به فشار\\پس از شیر وابسته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

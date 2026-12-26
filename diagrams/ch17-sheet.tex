@@ -1,0 +1,15 @@
+% Chapter 17, lesson d: conductivity from the ions against the field reading, 186 wells of Kabul 2004 (data/ch17-sheet*.csv).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=78mm, xmin=0, xmax=5000, ymin=0, ymax=5800, xtick={0,1000,2000,3000,4000,5000},
+      ytick={0,1000,2000,3000,4000,5000}, xlabel={رسانایی محاسبه‌شده از یون‌ها ($\mathrm{\mu S/cm}$)}, ylabel={رسانایی خوانده‌شده در محل ($\mathrm{\mu S/cm}$)}]
+    \addplot[sLimit, domain=0:4900, samples=2] {x};
+    \addplot[only marks, mark=*, mark size=1.1pt, color=c1, opacity=0.6] table[col sep=comma, x=calc, y=meas] {data/ch17-sheet.csv};
+    \addplot[only marks, mark=square*, mark size=2.1pt, color=c5] table[col sep=comma, x=calc, y=meas] {data/ch17-sheet-odd.csv};
+    \node[anchor=west] at (axis cs:1420,130) {چاه ۲۸}; \node[anchor=west] at (axis cs:1430,560) {چاه ۸۲};
+    \node[anchor=south] at (axis cs:540,1540) {چاه ۸۳};
+    \node[anchor=north west, align=right] at (axis cs:3650,3450) {خط برابری\\دو مقدار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

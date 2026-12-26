@@ -1,0 +1,16 @@
+% Chapter 25, lesson c and d: pressure along the main.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=78mm, xmin=0, xmax=40, ymin=500, ymax=820, xtick={0,10,20,30,40}, ytick={500,600,700,800},
+      xlabel={فاصله از آغاز خط اصلی (متر)}, ylabel={فشار مطلق ($\mathrm{kPa}$)}]
+    \addplot[s1] table[col sep=comma, x=x, y=peak] {data/ch25-profile.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=two] {data/ch25-profile.csv};
+    \addplot[sLimit] table[col sep=comma, x=x, y=linear] {data/ch25-profile.csv};
+    \node[anchor=north east, align=right] at (axis cs:33,741) {یک تپ خلأ: $148\ \mathrm{kg/h}$};
+    \node[anchor=north east, align=right] at (axis cs:26,640) {دو تپ هم‌زمان: $289\ \mathrm{kg/h}$};
+    \node[note, anchor=south west] at (axis cs:12.5,797) {رابطه دارسی با چگالی ثابت}; \draw[cRule] (axis cs:15,797)--(axis cs:13.5,781.5);
+    \node[anchor=west] at (axis cs:40.4,741) {۷۴۱}; \node[anchor=west] at (axis cs:40.4,545) {۵۴۵};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

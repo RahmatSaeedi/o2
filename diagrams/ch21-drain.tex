@@ -1,0 +1,42 @@
+% Chapter 21, backflow and air gap.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{pipe/.style={draw=c2, line width=1.3pt}, water/.style={draw=c1, line width=1.2pt},
+  vac/.style={draw=c4, line width=1.3pt}, air/.style={draw=c3, line width=1.3pt},
+  sig/.style={draw=cInkB, line width=0.6pt, densely dashed}, tap/.style={draw=cInk, line width=0.6pt},
+  lab/.style={font=\footnotesize, text=cInk, align=center},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=9.5mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm+3.2mm) arc (180:0:2mm) -- cycle;}
+\newcommand{\Vv}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2mm,#2mm-3mm)--(#1mm+2mm,#2mm+3mm)--(#1mm-2mm,#2mm+3mm)--(#1mm+2mm,#2mm-3mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm+3.2mm,#2mm); \draw[cInk, line width=0.7pt, fill=white] (#1mm+3.2mm,#2mm+2mm) arc (90:-90:2mm) -- cycle;}
+\newcommand{\Mh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-3mm,#2mm-2mm)--(#1mm+3mm,#2mm+2mm)--(#1mm+3mm,#2mm-2mm)--(#1mm-3mm,#2mm+2mm)--cycle;
+  \draw[cInk, line width=0.7pt] (#1mm,#2mm)--(#1mm,#2mm+3.4mm) (#1mm-1.8mm,#2mm+3.4mm)--(#1mm+1.8mm,#2mm+3.4mm);}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.6mm) rectangle (#1mm+2.6mm,#2mm+2.6mm);
+  \fill[cInk] (#1mm-2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm-2.6mm)--(#1mm+2.6mm,#2mm+2.6mm)--cycle;}
+\newcommand{\Chk}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1mm-2.6mm,#2mm-2.2mm) rectangle (#1mm+2.6mm,#2mm+2.2mm);
+  \draw[cInk, line width=0.7pt, -{Stealth[length=1.6mm]}] (#1mm+2.6mm,#2mm+2.2mm)--(#1mm-2.6mm,#2mm-2.2mm);}
+\newcommand{\Pump}[2]{\draw[cInk, line width=0.7pt, fill=cFill] (#1mm,#2mm) circle (5mm); \draw[cInk, line width=0.7pt] (#1mm+0mm,#2mm+5mm)--(#1mm-5mm,#2mm)--(#1mm+0mm,#2mm-5mm);}
+\newcommand{\Tun}[2]{\draw[cInk, line width=0.8pt] (#1mm-9mm,#2mm+5mm)--(#1mm-3mm,#2mm-3mm)--(#1mm-3mm,#2mm-7mm) (#1mm+9mm,#2mm+5mm)--(#1mm+3mm,#2mm-3mm)--(#1mm+3mm,#2mm-7mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\scriptsize\shortstack{#3}}};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \draw[cInk, line width=0.9pt, fill=cFill, rounded corners=2mm] (14mm,30mm) rectangle (44mm,48mm); \node[lab] at (29mm,39mm) {محفظه، $10\ \mathrm{kPa}$\\مطلق};
+    \fill[c5!35] (4mm,-22mm) rectangle (54mm,-8mm); \draw[cInk, line width=0.8pt] (4mm,-2mm)--(4mm,-22mm)--(54mm,-22mm)--(54mm,-2mm);
+    \fill[c5!35] (27mm,-16mm) rectangle (31mm,18mm); \draw[cInk, line width=0.8pt] (27mm,30mm)--(27mm,-16mm) (31mm,30mm)--(31mm,-16mm);
+    \draw[-{Stealth[length=2.2mm]}, line width=0.9pt, draw=c5] (29mm,-4mm)--(29mm,14mm);
+    \draw[dimline] (36mm,-8mm)--(36mm,18mm); \draw[cInkB, line width=0.3pt] (31mm,18mm)--(38mm,18mm); \node[lab, anchor=west] at (37mm,5mm) {بالا آمدن آب\\تا $8.2\ \mathrm m$};
+    \draw[-{Stealth[length=2mm]}, line width=0.7pt] (12mm,4mm)--(12mm,-7.5mm); \node[lab] at (12mm,8mm) {فشار جو};
+    \node[lab] at (29mm,-28mm) {لوله زیر سطح آب فاضلاب};
+  \end{scope}
+  \begin{scope}[shift={(78mm,0)}]
+    \draw[cInk, line width=0.9pt, fill=cFill, rounded corners=2mm] (14mm,30mm) rectangle (44mm,48mm); \node[lab] at (29mm,39mm) {محفظه، $10\ \mathrm{kPa}$\\مطلق};
+    \draw[cInk, line width=0.8pt] (27mm,30mm)--(27mm,8mm) (31mm,30mm)--(31mm,8mm);
+    \draw[cInk, line width=0.8pt] (17mm,0mm)--(25mm,-9mm)--(25mm,-20mm) (41mm,0mm)--(33mm,-9mm)--(33mm,-20mm);
+    \draw[dimline] (46mm,0mm)--(46mm,8mm); \draw[cInkB, line width=0.3pt] (31mm,8mm)--(48mm,8mm) (41mm,0)--(48mm,0); \node[lab, anchor=west] at (47mm,4mm) {فاصله هوایی};
+    \draw[-{Stealth[length=2mm]}, line width=0.7pt, draw=c3] (18mm,5mm)--(29mm,5mm)--(29mm,16mm); \node[lab, anchor=east] at (17.5mm,5mm) {هوای اتاق};
+    \node[lab] at (29mm,-28mm) {پایان لوله بالاتر از قیف تخلیه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

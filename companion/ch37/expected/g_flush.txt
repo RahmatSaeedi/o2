@@ -1,0 +1,9 @@
+steam rho 4.161, u 24.85: rho u2 = 2569 Pa; water at the same: 1.60 m/s =
+      2.30 m3/h
+with ratio 1.2: 1.76 m/s = 2.52 m3/h
+usual filling at 0.5 m/s gives ratio 0.097
+two pulses at once 291 kg/h: rho u2 3.87 times = 9931 Pa; the ratio falls to
+      0.31; water for 1.2: 3.46 m/s = 4.9 m3/h
+line volume 12.25 L -> 0.01225 m3; one change at 2.52 m3/h 17 s
+DN25, inside 27.86 mm, instant peak 212 kg/h: steam 23.3 m/s, rho u2 2250 Pa;
+      water for 1.2: 1.64 m/s = 3.6 m3/h

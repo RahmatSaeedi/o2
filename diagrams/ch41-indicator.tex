@@ -1,0 +1,16 @@
+% Chapter 41: indicator against exposure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=15, xmax=60, ymin=0, ymax=1.05,
+      xtick={15,20,25,30,35,40,50,60}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={زمان در $134$ درجه (ثانیه)}, ylabel={احتمال منفی بودن نشانگر}]
+    \addplot[s1] table[col sep=comma, x=s, y=p] {data/ch41-indicator.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(25.5,0.05) (33.6,0.95)};
+    \node[anchor=west] at (axis cs:26.5,0.06) {$25.5$ ثانیه: $0.05$};
+    \node[anchor=north west] at (axis cs:34,0.93) {$33.6$ ثانیه: $0.95$};
+    \draw[flow] (axis cs:47,0.45)--(axis cs:59.5,0.45);
+    \node[anchor=south] at (axis cs:52,0.47) {پایان نگه‌داری: $240$ ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

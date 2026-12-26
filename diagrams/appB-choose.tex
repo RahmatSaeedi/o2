@@ -1,0 +1,15 @@
+% Appendix B: which table for which state
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=36mm, minimum height=14mm}]
+  \node[blk]  (g) at (100mm,0) {عدد فشارسنج $P_g$};
+  \node[blkA] (p) at (50mm,0) {فشار مطلق\\\mbox{$P=P_g+P_{\mathrm{atm}}$}};
+  \node[blkA] (s) at (0,0) {دمای اشباع\\\mbox{$T_{\mathrm{sat}}(P)$}};
+  \node[blk]  (q) at (0,-26mm) {مقایسه دمای آب یا بخار\\با \mbox{$T_{\mathrm{sat}}(P)$}};
+  \node[blkC] (l) at (100mm,-52mm) {\mbox{$T<T_{\mathrm{sat}}$}: مایع\\سطر دمای $T$،\\ستون‌های مایع};
+  \node[blkB] (w) at (50mm,-52mm) {\mbox{$T=T_{\mathrm{sat}}$}: اشباع\\جدول اشباع\\و کسر خشکی $\chi$};
+  \node[blkD] (v) at (0,-52mm) {\mbox{$T>T_{\mathrm{sat}}$}: فوق‌گرم\\جدول فوق‌گرم، با\\دو ورودی $T$ و $P$};
+  \draw[flow] (g)--(p); \draw[flow] (p)--(s); \draw[flow] (s)--(q);
+  \draw[flow] (q)--(v); \draw[flow] (q.south) ++(0,-3mm) -| (w); \draw[flow] (q.south) ++(0,-3mm) -| (l);
+\end{tikzpicture}}
+\end{document}

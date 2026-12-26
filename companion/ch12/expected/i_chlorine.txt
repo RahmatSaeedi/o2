@@ -1,0 +1,13 @@
+pH 6: HOCl 97.5 %
+pH 6.5: HOCl 92.6 %
+pH 7: HOCl 79.9 %
+pH 7.5: HOCl 55.7 %
+pH 7.6: HOCl 50.0 %
+pH 7.9: HOCl 33.4 %
+pH 8: HOCl 28.5 %
+pH 8.5: HOCl 11.2 %
+pH 9: HOCl 3.8 %
+Cl2:N by weight for NH2Cl 5.06, for 3 Cl2 : 2 NH3 7.59
+0.5 mg/L: 400 h = 17 d and 2000 h = 83 d; at 0.05 mg/L 167 and 833 d
+NaOCl: 1 mg/L Cl2 = 14.1 umol/L
+1 mg Fe: O2 0.143 mg, Fe(OH)3 1.91 mg; 10 m3/h, 1 mg/L, 24 h: 459 g

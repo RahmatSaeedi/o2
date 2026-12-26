@@ -1,0 +1,14 @@
+1 root 15.97 min u  75.2 q 0.966 filler  7.48 inside
+2 fill 13.38 min u  89.7 q 1.204 filler 10.18 inside
+3 fill 13.53 min u  88.7 q 1.220 filler 10.14 inside
+4 fill 11.40 min u 105.3 q 1.033 filler 10.16 speed 105.3 outside 75-95; arc
+    energy 1.03 under 1.13
+5 fill 13.25 min u  90.6 q 1.192 filler 10.20 inside
+6 fill 13.43 min u  89.3 q 1.209 filler 10.14 inside
+7 back 16.03 min u  74.8 q 0.970 filler  7.46 inside
+filler of passes 1 to 6: 58.30 mm2, groove 52.95 (chapter 35), with 10 % 58.25
+pass 4: u 105.26, ratio to 95 1.108; allowed at least 758 s; got 684 s
+exercise: u 75.4, q 1.539
+power 1934 W outside 1790-1875
+arc energy 1.54 over 1.5
+start at 163 C, over 150

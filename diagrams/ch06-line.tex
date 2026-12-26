@@ -1,0 +1,26 @@
+% Chapter 6: the transfer line of the opening puzzle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!18] (112mm,0) rectangle (134mm,9mm);
+  \draw[cInkB, line width=0.8pt] (112mm,14mm)--(112mm,0)--(134mm,0)--(134mm,14mm);
+  \draw[c1, line width=0.8pt] (112mm,9mm)--(134mm,9mm);
+  \node[anchor=north, align=center] at (123mm,-1mm) {مخزن پایین\\(سطح آب در تماس با هوا)};
+  \draw[cInkB, line width=2pt] (112mm,3mm)--(98mm,3mm);
+  \draw[cInkB, line width=0.9pt, fill=c3!18] (93mm,3mm) circle (5mm);
+  \draw[cInkB, line width=0.9pt] (93mm,8mm)--(88.2mm,4.5mm)--(88.2mm,1.5mm);
+  \node[anchor=north] at (93mm,-3mm) {پمپ};
+  \draw[cInkB, line width=2pt] (88mm,3mm)--(60mm,3mm)--(60mm,30mm)--(30mm,30mm)--(30mm,52mm)--(20mm,52mm)--(20mm,48mm);
+  \draw[flow, draw=c1] (84mm,6mm)--(70mm,6mm);
+  \draw[flow, draw=c1] (54mm,33mm)--(40mm,33mm);
+  \fill[c1!18] (4mm,32mm) rectangle (26mm,42mm);
+  \draw[cInkB, line width=0.8pt] (4mm,46mm)--(4mm,32mm)--(26mm,32mm)--(26mm,46mm);
+  \draw[c1, line width=0.8pt] (4mm,42mm)--(26mm,42mm);
+  \draw[c1, line width=1.4pt] (20mm,48mm)--(20mm,42mm);
+  \node[anchor=north] at (15mm,31mm) {مخزن بام};
+  \draw[cRule, line width=0.5pt] (112mm,9mm)--(96mm,9mm) (30mm,48mm)--(96mm,48mm) (20.6mm,48mm)--(29mm,48mm);
+  \draw[dimline] (97mm,9mm)--(97mm,48mm);
+  \node[anchor=west, align=right] at (98mm,30mm) {هد ایستایی\\$H_{\mathrm{st}}=12\ \mathrm{m}$};
+  \node[anchor=west, align=right] at (63mm,20mm) {طول لوله $80\ \mathrm{m}$\\قطر داخلی $35\ \mathrm{mm}$};
+\end{tikzpicture}}
+\end{document}

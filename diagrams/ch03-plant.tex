@@ -1,0 +1,25 @@
+% Chapter 3: the plant and its meters, right to left. Inner dashed line: boundary of the first water balance
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{blk/.append style={minimum width=24mm, minimum height=14mm},
+    lab/.style={font=\small, text=cInk, align=center}}
+  \node[blkA] (ro) at (92mm,0) {واحد اسمز\\معکوس};
+  \node[blkA] (tk) at (48mm,0) {مخزن};
+  \node[blkB] (gn) at (0,0) {مولد بخار};
+  \node[blkB] (st) at (0,-34mm) {استریل‌کننده‌ها};
+  \draw[flow] (134mm,0)--(ro) node[lab, pos=.32, above] {آب خام\\$12.10$};
+  \draw[flow] (ro)--(tk) node[lab, midway, above] {تراوه\\بدون کنتور};
+  \draw[flow] (ro)--(92mm,-54mm) node[lab, pos=.45, right] {شورابه\\$3.00$};
+  \draw[flow] (tk)--(48mm,-54mm) node[lab, pos=.45, right] {شست‌وشو\\$5.15$};
+  \draw[flow] (tk)--(gn) node[lab, pos=.56, above] {آب جبرانی\\$2.85$};
+  \draw[flow] (gn)--(st) node[lab, midway, right] {بخار};
+  \draw[flow] ([xshift=-7mm]st.north)--([xshift=-7mm]gn.south) node[lab, midway, left] {آب چگالیده\\برگشتی};
+  \draw[flow] (gn.west)--(-44mm,0) node[lab, pos=.4, above] {زیرآب‌زنی};
+  \draw[flow] (st.west)--(-44mm,-34mm) node[lab, pos=.4, below] {به فاضلاب\\و هوا};
+  \draw[boundary] (-36mm,-48mm) rectangle (113mm,23mm);
+  \draw[boundary, draw=c2, line width=1pt] (33mm,-11mm) rectangle (107mm,13mm);
+  \node[lab, text=c2, anchor=south] at (70mm,13.5mm) {مرز موازنه آب (درس نخست)};
+  \node[lab, anchor=south] at (34mm,23.5mm) {مرز کل واحد};
+\end{tikzpicture}}
+\end{document}

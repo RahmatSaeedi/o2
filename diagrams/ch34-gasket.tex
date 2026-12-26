@@ -1,0 +1,21 @@
+% Chapter 34: passive and pressure-activated gasket
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \s/\ttl in {0/a, 78/b}{
+  \begin{scope}[xshift=\s mm]
+    \fill[cInkB!45] (0,0) rectangle (56mm,18mm); \fill[white] (20mm,8mm) rectangle (36mm,18mm);
+    \draw[cInkB] (0,18mm)--(20mm,18mm)--(20mm,8mm)--(36mm,8mm)--(36mm,18mm)--(56mm,18mm);
+    \fill[c4!45] (0,22mm) rectangle (56mm,34mm); \draw[cInkB] (0,22mm)--(56mm,22mm);
+    \node at (28mm,28mm) {در}; \node at (9mm,9mm) {حلقه};
+  \end{scope}}
+  \fill[c5!65, rounded corners=2pt] (20.3mm,8.2mm) rectangle (35.7mm,22mm);
+  \fill[c2!25] (98.2mm,8.2mm) rectangle (113.8mm,13mm); \fill[c5!65, rounded corners=2pt] (98.6mm,13mm) rectangle (113.4mm,22mm);
+  \draw[flow, draw=c2] (106mm,-7mm)--(106mm,10mm); \node[anchor=north] at (106mm,-7mm) {بخار یا هوا با فشار بیشتر از محفظه};
+  \draw[cInkB, line width=1pt] (104mm,0)--(104mm,8mm) (108mm,0)--(108mm,8mm);
+  \draw[cInkB, line width=.4pt] (33mm,21mm)--(45mm,40mm) node[above] {هنوز $0.23\ \mathrm{mm}$ فشرده};
+  \draw[dimline] (47mm,18mm)--(47mm,22mm); \draw[dimline] (125mm,18mm)--(125mm,22mm);
+  \node[anchor=west] at (56mm,20mm) {$\delta$}; \node[anchor=west] at (134mm,20mm) {$\delta$};
+  \node[anchor=north] at (28mm,-1mm) {واشر فشرده}; \node[anchor=south] at (106mm,35mm) {واشر فشارفعال};
+\end{tikzpicture}}
+\end{document}

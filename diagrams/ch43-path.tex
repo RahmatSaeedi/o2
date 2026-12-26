@@ -1,0 +1,18 @@
+% Chapter 43: steam path; what the healthy neighbours prove
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=21mm, minimum height=12mm}]
+  \fill[c3!9] (88mm,-31mm) rectangle (146mm,13mm);
+  \fill[c5!7] (-14mm,-9mm) rectangle (84mm,13mm);
+  \node[blk] (g) at (132mm,0) {مولد بخار};
+  \node[blk] (m) at (102mm,0) {خط اصلی};
+  \node[blk] (v) at (73mm,0) {شیر دستی};
+  \node[blk] (s) at (48mm,0) {صافی توری};
+  \node[blkB] (r) at (23mm,0) {شیر کاهنده\\فشار};
+  \node[blk] (c) at (-2mm,0) {محفظه ۳};
+  \node[blkC] (n) at (102mm,-22mm) {استریل‌کننده‌های\\۱، ۲ و ۴};
+  \draw[flow] (g)--(m); \draw[flow] (m)--(v); \draw[flow] (v)--(s); \draw[flow] (s)--(r); \draw[flow] (r)--(c); \draw[flow] (m)--(n);
+  \node[note, anchor=south] at (117mm,14mm) {مشترک؛ همسایه‌ها عادی‌اند، پس این بخش سالم است};
+  \node[note, anchor=north] at (35mm,-11mm) {فقط برای استریل‌کننده ۳؛ علت اینجاست};
+\end{tikzpicture}}
+\end{document}

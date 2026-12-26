@@ -1,0 +1,52 @@
+Herat
+  calcium         58.0 mg/L  1.4472 mmol/L   2.894 meq/L
+  magnesium       30.0 mg/L  1.2343 mmol/L   2.469 meq/L
+  sodium         124.0 mg/L  5.3936 mmol/L   5.394 meq/L
+  potassium        4.0 mg/L  0.1023 mmol/L   0.102 meq/L
+  bicarbonate    305.0 mg/L  4.9986 mmol/L   4.999 meq/L
+  sulfate        145.0 mg/L  1.5095 mmol/L   3.019 meq/L
+  chloride        88.0 mg/L  2.4822 mmol/L   2.482 meq/L
+  nitrate         18.0 mg/L  0.2903 mmol/L   0.290 meq/L
+  fluoride         0.5 mg/L  0.0263 mmol/L   0.026 meq/L
+  cation_charge             10.8589
+  anion_charge              10.8163
+  charge_balance_error       0.1966
+  hardness                 268.3825
+  alkalinity               250.1303
+  tds                      794.5000
+  ionic                      0.0150
+  factor                     0.7858
+  kappa0                  1256.3211
+  conductivity             987.2007
+  moles                     17.8505
+  osmotic_pressure           0.0420
+  carbon_dioxide            12.3709
+  saturation_ph              7.4164
+  langelier_index            0.1836
+  index_constants            0.3439
+Kabul
+  calcium         90.0 mg/L  2.2456 mmol/L   4.491 meq/L
+  magnesium       62.0 mg/L  2.5509 mmol/L   5.102 meq/L
+  sodium          78.0 mg/L  3.3928 mmol/L   3.393 meq/L
+  potassium        6.0 mg/L  0.1535 mmol/L   0.153 meq/L
+  bicarbonate    470.0 mg/L  7.7028 mmol/L   7.703 meq/L
+  sulfate        115.0 mg/L  1.1972 mmol/L   2.394 meq/L
+  chloride        88.0 mg/L  2.4822 mmol/L   2.482 meq/L
+  nitrate         32.0 mg/L  0.5161 mmol/L   0.516 meq/L
+  fluoride         0.5 mg/L  0.0263 mmol/L   0.026 meq/L
+  cation_charge             13.1393
+  anion_charge              13.1217
+  charge_balance_error       0.0671
+  hardness                 480.0709
+  alkalinity               385.4467
+  tds                      969.5000
+  ionic                      0.0191
+  factor                     0.7660
+  kappa0                  1480.8999
+  conductivity            1134.4190
+  moles                     20.7333
+  osmotic_pressure           0.0488
+  carbon_dioxide            23.9993
+  saturation_ph              7.0464
+  langelier_index            0.4536
+  index_constants            0.5944

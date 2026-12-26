@@ -1,0 +1,10 @@
+alloy 304L: 25.2459 g per mole of electrons, n = 2.192, M = 55.33 g/mol
+iron, 1 A/m2: 1.171 mm/year; 304L, 1 A/m2: 1.045 mm/year
+oxygen 8 mg/L = 0.250 mol/m3, layer 0.50 mm: i = 0.386 A/m2, iron 0.452
+    mm/year
+oxygen 8 mg/L = 0.250 mol/m3, layer 0.05 mm: i = 3.859 A/m2, iron 4.519
+    mm/year
+oxygen 0.02 mg/L, 0.5 mm: iron 0.00113 mm/year
+passive 304L at 2.5e-04 A/m2: 2.613e-04 mm/year = 0.261 um/year
+years for 3 mm: 11481; for 2.54 mm: 9720
+one film of 1.3 nm (as metal) per 1.82 days at that rate

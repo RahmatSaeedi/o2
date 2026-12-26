@@ -1,0 +1,27 @@
+% Chapter 10, lesson h: where each kind of evidence is taken.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=1.6pt, draw=cInkB, rounded corners=6pt, fill=c1!5] (0,0) rectangle (92mm,56mm);
+  \node[anchor=north east] at (90mm,55mm) {محفظه};
+  % pack
+  \draw[line width=0.9pt, draw=c2, dash pattern=on 5pt off 2pt, fill=c2!7, rounded corners=3pt] (22mm,8mm) rectangle (80mm,40mm);
+  \node[anchor=north east] at (79mm,39.5mm) {بسته};
+  % heavy instrument
+  \draw[fill=cFill, draw=cInk, line width=0.8pt] (30mm,13mm) rectangle +(30mm,8mm); \node[font=\footnotesize] at (45mm,17mm) {ابزار سنگین};
+  % sensors
+  \draw[c1, line width=1pt] (-8mm,49mm)--(10mm,49mm); \fill[c1] (10mm,49mm) circle (1.4mm); \node[anchor=west] at (12mm,49mm) {$1$};
+  \draw[c1, line width=1pt] (-8mm,26mm)--(45mm,26mm)--(45mm,21.8mm); \fill[c1] (45mm,21.8mm) circle (1.2mm); \node[anchor=south] at (40mm,26mm) {$2$};
+  \draw[draw=c4, fill=c4!35] (50mm,40.6mm) rectangle +(9mm,2.6mm); \node[anchor=south] at (54.5mm,43.4mm) {$3$};
+  \draw[draw=c4, fill=c4!35] (62.5mm,14mm) rectangle +(3mm,8mm); \node[anchor=west] at (66mm,18mm) {$4$};
+  \draw[draw=c5, fill=c5!35, rounded corners=1pt] (62mm,27mm) rectangle +(9mm,4mm); \node[anchor=west] at (71.5mm,29mm) {$5$};
+  \draw[draw=c5, fill=c5!35, rounded corners=1pt] (5mm,20mm) rectangle +(9mm,4mm); \node[anchor=north] at (9.5mm,19.5mm) {$6$};
+  \begin{scope}[shift={(167mm,0)}]
+    \foreach \y/\n/\t in {53/1/{حسگر محفظه: دما و فشار محفظه}, 43/2/{حسگر روی ابزار: دمای همان نقطه},
+      33/3/{نشانگر شیمیایی بیرون بسته: گذر از چرخه}, 23/4/{نشانگر شیمیایی درون بسته: شرایط همان نقطه},
+      13/5/{نشانگر زیستی کنار ابزار: مرگ هاگ‌های خود نشانگر},
+      3/6/{نشانگر زیستی آویخته در محفظه: فقط همان نقطه}}
+      {\node[anchor=east] at (0,\y mm) {$\n$}; \node[anchor=east] at (-6mm,\y mm) {\t};}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,94 @@
+<!-- Written by companion/appI/appI_tables.py. Do not edit. -->
+
+| کمیت و نام آن در برنامه | هرات | کابل | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:----------------|:---------------------|:------|
+| واحد استریل‌سازی `units_design_day` | ۳۶۷٫۱ واحد در روز | همان | — | ۱۵ |
+| محموله `cycles_design_day` | ۵۴ در روز | همان | — | ۲۰ |
+| آب دیالیز `dialysis_water_design_day` | $10.08\ \mathrm{m^3/d}$ | همان | — | ۱۶ |
+| تراوه آبکشی `rinse_water_design_day` | $4.171\ \mathrm{m^3/d}$ | همان | — | ۳۰ |
+| تراوه گذر نخست `permeate_design_day` | $20.63\ \mathrm{m^3/d}$ | همان | $22.24\ \mathrm{m^3/d}$ | ۲۸ |
+| آب نرم `softened_water_design_day` | $47.16\ \mathrm{m^3/d}$ | $51.49\ \mathrm{m^3/d}$ | $50.19\ \mathrm{m^3/d}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $54.92\ \mathrm{m^3/d}$ | ۲۷ |
+| آب خام `raw_water_design_day` | $52.24\ \mathrm{m^3/d}$ | $58.26\ \mathrm{m^3/d}$ | $57.69\ \mathrm{m^3/d}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $64.25\ \mathrm{m^3/d}$ | ۲۷ |
+
+: نتیجه‌های اصلی طرح نخست: نیاز روز طراحی {#tbl-app-i-out1}
+
+| کمیت و نام آن در برنامه | هرات | کابل | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:----------------|:---------------------|:------|
+| زمان چرخه `cycle_time` | $46\ \mathrm{min}$ | همان | $48.75\ \mathrm{min}$ | ۱۹ |
+| زمان اشغال `sterilizer_occupied_time` | $56\ \mathrm{min}$ | همان | $58.75\ \mathrm{min}$ | ۱۹ |
+| بخار محفظه در هر چرخه `steam_per_cycle_chamber` | $11.29\ \mathrm{kg}$ | همان | $11.57\ \mathrm{kg}$ | ۱۹ |
+| بخار هر چرخه با ژاکت `steam_per_cycle` | $12.82\ \mathrm{kg}$ | همان | $13.18\ \mathrm{kg}$ | ۱۹ |
+| آب نرم هر چرخه `soft_water_per_cycle` | $252.7\ \mathrm{L}$ | $242.1\ \mathrm{L}$ | هرات $265.2\ \mathrm{L}$ | ۱۹ |
+| برق هر چرخه `electric_energy_per_cycle` | $1.908\ \mathrm{kWh}$ | همان | $2.056\ \mathrm{kWh}$ | ۱۹ |
+| کار پمپ خلأ در هر چرخه `vacuum_pump_time_per_cycle` | $30.5\ \mathrm{min}$ | همان | $33\ \mathrm{min}$ | ۱۹ |
+| استریل‌کننده نصب‌شده `sterilizers_total` | ۵ | همان | — | ۲۰ |
+| دسترس‌پذیری گروه، چهار از پنج `sterilizer_group_availability` | ۰٫۹۹۷ | همان | ۰٫۹۹۰۸ | ۳۳ |
+| دسترس‌پذیری خدمت استریل‌سازی `sterile_service_availability` | ۰٫۹۹۴۷ | همان | @tbl-app-i-rev-steam | ۳۳ |
+
+: نتیجه‌های اصلی طرح نخست: چرخه و ناوگان {#tbl-app-i-out2}
+
+| کمیت و نام آن در برنامه | هرات | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:---------------------|:------|
+| حجم محفظه `chamber_volume` | $0.9569\ \mathrm{m^3}$ | — | ۳۴ |
+| فشار طراحی از بیرون `chamber_design_external_` `\newline{}`{=latex}`<br/>`{=html} `pressure` | $0.4013\ \mathrm{MPa}$ | — | ۳۴ |
+| ورق محفظه `chamber_wall_nominal` | $8\ \mathrm{mm}$ | — | ۳۴ |
+| ضخامت ورق درِ محفظه `door_thickness_nominal` | $30\ \mathrm{mm}$ | — | ۳۴ |
+| نیروی طراحی بر یک درِ محفظه `door_load_design` | $235.6\ \mathrm{kN}$ | @tbl-app-i-rev-vessel | ۳۴ |
+| فشار آزمون با آب `chamber_test_pressure` | $0.39\ \mathrm{MPa}$ نسبی | — | ۳۴ |
+
+: نتیجه‌های اصلی طرح نخست: محفظه {#tbl-app-i-out3}
+
+| کمیت و نام آن در برنامه | هرات | کابل | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:----------------|:---------------------|:------|
+| بیشترین میانگین یک‌دقیقه‌ای `steam_peak_minute` | $148\ \mathrm{kg/h}$ | همان | @tbl-app-i-rev-steam | ۲۳ |
+| بیشترین میانگین پانزده‌دقیقه‌ای `steam_peak_quarter_hour` | $61.14\ \mathrm{kg/h}$ | همان | $67.81\ \mathrm{kg/h}$ | ۲۳ |
+| ظرفیت یک مولد `generator_capacity` | $40\ \mathrm{kg/h}$ | همان | — | ۲۳ |
+| ذخیره بخار مولدها `generator_flash_reserve` | $5.356\ \mathrm{kg}$ | همان | @tbl-app-i-rev-steam | ۲۳ |
+| بخار روز طراحی `steam_design_day` | $789.3\ \mathrm{kg/d}$ | همان | $916.9\ \mathrm{kg/d}$ | ۲۳ |
+| آب جبرانی `makeup_water_design_day` | $645.6\ \mathrm{kg/d}$ | همان | $772.6\ \mathrm{kg/d}$ | ۲۳ |
+| زیرآب `blowdown_design_day` | $36.17\ \mathrm{kg/d}$ | $31.28\ \mathrm{kg/d}$ | هرات $72.14\ \mathrm{kg/d}$ | ۲۳ |
+| آب چگالیده خط `steam_line_condensate` | $4.016\ \mathrm{kg/h}$ | همان | $4.53\ \mathrm{kg/h}$ | ۲۶ |
+| برق بخار در روز طراحی `steam_electric_energy_design_` `\newline{}`{=latex}`<br/>`{=html} `day` | $592.1\ \mathrm{kWh/d}$ | همان | $735.5\ \mathrm{kWh/d}$ | ۲۳ |
+
+: نتیجه‌های اصلی طرح نخست: بخار {#tbl-app-i-out4}
+
+| کمیت و نام آن در برنامه | هرات | کابل | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:----------------|:---------------------|:------|
+| فشار جو محل `atmospheric_pressure` | $90.75\ \mathrm{kPa}$ | $81.58\ \mathrm{kPa}$ | — | ۱۷ |
+| سختی آب خام `raw_hardness` | $268.4\ \mathrm{mg/L}$ | $480.1\ \mathrm{mg/L}$ | — | ۱۷ |
+| رسانایی آب خام `raw_conductivity` | $987.2\ \mathrm{\mu S/cm}$ | $1134\ \mathrm{\mu S/cm}$ | $1090\ \mathrm{\mu S/cm}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $1250\ \mathrm{\mu S/cm}$ | ۱۷ |
+| دی‌اکسید کربن حل‌شده `raw_carbon_dioxide` | $12.37\ \mathrm{mg/L}$ | $24\ \mathrm{mg/L}$ | $10.69\ \mathrm{mg/L}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $20.24\ \mathrm{mg/L}$ | ۱۷ |
+| فشار اسمزی آب خام `raw_osmotic_pressure` | $0.04204\ \mathrm{MPa}$ | $0.04883\ \mathrm{MPa}$ | $0.04115\ \mathrm{MPa}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $0.0478\ \mathrm{MPa}$ | ۱۷ |
+| انحلال‌پذیری سیلیس در زمستان `silica_solubility_winter` | $86.76\ \mathrm{mg/L}$ | $83.17\ \mathrm{mg/L}$ | — | ۱۴ |
+| حد بازیابی از سیلیس `first_pass_recovery_limit` | ۰٫۷۲۱۱ | ۰٫۶۲۹۷ | @tbl-app-i-rev-water | ۲۸ |
+| بازیابی گذر نخست `first_pass_recovery` | ۰٫۷ | ۰٫۶ | @tbl-app-i-rev-water | ۲۸ |
+| تراوه یک رشته `first_pass_permeate_flow` | $1.2\ \mathrm{m^3/h}$ | همان | — | ۲۸ |
+| خوراک یک رشته `first_pass_feed_flow` | $1.714\ \mathrm{m^3/h}$ | $2\ \mathrm{m^3/h}$ | زمستان نخست $1.846\ \mathrm{m^3/h}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $2.182\ \mathrm{m^3/h}$ | ۲۸ |
+| شورابه یک رشته `first_pass_concentrate_flow` | $0.5143\ \mathrm{m^3/h}$ | $0.8\ \mathrm{m^3/h}$ | زمستان نخست $0.6462\ \mathrm{m^3/h}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $0.9818\ \mathrm{m^3/h}$ | ۲۸ |
+| المان یک رشته `first_pass_elements` | ۹ | همان | — | ۲۸ |
+| فشار خوراک در زمستان `first_pass_feed_pressure_` `\newline{}`{=latex}`<br/>`{=html} `winter` | $1.184\ \mathrm{MPa}$ نسبی | $1.266\ \mathrm{MPa}$ نسبی | $1.267\ \mathrm{MPa}$ نسبی؛`\newline{}`{=latex}`<br/>`{=html}کابل $1.359\ \mathrm{MPa}$ نسبی | ۲۸ |
+| مواد حل‌شده تراوه در تابستان `first_pass_permeate_tds` | $28.01\ \mathrm{mg/L}$ | $24.41\ \mathrm{mg/L}$ | هرات $27.51\ \mathrm{mg/L}$ | ۲۸ |
+| توان پمپ فشار بالا `first_pass_pump_power` | $1.038\ \mathrm{kW}$ | $1.184\ \mathrm{kW}$ | $1.272\ \mathrm{kW}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $1.452\ \mathrm{kW}$ | ۲۹ |
+| ساعت کار واقعی یک رشته `first_pass_run_hours_design_` `\newline{}`{=latex}`<br/>`{=html} `day` | $17.19\ \mathrm{h/d}$ | همان | $18.53\ \mathrm{h/d}$ | ۲۸ |
+| مواد حل‌شده آب دیالیز، فقط با محاسبه `second_pass_permeate_tds` | $1.521\ \mathrm{mg/L}$ | $1.167\ \mathrm{mg/L}$ | — | ۳۱ |
+| شورابه گذر دوم در روز `second_pass_concentrate_` `\newline{}`{=latex}`<br/>`{=html} `design_day` | $5.129\ \mathrm{m^3/d}$ | همان | $6.565\ \mathrm{m^3/d}$ | ۳۱ |
+| حجم نامی مخزن تراوه `permeate_tank_volume` | $10\ \mathrm{m^3}$ | همان | — | ۳۰ |
+| رزین یک ظرف `softener_resin_volume` | $300\ \mathrm{L}$ | همان | @tbl-app-i-rev-water | ۲۷ |
+| احیا در روز طراحی `softener_regenerations_design_` `\newline{}`{=latex}`<br/>`{=html} `day` | ۰٫۸۴۳۸ در روز | ۱٫۶۴۸ در روز | ۰٫۸۹۸۱ در روز؛`\newline{}`{=latex}`<br/>`{=html}کابل ۱٫۰۵۵ در روز | ۲۷ |
+| نمک روز طراحی `softener_salt_design_day` | $30.38\ \mathrm{kg/d}$ | $59.33\ \mathrm{kg/d}$ | $32.33\ \mathrm{kg/d}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $63.27\ \mathrm{kg/d}$ | ۲۷ |
+| قطر فیلتر چندلایه `filter_diameter` | $0.85\ \mathrm{m}$ | همان | $0.6\ \mathrm{m}$ | ۲۷ |
+| دبی طراحی فیلتر `filter_design_flow` | $5.28\ \mathrm{m^3/h}$ | همان | $5.386\ \mathrm{m^3/h}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $5.582\ \mathrm{m^3/h}$ | ۲۷ |
+| حجم کربن `carbon_volume_total` | $290\ \mathrm{L}$ | همان | $340\ \mathrm{L}$ | ۲۷ |
+| دسترس‌پذیری آب دیالیز `dialysis_water_availability` | ۰٫۹۹۷۶ | همان | — | ۳۳ |
+
+: نتیجه‌های اصلی طرح نخست: آب {#tbl-app-i-out5}
+
+| کمیت و نام آن در برنامه | هرات | کابل | بازنگری‌شده | فصل |
+|:----------------------------------------------|:------------------|:----------------|:---------------------|:------|
+| برق سامانه آب در روز طراحی `water_plant_energy_design_day` | $66.97\ \mathrm{kWh/d}$ | $69.46\ \mathrm{kWh/d}$ | $82.17\ \mathrm{kWh/d}$؛`\newline{}`{=latex}`<br/>`{=html}کابل $85.49\ \mathrm{kWh/d}$ | ۴۴ |
+| برق روز طراحی `electric_energy_design_day` | $762.1\ \mathrm{kWh/d}$ | همان | $928.7\ \mathrm{kWh/d}$ | ۴۴ |
+| برق سالانه `electric_energy_per_year` | $193\,990\ \mathrm{kWh/a}$ | همان | @tbl-app-i-rev-water | ۴۴ |
+| هزینه سالانه `running_cost_per_year` | $72\,980$ دلار در سال | $75\,630$ دلار در سال | محاسبه نشده | ۴۴ |
+| هزینه چرخه عمر `life_cycle_cost` | $1\,616\,500$ دلار | $1\,642\,500$ دلار | محاسبه نشده | ۴۴ |
+
+: نتیجه‌های اصلی طرح نخست: انرژی و هزینه {#tbl-app-i-out6}

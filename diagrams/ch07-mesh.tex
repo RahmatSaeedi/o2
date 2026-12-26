@@ -1,0 +1,13 @@
+% Chapter 7: stress reported by a finite-element program against mesh refinement
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=68mm, xmode=log, xmin=2.6, xmax=75, ymin=0, ymax=3.6, xtick={3,6,12,24,48}, xticklabels={3,6,12,24,48}, xminorticks=false,
+     xlabel={ریزی شبکه (تعداد تکه‌ها در نیمی از هر ضلع)}, ylabel={نسبت بیشترین تنش به تنش دور از مانع}]
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=n, y=hole] {data/ch07-fe.csv};
+    \addplot[s5, mark=square*, mark options={solid}] table[col sep=comma, x=n, y=corner] {data/ch07-fe.csv};
+    \node[anchor=south] at (axis cs:14,3.12) {سوراخ گرد: به یک مقدار می‌رسد};
+    \node[anchor=north west] at (axis cs:12,1.5) {گوشه تیز: پیوسته بالا می‌رود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

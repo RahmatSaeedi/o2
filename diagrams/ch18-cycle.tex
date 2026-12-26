@@ -1,0 +1,14 @@
+% Chapter 18: cycle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\foreach \x/\w in {0/28,36/44,86/20}{\fill[c3!25, draw=c3] (\x mm,0) rectangle ++(\w mm,8mm);}
+\foreach \x/\w in {28/8,80/6,106/9}{\fill[c5!25, draw=c5] (\x mm,0) rectangle ++(\w mm,8mm);}
+\draw[->, draw=cInkB] (0,-3mm)--(120mm,-3mm) node[right, font=\footnotesize] {$t$};
+\draw[dimline] (36mm,11mm)--(80mm,11mm) node[midway, above, font=\footnotesize] {کارکرد $t_u$};
+\draw[dimline] (80mm,11mm)--(86mm,11mm) node[midway, above, font=\footnotesize, xshift=9mm] {تعمیر $t_r$};
+\draw[dimline] (36mm,-7mm)--(86mm,-7mm) node[midway, below, font=\footnotesize] {یک دور کار و تعمیر};
+\node[font=\footnotesize, anchor=north, text=cInkB] at (60mm,-14mm) {طول تعمیرها بزرگ‌تر از مقیاس واقعی رسم شده است};
+\end{tikzpicture}}
+\end{document}

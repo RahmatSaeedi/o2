@@ -1,0 +1,67 @@
+pressure before the farthest valve; at least 729.1 kPa in normal work, 520 in
+    failures
+case            kg/h   P gen     DN20/DN20   DN25/DN20   DN25/DN25   DN32/DN25
+jackets           6.6   800.0         799.8       799.9       799.9      
+    800.0
+peak minute     148.0   800.0         729.7       770.2       777.6      
+    791.9
+overlap         202.6   769.7         638.3       721.5       729.3      
+    757.3
+end of pulse    148.0   757.6         683.2       726.2       734.0      
+    749.1
+overlap, 2 gen  202.6   747.1         611.1       697.5       705.6      
+    734.4
+end, 2 gen      148.0   708.0         628.0       674.4       682.7      
+    698.9
+pulse alone     148.0   766.4         692.9       735.3       743.0      
+    758.0
+peak, low       148.0   650.0         562.2       613.4       622.5      
+    640.1
+two             289.4   800.0         529.0       715.7       723.6      
+    779.5
+two, low        289.4   650.0         243.4       544.0       554.1      
+    624.9
+three           430.8   800.0       no pass       615.2       624.2      
+    759.0
+four            572.3   800.0       no pass       431.0       443.7      
+    729.5
+open valve      291.3   769.7         477.1       680.7       689.0      
+    748.2
+velocity at the end of the main, m/s: DN20, DN25, DN32
+peak minute         26.7     16.5      9.4
+overlap             41.3     24.0     13.4
+end of pulse        28.4     17.5      9.9
+overlap, 2 gen      43.0     24.8     13.8
+end, 2 gen          30.6     18.7     10.6
+pulse alone         28.0     17.3      9.8
+peak, low           33.9     20.4     11.5
+two                 69.9     34.6     18.6
+velocity at the start, overlap: 35.3 23.0 13.3
+margin of DN25/DN25, kPa before the valve: as designed; friction + 20 %; K 10
+    in the branch; both
+  overlap          729.3    721.0    723.8    715.4
+  end of pulse     734.0    729.2    728.5    723.6
+  pulse alone      743.0    738.3    737.5    732.7
+  two, low         554.1    532.9    546.9    525.3
+  DN32/DN25, overlap, both: 749.4
+DN20 largest flow from 800: 379 kg/h, end pressure 116
+DN20 largest flow from 650: 309 kg/h, end pressure 94
+DN25 largest flow from 800: 660 kg/h, end pressure 131
+DN25 largest flow from 650: 538 kg/h, end pressure 107
+DN32 largest flow from 800: 1331 kg/h, end pressure 153
+DN32 largest flow from 650: 1086 kg/h, end pressure 124
+DN20 largest flow from 800 with steam tables and the energy balance: 384 kg/h
+two pulses, 2 generators: shortage 5.34 kg, reserve 4.63 kg
+two pulses, 3 generators: shortage 4.34 kg, reserve 6.94 kg
+three pulses, 2 generators: shortage 8.87 kg, reserve 4.63 kg
+three pulses, 3 generators: shortage 7.87 kg, reserve 6.94 kg
+  hf 721.0 at 800, 684.2 at 650; heat per kg 2386.6 kJ
+  open valve 9.5 mm at 554 kPa passes 159 kg/h
+DN20: loss 28.55 W/m, condensate of the main 2.01 kg/h, warm-up 1.88 kg = 11
+    min at 10 kg/h, steel 52 kg; jackets only 0.684, jackets fed 0.758
+DN25: loss 32.24 W/m, condensate of the main 2.27 kg/h, warm-up 3.08 kg = 19
+    min at 10 kg/h, steel 85 kg; jackets only 0.645, jackets fed 0.736
+DN32: loss 36.89 W/m, condensate of the main 2.59 kg/h, warm-up 3.97 kg = 24
+    min at 10 kg/h, steel 109 kg; jackets only 0.595, jackets fed 0.710
+five DN25 branches: steel 85 instead of 52 kg; all lines in DN25 condense
+    4.53 kg/h

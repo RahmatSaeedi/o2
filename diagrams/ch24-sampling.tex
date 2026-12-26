@@ -1,0 +1,31 @@
+% Chapter 24, lesson j: sampling points of the steam supply
+\input{_preamble}
+\tikzset{pipe/.style={draw=c2, line width=1.5pt}, cond/.style={draw=c1, line width=1.1pt, dash pattern=on 5pt off 1.5pt},
+  lab/.style={font=\footnotesize, text=cInk, align=center}, sp/.style={circle, draw=c4, line width=1pt, fill=white, minimum size=8mm, inner sep=0pt}}
+\newcommand{\Vh}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-3.2mm,#2-2mm)--(#1+3.2mm,#2+2mm)--(#1+3.2mm,#2-2mm)--(#1-3.2mm,#2+2mm)--cycle;}
+\newcommand{\Trap}[2]{\draw[cInk, line width=0.7pt, fill=white] (#1-2.6mm,#2-2.6mm) rectangle (#1+2.6mm,#2+2.6mm); \fill[cInk] (#1-2.6mm,#2-2.6mm)--(#1+2.6mm,#2-2.6mm)--(#1+2.6mm,#2+2.6mm)--cycle;}
+\newcommand{\SP}[4]{\draw[c4, line width=0.7pt] (#1,#2)--(#1,#3); \node[sp] at (#1,#3) {$S_{#4}$};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=22mm, minimum height=20mm] (g) at (146mm,0) {مولد\\بخار};
+  \draw[pipe] (146mm,10mm)--(146mm,22mm)--(66mm,22mm); \node[lab, anchor=east] at (64mm,22mm) {انتهای\\خط اصلی};
+  \node[lab] at (130mm,27mm) {خط اصلی بخار};
+  \draw[cInk, line width=0.7pt] (66mm,22mm)--(66mm,32mm); \draw[cInk, fill=white] (66mm,34.5mm) circle (2.5mm); \node[lab, anchor=west] at (69mm,34.5mm) {هواگیر};
+  \draw[cond] (110mm,22mm)--(110mm,8mm); \Trap{110mm}{6mm} \node[lab, anchor=west] at (113mm,6mm) {تله};
+  \draw[pipe] (74mm,22mm)--(74mm,-26mm)--(146mm,-26mm); 
+  \draw[pipe] (74mm,-26mm)--(146mm,-26mm)--(146mm,-54mm)--(24mm,-54mm);
+  \Vh{88mm}{-26mm} \node[lab] at (88mm,-34mm) {شیر جداکننده\\(قطع بخار)};
+  \SP{124mm}{-26mm}{-14mm}{3} \SP{127mm}{22mm}{12mm}{1} \SP{98mm}{22mm}{34mm}{2}
+  \draw[cInk, line width=0.7pt, fill=cFill] (129mm,-60mm) rectangle (141mm,-48mm); \node[lab] at (135mm,-44mm) {جداکننده قطره}; \draw[cond] (135mm,-60mm)--(135mm,-67mm); \Trap{135mm}{-69.5mm} \node[lab, anchor=west] at (138.5mm,-69.5mm) {تله};
+  \draw[cInk, line width=0.7pt, fill=white] (116mm,-57mm)--(122mm,-57mm)--(119mm,-62mm)--cycle; \draw[cInk, line width=0.7pt, fill=white] (115mm,-51mm) rectangle (123mm,-57mm); \node[lab] at (119mm,-47mm) {صافی توری};
+  \draw[cInkB, line width=0.7pt, densely dashed, fill=white] (104mm,-51mm) rectangle (111mm,-57mm); \node[lab] at (107.5mm,-63mm) {جای\\فیلتر بخار};
+  \draw[c4, line width=0.7pt] (98mm,-54mm)--(98mm,-42mm); \node[sp] at (98mm,-42mm) {$S_3'$};
+  \Vh{88mm}{-54mm} \draw[cInk, line width=0.7pt] (88mm,-54mm)--(88mm,-49mm); \draw[cInk, line width=0.7pt, fill=white] (84.5mm,-49mm) arc (180:0:3.5mm)--cycle; \node[lab] at (87mm,-63mm) {شیر کاهنده\\فشار};
+  \draw[cInk, line width=0.7pt] (70mm,-54mm)--(70mm,-46mm); \draw[cInk, line width=0.7pt, fill=white] (67.5mm,-46mm)--(72.5mm,-46mm)--(70mm,-42mm)--cycle; \node[lab] at (70mm,-38.5mm) {شیر اطمینان};
+  \SP{58mm}{-54mm}{-66mm}{4}
+  \draw[cInk, line width=0.9pt, fill=cFill] (-14mm,-72mm) rectangle (28mm,-36mm); \node[align=center] at (7mm,-54mm) {محفظه\\استریل‌کننده};
+  \SP{0mm}{-36mm}{-26mm}{5}
+  \draw[cond] (7mm,-72mm)--(7mm,-80mm)--(40mm,-80mm); \node[lab, anchor=west] at (41mm,-80mm) {تخلیه};
+  \node[lab] at (112mm,-83mm) {فشار مطلق: پیش از شیر $800$، پس از آن $400$ کیلوپاسکال (در طرح بازنگری‌شده $360$)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 38, scope of the sterilizer vendor and its terminal points.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \draw[boundary, draw=c1, line width=1pt] (0,0) rectangle (76mm,60mm);
+  \node[lab] at (38mm,55mm) {دامنه کار فروشنده استریل‌کننده};
+  \node[blkA, minimum width=40mm, minimum height=16mm] (v) at (38mm,33mm) {محفظه، ژاکت،\\درها و کنترل‌کننده};
+  \node[blk, minimum width=26mm] (p) at (38mm,8mm) {پمپ خلأ};
+  \draw[flow] (v)--(p);
+  \foreach \y/\t in {46/{بخار: فلنج\\پس از شیر جداکننده}, 34/{برق: ترمینال تابلو}, 22/{آب نرم: شیر ورودی}, 10/{هوای فشرده: شیر ورودی}}
+    {\draw[flow] (92mm,\y mm)--(76mm,\y mm); \fill[c2] (76mm,\y mm) circle (1.3mm); \node[lab, anchor=west] at (93mm,\y mm) {\t};}
+  \draw[flow] (-16mm,50mm)--(0,50mm); \fill[c2] (0,50mm) circle (1.3mm); \node[lab, anchor=east] at (-17mm,50mm) {اجازه شروع: ترمینال سیگنال};
+  \foreach \y/\t in {40/{داده چرخه: درگاه شبکه}, 29/{تخلیه شیر اطمینان:\\تا جای امن}, 18/{آب چگالیده ژاکت:\\فلنج پس از تله}, 8/{تخلیه: فلنج پیش از قیف}}
+    {\draw[flow] (0,\y mm)--(-16mm,\y mm); \fill[c2] (0,\y mm) circle (1.3mm); \node[lab, anchor=east] at (-17mm,\y mm) {\t};}
+
+\end{tikzpicture}}
+\end{document}

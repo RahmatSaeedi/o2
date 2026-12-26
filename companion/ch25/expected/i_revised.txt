@@ -1,0 +1,26 @@
+supply 360 kPa abs = 269.2 gauge Herat, 278.4 Kabul; 345 abs = 254.2, 263.4;
+    chamber at the set point 317.8
+supply/before valve 0.493: choked as before; valve open at 730 kPa passes 220
+    at 400, 220 at 360
+inlet valve 90.7 mm2 for 81.9: factor 1.108; DN32 after the valve 19.2 m/s
+dryness before the valve that gives 0.97 at 360 kPa: 0.9536
+relief valve Herat: 420.8 kPa abs, G 622.1 kg/(m2 s), opening 185.3 mm2,
+    diameter 15.4 mm
+relief valve Kabul: 411.6 kPa abs, G 608.9 kg/(m2 s), opening 189.3 mm2,
+    diameter 15.5 mm
+revised flow, kg/h: first pulse 141.76 + heating 57.86 + five jackets 8.21 =
+    207.8; one pulse 150.0
+DN25/DN25, revised cycle, kPa before the valve: as designed; friction + 20 %
+    and K 10
+  two together   734.2 at the generator   689.9   674.7; end of the main 26.0
+    m/s
+  one pulse      765.1 at the generator   741.1   730.7; end of the main 17.5
+    m/s
+  DN32 main, two together: 720.7 kPa, 14.4 m/s
+  open valve passes the first pulse, 141.4 kg/h, to 400 kPa from 520 kPa on
+  open valve passes the first pulse, 141.4 kg/h, to 360 kPa from 495 kPa on
+leg of 3.8 m in DN25: 86 MPa
+DN20: 28.1 N/m with insulation and water, 16.6 without insulation; span 2.1
+    m: stress 16.7 MPa simple, 14.3 continuous
+DN25: 39.5 N/m with insulation and water, 26.9 without insulation; span 2.1
+    m: stress 11.5 MPa simple, 9.9 continuous

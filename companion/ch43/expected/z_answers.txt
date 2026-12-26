@@ -1,0 +1,22 @@
+EXAMPLE 1 first pulse kg: warm 3.54 cold 8.01; time 3.40 min
+all cold phases 3.40 1.66 0.90 2.17
+h_in - h_l 2207.0; extra heat 9867 kJ; extra steam 4.47 kg
+EXAMPLE 2 mean, tcf, ndp, A, B
+  1384.0583 0.5847 1.0286 30.7912 0.3704
+  1384.0583 0.7839 0.9950 23.7436 0.4169
+  ratios A 0.771 B 1.126
+  salt passage 1.460; direct 1.451; healthy pressure at 18 C 0.922 MPa
+  belief in the valve if reading errors are 0.10 0.20 0.40: 0.14 0.24 0.39
+EXAMPLE 3 main: 0.602 kg/h, 12 m holds 4.28 kg
+EX 1 times 2.12 1.17 0.75 2.73 extra 0.62
+   limit without delay in heating 54.6 kg/h; second pulse 78.0
+EX 3 0.206 0.794
+EX 4 43.0 against 66.0
+EX 5 Tsat(150) 111.35 Psat(108) 134.0 air 16.0 share 0.107
+EX 6 limit at 40 kPa 0.534, T 75.9, simple 0.519
+EX 7 base 10.58; capacity at 20 kPa/min 50.7 kg/h
+EX 8 leak 24.0 L/h
+EX 9 samples 28.4
+EX 10 3.81e-06  text 3.35e-07  two of day 1.13e-06
+TREE and 0.020 liquid water 0.0395 top 0.1149
+flow per psi at 304: 0.901; F0 per min 19.5 12.3

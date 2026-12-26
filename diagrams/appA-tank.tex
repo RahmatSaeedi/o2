@@ -1,0 +1,27 @@
+% Appendix A: horizontal tank: cross-section and filled share against depth
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\R{22}
+  % share 0.25: depth 0.298 d -> level y = -R + 0.298*2R = -0.404 R, half angle 66.17 deg
+  \begin{scope}[shift={(0,0)}]
+    \fill[c1!18] ({270-66.17}:\R mm) arc[start angle=270-66.17, end angle=270+66.17, radius=\R mm] -- cycle;
+    \draw[cInk, line width=1pt] (0,0) circle[radius=\R mm];
+    \draw[c1, line width=1pt] ({270-66.17}:\R mm)--({270+66.17}:\R mm);
+    \draw[cInkB, line width=0.6pt] ({270-66.17}:\R mm)--(0,0)--({270+66.17}:\R mm);
+    \draw[cInkB, line width=0.6pt] (-23.83:6.2mm) arc[start angle=-23.83, end angle=-156.17, radius=6.2mm];
+    \node at (0,-3.4mm) {$\theta$};
+    \draw[dimline] (28mm,-22mm)--(28mm,-8.89mm); \node[anchor=west] at (28.5mm,-15.4mm) {$H_l$};
+    \draw[dimline] (-28mm,-22mm)--(-28mm,22mm); \node[anchor=east] at (-28.5mm,0) {$d$};
+    \draw[cRule, line width=0.5pt] (0,-22mm)--(29mm,-22mm) (21mm,-8.89mm)--(29mm,-8.89mm) (-29mm,22mm)--(0,22mm) (-29mm,-22mm)--(0,-22mm);
+  \end{scope}
+  \begin{axis}[bookplot, shift={(58mm,-24mm)}, width=82mm, height=66mm, xmin=0, xmax=1.03, ymin=0, ymax=1.05,
+      xtick={0,0.298,0.5,1}, xticklabels={$0$,$0.298$,$0.5$,$1$}, ytick={0,0.25,0.5,1}, yticklabels={$0$,$0.25$,$0.5$,$1$},
+      xlabel={نسبت ارتفاع آب به قطر}, ylabel={نسبت حجم آب به حجم مخزن}]
+    \addplot[sLimit] coordinates {(0,0) (1,1)};
+    \addplot[s1] table[col sep=comma, x=h, y=V] {data/appA-depth.csv};
+    \draw[c2, line width=0.8pt, densely dashed] (axis cs:0,0.25)--(axis cs:0.298,0.25)--(axis cs:0.298,0);
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(0.298,0.25)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

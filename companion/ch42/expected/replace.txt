@@ -1,0 +1,33 @@
+months  cost(shape 3)  cost(shape 1)  failures(shape 3)
+     3  0.3410  0.6111  0.0046
+     6  0.1975  0.4444  0.0370
+  8.35  0.1795  0.3975  0.0998
+    12  0.2068  0.3611  0.2963
+    18  0.3333  0.3333  1.0000
+    24  0.5355  0.3194  2.3704
+best 8.355 months, cost 0.1795; terms 0.1197 0.0598
+cost at 12 months / best 1.152; at 18 1.857
+exercise: scale 24, shape 2, cost ratio 8: 8.485 months; rate 0.2357
+
+age replacement: best 9.1 months; at 12 1.076, at 18 1.441
+
+standby generator, rate 0.00025 1/h
+  test every 24 h: exact 0.0030  half product 0.0030
+  test every 168 h: exact 0.0207  half product 0.0210
+  test every 720 h: exact 0.0848  half product 0.0900
+  test every 8760 h: exact 0.5945  half product 1.0950
+  test of 1 h: best interval 89.4 h = 3.73 d; loss 0.0224; weekly 0.0270
+  generator failures of two duty units in a year 4.38; meet a dead spare:
+      monthly test 0.372, weekly 0.091
+door interlock, one hidden failure in 5 years (invented)
+  test every 168 h: exact 0.0019  half product 0.0019
+  test every 2190 h: exact 0.0246  half product 0.0250
+  test every 8760 h: exact 0.0937  half product 0.1000
+
+calibration: tolerance 0.5 K, 2 u_c 0.16 K, worst drift 0.22 K in 12 months
+  interval 18.55 months; error after 12 months 0.38 K
+  exercise: conductivity, tolerance 10 %, 2u 3 %, drift 0.9 % a month: 7.78
+      months
+found +0.7 K: lethal rate factor 0.8511; 4 min count as 3.405 min
+p_sat 134: 304.20; 133.3: 298.02; difference 6.18 kPa; slope 8.82 kPa/K
+loads of one machine in a year 2254; in a quarter 564

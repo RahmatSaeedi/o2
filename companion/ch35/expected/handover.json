@@ -1,0 +1,122 @@
+{
+  "seal_gap_largest": {
+    "value": 2.604,
+    "unit": "mm",
+    "note": "largest gap the door gasket closes, worst case, design pressure",
+    "tag": "computed",
+    "source": "companion/ch35/ch35_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_chamber_temperature_difference_limit": {
+    "value": 45.0,
+    "unit": "K",
+    "note": "largest difference jacket - chamber, either sign, for the weld jacket - end ring (calculated limit 46 K)",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "drain_neck_outside_diameter": {
+    "value": 80.0,
+    "unit": "mm",
+    "note": "neck of nozzle N2, bore 54 mm, wall 13 mm",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "seal_travel_required": {
+    "value": 3.0,
+    "unit": "mm",
+    "note": "travel asked from the door gasket",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "radius_deviation_allowed": {
+    "value": 1.9,
+    "unit": "mm",
+    "note": "allowed deviation of the chamber radius (calculated limit 2.06)",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "end_ring_outside_diameter": {
+    "value": 1120.0,
+    "unit": "mm",
+    "note": "end ring of chamber and jacket",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "end_ring_thickness": {
+    "value": 60.0,
+    "unit": "mm",
+    "note": "end ring without lips and collar",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_shell_length": {
+    "value": 1200.0,
+    "unit": "mm",
+    "note": "rolled cylinder between the lips of the end rings",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_long_seam_length": {
+    "value": 1200.0,
+    "unit": "mm",
+    "note": "W1, butt weld, 8 mm, both sides open",
+    "tag": "computed",
+    "source": "companion/ch35/ch35_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "chamber_ring_seam_length": {
+    "value": 3009.6,
+    "unit": "mm",
+    "note": "W2 and W3, each; butt weld, 8 mm, both sides open",
+    "tag": "computed",
+    "source": "companion/ch35/ch35_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "jacket_ring_seam_length": {
+    "value": 3298.7,
+    "unit": "mm",
+    "note": "W6 and W7, each; butt weld, 4 mm, on a lip",
+    "tag": "computed",
+    "source": "companion/ch35/ch35_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "weld_root_gap": {
+    "value": 2.0,
+    "unit": "mm",
+    "note": "root gap of the butt welds",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "weld_groove_angle": {
+    "value": 60,
+    "unit": "degree",
+    "note": "included angle of the V groove",
+    "tag": "assumed",
+    "source": "drawing decision of chapter 35",
+    "retrieved": "2026-12-25"
+  },
+  "sterilizer_vessel_mass": {
+    "value": 1400.9,
+    "unit": "kg",
+    "note": "chamber, jacket, rings, doors and bars, empty",
+    "tag": "computed",
+    "source": "companion/ch35/ch35_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "metal_not_in_energy_balance": {
+    "value": 629.4,
+    "unit": "kg",
+    "note": "end rings, guide rings and bars of one sterilizer",
+    "tag": "computed",
+    "source": "companion/ch35/ch35_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

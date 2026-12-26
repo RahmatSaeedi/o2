@@ -1,0 +1,11 @@
+2: recovery 0.6667
+3: r 0.40 u 0.1233 ratio 3.2
+4: r 0.10 ratio 0.81 new 9.934, 6.074, 3.861
+5: steady 42.75, tau 1.5 d, after 3 d 37.4
+6: inside 0.319 K, in all 0.797 K
+7: 7.85 kW
+8: 11.75 against 10.17 kg, ratio 1.15
+9: in 1000, out 785; cc needed 321.7; Vc from salt 3.88
+9: or cf 78.5, or cp 35.7
+11: tank -0.00, RO unit 0.60 m3
+10: 1.8 kJ/kg, 0.084 % of evaporation

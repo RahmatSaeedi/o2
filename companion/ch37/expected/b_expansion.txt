@@ -1,0 +1,11 @@
+steam 170.41 C, rise 148.41 K; line 30.80 m = 1.3 + 15 + 3.5 + 11
+growth: first run 35.6 mm, leg 8.3, second run 26.1; both runs 61.7; per
+      metre 2.375
+with alpha 5 % larger and 5 C: both runs 72.3 mm
+section DN20: A 163.0 mm2, I 12411 mm4, Z 929.7 mm3, bore 396.9 mm2
+both ends held: stress 475 MPa, force 77.4 kN; at 200 MPa 32.6 kN
+  200 MPa reached after 62.5 K
+  bows between guides 1.0 m apart after 47.0 K, stress 150.3 MPa, force 24.50
+      kN
+  bows between guides 2.1 m apart after 10.7 K, stress 34.1 MPa, force 5.56 kN
+  bows between guides 3.0 m apart after 5.2 K, stress 16.7 MPa, force 2.72 kN

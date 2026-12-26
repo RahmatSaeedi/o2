@@ -1,0 +1,34 @@
+% Chapter 7: where each question of the chapter sits on the teaching vessel
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % shell section
+  \fill[cInkB!35] (0,0) rectangle (9,0.22);
+  \fill[cInkB!35] (0,4) rectangle (9,4.22);
+  \fill[cInkB!35] (0,0) rectangle (0.22,4.22);
+  \fill[cInkB!60] (8.6,-0.45) rectangle (9.1,0.22);
+  \fill[cInkB!60] (8.6,4) rectangle (9.1,4.67);
+  \fill[cFill, draw=cInkB] (9.25,-0.45) rectangle (9.7,4.67);
+  \fill[c4!70] (8.84,-0.25) rectangle (9.25,0.02);
+  \fill[c4!70] (8.84,4.2) rectangle (9.25,4.47);
+  \fill[c1!35] (3.4,0.22) .. controls (4,0.42) and (5,0.42) .. (5.6,0.22) -- cycle;
+  \draw[cInkB, line width=0.8pt] (2.2,4.0)--(2.2,4.22) (2.1,4.0)--(2.1,4.22);
+  \node[text=cInkB] at (5.1,2.9) {بخار در ۱۳۴ درجه};
+  \draw[flow] (4.6,2.5)--(4.6,1.9); \draw[flow] (3.6,2.9)--(2.4,2.9);
+  \tikzset{num/.style={circle, draw=c2, fill=white, line width=0.8pt, inner sep=1.3pt, font=\footnotesize\bfseries}}
+  \node[num] (n1) at (1.2,1.4) {1}; \draw[c2] (n1)--(0.22,1.4);
+  \node[num] (n2) at (4.5,1.0) {2}; \draw[c2] (n2)--(4.5,0.38);
+  \node[num] (n3) at (10.6,-0.1) {3}; \draw[c2] (n3)--(9.05,-0.12);
+  \node[num] (n4) at (2.15,5.0) {4}; \draw[c2] (n4)--(2.15,4.25);
+  \node[num] (n5) at (8.1,5.2) {5}; \draw[c2] (n5)--(8.75,4.7);
+  \node[num] (n6) at (10.6,4.3) {6}; \draw[c2] (n6)--(9.1,4.33);
+  \begin{scope}[every node/.append style={anchor=east, align=right, font=\footnotesize}]
+    \node at (4.4,-1.1) {1: نازک شدن یکنواخت دیواره};
+    \node at (4.4,-1.7) {2: آب مانده و نمک انباشته};
+    \node at (4.4,-2.3) {3: شکاف زیر واشر};
+    \node at (10.6,-1.1) {4: درز جوش طولی و خستگی};
+    \node at (10.6,-1.7) {5: حلقه ضخیم در و تنش گرمایی};
+    \node at (10.6,-2.3) {6: واشر آب‌بندی و پیر شدن آن};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

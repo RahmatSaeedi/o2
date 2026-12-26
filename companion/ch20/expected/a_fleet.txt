@@ -1,0 +1,24 @@
+value                               this program   companion/design
+units_per_cycle                            6.8000       6.8000
+cycles_design_day                         54.0000      54.0000
+cycles_today                              32.2059      32.2060
+cycles_design_year_mean                   39.2588      39.2590
+cycles_per_sterilizer_day                 13.6607      13.6610
+sterilizers_duty                           4.0000       4.0000
+sterilizers_total                          5.0000       5.0000
+sterilizer_utilisation_design_day          0.8400       0.8400
+sterilizer_utilisation_today               0.4008       0.4008
+schedule_start_minutes                  same list       54 items
+schedule_starts_per_hour                same list       24 items
+schedule_largest_queue                    37.4584      37.4580
+schedule_last_load_end                    23.9167      23.9170
+schedule_most_running                      4.0000       4.0000
+
+machines needed, not rounded          3.952
+average road: loads x time / machines  756 min
+filling at which 4 (5) are just enough 0.8397 0.6717
+
+Scottish memorandum, capacity 60 V fV T fT / tc, units per machine and day:
+  fV 0.50 fT 0.55:  45.91; machines on the design day  7.99, mean day  5.81
+  fV 0.85 fT 0.55:  78.05; machines on the design day  4.70, mean day  3.42
+  this chapter: 92.89 units per machine and day

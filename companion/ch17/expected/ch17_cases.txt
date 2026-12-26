@@ -1,0 +1,14 @@
+fresh feed 715.8 mg/L
+  6 C aged 1.353 MPa 13.76 mg/L; new 1.115 9.25
+  8 C aged 1.264 MPa 14.85 mg/L; new 1.044 9.99
+ 10 C aged 1.184 MPa 16.01 mg/L; new 0.980 10.77
+ 12 C aged 1.110 MPa 17.24 mg/L; new 0.921 11.61
+ 14 C aged 1.042 MPa 18.55 mg/L; new 0.867 12.50
+ 16 C aged 0.980 MPa 19.93 mg/L; new 0.817 13.44
+ 18 C aged 0.923 MPa 21.40 mg/L; new 0.772 14.44
+ 20 C aged 0.871 MPa 22.95 mg/L; new 0.730 15.50
+ 22 C aged 0.823 MPa 24.59 mg/L; new 0.692 16.63
+ 24 C aged 0.779 MPa 26.31 mg/L; new 0.656 17.81
+ 26 C aged 0.741 MPa 28.01 mg/L; new 0.626 18.98
+ 28 C aged 0.707 MPa 29.68 mg/L; new 0.599 20.13
+ 30 C aged 0.676 MPa 31.41 mg/L; new 0.575 21.33

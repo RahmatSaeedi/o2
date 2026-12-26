@@ -1,0 +1,18 @@
+1 dextrose 50 g/L (180.16): 0.688 MPa
+2 CaCl2 1.11 g/L (110.98): 74.4 kPa ideal; NaCl same mass 94.2
+3 pressure for 25 L/(m2 h): 0.925 MPa, c_p 16.5
+4 feed 4 g/L, 1.5 MPa: pi 319, J_w 38.7, c_p 21.4
+5 Y 0.75 R 0.99, c_f 0.5: CF 3.970
+6 two points: slope 0.800, intercept 20.0, delta 1.00 %
+7 minimal pressure 20 mg/L 25 C: 0.790 MPa, J_w 20.6
+8 15 C 1.2 MPa: fA 0.703 fB 0.577 A 23.03 B 0.1200 pi 0.1558 J_w 24.0 c_p 9.93
+      flow 5.61 mL/min
+ex1 well water pi 51.8 kPa; 25 L/(m2 h): 0.815 MPa; concentrate at Y 0.75, R
+      0.98: CF 3.94, pi_c 0.204
+answer: B/A 0.00635 MPa, second term 0.841, at 35 C factor 1.255, first term
+      0.167
+ex1: mean pi 0.128, pressure 0.891
+ex2: B/A 0.00424, at J_w 27.5 the low-pressure element gives 29 mg/L
+8 B of element 1 0.165, of element 2 0.101; R at 25: 99.34, 99.60
+9 10 C at J_w 25: B 0.0898, c_p 7.2
+9 35 C at J_w 25: B 0.3479, c_p 27.5

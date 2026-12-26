@@ -1,0 +1,10 @@
+ti 20 s, tf 32 s, 15 min: 2.50; largest possible 6.67; 75 % limit 5.00
+a 40 s/L, b  0.2 s/L2: SDI15 1.33, tf 25.0 s
+a 40 s/L, b  0.5 s/L2: SDI15 2.09, tf 29.2 s
+a 40 s/L, b  1.0 s/L2: SDI15 2.97, tf 36.1 s
+a 40 s/L, b  2.0 s/L2: SDI15 3.82, tf 46.9 s
+a 40 s/L, b  4.0 s/L2: SDI15 4.56, tf 63.2 s
+a 40 s/L, b  8.0 s/L2: SDI15 5.14, tf 87.2 s
+b 1, ti 15 s: SDI15 3.69
+b 1, ti 20 s: SDI15 2.97
+b 1, ti 30 s: SDI15 1.95

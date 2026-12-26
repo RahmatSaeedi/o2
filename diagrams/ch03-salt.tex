@@ -1,0 +1,15 @@
+% Chapter 3: chloride through the RO unit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=30mm, minimum height=26mm] (ro) at (0,0) {واحد اسمز\\معکوس};
+  \draw[boundary] (-20mm,-18mm) rectangle (20mm,18mm);
+  \draw[flow, line width=2.4pt] (56mm,0)--(ro.east);
+  \draw[flow, line width=1.8pt] ([yshift=8mm]ro.west)--(-56mm,8mm);
+  \draw[flow, line width=1.0pt] ([yshift=-8mm]ro.west)--(-56mm,-8mm);
+  \node[anchor=south, align=center] at (38mm,2mm) {آب خام\\$V_f,\ c_f=100$};
+  \node[anchor=north, align=center] at (38mm,-2mm) {کلرید: $V_f\,c_f$};
+  \node[anchor=south, align=center] at (-39mm,9.5mm) {تراوه: $V_p,\ c_p=3$};
+  \node[anchor=north, align=center] at (-39mm,-9.5mm) {شورابه: $V_c,\ c_c=326$};
+\end{tikzpicture}}
+\end{document}

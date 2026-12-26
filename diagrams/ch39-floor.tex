@@ -1,0 +1,25 @@
+% Chapter 39: slab strip with two rows of feet and with the equivalent uniform load, 1 m = 20 mm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % upper strip: two rows of feet
+  \fill[cFill, draw=cInkB] (0,0) rectangle (90mm,4mm);
+  \draw[fill=cRule, draw=cInkB] (0,0)--(-3mm,-5mm)--(3mm,-5mm)--cycle (90mm,0)--(87mm,-5mm)--(93mm,-5mm)--cycle;
+  \draw[flow, draw=c2] (32mm,17mm)--(32mm,4.4mm);
+  \draw[flow, draw=c2] (58mm,17mm)--(58mm,4.4mm);
+  \node[anchor=east] at (31mm,13mm) {$W/2$};
+  \node[anchor=west] at (59mm,13mm) {$W/2$};
+  \draw[dimline] (32mm,-3mm)--(58mm,-3mm); \node[note] at (45mm,-6.5mm) {$\ell_f$};
+  \draw[dimline] (0,-11mm)--(90mm,-11mm); \node[note, fill=white, inner sep=1pt] at (45mm,-11mm) {$\ell_s$};
+  \node[note, text=cInk, anchor=west] at (97mm,4mm) {دو ردیف پایه};
+  % lower strip: uniform load
+  \begin{scope}[shift={(0,-37mm)}]
+  \fill[cFill, draw=cInkB] (0,0) rectangle (90mm,4mm);
+  \draw[fill=cRule, draw=cInkB] (0,0)--(-3mm,-5mm)--(3mm,-5mm)--cycle (90mm,0)--(87mm,-5mm)--(93mm,-5mm)--cycle;
+  \draw[draw=c1, line width=0.8pt] (0,13mm)--(90mm,13mm);
+  \foreach \x in {0,9,...,90} \draw[flow, draw=c1, line width=0.6pt] (\x mm,13mm)--(\x mm,4.4mm);
+  \node[anchor=south] at (45mm,13.5mm) {$q_{eq}$};
+  \node[note, text=cInk, anchor=west] at (97mm,4mm) {بار یکنواخت با\\همان گشتاور وسط};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

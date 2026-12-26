@@ -1,0 +1,14 @@
+% Chapter 20: steam after a stop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=80, restrict x to domain=0:80, legend style={at={(0.62,0.97)}, anchor=north}, legend cell align=left, ymin=0, ymax=700, ytick={0,200,400,600},
+     xlabel={دقیقه پس از وصل دوباره بخار}, ylabel={دبی بخار ($\mathrm{kg/h}$)}]
+    \addplot[s5] table[col sep=comma, x=m, y=q] {data/ch20-restart0.csv}; \addlegendentry{آغاز هم‌زمان}
+    \addplot[s2, solid] table[col sep=comma, x=m, y=q] {data/ch20-restart10.csv}; \addlegendentry{فاصله ۱۰ دقیقه}
+    \addplot[s1] table[col sep=comma, x=m, y=q] {data/ch20-restart14.csv}; \addlegendentry{فاصله ۱۴ دقیقه}
+    \draw[sLimit] (axis cs:0,80)--(axis cs:80,80);
+    \node[note, anchor=west, align=center] at (axis cs:81,80) {ظرفیت\\دو مولد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

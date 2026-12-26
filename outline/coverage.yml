@@ -1,0 +1,336 @@
+# Every item of outline/original-plan.md with its new chapter (planCC-K = chapter CC, bullet K of the original plan,
+# the Output and Core lines included) and the items added in the review (newNN-K).
+# Fill `sections` when a chapter is written. Checked by: python tools/check_coverage.py
+# The chapter pattern of the plan is replaced by outline/readability-standard.md. Its reference design package is
+# built in the owner chapters and printed in appendices D to G; its appendices are A to J of this book.
+
+chapters:
+  1:
+    - {id: plan01-1, kind: bullet, text: "Introduce the sterilization service as an engineered system of process equipment, utilities, controls, operators, and maintenance—not a collection of independent machines.", sections: [sec-ch01-a-path, sec-ch01-b-water, sec-ch01-d-capacity, sec-ch01-e-shared, sec-ch01-f-failure]}
+    - {id: plan01-2, kind: bullet, text: "Define the boundary among sterilizer, dedicated steam service, RO system, CSSD, and hospital-provided utilities. Explain ownership and responsibility at each connection.", sections: [sec-ch01-c-boundary]}
+    - {id: plan01-3, kind: bullet, text: "Follow the system lifecycle: requirements, concept selection, design, procurement, manufacture, construction, commissioning, validation, operation, modification, and retirement.", sections: [sec-ch01-g-life-cycle]}
+    - {id: plan01-4, kind: bullet, text: "Distinguish conceptual/reference design from detailed engineering, certified pressure-equipment design, approved construction documents, and validated clinical process.", sections: [sec-ch01-h-levels]}
+    - {id: plan01-5, kind: bullet, text: "Output: a system boundary diagram and a lifecycle responsibility map for the example hospital.", sections: [sec-ch01-c-boundary, sec-ch01-g-life-cycle]}
+  2:
+    - {id: plan02-1, kind: bullet, text: "Teach SI base and derived units, prefixes, pressure references, temperature scales, mass and volumetric flow, concentration, and energy units.", sections: [sec-ch02-a-units, sec-ch02-b-reference]}
+    - {id: plan02-2, kind: bullet, text: "Cover dimensions, unit conversion, significant figures, scientific notation, ratios, percentages, algebraic rearrangement, powers, logarithms, and exponential functions.", sections: [sec-ch02-c-dimensions, sec-ch02-d-powers, sec-ch02-e-logarithms, sec-ch02-k-digits]}
+    - {id: plan02-3, kind: bullet, text: "Introduce graph reading, interpolation, equations of state tables, simultaneous equations, and iterative calculations.", sections: [sec-ch02-e-logarithms, sec-ch02-f-tables, sec-ch02-g-two-unknowns, sec-ch02-h-iteration]}
+    - {id: plan02-4, kind: bullet, text: "Provide the calculus and introductory differential-equation concepts needed later for heat transfer, changing tank levels, and time-dependent sterilization lethality.", sections: [sec-ch02-i-rates, sec-ch02-j-cooling, sec-ch02-examples]}
+    - {id: plan02-5, kind: bullet, text: "Explain spreadsheet organization, traceable inputs, formula cells, scenario tables, independent checks, and why software output is not proof of correctness.", sections: [sec-ch02-m-sheet]}
+    - {id: plan02-6, kind: bullet, text: "Core methods: dimensional analysis, interpolation, uncertainty propagation for simple calculations, order-of-magnitude and limiting-case checks.", sections: [sec-ch02-c-dimensions, sec-ch02-f-tables, sec-ch02-l-propagation, sec-ch02-m-sheet]}
+    - {id: plan02-7, kind: bullet, text: "Output: a checked calculation sheet with a clear basis, units, assumptions, and independent verification.", sections: [sec-ch02-m-sheet, sec-ch02-l-propagation]}
+  3:
+    - {id: plan04-1, kind: bullet, text: "Define systems and control volumes; distinguish closed/open systems, steady/transient state, and accumulation.", sections: [sec-ch03-a-boundary, sec-ch03-e-washing, sec-ch03-i-chamber]}
+    - {id: plan04-2, kind: bullet, text: "Derive mass balances for mixing, storage, RO stages, concentrate/permeate streams, and distribution loops.", sections: [sec-ch03-b-chloride, sec-ch03-c-network, sec-ch03-d-storage, sec-ch03-e-washing]}
+    - {id: plan04-3, kind: bullet, text: "Derive first-law energy balances for steam generation, sterilizer heating, heat loss, pumps, and condensate.", sections: [sec-ch03-g-pump, sec-ch03-h-generator, sec-ch03-i-chamber]}
+    - {id: plan04-4, kind: bullet, text: "Explain enthalpy, internal energy, heat, and work; identify when kinetic and potential energy terms matter.", sections: [sec-ch03-f-enthalpy, sec-ch03-g-pump]}
+    - {id: plan04-5, kind: bullet, text: "Couple component balances into an overall plant balance and show how independent balances catch sizing errors.", sections: [sec-ch03-b-chloride, sec-ch03-c-network, sec-ch03-j-reconcile, sec-ch03-examples]}
+    - {id: plan04-6, kind: bullet, text: "Core equations: general mass balance; steady-flow energy equation; transient tank balance; simplified cases with assumptions stated.", sections: [sec-ch03-a-boundary, sec-ch03-d-storage, sec-ch03-f-enthalpy, sec-ch03-summary]}
+    - {id: plan04-7, kind: bullet, text: "Output: reconciled daily and peak water, steam, condensate, and energy balances.", sections: [sec-ch03-j-reconcile]}
+  4:
+    - {id: plan05-1, kind: bullet, text: "Explain pressure, temperature, density, specific volume, enthalpy, entropy, phase, saturation, and superheat.", sections: [sec-ch04-a-pressure, sec-ch04-c-saturation, sec-ch04-d-table, sec-ch04-e-enthalpy, sec-ch04-g-entropy]}
+    - {id: plan05-2, kind: bullet, text: "Teach use of steam and water property tables, interpolation, property diagrams, and validated property software.", sections: [sec-ch04-d-table, sec-ch04-g-entropy, sec-ch04-h-throttling]}
+    - {id: plan05-3, kind: bullet, text: "Distinguish absolute, gauge, differential, and vacuum pressure, and explain the reference for each.", sections: [sec-ch04-a-pressure]}
+    - {id: plan05-4, kind: bullet, text: "Cover ideal-gas behavior and its limits; explain why air trapped in a sterilizer changes heat transfer and partial-pressure behavior.", sections: [sec-ch04-i-ideal, sec-ch04-j-air]}
+    - {id: plan05-5, kind: bullet, text: "Introduce wet-steam quality and calculate mixture properties using dryness fraction.", sections: [sec-ch04-f-wet]}
+    - {id: plan05-6, kind: bullet, text: "Core methods: steam-table lookups; saturated-state identification; wet-steam enthalpy; energy changes across heating, condensation, and throttling.", sections: [sec-ch04-c-saturation, sec-ch04-d-table, sec-ch04-e-enthalpy, sec-ch04-f-wet, sec-ch04-h-throttling, sec-ch04-k-points]}
+    - {id: plan05-7, kind: bullet, text: "Output: state-point tables for steam source, sterilizer inlet, condensate, and exhaust.", sections: [sec-ch04-k-points]}
+    - {id: new04-1, kind: bullet, text: "Altitude: gauge against absolute pressure and the boiling point in Herat and Kabul", sections: [sec-ch04-b-altitude, sec-ch04-c-saturation]}
+  5:
+    - {id: plan06-1, kind: bullet, text: "Derive conduction through plane walls and cylinders; explain convection, condensation heat transfer, radiation, and thermal contact resistance.", sections: [sec-ch05-a-conduction, sec-ch05-b-network, sec-ch05-c-outside, sec-ch05-d-pipe, sec-ch05-e-condensation]}
+    - {id: plan06-2, kind: bullet, text: "Develop thermal-resistance networks and the overall heat-transfer coefficient; apply these to chambers, jackets, pipes, and insulation.", sections: [sec-ch05-b-network, sec-ch05-d-pipe, sec-ch05-h-warm-up]}
+    - {id: plan06-3, kind: bullet, text: "Explain transient heating of chamber metal, instruments, packaging, and load contents; distinguish chamber sensor readings from load cold-point temperatures.", sections: [sec-ch05-f-time-constant, sec-ch05-g-inside, sec-ch05-h-warm-up]}
+    - {id: plan06-4, kind: bullet, text: "Introduce lumped-capacitance assumptions and their limits using Biot and Fourier numbers; discuss time constants and sensor response.", sections: [sec-ch05-f-time-constant, sec-ch05-g-inside]}
+    - {id: plan06-5, kind: bullet, text: "Estimate startup energy, warm-up time, heat loss, and condensate generated by thermal duty.", sections: [sec-ch05-h-warm-up]}
+    - {id: plan06-6, kind: bullet, text: "Core equations: Fourier law; Newton cooling law; radiation; /(Q=UA/Delta T/); transient conduction; thermal resistance; sensible and latent heat.", sections: [sec-ch05-a-conduction, sec-ch05-b-network, sec-ch05-c-outside, sec-ch05-f-time-constant, sec-ch05-g-inside, sec-ch05-h-warm-up, sec-ch05-summary]}
+    - {id: plan06-7, kind: bullet, text: "Output: a heat-up and heat-loss calculation with sensitivity to insulation, load mass, and startup conditions.", sections: [sec-ch05-h-warm-up]}
+  6:
+    - {id: plan07-1, kind: bullet, text: "Develop continuity, pressure head, Bernoulli energy concepts, friction, fittings, valves, elevation, and flow regime.", sections: [sec-ch06-a-continuity, sec-ch06-b-bernoulli, sec-ch06-c-regime, sec-ch06-d-friction, sec-ch06-e-fittings]}
+    - {id: plan07-2, kind: bullet, text: "Derive Reynolds number and explain laminar/turbulent flow and friction-factor selection.", sections: [sec-ch06-c-regime, sec-ch06-d-friction]}
+    - {id: plan07-3, kind: bullet, text: "Calculate liquid pressure loss in pipes and components; introduce compressible gas/steam flow and explain why liquid formulas cannot be used blindly.", sections: [sec-ch06-d-friction, sec-ch06-e-fittings, sec-ch06-j-gas]}
+    - {id: plan07-4, kind: bullet, text: "Explain pump curves, system curves, efficiency, operating point, cavitation, and NPSH.", sections: [sec-ch06-f-pump, sec-ch06-g-operating-point, sec-ch06-h-changing-flow, sec-ch06-i-suction]}
+    - {id: plan07-6, kind: bullet, text: "Core equations: continuity; Bernoulli with losses; Darcy–Weisbach; minor losses; friction-factor relations; hydraulic pump power.", sections: [sec-ch06-a-continuity, sec-ch06-b-bernoulli, sec-ch06-d-friction, sec-ch06-e-fittings, sec-ch06-f-pump]}
+    - {id: plan07-7, kind: bullet, text: "Output: a pressure-loss and pump-duty calculation with operating cases and assumptions.", sections: [sec-ch06-k-duty]}
+  7:
+    - {id: plan08-1, kind: bullet, text: "Compare common stainless steels, carbon steels, copper alloys, membrane materials, elastomers, gaskets, and instrument wetted materials.", sections: [sec-ch07-b-passive, sec-ch07-f-water, sec-ch07-k-polymers]}
+    - {id: plan08-2, kind: bullet, text: "Explain corrosion, pitting, crevice attack, galvanic effects, erosion, deposits, chemical compatibility, and water-quality influence.", sections: [sec-ch07-a-loss, sec-ch07-c-pitting, sec-ch07-d-crevice, sec-ch07-e-galvanic, sec-ch07-f-water]}
+    - {id: plan08-3, kind: bullet, text: "Introduce stress, strain, pressure loading, thermal expansion, fatigue, stress concentrations, weld effects, and failure inspection.", sections: [sec-ch07-g-stress, sec-ch07-h-concentration, sec-ch07-i-fatigue, sec-ch07-j-weld, sec-ch07-m-evidence]}
+    - {id: plan08-4, kind: bullet, text: "Cover hygienic design, surface finish, drainage, cleanability, access, and replacement of components.", sections: [sec-ch07-l-hygiene]}
+    - {id: plan08-5, kind: bullet, text: "Explain the roles and limits of finite-element analysis and material certificates; connect design assumptions to fabrication QA.", sections: [sec-ch07-h-concentration, sec-ch07-m-evidence]}
+    - {id: plan08-6, kind: bullet, text: "Output: a preliminary material-selection and failure-mode matrix for steam, condensate, RO water, and chemical-cleaning services.", sections: [sec-ch07-n-life]}
+  8:
+    - {id: plan10-1, kind: bullet, text: "Explain sensor range, accuracy, resolution, repeatability, drift, response, location, calibration, and traceability.", sections: [sec-ch08-a-reading, sec-ch08-b-signal, sec-ch08-c-response]}
+    - {id: plan10-2, kind: bullet, text: "Cover temperature, pressure, flow, conductivity, level, differential-pressure, and water-quality instrumentation.", sections: [sec-ch08-b-signal, sec-ch08-d-pressure, sec-ch08-e-conductivity]}
+    - {id: plan10-3, kind: bullet, text: "Introduce analog signals, scaling, noise, signal failure, data logging, timestamps, and alarm management.", sections: [sec-ch08-b-signal, sec-ch08-j-alarms]}
+    - {id: plan10-4, kind: bullet, text: "Distinguish normal process control from independent protective devices and safety functions.", sections: [sec-ch08-i-protection]}
+    - {id: plan10-5, kind: bullet, text: "Introduce on/off, PID, permissives, interlocks, state logic, cause-and-effect matrices, and validation of control sequences.", sections: [sec-ch08-f-onoff, sec-ch08-g-pid, sec-ch08-h-sequence]}
+    - {id: plan10-6, kind: bullet, text: "Output: instrument list and measurement-uncertainty review for the reference system.", sections: [sec-ch08-k-setpoint]}
+  9:
+    - {id: plan03-1, kind: bullet, text: "Explain process flow diagrams (PFDs), piping and instrumentation diagrams (P&IDs), general arrangements, sections, isometrics, equipment layouts, wiring diagrams, and control schematics.", sections: [sec-ch09-a-pfd, sec-ch09-b-pid, sec-ch09-d-views, sec-ch09-e-isometric, sec-ch09-g-wiring]}
+    - {id: plan03-2, kind: bullet, text: "Introduce line numbers, equipment tags, valve and instrument symbols, revision clouds, drawing registers, legends, and document hierarchy.", sections: [sec-ch09-b-pid, sec-ch09-c-tags, sec-ch09-h-revision]}
+    - {id: plan03-3, kind: bullet, text: "Show how to read a vendor drawing and reconcile it with project requirements and adjoining equipment.", sections: [sec-ch09-i-vendor]}
+    - {id: plan03-4, kind: bullet, text: "Cover design-basis reports, calculations, equipment schedules, line lists, instrument lists, submittals, field markups, and as-built records.", sections: [sec-ch09-c-tags, sec-ch09-h-revision, sec-ch09-i-vendor, sec-ch09-j-release]}
+    - {id: plan03-5, kind: bullet, text: "Show common coordination errors: inconsistent connection sizes, missing drains, inaccessible valves, conflicting tags, and unshown control interfaces.", sections: [sec-ch09-i-vendor, sec-ch09-c-tags, sec-ch09-g-wiring]}
+    - {id: plan03-6, kind: bullet, text: "Output: a small coordinated drawing/document set for one sterilizer, a steam branch, and its water connections.", sections: [sec-ch09-j-release]}
+  10:
+    - {id: plan09-1, kind: bullet, text: "Introduce microorganisms, spores, bioburden, resistance, cleaning, disinfection, and sterilization.", sections: [sec-ch10-a-spores]}
+    - {id: plan09-2, kind: bullet, text: "Derive survivor curves, decimal reduction time /(D/), temperature sensitivity /(z/), and log-reduction models.", sections: [sec-ch10-b-survivors, sec-ch10-c-sal, sec-ch10-d-temperature]}
+    - {id: plan09-3, kind: bullet, text: "Explain accumulated lethality, including the time-temperature integral used for /(F_0/), the reference conditions, and model assumptions.", sections: [sec-ch10-e-f0, sec-ch10-g-limits]}
+    - {id: plan09-5, kind: bullet, text: "Explain physical, chemical, and biological indicators, what each measures, and why calculations cannot replace validation.", sections: [sec-ch10-h-indicators]}
+    - {id: plan09-6, kind: bullet, text: "Output: a worked lethality example and a critique of its limitations for a real packaged load.", sections: [sec-ch10-f-lag, sec-ch10-h-indicators, sec-ch10-examples]}
+  11:
+    - {id: plan09-4, kind: bullet, text: "Show how moisture, air removal, load geometry, packaging, and non-condensable gases affect realized process conditions.", sections: [sec-ch11-a-mixture, sec-ch11-b-film, sec-ch11-e-pack, sec-ch11-f-box, sec-ch11-i-tests]}
+    - {id: plan16-3, kind: bullet, text: "Analyze load thermal mass, density, geometry, moisture, packaging permeability, and cold spots.", sections: [sec-ch11-e-pack, sec-ch11-f-box, sec-ch11-g-metal, sec-ch11-h-lumen]}
+    - {id: new11-1, kind: bullet, text: "Trapped air lowers the steam temperature at an unchanged pressure", sections: [sec-ch11-a-mixture]}
+    - {id: new11-2, kind: bullet, text: "Residual air after repeated vacuum pulses, derived", sections: [sec-ch11-c-pulses]}
+  12:
+    - {id: plan12-1, kind: bullet, text: "Specify raw-water sampling and analysis, including seasonal variation, sampling method, and laboratory data quality.", sections: [sec-ch12-k-sampling, sec-ch12-a-ions, sec-ch12-b-conductivity]}
+    - {id: plan26-1, kind: bullet, text: "Interpret feed-water chemistry and connect individual constituents to scaling, fouling, corrosion, oxidation, or biological risks.", sections: [sec-ch12-j-risks, sec-ch12-f-saturation, sec-ch12-g-silica, sec-ch12-h-particles, sec-ch12-i-chlorine]}
+  13:
+    - {id: plan27-1, kind: bullet, text: "Explain osmosis and membrane transport, including water and solute transport, flux, rejection, recovery, and osmotic pressure.", sections: [sec-ch13-a-osmosis, sec-ch13-b-size, sec-ch13-c-water, sec-ch13-d-salt, sec-ch13-e-balance]}
+    - {id: plan27-5, kind: bullet, text: "Core equations: /(J_w=A(/Delta P-/Delta/pi)/), solute transport models, water/solute balances, recovery, rejection, and concentration factor—with definitions and limitations.", sections: [sec-ch13-c-water, sec-ch13-d-salt, sec-ch13-e-balance, sec-ch13-i-test]}
+    - {id: new13-1, kind: bullet, text: "Osmotic pressure derived from the chemical potential of water; its size for well water and sea water", sections: [sec-ch13-a-osmosis, sec-ch13-b-size]}
+  14:
+    - {id: plan27-2, kind: bullet, text: "Develop stage and array mass balances; trace feed, permeate, and concentrate through vessels and stages.", sections: [sec-ch14-a-recovery, sec-ch14-b-array, sec-ch14-d-projection]}
+    - {id: plan27-3, kind: bullet, text: "Explain concentration polarization, scaling, fouling, compaction, oxidation, temperature effects, and membrane aging.", sections: [sec-ch14-c-polarization, sec-ch14-d-projection, sec-ch14-e-scaling, sec-ch14-f-fouling, sec-ch14-g-ageing]}
+    - {id: plan27-6, kind: bullet, text: "Output: membrane projection review and stage-wise flow/concentration table.", sections: [sec-ch14-h-review, sec-ch14-d-projection]}
+  15:
+    - {id: plan11-1, kind: bullet, text: "Collect activity data from operating rooms, wards, clinics, and CSSD, including daily variation, peak periods, load types, packaging, and emergency demand.", sections: [sec-ch15-a-unit, sec-ch15-c-count, sec-ch15-d-peak, sec-ch15-e-growth, sec-ch15-f-hours]}
+    - {id: plan11-2, kind: bullet, text: "Convert clinical workflow into batches, cycles, sterilizer occupancy, turnaround time, staffing needs, and service availability.", sections: [sec-ch15-f-hours, sec-ch15-g-service]}
+    - {id: plan11-3, kind: bullet, text: "Identify schedule, maintenance, seasonal, and future-growth cases.", sections: [sec-ch15-d-peak, sec-ch15-e-growth, sec-ch15-g-service, sec-ch15-h-cases]}
+    - {id: plan11-4, kind: bullet, text: "Separate measured data, stakeholder estimates, vendor assumptions, and planning allowances.", sections: [sec-ch15-b-evidence]}
+    - {id: plan11-5, kind: bullet, text: "Output: a documented workload model with low, expected, and high scenarios.", sections: [sec-ch15-h-cases, sec-ch15-summary]}
+  16:
+    - {id: new16-1, kind: bullet, text: "Why dialysis water needs its own quality: volume met by one patient, chemical and microbial contaminants, endotoxin", sections: [sec-ch16-a-volume, sec-ch16-b-limits, sec-ch16-c-transfer, sec-ch16-d-chlorine, sec-ch16-e-endotoxin]}
+    - {id: new16-2, kind: bullet, text: "Water demand of the dialysis unit in time; which limits come from public sources and which are unverified", sections: [sec-ch16-f-demand, sec-ch16-g-sources]}
+  17:
+    - {id: plan12-2, kind: bullet, text: "Record incoming water pressure, temperature, supply interruptions, and discharge restrictions.", sections: [sec-ch17-e-services, sec-ch17-f-boundary]}
+    - {id: plan12-3, kind: bullet, text: "Gather available steam, power, drainage, space, access, ventilation, structural, heat-rejection, and environmental conditions.", sections: [sec-ch17-b-altitude, sec-ch17-e-services]}
+    - {id: plan12-4, kind: bullet, text: "Identify utility interfaces and required confirmations from hospital departments and authorities.", sections: [sec-ch17-e-services, sec-ch17-f-boundary, sec-ch17-k-trace]}
+    - {id: plan12-5, kind: bullet, text: "Output: site-data checklist, utility summary, water-analysis interpretation, and open-items register.", sections: [sec-ch17-c-water, sec-ch17-d-wells, sec-ch17-e-services, sec-ch17-k-trace, sec-ch17-l-project]}
+    - {id: plan13-1, kind: bullet, text: "Translate service requirements into measurable performance and availability requirements.", sections: [sec-ch17-a-requirement, sec-ch17-j-proof]}
+    - {id: plan13-2, kind: bullet, text: "Define the system boundary, codes/standards review process, assumptions, exclusions, operating cases, design life, and expansion provisions.", sections: [sec-ch17-f-boundary, sec-ch17-g-standards, sec-ch17-h-cases, sec-ch17-i-margins]}
+    - {id: plan13-3, kind: bullet, text: "Create traceability from each requirement to calculation, equipment, control, drawing, and acceptance test.", sections: [sec-ch17-k-trace]}
+    - {id: plan13-4, kind: bullet, text: "Define design scenarios and the basis for capacity margins rather than applying unexplained blanket factors.", sections: [sec-ch17-h-cases, sec-ch17-i-margins]}
+    - {id: plan13-5, kind: bullet, text: "Output: a sample design-basis document and requirements-traceability matrix.", sections: [sec-ch17-l-project, sec-ch17-k-trace]}
+  18:
+    - {id: plan14-1, kind: bullet, text: "Compare central-steam interface and dedicated steam-generation concepts without assuming either is universally preferable.", sections: [sec-ch18-b-steam]}
+    - {id: plan14-2, kind: bullet, text: "Compare RO train arrangements, storage strategies, single versus multiple trains, duty/standby equipment, and maintainability options.", sections: [sec-ch18-d-spare, sec-ch18-f-buffer]}
+    - {id: plan14-3, kind: bullet, text: "Assess consequences of common equipment, shared headers, bypasses, buffers, and single points of failure.", sections: [sec-ch18-e-shared, sec-ch18-f-buffer]}
+    - {id: plan14-4, kind: bullet, text: "Evaluate capital cost, operating cost, resilience, water quality, serviceability, and future expansion.", sections: [sec-ch18-j-choice]}
+    - {id: plan14-5, kind: bullet, text: "Output: a documented option-selection matrix with stated assumptions and decision rationale.", sections: [sec-ch18-j-choice]}
+    - {id: plan15-1, kind: bullet, text: "Map each equipment item, utility, control signal, data connection, discharge, and maintenance boundary.", sections: [sec-ch18-a-blocks, sec-ch18-g-boundary]}
+    - {id: plan15-2, kind: bullet, text: "For every interface, record required service, flow, pressure, temperature, quality, operating range, design case, owner, and verification method.", sections: [sec-ch18-h-steam-sheet, sec-ch18-sheets]}
+    - {id: plan15-3, kind: bullet, text: "Trace upstream/downstream consequences of a component failure or off-spec condition.", sections: [sec-ch18-i-spread]}
+    - {id: plan15-4, kind: bullet, text: "Establish interface registers and boundary diagrams suitable for coordination between multiple vendors and disciplines.", sections: [sec-ch18-g-boundary]}
+    - {id: plan15-5, kind: bullet, text: "Output: complete interface sheets for sterilizer/steam, sterilizer/water, RO/storage, and condensate/drainage.", sections: [sec-ch18-h-steam-sheet, sec-ch18-sheets]}
+  19:
+    - {id: plan16-1, kind: bullet, text: "Explain air removal, conditioning, exposure, exhaust, drying, cycle transitions, and the physical purpose of each phase.", sections: [sec-ch19-a-phases, sec-ch19-f-drying]}
+    - {id: plan16-2, kind: bullet, text: "Compare cycle concepts and explain their suitability limits for different load types and packaging.", sections: [sec-ch19-b-concepts]}
+    - {id: plan16-4, kind: bullet, text: "Convert cycle recipes and schedules into dynamic demand profiles for steam, water, vacuum, power, and drainage.", sections: [sec-ch19-c-admission, sec-ch19-d-cycle, sec-ch19-e-jacket, sec-ch19-g-flow, sec-ch19-h-utilities, sec-ch19-i-overlap]}
+    - {id: plan16-5, kind: bullet, text: "Output: cycle-phase diagram and time-dependent utility demand profile.", sections: [sec-ch19-a-phases, sec-ch19-h-utilities]}
+  20:
+    - {id: plan31-1, kind: bullet, text: "Build a demand model from case volumes, load families, cycle requirements, shifts, and schedule patterns.", sections: [sec-ch20-a-loads, sec-ch20-c-queue]}
+    - {id: plan31-2, kind: bullet, text: "Calculate batch counts, cycle duration, utilization, peak concurrency, turnaround, and maintenance allowance.", sections: [sec-ch20-a-loads, sec-ch20-b-capacity, sec-ch20-c-queue, sec-ch20-h-spare]}
+    - {id: plan31-3, kind: bullet, text: "Model emergency demand, delayed cycles, outage cases, and future growth.", sections: [sec-ch20-e-variation, sec-ch20-f2-choice, sec-ch20-h-spare, sec-ch20-j-sensitivity]}
+    - {id: plan31-4, kind: bullet, text: "Translate the schedule into time-dependent steam, water, power, vacuum, and drainage demand.", sections: [sec-ch20-f-interval, sec-ch20-f2-choice, sec-ch20-g-services]}
+    - {id: plan31-5, kind: bullet, text: "Output: schedule model, demand charts, and assumptions sensitivity table.", sections: [sec-ch20-c-queue, sec-ch20-g-services, sec-ch20-j-sensitivity]}
+    - {id: plan32-1, kind: bullet, text: "Compare chamber sizes, equipment counts, pass-through arrangements, loading patterns, and cycle capability.", sections: [sec-ch20-i-chamber]}
+    - {id: plan32-2, kind: bullet, text: "Calculate theoretical and practical throughput; include loading, unloading, drying, changeover, and availability.", sections: [sec-ch20-b-capacity, sec-ch20-h-spare]}
+    - {id: plan32-3, kind: bullet, text: "Evaluate duty/standby and N+1-style concepts against workload and maintenance scenarios.", sections: [sec-ch20-h-spare]}
+    - {id: plan32-4, kind: bullet, text: "Check that physical layout, staff workflow, and connected utilities can support the selected fleet.", sections: [sec-ch20-k-decision]}
+    - {id: plan32-5, kind: bullet, text: "Output: documented fleet selection and throughput justification.", sections: [sec-ch20-k-decision]}
+  21:
+    - {id: plan18-1, kind: bullet, text: "Trace steam admission, air-removal paths, vacuum generation, exhaust, condensate drainage, and chamber/jacket connections.", sections: [sec-ch21-a-paths, sec-ch21-f-condenser, sec-ch21-g-drain]}
+    - {id: plan18-2, kind: bullet, text: "Explain valve types, leakage, response, flow direction, strainers, filters, traps, and instrument taps.", sections: [sec-ch21-i-parts, sec-ch21-h-leak]}
+    - {id: plan18-3, kind: bullet, text: "Analyze how line size, routing, pressure loss, condensate, and component placement affect cycle performance.", sections: [sec-ch21-b-pumpdown, sec-ch21-e-line, sec-ch21-f-condenser]}
+    - {id: plan18-4, kind: bullet, text: "Cover vacuum system interfaces, air ingress, exhaust temperature, drainage backpressure, and maintenance isolation.", sections: [sec-ch21-c-ring, sec-ch21-d-water, sec-ch21-g-drain, sec-ch21-h-leak, sec-ch21-j-drawing]}
+    - {id: plan18-5, kind: bullet, text: "Output: sterilizer subsystem P&ID and component-level cause-and-effect analysis.", sections: [sec-ch21-j-drawing]}
+  22:
+    - {id: plan19-1, kind: bullet, text: "Determine suitable measurement points for chamber, jacket, drain, pressure, temperature, vacuum, and utility conditions.", sections: [sec-ch22-a-points]}
+    - {id: plan19-2, kind: bullet, text: "Develop cycle state logic, permissible transitions, door interlocks, alarm conditions, abort behavior, and safe states.", sections: [sec-ch22-b-states, sec-ch22-d-door, sec-ch22-f-matrix]}
+    - {id: plan19-3, kind: bullet, text: "Explain redundancy and independent protection where required by the hazard and applicable standards.", sections: [sec-ch22-e-protection]}
+    - {id: plan19-4, kind: bullet, text: "Cover record integrity, recipe control, access permissions, time synchronization, audit trail, backups, and change control.", sections: [sec-ch22-g-records]}
+    - {id: plan19-5, kind: bullet, text: "Output: sample control narrative, state diagram, instrument schedule, and cause-and-effect matrix.", sections: [sec-ch22-b-states, sec-ch22-f-matrix, sec-ch22-h-release]}
+  23:
+    - {id: plan21-1, kind: bullet, text: "Define steam-source duties, source conditions, interface ownership, and the process basis for central supply versus dedicated generation.", sections: [sec-ch23-g-source]}
+    - {id: plan21-2, kind: bullet, text: "Explain generator heat input, feedwater conditions, pressure control, startup, turndown, blowdown, and protective functions.", sections: [sec-ch23-c-kilogram, sec-ch23-h-feed, sec-ch23-i-blowdown, sec-ch23-j-control, sec-ch23-k-protection, sec-ch23-f-morning]}
+    - {id: plan21-3, kind: bullet, text: "Calculate load from sterilizer cycles, standby, startup, distribution loss, and concurrent operation.", sections: [sec-ch23-a-cycle, sec-ch23-b-sum, sec-ch23-f-morning]}
+    - {id: plan21-4, kind: bullet, text: "Cover generator controls, instrumentation, relief/protection, maintenance isolation, redundancy, and connection to the distribution header.", sections: [sec-ch23-j-control, sec-ch23-k-protection, sec-ch23-e-three]}
+    - {id: plan21-5, kind: bullet, text: "Output: generator/source option comparison and preliminary duty calculation.", sections: [sec-ch23-g-source, sec-ch23-l-choice]}
+    - {id: plan33-1, kind: bullet, text: "Build a component-level steam duty from chamber/jacket heating, loads, piping warm-up, standby, and losses.", sections: [sec-ch23-a-cycle, sec-ch23-f-morning]}
+    - {id: plan33-2, kind: bullet, text: "Model simultaneous cycle starts and time-dependent demand rather than relying solely on nameplate totals.", sections: [sec-ch23-b-sum, sec-ch23-d-storage]}
+    - {id: plan33-3, kind: bullet, text: "Select source/generator capacity, controls, conditioning, redundancy, and operating range.", sections: [sec-ch23-e-three, sec-ch23-j-control, sec-ch23-l-choice]}
+    - {id: plan33-4, kind: bullet, text: "Reconcile energy balance, feedwater, blowdown, condensate, and distribution demand.", sections: [sec-ch23-l-choice, sec-ch23-i-blowdown]}
+    - {id: plan33-5, kind: bullet, text: "Output: steam design calculation package with expected and high-demand cases.", sections: [sec-ch23-l-choice]}
+  24:
+    - {id: plan22-1, kind: bullet, text: "Explain saturated/wet/superheated steam, dryness fraction, non-condensable gases, contamination, and pressure reduction.", sections: [sec-ch24-a-water, sec-ch24-e-reduction, sec-ch24-g-gas, sec-ch24-h-salt]}
+    - {id: plan22-2, kind: bullet, text: "Describe separators, filters, pressure-reducing stations, valves, sample points, and where each is justified.", sections: [sec-ch24-b-carryover, sec-ch24-d-separator, sec-ch24-e-reduction, sec-ch24-h-salt, sec-ch24-j-plan]}
+    - {id: plan22-3, kind: bullet, text: "Trace the effects of steam quality on heat transfer, load drying, cycle records, and sterilizer reliability.", sections: [sec-ch24-a-water, sec-ch24-e-reduction, sec-ch24-g-gas, sec-ch24-i-record]}
+    - {id: plan22-4, kind: bullet, text: "Define tests and sampling plans using applicable requirements and equipment instructions; avoid invented universal acceptance limits.", sections: [sec-ch24-f-flask, sec-ch24-g-gas, sec-ch24-i-record, sec-ch24-j-plan]}
+    - {id: plan22-5, kind: bullet, text: "Output: steam-quality specification framework and sampling-point diagram.", sections: [sec-ch24-j-plan]}
+  25:
+    - {id: plan23-1, kind: bullet, text: "Develop a routing strategy with pressure zones, branch takeoffs, isolation, drainage, supports, anchors, and access.", sections: [sec-ch25-a-demand, sec-ch25-h-route]}
+    - {id: plan23-2, kind: bullet, text: "Calculate demand-weighted flow and pressure loss for startup, peak, normal, and low-load operation.", sections: [sec-ch25-a-demand, sec-ch25-c-drop, sec-ch25-i-cases]}
+    - {id: plan23-3, kind: bullet, text: "Size mains and branches; assess velocity, noise, erosion, heat loss, warm-up time, and remote-point operating conditions.", sections: [sec-ch25-b-velocity, sec-ch25-e-valve, sec-ch25-f-heat, sec-ch25-g-start, sec-ch25-i-cases]}
+    - {id: plan23-4, kind: bullet, text: "Explain compressible steam-flow methods and when specialized software or vendor analysis is appropriate.", sections: [sec-ch25-c-drop, sec-ch25-d-limit, sec-ch25-i-cases]}
+    - {id: plan23-5, kind: bullet, text: "Output: line-sizing calculation set and steam distribution P&ID/layout.", sections: [sec-ch25-h-route, sec-ch25-i-cases]}
+    - {id: plan34-1, kind: bullet, text: "Set pressure/temperature requirements at every sterilizer and identify the critical path.", sections: [sec-ch25-a-demand, sec-ch25-e-valve, sec-ch25-i-cases]}
+    - {id: plan34-2, kind: bullet, text: "Calculate main and branch flows, pressure loss, heat loss, warm-up condensate, and remote-point conditions.", sections: [sec-ch25-c-drop, sec-ch25-f-heat, sec-ch25-g-start]}
+    - {id: plan34-3, kind: bullet, text: "Lay out drains, traps, isolation, supports, expansion, insulation, access, and test boundaries.", sections: [sec-ch25-g-start, sec-ch25-h-route]}
+    - {id: plan34-4, kind: bullet, text: "Verify startup, peak, low-load, maintenance, and failure operating cases; reconcile calculations with the P&ID.", sections: [sec-ch25-i-cases, sec-ch25-h-route]}
+    - {id: plan34-5, kind: bullet, text: "Output: line list, line-sizing sheets, pressure profile, and coordinated routing drawing.", sections: [sec-ch25-c-drop, sec-ch25-h-route, sec-ch25-i-cases]}
+  26:
+    - {id: plan07-5, kind: bullet, text: "Introduce two-phase flow, condensate drainage, water hammer, and limitations of simplified calculations.", sections: [sec-ch26-f-twophase, sec-ch26-e-drain, sec-ch26-g-hammer, sec-ch26-h-prevention]}
+    - {id: plan24-1, kind: bullet, text: "Explain condensate formation, trap operating principles and types, trap selection, capacity, and common failure modes.", sections: [sec-ch26-a-load, sec-ch26-c-trap, sec-ch26-d-capacity]}
+    - {id: plan24-2, kind: bullet, text: "Design drain locations and slopes for headers and branches; consider startup load, pressure differential, flash steam, and backpressure.", sections: [sec-ch26-a-load, sec-ch26-b-flash, sec-ch26-d-capacity, sec-ch26-e-drain]}
+    - {id: plan24-3, kind: bullet, text: "Trace condensate from source and sterilizer to return or approved discharge; address safe temperature and contamination boundaries.", sections: [sec-ch26-i-route]}
+    - {id: plan24-4, kind: bullet, text: "Explain water hammer mechanisms, prevention, inspection, and diagnostic signs.", sections: [sec-ch26-g-hammer, sec-ch26-h-prevention]}
+    - {id: plan24-5, kind: bullet, text: "Output: trap schedule, condensate route diagram, and drainage design review.", sections: [sec-ch26-i-route, sec-ch26-j-review]}
+  27:
+    - {id: plan26-2, kind: bullet, text: "Select filtration, softening, activated carbon, chemical dosing, and cartridge filtration based on actual feed conditions and membrane requirements.", sections: [sec-ch27-a-selection, sec-ch27-b-filter, sec-ch27-d-exchange, sec-ch27-h-carbon, sec-ch27-j-dosing, sec-ch27-k-sequence]}
+    - {id: plan26-3, kind: bullet, text: "Explain backwash, regeneration, media capacity, breakthrough, dosing verification, pressure drop, and bypass risk.", sections: [sec-ch27-c-backwash, sec-ch27-e-capacity, sec-ch27-f-regeneration, sec-ch27-g-leakage, sec-ch27-j-dosing, sec-ch27-k-sequence]}
+    - {id: plan26-4, kind: bullet, text: "Consider variation in source quality, pretreatment redundancy, chemical storage, safety, and sampling locations.", sections: [sec-ch27-k-sequence, sec-ch27-l-balance, sec-ch27-m-kabul, sec-ch27-j-dosing]}
+    - {id: plan26-5, kind: bullet, text: "Output: pretreatment process selection with mass balance and monitoring plan.", sections: [sec-ch27-k-sequence, sec-ch27-l-balance]}
+    - {id: plan35-2, kind: bullet, text: "Select pretreatment and calculate media/filter duty, chemical needs, and membrane-protection conditions.", sections: [sec-ch27-a-selection, sec-ch27-b-filter, sec-ch27-e-capacity, sec-ch27-f-regeneration, sec-ch27-i-ten-minutes, sec-ch27-j-dosing, sec-ch27-g-leakage]}
+  28:
+    - {id: plan35-1, kind: bullet, text: "Start from analysis of raw water and documented demands/quality at each consuming point.", sections: [sec-ch28-a-need, sec-ch28-c-recovery, sec-ch28-i-quality]}
+    - {id: plan35-3, kind: bullet, text: "Calculate feed, permeate, concentrate, recovery, membrane area, pressure, and projected performance at relevant temperatures and chemistry.", sections: [sec-ch28-c-recovery, sec-ch28-d-balance, sec-ch28-e-elements, sec-ch28-g-pressure, sec-ch28-h-envelope]}
+    - {id: plan35-4, kind: bullet, text: "Assess seasonal changes, fouling allowance, cleaning downtime, standby strategy, reject-water constraints, and future expansion.", sections: [sec-ch28-b-trains, sec-ch28-h-envelope, sec-ch28-j-limits]}
+    - {id: plan35-5, kind: bullet, text: "Output: process flow diagram, mass balance, membrane projection assumptions, and performance envelope.", sections: [sec-ch28-d-balance, sec-ch28-g-pressure, sec-ch28-h-envelope, sec-ch28-summary]}
+  29:
+    - {id: plan27-4, kind: bullet, text: "Cover membrane pressure vessels, end closures, interconnectors, seals, orientation, replacement, cleaning, and pressure containment.", sections: [sec-ch29-f-housing, sec-ch29-g-seals, sec-ch29-k-cleaning]}
+    - {id: plan28-1, kind: bullet, text: "Select feed and high-pressure pumps from flow, pressure, efficiency, fluid properties, operating curve, and NPSH.", sections: [sec-ch29-a-duty, sec-ch29-b-point, sec-ch29-e-suction, sec-ch29-l-sheet]}
+    - {id: plan28-2, kind: bullet, text: "Explain concentrate control, recycle, flushing, isolation, non-return valves, and chemical-cleaning connections.", sections: [sec-ch29-c-knobs, sec-ch29-d-valves, sec-ch29-h-stop, sec-ch29-k-cleaning]}
+    - {id: plan28-3, kind: bullet, text: "Position and specify conductivity, pressure, differential pressure, temperature, flow, and level instruments.", sections: [sec-ch29-i-instruments, sec-ch29-l-sheet]}
+    - {id: plan28-4, kind: bullet, text: "Develop startup, normal operation, shutdown, low-pressure, high-conductivity, low-flow, and cleaning interlocks.", sections: [sec-ch29-e-suction, sec-ch29-g-seals, sec-ch29-j-sequence, sec-ch29-k-cleaning]}
+    - {id: plan28-5, kind: bullet, text: "Output: RO skid P&ID, pump duty calculation, and control sequence.", sections: [sec-ch29-a-duty, sec-ch29-j-sequence, sec-ch29-l-sheet]}
+  30:
+    - {id: plan29-1, kind: bullet, text: "Size tanks against production rate, time-dependent demand, cleaning/outage periods, and operating strategy.", sections: [sec-ch30-a-demand, sec-ch30-b-balancing, sec-ch30-c-reserve]}
+    - {id: plan29-2, kind: bullet, text: "Design circulation loops, pumps, return paths, branches, sampling points, drains, and equipment connection conditions.", sections: [sec-ch30-e-loop, sec-ch30-f-hydraulics, sec-ch30-i-point-of-use]}
+    - {id: plan29-3, kind: bullet, text: "Explain residence time, turnover, stagnation, temperature, microbial control, sanitization, dead legs, and material compatibility.", sections: [sec-ch30-d-age, sec-ch30-g-biofilm, sec-ch30-h-dead-leg]}
+    - {id: plan29-4, kind: bullet, text: "Distinguish quality at the RO outlet from quality at the point of use and establish a verification plan for the entire path.", sections: [sec-ch30-i-point-of-use]}
+    - {id: plan29-5, kind: bullet, text: "Output: tank calculation, loop hydraulic check, and point-of-use interface schedule.", sections: [sec-ch30-c-reserve, sec-ch30-f-hydraulics, sec-ch30-i-point-of-use]}
+    - {id: plan36-1, kind: bullet, text: "Build time-series demand and production curves; size storage from the imbalance between them.", sections: [sec-ch30-a-demand, sec-ch30-b-balancing]}
+    - {id: plan36-2, kind: bullet, text: "Calculate tank working volume, reserve volume, turnover, pump duties, pressure losses, and loop flow.", sections: [sec-ch30-b-balancing, sec-ch30-c-reserve, sec-ch30-d-age, sec-ch30-e-loop, sec-ch30-f-hydraulics]}
+    - {id: plan36-3, kind: bullet, text: "Verify peak draw, low demand, RO downtime, cleaning, and failure cases.", sections: [sec-ch30-c-reserve, sec-ch30-d-age, sec-ch30-f-hydraulics]}
+    - {id: plan36-4, kind: bullet, text: "Confirm water quality at the farthest and most critical points of use, including sampling and sanitization strategy.", sections: [sec-ch30-i-point-of-use]}
+    - {id: plan36-5, kind: bullet, text: "Output: tank and pump calculations, loop hydraulic model, and point-of-use schedule.", sections: [sec-ch30-c-reserve, sec-ch30-f-hydraulics, sec-ch30-i-point-of-use]}
+  31:
+    - {id: new31-1, kind: bullet, text: "Second pass or polishing, separate loop without dead legs, disinfection, carbon removal of chlorine and chloramine", sections: [sec-ch31-a-two-passes, sec-ch31-b-carbon, sec-ch31-c-loop, sec-ch31-d-membranes, sec-ch31-f-disinfection]}
+    - {id: new31-2, kind: bullet, text: "Monitoring, sampling points and what happens when the dialysis water fails; no clinical instructions", sections: [sec-ch31-e-conductivity, sec-ch31-g-samples, sec-ch31-h-failure]}
+  32:
+    - {id: plan37-1, kind: bullet, text: "Define operating modes for normal production, sterilizer cycles, startup, shutdown, cleaning, maintenance, standby, and recovery.", sections: [sec-ch32-a-modes, sec-ch32-g-order]}
+    - {id: plan37-2, kind: bullet, text: "Map sensor signals and commands across RO, storage, steam source/distribution, sterilizers, and facility interfaces.", sections: [sec-ch32-b-signals]}
+    - {id: plan37-3, kind: bullet, text: "Create permissives, alarms, trips, interlocks, fail-safe actions, and manual recovery procedures.", sections: [sec-ch32-d-pressure, sec-ch32-e-tank, sec-ch32-f-level, sec-ch32-g-order, sec-ch32-h-matrix]}
+    - {id: plan37-4, kind: bullet, text: "Test interactions such as low tank level during demand, steam pressure drop during simultaneous cycles, or loss of a critical sensor.", sections: [sec-ch32-c-interval, sec-ch32-d-pressure, sec-ch32-e-tank, sec-ch32-f-level]}
+    - {id: plan37-5, kind: bullet, text: "Output: integrated control narrative, sequence diagrams, I/O list, and cause-and-effect matrix.", sections: [sec-ch32-b-signals, sec-ch32-h-matrix, sec-ch32-n-narrative]}
+  33:
+    - {id: plan38-1, kind: bullet, text: "Analyze loss of a sterilizer, steam source, pump, membrane train, tank, instrument, power supply, or control network.", sections: [sec-ch33-d-spares, sec-ch33-h-tank, sec-ch33-i-shared, sec-ch33-j-power, sec-ch33-k-fmea]}
+    - {id: plan38-2, kind: bullet, text: "Distinguish equipment redundancy from independence; identify common headers, common power, common controls, and shared treatment stages.", sections: [sec-ch33-d-spares, sec-ch33-e-common, sec-ch33-f-standby, sec-ch33-i-shared]}
+    - {id: plan38-3, kind: bullet, text: "Use failure-mode and effects analysis and basic availability calculations to rank risks.", sections: [sec-ch33-a-rate, sec-ch33-b-availability, sec-ch33-c-chain, sec-ch33-k-fmea]}
+    - {id: plan38-4, kind: bullet, text: "Select isolation, buffers, bypasses, standby equipment, spare parts, and recovery plans based on service consequences.", sections: [sec-ch33-e-common, sec-ch33-g-parts, sec-ch33-h-tank, sec-ch33-k-fmea, sec-ch33-l-decision]}
+    - {id: plan38-5, kind: bullet, text: "Output: system failure matrix, preliminary reliability model, and mitigations register.", sections: [sec-ch33-e-common, sec-ch33-k-fmea, sec-ch33-l-decision]}
+    - {id: new33-1, kind: bullet, text: "Dialysis and sterilization share raw water, pretreatment and power: common-cause failures", sections: [sec-ch33-i-shared, sec-ch33-e-common]}
+  34:
+    - {id: plan17-1, kind: bullet, text: "Describe chamber, jacket, door, closure, interlock, gasket, nozzle, drain, and support functions.", sections: [sec-ch34-a-loads, sec-ch34-f-gasket, sec-ch34-g-bars, sec-ch34-h-interlock, sec-ch34-i-openings, sec-ch34-k-release]}
+    - {id: plan17-2, kind: bullet, text: "Explain pressure boundary loading, thermal cycling, distortion, fatigue, expansion, and stress concentration.", sections: [sec-ch34-a-loads, sec-ch34-e-door, sec-ch34-i-openings, sec-ch34-j-fatigue]}
+    - {id: plan17-3, kind: bullet, text: "Introduce preliminary sizing concepts and identify which calculations are governed by pressure-vessel codes and manufacturer certification.", sections: [sec-ch34-b-inside, sec-ch34-c-buckling, sec-ch34-d-box, sec-ch34-e-door, sec-ch34-k-release]}
+    - {id: plan17-4, kind: bullet, text: "Address material selection, weld access, inspection, surface finish, drainage, cleanability, service clearances, and replacement strategy.", sections: [sec-ch34-b-inside, sec-ch34-c-buckling, sec-ch34-j-fatigue, sec-ch34-k-release]}
+  35:
+    - {id: plan17-5, kind: bullet, text: "Output: annotated chamber interface drawing and design-review checklist.", sections: [sec-ch35-b-arrangement, sec-ch35-l-set]}
+    - {id: plan20-1, kind: bullet, text: "Explain how design intent becomes manufacturing drawings, material specifications, tolerances, assembly sequences, and inspection requirements.", sections: [sec-ch35-a-limits, sec-ch35-d-roundness, sec-ch35-h-order, sec-ch35-j-gap, sec-ch35-k-inspection, sec-ch35-l-set]}
+    - {id: plan42-1, kind: bullet, text: "Explain how engineering requirements become fabrication drawings, bills of material, tolerances, procedures, and inspection points.", sections: [sec-ch35-a-limits, sec-ch35-g-welds, sec-ch35-k-inspection, sec-ch35-l-set]}
+    - {id: new35-1, kind: bullet, text: "Complete drawing set of one named chamber with tolerances, weld symbols and inspection notes", sections: [sec-ch35-b-arrangement, sec-ch35-c-rolling, sec-ch35-e-door, sec-ch35-g-welds, sec-ch35-h-order, sec-ch35-i-openings, sec-ch35-l-set]}
+  36:
+    - {id: plan20-2, kind: bullet, text: "Cover material certificates, forming, machining, welding qualifications, weld examination, finish, cleanliness, and pressure tests.", sections: [sec-ch36-d-metal, sec-ch36-f-shape, sec-ch36-h-procedure, sec-ch36-i-examination, sec-ch36-j-surface, sec-ch36-k-test]}
+    - {id: plan42-2, kind: bullet, text: "Cover material traceability, pressure-boundary fabrication, welding documentation, NDE, surface finish, cleanliness, assembly, and pressure tests as applicable.", sections: [sec-ch36-h-procedure, sec-ch36-a-groove, sec-ch36-i-examination, sec-ch36-j-surface, sec-ch36-k-test]}
+    - {id: new36-1, kind: bullet, text: "Worked weld procedure for the named chamber; steps that need qualified people are marked", sections: [sec-ch36-h-procedure, sec-ch36-b-speed]}
+  37:
+    - {id: plan25-1, kind: bullet, text: "Specify pipe, fittings, valves, insulation, supports, expansion provisions, welding, and inspection requirements.", sections: [sec-ch37-a-class, sec-ch37-b-expansion, sec-ch37-c-leg, sec-ch37-d-supports, sec-ch37-f-root]}
+    - {id: plan25-2, kind: bullet, text: "Plan prefabrication, spool identification, material traceability, cleanliness, preservation, and field fit-up.", sections: [sec-ch37-e-spools, sec-ch37-f-root]}
+    - {id: plan25-3, kind: bullet, text: "Explain installation checks for slope, support, drainage, accessibility, alignment, expansion, and insulation continuity.", sections: [sec-ch37-d-supports]}
+    - {id: plan25-4, kind: bullet, text: "Cover pressure/leak tests, flushing/cleaning, boundary isolation, test records, reinstatement, and as-built updates.", sections: [sec-ch37-g-flush, sec-ch37-h-test, sec-ch37-i-pack]}
+    - {id: plan25-5, kind: bullet, text: "Output: steam construction quality checklist and system test pack outline.", sections: [sec-ch37-i-pack]}
+    - {id: plan30-1, kind: bullet, text: "Convert process design into skid layout, equipment arrangement, pipe routing, access, lifting, drainage, and serviceability.", sections: [sec-ch37-j-layout, sec-ch37-k-lift]}
+    - {id: plan30-2, kind: bullet, text: "Cover materials, fabrication, joining, internal cleanliness, membrane handling, chemical compatibility, instrument installation, and electrical assembly.", sections: [sec-ch37-l-materials, sec-ch37-m-factory]}
+    - {id: plan30-3, kind: bullet, text: "Define factory checks for leaks, controls, alarms, flow paths, instruments, documentation, and preservation for shipment.", sections: [sec-ch37-m-factory, sec-ch37-n-ship]}
+    - {id: plan30-4, kind: bullet, text: "Coordinate skid interfaces with site piping, drains, power, controls, and building access.", sections: [sec-ch37-j-layout, sec-ch37-n-ship]}
+    - {id: plan30-5, kind: bullet, text: "Output: RO skid general-arrangement review and factory inspection/test plan.", sections: [sec-ch37-n-ship]}
+  38:
+    - {id: plan20-3, kind: bullet, text: "Address component traceability, nonconformance reports, corrective actions, documentation packages, and factory acceptance tests.", sections: [sec-ch38-i-nonconformity, sec-ch38-j-factory-test]}
+    - {id: plan20-5, kind: bullet, text: "Output: example inspection and test plan (ITP) for a sterilizer assembly, subject to applicable code requirements.", sections: [sec-ch38-g-itp]}
+    - {id: plan40-1, kind: bullet, text: "Compile design basis, calculations, PFDs, P&IDs, general arrangements, sections, isometrics, equipment schedules, line lists, and instrument lists.", sections: [sec-ch38-a-package]}
+    - {id: plan40-2, kind: bullet, text: "Prepare equipment data sheets and functional/performance specifications for sterilizers, steam equipment, RO skids, pumps, controls, and instruments.", sections: [sec-ch38-b-requirement]}
+    - {id: plan40-3, kind: bullet, text: "Define submittals, deviations, tests, guarantees, training, spare parts, service, documentation, and interface responsibilities.", sections: [sec-ch38-c-scope, sec-ch38-e-interfaces]}
+    - {id: plan40-4, kind: bullet, text: "Explain bid evaluation and comparison of technical compliance, lifecycle cost, maintainability, and vendor exceptions.", sections: [sec-ch38-f-bids]}
+    - {id: plan40-5, kind: bullet, text: "Output: coordinated reference design-document index and sample procurement package.", sections: [sec-ch38-a-package, sec-ch38-b-requirement, sec-ch38-c-scope]}
+    - {id: plan41-1, kind: bullet, text: "Review vendor drawings and data for flow, pressure, temperature, water quality, connections, utilities, dimensions, weight, loads, controls, and maintenance access.", sections: [sec-ch38-d-review]}
+    - {id: plan41-2, kind: bullet, text: "Coordinate between sterilizer, steam, RO, controls, electrical, building, and construction vendors.", sections: [sec-ch38-e-interfaces]}
+    - {id: plan41-3, kind: bullet, text: "Identify mismatched assumptions, incompatible materials, missing connections, and control responsibility gaps.", sections: [sec-ch38-e-interfaces, sec-ch38-d-review]}
+    - {id: plan41-4, kind: bullet, text: "Manage review comments, deviations, technical queries, approved changes, and configuration records.", sections: [sec-ch38-e-interfaces]}
+    - {id: plan41-5, kind: bullet, text: "Output: vendor-submittal review checklist and interface-issue log.", sections: [sec-ch38-d-review, sec-ch38-e-interfaces]}
+    - {id: plan42-3, kind: bullet, text: "Develop inspection and test plans, hold/witness points, nonconformance control, corrective actions, and final data books.", sections: [sec-ch38-g-itp, sec-ch38-i-nonconformity]}
+    - {id: plan42-4, kind: bullet, text: "Address certification and qualified-person requirements for regulated pressure equipment and other controlled products.", sections: [sec-ch38-h-certification]}
+    - {id: plan42-5, kind: bullet, text: "Output: sample ITP framework for a pressure-containing assembly and an RO skid, with code-specific details left to the project.", sections: [sec-ch38-g-itp]}
+  39:
+    - {id: plan20-4, kind: bullet, text: "Explain transport restraints, preservation, handling, damage inspection, and installation readiness.", sections: [sec-ch39-e-road, sec-ch39-f-lift]}
+    - {id: plan43-1, kind: bullet, text: "Verify room and route dimensions, access, lifting, floor loading, foundations, anchorage, maintenance clearances, drainage, utilities, heat, and environmental conditions.", sections: [sec-ch39-a-weight, sec-ch39-b-feet, sec-ch39-c-floor, sec-ch39-d-quake, sec-ch39-f-lift, sec-ch39-g-corner, sec-ch39-i-heat, sec-ch39-j-sleeves]}
+    - {id: plan43-2, kind: bullet, text: "Plan construction sequencing, equipment delivery, storage, protection, temporary services, access control, and safety.", sections: [sec-ch39-h-ready, sec-ch39-e-road, sec-ch39-q-oxygen]}
+    - {id: plan43-3, kind: bullet, text: "Coordinate penetrations, sleeves, supports, electrical routes, drainage slopes, and separation of clean/dirty or incompatible services where applicable.", sections: [sec-ch39-j-sleeves, sec-ch39-w-documents]}
+    - {id: plan43-4, kind: bullet, text: "Define readiness checks and work-package interfaces before equipment delivery.", sections: [sec-ch39-h-ready, sec-ch39-w-documents]}
+    - {id: plan43-5, kind: bullet, text: "Output: site-readiness checklist, logistics plan, and installation-interface register.", sections: [sec-ch39-w-documents]}
+    - {id: plan44-1, kind: bullet, text: "Cover equipment setting, alignment, anchoring, pipe assembly, supports, expansion, drains, insulation, labeling, and access.", sections: [sec-ch39-b-feet, sec-ch39-d-quake, sec-ch39-k-supports, sec-ch39-l-clamp, sec-ch39-w-documents]}
+    - {id: plan44-2, kind: bullet, text: "Cover electrical power, grounding, protective devices, cable routing, panel installation, instrument wiring, network connections, and signal checks.", sections: [sec-ch39-m-fault, sec-ch39-n-signal, sec-ch39-w-documents]}
+    - {id: plan44-3, kind: bullet, text: "Inspect installed components against approved drawings and manufacturer instructions.", sections: [sec-ch39-r-change, sec-ch39-w-documents]}
+    - {id: plan44-4, kind: bullet, text: "Manage field changes, redlines, nonconformances, reinstatement, and as-built capture.", sections: [sec-ch39-r-change, sec-ch39-p-dry]}
+    - {id: plan44-5, kind: bullet, text: "Output: multidisciplinary installation inspection checklists.", sections: [sec-ch39-w-documents]}
+    - {id: plan45-1, kind: bullet, text: "Plan inspection/test packs, material and weld traceability, test boundaries, temporary blinds, pressure tests, flushing, cleaning, and reinstatement.", sections: [sec-ch39-o-pressure, sec-ch39-p-dry, sec-ch39-s-complete]}
+    - {id: plan45-2, kind: bullet, text: "Explain permit-to-work, isolation, test safety, and coordination of simultaneous construction activities.", sections: [sec-ch39-q-oxygen, sec-ch39-o-pressure]}
+    - {id: plan45-3, kind: bullet, text: "Maintain inspection records, calibration certificates, test results, punch lists, change records, and turnover dossiers.", sections: [sec-ch39-s-complete, sec-ch39-w-documents]}
+    - {id: plan45-4, kind: bullet, text: "Verify that as-built drawings and equipment records reflect the installed system rather than the original design alone.", sections: [sec-ch39-r-change]}
+    - {id: plan45-5, kind: bullet, text: "Output: construction completion dossier index and system turnover checklist.", sections: [sec-ch39-w-documents]}
+  40:
+    - {id: plan46-1, kind: bullet, text: "Develop pre-start checks for installation completion, cleanliness, flushing, leak tests, electrical safety, calibration, lubrication, and valve position.", sections: [sec-ch40-b-ready, sec-ch40-c-flush, sec-ch40-d-leak]}
+    - {id: plan46-2, kind: bullet, text: "Define safe first energization and startup sequences for RO, storage, steam equipment, distribution, and sterilizers.", sections: [sec-ch40-e-order, sec-ch40-k-sheets]}
+    - {id: plan46-3, kind: bullet, text: "Establish baselines for pressure, temperature, flow, conductivity, alarms, and system response.", sections: [sec-ch40-f-baseline]}
+    - {id: plan46-4, kind: bullet, text: "Record deficiencies, corrective actions, retests, and authorization to proceed.", sections: [sec-ch40-j-defect]}
+    - {id: plan46-5, kind: bullet, text: "Output: pre-commissioning and startup procedures with check sheets.", sections: [sec-ch40-k-sheets]}
+    - {id: plan47-1, kind: bullet, text: "Test individual equipment first, then complete connected system sequences under normal, startup, peak, low-demand, shutdown, and fault conditions.", sections: [sec-ch40-a-meaning, sec-ch40-h-together, sec-ch40-i-fault]}
+    - {id: plan47-2, kind: bullet, text: "Verify remote-point conditions, simultaneous sterilizer operation, RO recovery, tank response, drainage, control actions, alarms, and recovery.", sections: [sec-ch40-g-remote, sec-ch40-h-together, sec-ch40-i-fault]}
+    - {id: plan47-3, kind: bullet, text: "Coordinate vendor, contractor, hospital, commissioning, and validation responsibilities.", sections: [sec-ch40-j-defect]}
+    - {id: plan47-4, kind: bullet, text: "Distinguish functional commissioning from clinical process qualification and ongoing routine monitoring.", sections: [sec-ch40-a-meaning]}
+    - {id: plan47-5, kind: bullet, text: "Output: integrated commissioning matrix linking each requirement to procedure, evidence, and responsible party.", sections: [sec-ch40-k-sheets]}
+  41:
+    - {id: plan48-1, kind: bullet, text: "Explain installation, operational, and performance qualification concepts and their relationship to commissioning and process validation.", sections: [sec-ch41-a-questions, sec-ch41-b-count]}
+    - {id: plan48-2, kind: bullet, text: "Develop protocols, acceptance criteria, instrument calibration records, test loads, deviations, retests, and approvals.", sections: [sec-ch41-c-criterion, sec-ch41-d-calibration, sec-ch41-e-loads, sec-ch41-g-margin, sec-ch41-h-deviation]}
+    - {id: plan48-3, kind: bullet, text: "Connect equipment qualification, steam/water quality evidence, sterilizer performance, and load/process validation without conflating them.", sections: [sec-ch41-f-evidence]}
+    - {id: plan48-4, kind: bullet, text: "Establish change control, requalification triggers, routine monitoring, and jurisdiction-specific approvals.", sections: [sec-ch41-j-change, sec-ch41-i-trace]}
+    - {id: plan48-5, kind: bullet, text: "Output: validation/qualification document structure and traceability matrix; actual acceptance criteria must be based on applicable current requirements.", sections: [sec-ch41-i-trace]}
+  42:
+    - {id: plan49-1, kind: bullet, text: "Define responsibilities, competency, routine checks, operating logs, process records, maintenance windows, and escalation paths.", sections: [sec-ch42-i-response, sec-ch42-j-time, sec-ch42-m-people]}
+    - {id: plan49-2, kind: bullet, text: "Develop preventive maintenance for chambers, doors, valves, traps, generators, membranes, pumps, filters, instruments, and controls.", sections: [sec-ch42-c-trend, sec-ch42-d-replace, sec-ch42-e-membrane, sec-ch42-f-hidden, sec-ch42-n-programme]}
+    - {id: plan49-3, kind: bullet, text: "Cover calibration, consumables, spare parts, condition trends, service contracts, and maintenance impact on validated state.", sections: [sec-ch42-c-trend, sec-ch42-g-calibration, sec-ch42-k-spares, sec-ch42-l-return]}
+    - {id: plan49-4, kind: bullet, text: "Include water-quality and steam-quality monitoring, sampling plans, record retention, and response to out-of-limit results.", sections: [sec-ch42-e-membrane, sec-ch42-h-samples, sec-ch42-i-response, sec-ch42-m-people]}
+    - {id: plan49-5, kind: bullet, text: "Output: example maintenance strategy, routine checklists, and minimum records set.", sections: [sec-ch42-m-people, sec-ch42-n-programme]}
+  43:
+    - {id: plan50-1, kind: bullet, text: "Teach symptom-to-system tracing rather than replacing the component nearest the symptom.", sections: [sec-ch43-a-path, sec-ch43-b-size, sec-ch43-c-evidence]}
+    - {id: plan50-2, kind: bullet, text: "Analyze sterilizer symptoms against steam supply, load, drain, vacuum, sensor, control, water, and operator factors.", sections: [sec-ch43-a-path, sec-ch43-b-size, sec-ch43-d-flowtest, sec-ch43-f-pair, sec-ch43-g-wet, sec-ch43-h-timing]}
+    - {id: plan50-3, kind: bullet, text: "Analyze RO symptoms against raw water, pretreatment, membranes, pumps, controls, storage, and distribution.", sections: [sec-ch43-i-controller, sec-ch43-j-leak, sec-ch43-k-recurring]}
+    - {id: plan50-4, kind: bullet, text: "Use trends, differential measurements, alarms, physical inspection, and controlled tests to isolate root causes.", sections: [sec-ch43-c-evidence, sec-ch43-d-flowtest, sec-ch43-e-order, sec-ch43-h-timing, sec-ch43-l-tree]}
+    - {id: plan50-5, kind: bullet, text: "Include case studies: slow heat-up, wet loads, unstable pressure, low permeate, high conductivity, recurring fouling, and drainage issues.", sections: [sec-ch43-b-size, sec-ch43-g-wet, sec-ch43-h-timing, sec-ch43-i-controller, sec-ch43-j-leak, sec-ch43-k-recurring]}
+    - {id: plan50-6, kind: bullet, text: "Output: diagnostic flowcharts and fault trees that identify evidence, safe checks, likely interfaces, and escalation limits.", sections: [sec-ch43-l-tree]}
+  44:
+    - {id: plan51-1, kind: bullet, text: "Identify steam/pressure, hot surface, chemical, electrical, biological, lifting, and maintenance hazards; connect controls to the design and operating procedure.", sections: [sec-ch44-a-energy, sec-ch44-b-door, sec-ch44-c-layers]}
+    - {id: plan51-2, kind: bullet, text: "Develop response concepts for utility loss, off-spec water, steam outage, failed cycles, equipment failure, and unsafe restart.", sections: [sec-ch44-g-restart]}
+    - {id: plan51-3, kind: bullet, text: "Analyze service continuity, equipment availability, common-cause failures, bypass governance, and recovery time.", sections: [sec-ch44-d-bypass, sec-ch44-e-reserve, sec-ch44-f-backlog, sec-ch44-j-spare]}
+    - {id: plan51-4, kind: bullet, text: "Track water and energy use, consumables, maintenance, downtime, and lifecycle cost; assess improvement without compromising validated performance.", sections: [sec-ch44-h-meter, sec-ch44-i-lcc, sec-ch44-j-spare, sec-ch44-k-change]}
+    - {id: plan51-5, kind: bullet, text: "Establish management of change, periodic design review, obsolescence planning, and retirement/decommissioning principles.", sections: [sec-ch44-k-change, sec-ch44-l-ageing]}
+    - {id: plan51-6, kind: bullet, text: "Output: system safety/continuity register and lifecycle performance dashboard outline.", sections: [sec-ch44-m-register]}
+  45:
+    - {id: plan39-1, kind: bullet, text: "Independently reconcile water, steam, energy, condensate, and capacity calculations.", sections: [sec-ch45-a-chain, sec-ch45-b-boundary, sec-ch45-c-energy, sec-ch45-e-margin]}
+    - {id: plan39-2, kind: bullet, text: "Check units, boundary conditions, property values, vendor data, operating cases, and physical plausibility.", sections: [sec-ch45-b-boundary, sec-ch45-d-cases, sec-ch45-examples]}
+    - {id: plan39-3, kind: bullet, text: "Vary key assumptions—activity, load mix, temperature, water chemistry, downtime, recovery, and growth—and identify design drivers.", sections: [sec-ch45-d-cases, sec-ch45-f-sensitivity, sec-ch45-g-extremes, sec-ch45-i-water]}
+    - {id: plan39-4, kind: bullet, text: "Explain model limitations and set the field data or vendor confirmation required before detailed design.", sections: [sec-ch45-g-extremes, sec-ch45-j-field, sec-ch45-scope]}
+    - {id: plan39-5, kind: bullet, text: "Output: calculation review checklist, sensitivity summary, and design-risk register.", sections: [sec-ch45-k-papers]}
+    - {id: new45-1, kind: bullet, text: "The Herat design moved to Kabul: air pressure, vacuum, boiling point, water, pumps and motors", sections: [sec-ch45-h-altitude, sec-ch45-i-water, sec-ch45-summary, sec-ch45-studio]}

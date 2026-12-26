@@ -1,0 +1,34 @@
+holiday: rinse 1.234, generator 0.129, concentrate 1.641; with losses 3.095 
+      m3/d
+residence holiday 65.9 h; mean day 15.00 m3/d, 13.6 h
+water kept for 24 h on the holiday: 3.09 m3
+g: 24 h 0.0289, 12 h 0.0578; 1/g 34.6 17.3 h
+surplus of the second pass: design day 18.98 m3 (29.06 - 10.08), holiday 9.30 
+      m3
+design day  tau   9.9 h  k2 0.0931 lamp 0.2393  24 h:    1.40 with return    
+      0.61  12 h:    2.33 with return    0.74 (10 % passes    0.80)  lamp, 12 
+      h    0.36  older than 24 h 0.088
+mean day    tau  13.6 h  k2 0.0677 lamp 0.2393  24 h:    1.65 with return    
+      0.65  12 h:    4.66 with return    0.88 (10 % passes    0.96)  lamp, 12 
+      h    0.29  older than 24 h 0.171
+14 m3       tau  13.8 h  k2 0.0665 lamp 0.1709  24 h:    1.67 with return    
+      0.66  12 h:    5.00 with return    0.89 (10 % passes    0.97)  lamp, 12 
+      h    0.39  older than 24 h 0.177
+20 m3       tau  19.8 h  k2 0.0465 lamp 0.1196  24 h:    2.33 with return    
+      0.74  12 h:   grows with return    1.29 (10 % passes    1.46)  lamp, 12 
+      h    0.45  older than 24 h 0.297
+holiday     tau  65.9 h  k2 0.0456 lamp 0.2393  24 h:   grows with return    
+      0.48  12 h:   grows with return    5.06 (10 % passes   grows)  lamp, 12 
+      h    0.08  older than 24 h 0.695
+turnover 0.1011 1/h; whole nominal volume as water: 11.6 h
+by the hour, doubling 24 h, return carries 1 of the count: 1.25 (h 22) to 1.50
+       (h 6)
+by the hour, doubling 24 h, return carries 0 of the count: 0.52 (h 6) to 0.64 
+      (h 19)
+by the hour, doubling 12 h, return carries 1 of the count: 1.75 (h 22) to 2.51
+       (h 6)
+by the hour, doubling 12 h, return carries 0 of the count: 0.68 (h 21) to 0.76
+       (h 4)
+surplus / use of the day: 0.920; k2 tau has this value for every volume; no 
+      steady state from tau = 33.2 h (12 h), 66.5 h (24 h)
+holiday with 24 h of water, 12 h: g tau 1.39, with return 0.38

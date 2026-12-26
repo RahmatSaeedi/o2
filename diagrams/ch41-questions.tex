@@ -1,0 +1,19 @@
+% Chapter 41: one sensor, four questions
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=33mm, minimum height=13mm}]
+  \node[blk]  (a) at (114mm,0) {راه‌اندازی};
+  \node[blkA] (b) at (76mm,0)  {نصب (IQ)};
+  \node[blkB] (c) at (38mm,0)  {عملیاتی (OQ)};
+  \node[blkC] (d) at (0,0)     {عملکردی (PQ)};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \node[anchor=south, font=\small\bfseries] at (57mm,17mm) {یک حسگر دما در لوله تخلیه};
+  \draw[cInkB, line width=0.6pt] (114mm,13mm)--(0,13mm);
+  \foreach \x in {0,38,76,114} \draw[flowinfo] (\x mm,13mm)--(\x mm,7mm);
+  \node[note, anchor=north] at (114mm,-9mm) {کار می‌کند؟\\اگر نه، تنظیم کن.};
+  \node[note, anchor=north] at (76mm,-9mm) {همان نوع، همان جا،\\با گواهی معتبر؟};
+  \node[note, anchor=north] at (38mm,-9mm) {بیرون از محدوده،\\چرخه می‌ایستد؟};
+  \node[note, anchor=north] at (0,-9mm) {با محموله واقعی،\\هر بار همان نتیجه؟};
+  \node[blkD, minimum width=147mm, minimum height=11mm] at (57mm,-32mm) {اعتبارسنجی فرایند: پاک‌سازی، بسته‌بندی، محموله، بخار، چرخه، خشک شدن و کارکنان با هم};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,49 @@
+6 m3/h, 35 mm: u 1.7323, Re 60425, eps/d 0.00429
+  pass 1: 1/sqrt f = 5.7089, f = 0.03068
+  pass 2: 1/sqrt f = 5.7106, f = 0.03066
+  pass 3: 1/sqrt f = 5.7105, f = 0.03067
+  pass 4: 1/sqrt f = 5.7105, f = 0.03067
+  terms: eps/3.7d 0.001158, 2.51/(Re sqrt f) 0.000237
+  pipe loss 10.72 m = 105.0 kPa for 80 m; u2/2g 0.1530; smooth pipe f 0.0200
+  wall shear stress 11.48 Pa, friction velocity 0.1073 m/s
+  viscous length nu/u* 9.4 um
+  if laminar: f 0.00106
+6 m3/h, 52 mm: u 0.7848, Re 40671, f 0.0289, pipe 1.395 m
+  ratio of losses 7.69; (52/35)^5 = 7.24; ratio of f 1.062
+6.6 instead of 6 m3/h in 35 mm: loss x 1.204 (1.1^2 = 1.21)
+roughness of the 35 mm pipe doubled: f x 1.209
+Nikuradse (TM 1292, tables 2 and 5) against Colebrook
+ r/k  log Re   f meas   f Colebrook  meas/Col
+ 507   4.114   0.0286     0.0305       0.94
+ 507   4.322   0.0261     0.0277       0.94
+ 507   4.491   0.0240     0.0258       0.93
+ 507   4.690   0.0211     0.0241       0.88
+ 507   4.898   0.0193     0.0227       0.85
+ 507   5.100   0.0183     0.0217       0.84
+ 507   5.303   0.0178     0.0210       0.85
+ 507   5.493   0.0181     0.0205       0.88
+ 507   5.668   0.0187     0.0202       0.93
+ 507   5.833   0.0192     0.0200       0.96
+ 507   5.987   0.0193     0.0199       0.97
+  60   3.653   0.0392     0.0466       0.84
+  60   3.851   0.0350     0.0433       0.81
+  60   4.057   0.0312     0.0408       0.76
+  60   4.236   0.0307     0.0392       0.78
+  60   4.391   0.0303     0.0382       0.79
+  60   4.609   0.0321     0.0373       0.86
+  60   4.813   0.0337     0.0367       0.92
+  60   4.954   0.0342     0.0364       0.94
+  60   5.155   0.0349     0.0361       0.97
+  60   5.196   0.0352     0.0361       0.98
+  60   5.470   0.0359     0.0359       1.00
+  60   5.659   0.0356     0.0358       0.99
+  60   5.962   0.0359     0.0357       1.00
+rough limit r/k 507: Nikuradse formula 0.0196, Colebrook 0.0196
+rough limit r/k 60: Nikuradse formula 0.0356, Colebrook 0.0357
+log law, kappa 0.4: factor 2.035; rough: y0 = k/29.7, smooth: y0 = nu/(9.0 u*)
+  mean over the circle: u/u* = 4.73 + 5.75 log(R/k); 1/sqrt f = 1.67 + 2.03
+      log(R/k)
+  smooth: 1/sqrt f = 2.03 log(Re sqrt f) -0.91; fitted 2 log - 0.80: 2.51;
+      1.74 -> 3.71
+  alpha of the 1/7 profile 1.058
+  constants: rough 3.32, smooth 2.81

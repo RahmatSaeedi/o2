@@ -1,0 +1,23 @@
+% Chapter 1: raw water of one more unit, right to left
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={blk, minimum width=25mm, minimum height=14mm, font=\footnotesize},
+           lab/.style={font=\footnotesize, text=cInk, align=center}}
+  \node[blkA, minimum width=25mm, minimum height=14mm, font=\footnotesize] (sf) at (112mm,0) {فیلتر و\\سختی‌گیر};
+  \node[blkA, minimum width=25mm, minimum height=14mm, font=\footnotesize] (ro) at (62mm,0) {اسمز معکوس};
+  \node[blkA, minimum width=25mm, minimum height=14mm, font=\footnotesize] (tk) at (14mm,0) {مخزن تراوه};
+  \node[blkB, minimum width=25mm, minimum height=14mm, font=\footnotesize] (gn) at (-30mm,14mm) {مولد بخار};
+  \node[b] (rn) at (-30mm,-14mm) {شست‌وشوی\\پایانی};
+  \node[b, minimum width=42mm] (pr) at (62mm,-42mm) {خلأ، خنک کردن تخلیه\\و دستگاه شست‌وشو};
+  \draw[flow, line width=2.6pt] (146mm,0)--(sf) node[lab, midway, above=1mm] {آب خام\\$82.4$};
+  \draw[flow, line width=.9pt] (sf)--(ro) node[lab, midway, above] {$17.3$};
+  \draw[flow, line width=2.1pt] (sf.south)|-(pr.east) node[lab, pos=.25, right=1mm] {آب نرم\\$62.2$};
+  \draw[flow] (sf.north)--(112mm,18mm) node[lab, pos=1, above] {آب احیا\\$3.0$};
+  \draw[flow, line width=.8pt] (ro)--(tk) node[lab, midway, above] {تراوه\\$12.11$};
+  \draw[flow] (ro.south)--(62mm,-20mm) node[lab, midway, right] {شورابه $5.2$};
+  \draw[flow] (tk.west)--++(-6mm,0)|-(gn.east) node[lab, pos=.75, above] {$1.76$};
+  \draw[flow] (tk.west)--++(-6mm,0)|-(rn.east) node[lab, pos=.75, below] {$10.00$};
+  \draw[flow] (tk.south)--(14mm,-20mm) node[lab, midway, right] {هدررفت $0.35$};
+\end{tikzpicture}}
+\end{document}

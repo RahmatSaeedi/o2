@@ -1,0 +1,19 @@
+% Chapter 36: time to sensitize, read from Bruemmer 1988 figure 71(b), and the time of the weld
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=76mm, xmode=log, xmin=0.01, xmax=1000, ymin=450, ymax=920,
+     xlabel={زمان ماندن در دما ($\mathrm{h}$)}, ylabel={دما ($^\circ\mathrm{C}$)},
+     xtick={0.01,0.1,1,10,100,1000}, xticklabels={$0.01$,$0.1$,$1$,$10$,$100$,$1000$}]
+    \addplot[s2] table[col sep=comma, x=h, y=T] {data/ch36-tts-high.csv};
+    \addplot[s2] table[col sep=comma, x=h, y=T] {data/ch36-tts-highlow.csv};
+    \addplot[s1] table[col sep=comma, x=h, y=T] {data/ch36-tts-low.csv};
+    \addplot[sInk] coordinates {(0.0186,480) (0.0186,900)};
+    \addplot[sInk, dash pattern=on 4pt off 2pt] coordinates {(0.117,480) (0.117,900)};
+    \node[note, anchor=west] at (axis cs:0.0205,560) {یک پاس};
+    \node[note, anchor=west] at (axis cs:0.128,480) {هفت پاس};
+    \node[note, anchor=west] at (axis cs:0.55,875) {کربن $0.058$ درصد};
+    \node[note, anchor=west] at (axis cs:5,700) {کربن $0.020$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

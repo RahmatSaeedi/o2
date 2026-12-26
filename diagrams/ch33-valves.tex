@@ -1,0 +1,18 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \tikzset{t/.style={blkA, minimum width=26mm, minimum height=10mm},
+    v/.pic={\draw[line width=0.7pt, fill=white] (-1.8mm,-1.4mm)--(1.8mm,1.4mm)--(1.8mm,-1.4mm)--(-1.8mm,1.4mm)--cycle;}}
+  \foreach \x/\w in {0/0, 80mm/1}{
+    \begin{scope}[xshift=\x]
+      \node[t] (a) at (26mm,9mm) {واحد \mbox{A}}; \node[t] (b) at (26mm,-9mm) {واحد \mbox{B}};
+      \draw[line width=0.9pt] (60mm,0)--(52mm,0) (52mm,9mm)--(52mm,-9mm) (52mm,9mm)--(a.east) (52mm,-9mm)--(b.east);
+      \draw[line width=0.9pt] (a.west)--(0,9mm) (b.west)--(0,-9mm) (0,9mm)--(0,-9mm); \draw[flow] (0,0)--(-8mm,0);
+      \ifnum\w=1 \foreach \p in {(45.5mm,9mm),(45.5mm,-9mm),(6.5mm,9mm),(6.5mm,-9mm)} {\pic at \p {v};} \fi
+    \end{scope}}
+  \node[align=center] at (26mm,-22mm) {بدون شیر جداکننده:\\تعمیر یک واحد، هر دو را متوقف می‌کند};
+  \node[align=center] at (106mm,-22mm) {با شیر جداکننده:\\واحد دیگر کار می‌کند};
+
+\end{tikzpicture}}
+\end{document}

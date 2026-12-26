@@ -1,0 +1,21 @@
+% Chapter 39: weight of one sterilizer in three states (kN), 1 kN = 3 mm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\u{3mm}
+  \foreach \y/\m/\n in {0/17.76/{خالی، روز ورود}, -13/17.76/{در حال کار}, -26/17.76/{آزمون فشار با آب}} {
+    \fill[c1!25, draw=c1] (0,\y mm) rectangle (\m*\u, \y mm + 8mm);
+    \node[anchor=east] at (-2mm,\y mm + 4mm) {\n};
+  }
+  \fill[c3!45, draw=c3] (17.76*\u,-13mm) rectangle (18.80*\u,-5mm);
+  \fill[c2!35, draw=c2] (17.76*\u,-26mm) rectangle (28.79*\u,-18mm);
+  \node at (8.9*\u,4mm) {خود دستگاه};
+  \node at (8.9*\u,-9mm) {خود دستگاه};
+  \node at (8.9*\u,-22mm) {خود دستگاه};
+  \node at (23.3*\u,-22mm) {آب آزمون};
+  \node[anchor=west] at (18.1*\u,4mm) {$17.8\ \mathrm{kN}$};
+  \node[anchor=west] at (19.2*\u,-9mm) {\mbox{$18.8\ \mathrm{kN}$}، با محموله و آب لوله‌ها};
+  \node[anchor=west] at (29.1*\u,-22mm) {$28.8\ \mathrm{kN}$};
+  \draw[draw=cRule, line width=0.6pt] (0,10mm)--(0,-28mm);
+\end{tikzpicture}}
+\end{document}

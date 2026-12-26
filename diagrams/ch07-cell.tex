@@ -1,0 +1,19 @@
+% Chapter 7: corrosion of carbon steel limited by oxygen
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (0,0) rectangle (12,3.6);
+  \fill[c1!24] (0,0) rectangle (12,1.3);
+  \fill[cInkB!40] (0,-1.5) rectangle (12,0);
+  \draw[cInkB] (0,0)--(12,0);
+  \draw[dashed, cInkB] (0,1.3)--(12,1.3);
+  \draw[dimline] (0.4,0)--(0.4,1.3); \node[anchor=west] at (0.5,0.65) {$\delta$};
+  \node[anchor=east, text=cInkB] at (11.8,3.2) {آب جاری با اکسیژن حل‌شده};
+  \node[anchor=east, text=cInkB] at (11.8,1.6) {لایه تقریباً ساکن};
+  \draw[flow, draw=c1] (8.4,2.8)--(8.4,0.15); \node[anchor=west, text=cInk] at (8.55,2.3) {$\mathrm{O_2}$};
+  \draw[flow, draw=c2] (3.2,-0.1)--(3.2,1.0); \node[anchor=west] at (3.35,0.75) {$\mathrm{Fe^{2+}}$};
+  \draw[flow, draw=c3] (3.7,-0.8)--(7.9,-0.8); \node[fill=cInkB!12, inner sep=2pt] at (5.8,-0.8) {الکترون‌ها در فلز};
+  \node[anchor=north, align=center] at (3.2,-1.6) {آند: آهن حل می‌شود\\$\mathrm{Fe\to Fe^{2+}+2e^-}$};
+  \node[anchor=north, align=center] at (8.6,-1.6) {کاتد: اکسیژن مصرف می‌شود\\$\mathrm{O_2+2H_2O+4e^-\to 4OH^-}$};
+\end{tikzpicture}}
+\end{document}

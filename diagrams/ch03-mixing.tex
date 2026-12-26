@@ -1,0 +1,19 @@
+% Chapter 3: concentration in a flushed tank
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=64mm, xmin=0, xmax=40, ymin=0, ymax=54, ytick={0,10,20,30,40,50},
+     xlabel={زمان (ساعت)}, ylabel={غلظت کلرید ($\mathrm{g/m^3}$)}]
+    \addplot[s1] table[col sep=comma, x=t, y=c] {data/ch03-mixing.csv};
+    \addplot[sLimit] coordinates {(0,5) (40,5)};
+    \draw[cRule] (axis cs:7.06,0)--(axis cs:7.06,20.29)--(axis cs:0,20.29); \draw[cRule] (axis cs:7.06,20.29)--(axis cs:17,20.29);
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(7.06,20.29) (22.28,5)};
+    \addplot[only marks, mark=square*, mark size=2.4pt, color=c2] coordinates {(6.71,5.35) (13.41,3.12)};
+    \node[anchor=west] at (axis cs:17,20.6) {پس از یک زمان ماند ($\tau$): $20.3$};
+    \node[anchor=south west] at (axis cs:22,5.2) {شستن پیوسته: $22.3$ ساعت};
+    \node[anchor=south west, font=\footnotesize, inner sep=1pt] at (axis cs:0.3,5.2) {حد: $5$};
+    \draw[cInkB, line width=.4pt] (axis cs:7.0,6.4)--(axis cs:12,33) node[anchor=south west, inner xsep=0pt] {یک بار خالی و پر کردن: $5.35$ در $6.7$ ساعت};
+    \draw[cInkB, line width=.4pt] (axis cs:13.8,4.0)--(axis cs:17,13.8) node[anchor=west, inner xsep=2pt] {دو بار: $3.1$ در $13.4$ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

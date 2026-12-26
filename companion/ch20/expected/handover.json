@@ -1,0 +1,74 @@
+{
+  "steam_peak_minute_five_running": {
+    "value": 204.26,
+    "unit": "kg/h",
+    "note": "highest minute when five sterilizers start 10 min apart (restart after a stop, or all five in use)",
+    "tag": "computed",
+    "source": "companion/ch20: ch20_demand",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_quarter_hour_five_running": {
+    "value": 88.3,
+    "unit": "kg/h",
+    "note": "highest 15-minute mean of the same case",
+    "tag": "computed",
+    "source": "companion/ch20: ch20_demand",
+    "retrieved": "2026-12-25"
+  },
+  "steam_shortage_five_running": {
+    "value": 3.259,
+    "unit": "kg",
+    "note": "steam taken from the stored heat of the generators in the same case",
+    "tag": "computed",
+    "source": "companion/ch20: ch20_demand",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_minute_restart_14_min": {
+    "value": 147.99,
+    "unit": "kg/h",
+    "note": "highest clock-minute mean after a restart with 14 min between starts, four sterilizers; the true flow is 203 for half a minute",
+    "tag": "computed",
+    "source": "companion/ch20: ch20_demand",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_instant_design_day": {
+    "value": 202.62,
+    "unit": "kg/h",
+    "note": "true highest steam flow on the design day, half a minute at a time: a first pulse on the last half minute of a heating; the clock-minute mean hides it",
+    "tag": "computed",
+    "source": "companion/ch20: ch20_demand",
+    "retrieved": "2026-12-25"
+  },
+  "steam_peak_instant_duration": {
+    "value": 0.5,
+    "unit": "min",
+    "note": "how long that flow lasts each time",
+    "tag": "computed",
+    "source": "companion/ch20: ch20_demand",
+    "retrieved": "2026-12-25"
+  },
+  "start_gap_without_steam_overlap": {
+    "value": 14.5,
+    "unit": "min",
+    "note": "smallest gap at which the steam admissions of two cycles never overlap",
+    "tag": "computed",
+    "source": "companion/ch20: end of heating - start of the first pulse",
+    "retrieved": "2026-12-25"
+  },
+  "last_start_for_shift_end": {
+    "value": 22.066666666666666,
+    "unit": "h",
+    "note": "latest start of a load that is out at the end of the shift",
+    "tag": "computed",
+    "source": "companion/ch20: shift end - occupied time",
+    "retrieved": "2026-12-25"
+  },
+  "fill_fraction_for_four": {
+    "value": 0.8397,
+    "unit": "",
+    "note": "smallest mean filling at which four sterilizers are enough",
+    "tag": "computed",
+    "source": "companion/ch20: units / (4 x capacity x places)",
+    "retrieved": "2026-12-25"
+  }
+}

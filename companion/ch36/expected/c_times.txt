@@ -1,0 +1,21 @@
+limit thickness 900-480 from 100 C: 19.5 mm
+start  20 C: thin 31.0 s, thick 6.1 s, field 30.9 s
+start 100 C: thin 48.4 s, thick 8.1 s, field 48.4 s
+start 150 C: thin 66.9 s, thick 10.0 s, field 66.8 s
+five fill passes from 150 C: 334 s = 5.6 min
+root or back pass 43.5 s; all seven passes 421 s = 7.0 min = 0.117 h
+margin: 3 h / that = 25.6; 0.1 h / that = 0.85
+start of W1 before passes 2 to 6, loss  0 W/(m2 K): 126, 201, 263, 316, 363 C
+start of W1 before passes 2 to 6, loss  8 W/(m2 K): 96, 134, 156, 170, 178 C
+start of W1 before passes 2 to 6, loss 15 W/(m2 K): 76, 97, 106, 110, 112 C
+cool to 150 C: 534 s = 8.9 min; coupon 300 mm takes 200 s, W1 800 s
+wait on the coupon 334 s
+coupon 300 mm wide, no loss: +82 K per pass; chamber shell +8.2 K
+peak on the far face: 1158 C
+peak  3 mm from the axis, upper face: 2290 C
+peak  4 mm from the axis, upper face: 1637 C
+peak  5 mm from the axis, upper face: 1267 C
+peak  6 mm from the axis, upper face: 1037 C
+peak  8 mm from the axis, upper face: 779 C
+peak 10 mm from the axis, upper face: 646 C
+peak 15 mm from the axis, upper face: 478 C

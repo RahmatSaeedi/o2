@@ -1,0 +1,41 @@
+clinic: n, hf, hg, hw, flow, shortage, h, p
+1  697.14  2762.75  334.99  60.00  0.00  697.14  700.00
+2  697.14  2762.75  334.99  120.00  2.00  672.87  608.40
+3  697.14  2762.75  334.99  180.00  4.00  648.59  526.32
+vacuum 1.10 0.80 0.62: leak 0.350 per 5 min, water 1.875, x 0.60
+hole 0.34 mm, 0.70 g/min
+RO at 14 C: p 0.942, NDP 0.769, TCF 0.6784
+A ratio 0.919
+runs for 0.02 with 95 %: 148.3
+allowed shortage, 3 generators 6.99 kg
+shear at 5.0 m3/h: 5.69 Pa
+fills 20 -> 0.1, 10 % left: 3; log 2.30
+tank test 5 mm, 2 %: 1.20 h
+balance 1.70 1.20 0.40: 0.10, 2u 0.085
+every 10 min, 0 units: low 732 kPa, shortage 2.02 kg
+every 10 min, 8 units: low 694 kPa, shortage 3.22 kg
+
+numbers printed in the lessons
+h_l at 500 to 750 kPa: 640.2 655.9 670.5 684.2 697.1 709.4
+one: short 1.80 kg, h 706.8, p 739 kPa
+one, one generator: short 4.18 kg, h 655.0, p 547 kPa
+end of main 552, before the valve 537 kPa
+generator 3580 s; main in 1 min 113 kg/h, in 30 min 3.8 kg/h
+RO 18 C, 1: osmotic difference 0.099 MPa, A 38.6
+RO 11 C, 1: osmotic difference 0.097 MPa, A 38.6
+RO 11 C, 0.85: osmotic difference 0.097 MPa, A 32.8
+RO 14 C, 0.92: osmotic difference 0.098 MPa, A 35.5
+pressure part 0.013, temperature part 0.019; ratio of two values: u 0.043,
+    2u 0.086
+u(A)/A 0.030; mean flux 18.5
+
+revised design beside the first design
+four evacuations, 2 generators: 212 kg/h, short 3.31 kg; lowest 675 kPa,
+    full heater power 691 kPa
+four evacuations, 3 generators: 212 kg/h, short 2.31 kg; lowest 735 kPa,
+    full heater power 748 kPa
+whole vessel 37.2 kg (37.2 for 1401 kg), four and lines 152 kg: 1.9 h with
+    2, 1.3 h with 3 generators
+backwash of one filter 0.60 m: 14.1 m3/h = 236 L/min (by hand 14.1)
+before a reducing valve that supplies 360 kPa: needed 503 kPa
+main 207 kg/h at the generators, 203 to the machines

@@ -1,0 +1,15 @@
+% Chapter 24, lesson a: water of one pack (kg), numbers from expected/load_water.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=46mm, xbar, bar width=6mm, xmin=0, xmax=0.34, ymin=0.4, ymax=3.6, ymajorgrids=false, xmajorgrids=true,
+      ytick={1,2,3}, yticklabels={,,}, xlabel={آب (کیلوگرم)}, xtick={0,0.05,0.1,0.15,0.2,0.25}, xticklabel style={/pgf/number format/fixed}]
+    \addplot[draw=c1, fill=c1!25, bar shift=0pt] coordinates {(0.046,3)};
+    \addplot[draw=c3, fill=c3!25, bar shift=0pt] coordinates {(0.162,2)};
+    \addplot[draw=c5, fill=c5!25, bar shift=0pt] coordinates {(0.251,1)};
+    \node[anchor=west] at (axis cs:0.05,3) {آب مانده از گرم شدن خود بسته: $0.046$};
+    \node[anchor=west] at (axis cs:0.166,2) {ظرفیت خشک شدن: $0.162$};
+    \node[anchor=west] at (axis cs:0.255,1) {توده آب لوله: $0.251$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

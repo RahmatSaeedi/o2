@@ -1,0 +1,31 @@
+ln 10 = 2.302585; D = 2 min: k = 1.1513 1/min
+  1e5 organisms after 7 min: 31.62; again 31.62
+heater power: 12.000, 7.278, 4.415, 2.678, 1.624
+  trapezoid 5 min 105.91, exact 103.76 kW min, error 2.15, estimate 2.16
+  relative error 2.07 %; step 2.5: 104.300, error 0.540
+  exact 6.226 MJ = 1.729 kWh
+tank 2 m3, 0.5 m3/h, tau 4 h, 400 -> 50 mg/L
+  at 4 h 178.8; Euler 1 h 160.7; to 60 mg/L 14.22 h
+  Euler 9 h: 400, -388, 597, -634
+interpolation at 25: linear 600.0, log 565.7, exact 565.7
+  bound h^2/8 y'' at 30: 48.0; at 25: 34.0
+  table step 5: bound at 30 12.0
+blend: 0.200 and 1.000 m3/h
+Newton: 2.000000, 2.339014, 2.310063, 2.309881, 2.309881
+  share 0.25: theta 2.30988, depth/diameter 0.2980
+  bisection to 0.001: 2.3098 after 13 steps
+  fixed point 1..5: 2.4801, 2.1851, 2.3880, 2.2551, 2.3457; slope -0.674
+  steps of fixed point to 1e-6: 32
+  share 0.10: theta 1.6268, depth 0.1565
+calibration: b0 4.0020 mA, b1 0.040040 mA/kPa, s 0.0853 mA, Sxx 100000
+  residuals: +0.048, -0.086, +0.070, -0.074, +0.042
+  10.00 mA -> 149.8 kPa; s/b1 = 2.13 kPa; ideal line 150 kPa
+at least one, mean 0.1: 0.0952; mean 2: 0.8647; 1e-6: 9.999995e-07
+six readings: mean 10.10, s 0.2608, of the mean 0.1065 g
+normal: within 1 s 0.6827, within 2 s 0.9545
+Poisson, mean 2: 0.1353, 0.2707, 0.2707, 0.1804; more than two 0.3233
+uncertainty 2 % and 3 %: formula 3.61 %, 200000 draws 3.61 %
+  pump 652 W, standard uncertainty 24 W
+  least efficiency, 750 W, at -2 to 2 u: 0.807, 0.839, 0.870, 0.901, 0.933
+lethality, ramp 10 K/min, last minute: trapezoid 0.55, exact 0.391 min
+relative uncertainty of s from 6 readings: 32 %

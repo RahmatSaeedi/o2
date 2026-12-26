@@ -1,0 +1,30 @@
+insulated DN20: 28.552 W/m (project 28.552); surface 30.5 C; ln(r2/r1)/k
+    30.786, 1/(h r2) 1.874 m K/W
+bare 1 inch, 150 psig, DOE table: 313 W/m at 185.5 C -> coefficient 18.4
+    W/(m2 K); our bare pipe 230 W/m, saved 88 %
+mean temperature of the insulation 100 C; all lines 80 m: 2284 W, 4.017 kg/h
+    (project 4.0165)
+main alone 1142 W, 2.008 kg/h; one bare metre more = 7.0 m of insulated pipe
+thickness mm  W/m
+     0    229.67
+    10     55.82
+    20     39.95
+    30     32.74
+    40     28.55
+    50     25.77
+    60     23.77
+    80     21.05
+   100     19.26
+energy of the lines, 17 h a day: 40 mm 14.2, 60 mm 11.8 MWh a year
+dryness at the end of the main, water moving with the steam
+   flow   loss kJ/kg   hand     steps
+     6.56    626.4    0.6841    0.6841
+    42.41     96.9    0.9428    0.9428
+    57.06     72.1    0.9551    0.9551
+   147.99     27.8    0.9781    0.9780
+flow that gives 0.9561: 58.8 kg/h; above it 40 % of the hot time, 81 % of the
+    steam
+with the real length 30.8 m: main condenses 1.55 kg/h, busiest hour 0.9632,
+    jackets 0.754
+jackets fed with their 6.56 kg/h of dry steam: 8.66 kg/h enter, dryness 0.758
+jackets need 6.56 kg/h, lines condense 4.02: ratio 0.61

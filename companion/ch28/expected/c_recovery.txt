@@ -1,0 +1,25 @@
+herat: silica 22.0, 10.0 C, solubility 86.762, limit 0.72108 -> 0.70
+  concentrate 73.33 mg/L, at the wall 80.67; CF 3.333
+  Langelier raw 0.1836, concentrate raw 1.6999, softened -0.0317
+  Ca, HCO3, TDS raw 58.0 305 794.5; softened Ca 1.081, Na 245.0, TDS 829.14
+  osmotic pressure softened 0.048235 MPa, raw 0.042038
+  sum of mmol/L softened 20.4820
+_kabul: silica 28.0, 8.0 C, solubility 83.170, limit 0.62967 -> 0.60
+  concentrate 70.00 mg/L, at the wall 77.00; CF 2.500
+  Langelier raw 0.4536, concentrate raw 1.6076, softened -0.3777
+  Ca, HCO3, TDS raw 90.0 470 969.5; softened Ca 0.937, Na 296.2, TDS 1037.33
+  osmotic pressure softened 0.060005 MPa, raw 0.048827
+  sum of mmol/L softened 25.4799
+softened, mg/L: calcium 1.1, magnesium 0.6, sodium 245.0, potassium 4.0,
+      bicarbonate 305.0, sulfate 145.0, chloride 88.0, nitrate 18.0, fluoride
+      0.5
+recovery 0.50: silica at the wall   48.4; feed 41.25, concentrate 20.63 m3/d
+recovery 0.60: silica at the wall   60.5; feed 34.38, concentrate 13.75 m3/d
+recovery 0.70: silica at the wall   80.7; feed 29.47, concentrate 8.84 m3/d
+recovery 0.75: silica at the wall   96.8; feed 27.50, concentrate 6.88 m3/d
+recovery 0.80: silica at the wall  121.0; feed 25.78, concentrate 5.16 m3/d
+  8 C: solubility 83.2, limit Herat 0.709
+  10 C: solubility 86.8, limit Herat 0.721
+  15 C: solubility 96.2, limit Herat 0.748
+  20 C: solubility 106.3, limit Herat 0.772
+  26 C: solubility 119.2, limit Herat 0.797

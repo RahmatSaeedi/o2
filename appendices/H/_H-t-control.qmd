@@ -1,0 +1,15 @@
+<!-- Written by companion/appH/appH_register.py. Do not edit. -->
+
+| نام و ویرایش | عنوان ناشر | موضوع | تاریخ ویرایش و فهرست | فصل‌ها و پیوست‌ها | وضع |
+|----------------------------|------------------------|--------------------|------------------|--------------|------------|
+| [IEC 61010-2-040:2020]{.ltr} | [Sterilizers and washer-disinfectors used to treat medical materials]{.ltr} | ایمنی برقی و مکانیکی استریل‌کننده | [2020-05]{.ltr}، [IEC]{.ltr} [-@iec61010] | هیچ | ویرایش جاری |
+| [IEC 60751:2022]{.ltr} | [Industrial platinum resistance thermometers and platinum temperature sensors]{.ltr} | دماسنج مقاومتی پلاتینی | [2022-01]{.ltr}، [IEC]{.ltr} [-@iec60751] | ۸ | ویرایش جاری |
+| [IEC 61508-1:2010]{.ltr} | [Functional safety, Part 1: General requirements]{.ltr} | ایمنی کارکردی: نیازمندی‌های کلی | [2010-04]{.ltr}، [IEC]{.ltr} [-@iec61508] | ۲۲ | ویرایش جاری |
+| [IEC 61511-1:2016 +AMD1:2017]{.ltr} | [Safety instrumented systems for the process industry, Part 1]{.ltr} | سامانه ابزاردقیق ایمنی در صنعت فرایند | [2017-08]{.ltr}، [IEC]{.ltr} [-@iec61511] | ۲۲ | ویرایش جاری |
+| [IEC 60034-1:2026]{.ltr} | [Rotating electrical machines, Part 1: Rating and performance]{.ltr} | مقدار نامی موتور برقی | [2026-03]{.ltr}، [IEC]{.ltr} [-@iec60034] | ۴۵ | ویرایش جاری |
+| [IEC 60364-1:2025]{.ltr} | [Low-voltage electrical installations, Part 1]{.ltr} | تأسیسات برقی فشار ضعیف | [2025-09]{.ltr}، [IEC]{.ltr} [-@iec60364] | ۳۹ | ویرایش جاری |
+| [ANSI/ISA-5.1-2024]{.ltr} | [Instrumentation and Control: Symbols and Identification]{.ltr} | نماد و نشانه ابزار دقیق در نقشه | [2024]{.ltr}، [ISA]{.ltr} [-@isa51] | ۹ | ویرایش جاری |
+| [NAMUR NE 43:2021]{.ltr} | [Signal Level for the Failure Information of Digital Transmitters]{.ltr} | جریان نشان‌دهنده خرابی در سیگنال ۴ تا ۲۰ میلی‌آمپر | [2021-07]{.ltr}، [NAMUR]{.ltr} [-@namur43] | ۸ | ویرایش جاری |
+| [EEMUA 191:2024]{.ltr} | [Alarm systems: a guide to design, management and procurement, 4th edition]{.ltr} | سامانه هشدار: طراحی و مدیریت؛ راهنما | [2024-11]{.ltr}، [IHS]{.ltr} [-@ihs_eemua191] | ۸ | نیازمند تأیید |
+| [ASCE/SEI 7-22]{.ltr} | [Minimum Design Loads and Associated Criteria for Buildings and Other Structures]{.ltr} | بار باد، برف و زلزله بر سازه و تجهیزات | بی‌تاریخ، [ASCE]{.ltr} [-@asce7] | ۳۹ | ویرایش جاری |
+| [NF EN 12195-1:2011]{.ltr} | [Load restraining on road vehicles, Part 1: Calculation of securing forces]{.ltr} | مهار بار در حمل جاده‌ای | [2011-01]{.ltr}، [AFNOR]{.ltr} [-@afnor12195] | ۳۹ | ویرایش جاری |

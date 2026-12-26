@@ -1,0 +1,35 @@
+today: 4 duty, RO 18 h
+   sterilizers 371.6 ro 447.5 softener 477.0 crew 520.2 steam 604.7
+   weakest: sterilizers 371.6
+5 duty
+   sterilizers 464.5 ro 447.5 softener 477.0 crew 520.2 steam 604.7
+   weakest: ro 447.5
+6 duty
+   sterilizers 557.4 ro 447.5 softener 477.0 crew 520.2 steam 604.7
+   weakest: ro 447.5
+5 duty, RO 19 h
+   sterilizers 464.5 ro 546.6 softener 477.0 crew 520.2 steam 604.7
+   weakest: sterilizers 464.5
+6 duty, RO 19 h
+   sterilizers 557.4 ro 546.6 softener 477.0 crew 520.2 steam 604.7
+   weakest: softener 477.0
+6 duty, RO 19 h, 2 regenerations
+   sterilizers 557.4 ro 546.6 softener 1180.4 crew 520.2 steam 604.7
+   weakest: crew 520.2
+4 duty, 84 treatments
+   sterilizers 371.6 ro 304.6 softener 445.9 crew 520.2 steam 604.7
+   weakest: ro 304.6
+fixed 5.7976 m3/d, treatment 0.1442, unit 0.012112, ratio 11.91
+fixed with 72 treatments 16.1800 m3/d
+four more rooms: 40.0 units today, 67.05 on the design day
+needed 434.12; treatments possible beside it 73.12
+treatments beside the design day 78.76
+dialysis / permeate 0.759
+make-up of a mean unit 1.759 L, of one more unit 1.736 L
+steam limit with the jackets of 4 machines counted as fixed 627
+steam limit with the jackets of 6 machines counted as fixed 598
+busiest day at opening with four rooms 356.1; 371.6 is passed after 2.1 a
+final rinse 10.5 L: permeate 12.63 L, RO limit 429.3
+crew limit, start every 10 to 14 min: 520.2 472.9 433.5 400.2 371.6
+4 machines without any waiting 437
+revised cycle and interval: 4 machines 354.2, crew 371.6

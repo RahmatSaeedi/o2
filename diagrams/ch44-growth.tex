@@ -1,0 +1,18 @@
+% Chapter 44, lesson l: design-day loads grow to the capacity of four machines.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=20, ymin=40, ymax=70, width=120mm, height=62mm, xtick={0,5,10,15,20}, ytick={40,50,60,70},
+     xlabel={سال پس از بهره‌برداری}, ylabel={محموله در روز طراحی}, restrict y to domain=40:70]
+    \addplot[s1, domain=0:20, samples=60] {44.28*1.02^x};
+    \addplot[s2, domain=0:16, samples=60] {44.28*1.03^x};
+    \addplot[s3, domain=0:20, samples=60] {44.28*1.01^x};
+    \draw[sLimit] (axis cs:0,54.64)--(axis cs:20,54.64);
+    \node[anchor=south west, note] at (axis cs:0.2,54.8) {ظرفیت چهار دستگاه};
+    \node[anchor=south east] at (axis cs:12.6,64) {رشد ۳ درصد};
+    \node[anchor=north west] at (axis cs:15.6,60.5) {۲ درصد};
+    \node[anchor=north west] at (axis cs:14,50.5) {۱ درصد};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=cInk] coordinates {(10.6,54.64) (7.1,54.64)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

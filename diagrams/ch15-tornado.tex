@@ -1,0 +1,16 @@
+% Chapter 15, lesson h: effect of each input alone on the units of the design day.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=0.27mm, y=1mm, shift={(0,0)}]
+  \foreach \v in {200,300,400,500,600} {\draw[cGridline] (\v,-13)--(\v,62); \node[anchor=north, text=cMuted, font=\footnotesize] at (\v,-13) {$\v$};}
+  \foreach \y/\lo/\hi/\s in {56/308.4/425.7/{عمل در هر اتاق: ۳ یا ۵}, 46/311.8/422.4/{واحد در هر عمل: ۲ یا ۳},
+      36/332.6/404.7/{رشد سالانه: ۱ یا ۳ درصد}, 26/337.7/396.4/{ضریب روز اوج: ۱٫۱۵ یا ۱٫۳۵}, 16/358.7/383.8/{عمل اضطراری: ۸ یا ۱۴}}{
+    \fill[c1!65] (\lo,\y-3.2) rectangle (367.1,\y+3.2); \fill[c2!70] (367.1,\y-3.2) rectangle (\hi,\y+3.2);
+    \node[anchor=east] at (190,\y) {\s};}
+  \foreach \y/\lo/\hi/\s in {4/279.5/468.1/{هر پنج، مستقل از هم}, -7/215.2/610.7/{هر پنج با هم در حد}}{
+    \draw[cInk, line width=1.2pt] (\lo,\y)--(\hi,\y) (\lo,\y-2)--(\lo,\y+2) (\hi,\y-2)--(\hi,\y+2);
+    \node[anchor=east] at (190,\y) {\s};}
+  \draw[cInk, line width=0.8pt] (367.1,-13)--(367.1,62) node[above] {$367$};
+  \node[anchor=north, text=cInkB] at (400,-19) {واحد در روز طراحی};
+\end{tikzpicture}}
+\end{document}

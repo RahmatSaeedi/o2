@@ -1,0 +1,19 @@
+% Chapter 5, lesson d: loss per metre against insulation thickness, h = 8 W/(m2 K), k = 0.045 W/(m K).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=52, ymin=0, ymax=102,
+      xtick={0,2.6,10,20,30,40,50}, xticklabels={0,2.6,10,20,30,40,50}, ytick={0,20,40,60,80,100},
+      xlabel={ضخامت عایق (میلی‌متر)}, ylabel={گرمای هدررفته از هر متر (وات)}]
+    \addplot[s1] table[col sep=comma, x=mm, y=pipe] {data/ch05-pipe.csv};
+    \addplot[s2] table[col sep=comma, x=mm, y=tube] {data/ch05-pipe.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(2.625,19.79)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(0,97.41) (30,28.36)};
+    \node[anchor=west] at (axis cs:1.5,97) {$97$};
+    \node[anchor=south west] at (axis cs:30,29) {$28$};
+    \node[anchor=west] at (axis cs:12,55) {لوله با شعاع $17$ میلی‌متر};
+    \node[anchor=north] at (axis cs:36,11) {لوله باریک با شعاع $3$ میلی‌متر};
+    \node[anchor=south west, note] at (axis cs:2.9,20) {بیشینه: $19.8$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

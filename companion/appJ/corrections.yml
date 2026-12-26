@@ -1,0 +1,40 @@
+# Rows of glossary/terms-fa-en.csv that appendix J prints with a correction. Nothing happens when the CSV already has
+# a value there. do: chapter = fill an empty first_chapter; new = where the term is explained.
+apply:
+  - {en: linear interpolation, do: chapter, new: A}
+  - {en: least squares, do: chapter, new: A}
+  - {en: residual (of a fit), do: chapter, new: A}
+  - {en: Poisson distribution, do: chapter, new: 33}
+  - {en: mean, do: chapter, new: A}
+  - {en: standard deviation, do: chapter, new: A}
+  - {en: normal distribution, do: chapter, new: A}
+  - {en: bilinear interpolation, do: chapter, new: B}
+  - {en: metastable state, do: chapter, new: B}
+  - {en: virtual environment, do: chapter, new: C}
+  - {en: random seed, do: chapter, new: C}
+  - {en: title block, do: chapter, new: D}
+  - {en: scale bar, do: chapter, new: D}
+  - {en: qualification range, do: chapter, new: E}
+  - {en: standards register, do: chapter, new: H}
+  - {en: edition, do: chapter, new: H}
+  - {en: withdrawn edition, do: chapter, new: H}
+  - {en: amendment, do: chapter, new: H}
+  - {en: national adoption, do: chapter, new: H}
+  - {en: consolidated text, do: chapter, new: H}
+  - {en: filter, do: chapter, new: 27}
+  - {en: utility, do: chapter, new: 22}
+
+# Two or three words printed in parentheses after a Persian term that cannot be understood alone in a list.
+hints:
+  duty: نقش دستگاه
+  standby: نقش دستگاه
+  shoulder: منحنی بقا
+  tailing: منحنی بقا
+  as found: در کالیبراسیون
+  as left: در کالیبراسیون
+  train: واحد کامل اسمز معکوس
+  pass: از یک واحد غشایی
+  stage: در آرایش غشاها
+  decade: بازه ده‌برابری
+  gas tungsten arc welding: tungsten inert gas
+  sterile-service department: central sterile services department

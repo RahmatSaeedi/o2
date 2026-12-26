@@ -1,0 +1,25 @@
+EXAMPLE 1: town at 2500 m
+base 0.94361; pressure 74.68 kPa; gauge at 134 C 229.5, at 121 C 130.4
+F_T(20) 0.8412, F_T(8) 0.5417; highest 0.5667, reading 0.5327 MPa
+EXAMPLE 2: sheet
+Ca 3.593 Mg 2.962 Na 4.002 K 0.128 HCO3 5.998 SO4 1.999 Cl 2.003 NO3 0.403
+plus 10.685 minus 10.403 error 1.34 %; I 0.0148
+kappa0 1189, y^2 0.787, kappa 936 uS/cm; hardness 328
+silica 30 mg/L at 8 C: solubility 83.2, limit 0.603; at 20 C 106.3, 0.689
+EXAMPLE 3: margins
+growth 1.267, need 253.6, loads 37.3, machines 2.78; 3 machines 279 units, fu
+  ll after 11.2 years
+EXERCISES
+2: 85.60 kPa; p_sat(121) 205.0; gauge 119.4; sea level gauge 103.7
+4: bicarbonate 275 mg/L
+5: samples 58.4; with 12: 0.460
+6: 27.5 m3/h, 5.50 m3, in 2 h 2.75 m3/h
+7: Kabul 8 kW, 12 -> 22 C: 2923 m3/h; sea level 2353
+8: 144 d; 60 d prove 0.617
+9: factor 0.4675; A 44 m3/d gives 20.57 m3/d = 0.857 m3/h, needs 24.1 h; B 1.
+  2 needs 17.2 h
+10: 6 C silica 26: 79.7, 0.641; concentrate ratio 0.65 to 0.70: 1.256
+11: load heat at 26 C room 5.08 kW; doors 8.55 kW
+12: 135 C for 3 min: 73.6 min at 121.1 C
+self: supply 8 h: inflow 6.53 m3/h, tank 34.8 m3; 4000 h, 95 %, 3 units 166 d
+  ; no sulphate: error 16.4 %

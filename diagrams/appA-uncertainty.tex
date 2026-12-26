@@ -1,0 +1,15 @@
+% Appendix A: independent contributions add like sides of a right triangle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \coordinate (O) at (0,0); \coordinate (A) at (60mm,0); \coordinate (B) at (60mm,40mm);
+  \fill[c1!7] (O)--(A)--(B)--cycle;
+  \draw[c1, line width=1.2pt] (O)--(A);
+  \draw[c2, line width=1.2pt] (A)--(B);
+  \draw[cInk, line width=1.4pt] (O)--(B);
+  \draw[cInkB, line width=0.5pt] (56mm,0)--(56mm,4mm)--(60mm,4mm);
+  \node[anchor=north] at (30mm,-1.5mm) {سهم دبی: $3$ درصد};
+  \node[anchor=west] at (62mm,20mm) {سهم فشار: $2$ درصد};
+  \node[anchor=south east] at (29mm,22mm) {عدم قطعیت توان: $3.6$ درصد};
+\end{tikzpicture}}
+\end{document}

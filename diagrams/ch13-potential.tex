@@ -1,0 +1,19 @@
+% Chapter 13, lesson a: levels of the chemical potential of water.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[flow, draw=cInkB] (0,-4mm)--(0,40mm);
+  \node[text=cInkB, rotate=90] at (-5mm,18mm) {پتانسیل شیمیایی آب};
+  \draw[cRule, line width=0.5pt, dashed] (5mm,30mm)--(128mm,30mm);
+  \draw[c1, line width=2pt] (92mm,30mm)--(124mm,30mm);
+  \draw[c2, line width=2pt] (50mm,8mm)--(82mm,8mm);
+  \draw[c1, line width=2pt] (8mm,30mm)--(40mm,30mm);
+  \node[anchor=south] at (108mm,31mm) {آب خالص، فشار $P$};
+  \node[anchor=north] at (66mm,7mm) {محلول نمک، فشار $P$};
+  \node[anchor=south] at (24mm,31mm) {محلول نمک، فشار $P+\pi$};
+  \draw[flow, draw=c2, line width=1.2pt] (78mm,30mm)--(78mm,9mm);
+  \node[anchor=west] at (79mm,20mm) {نمک: $RT\ln x_w$};
+  \draw[flow, draw=c4, line width=1.2pt] (54mm,8.8mm)--(54mm,29.6mm);
+  \node[anchor=east] at (53mm,17mm) {فشار: $+V_w\pi$};
+\end{tikzpicture}}
+\end{document}

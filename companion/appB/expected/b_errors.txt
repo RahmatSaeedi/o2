@@ -1,0 +1,33 @@
+column            linear: % (at)        better: % (at)
+T: P_sat          1.4036 (   2.38)    -0.0206 (   2.50)
+T: v_v            1.6092 (   2.63)     0.0243 (   2.50)
+T: h_l           -0.0196 (   7.00)  -
+T: h_fg          -0.0031 ( 197.50)  -
+T: h_v           -0.0016 ( 197.50)  -
+P: T_sat (K)     -0.7964 (   1.45)     0.1098 (   1.43)
+P: v_v           11.5099 (   1.50)    -0.2779 (   1.45)
+P: h_l           -6.7328 (   1.32)     0.9066 (   1.32)
+P: h_fg           0.0764 (   1.45)    -0.0104 (   1.43)
+only 110 to 150 C and 200 to 400 kPa:
+T: P_sat          0.2812 ( 112.38)    -0.0077 ( 112.50)
+T: v_v            0.3567 ( 112.50)     0.0066 ( 112.50)
+T: h_l            0.0013 ( 147.50)  -
+T: h_fg          -0.0018 ( 147.50)  -
+T: h_v           -0.0011 ( 147.50)  -
+P: T_sat (K)     -0.0295 ( 210.00)     0.0067 ( 210.00)
+P: v_v            0.2056 ( 210.00)    -0.0072 ( 210.00)
+P: h_l           -0.0242 ( 210.00)     0.0060 ( 209.50)
+P: h_fg           0.0033 ( 210.00)    -0.0013 ( 210.00)
+superheated, v from P: linear 12.700 % at 150; better -0.0171 % at 905
+superheated, h from P: linear -0.008 % at 905; better -0.0078 % at 905
+superheated, s from P: linear 0.372 % at 145; better -0.0245 % at 145
+superheated, cp from P: linear 0.635 % at 905; better 0.6354 % at 905
+T direction, v: to 200 C -0.0173 %, 200 to 300 C -0.0502 %
+T direction, h: to 200 C -0.0081 %, 200 to 300 C -0.0146 %
+T direction, s: to 200 C -0.0120 %, 200 to 300 C -0.0435 %
+T direction, cp: to 200 C 0.6462 %, 200 to 300 C 0.4576 %
+c_p, straight lines in T and P: 0.89 % at 184 C, 920 kPa
+from 100 kPa up, linear in P: T_sat -0.084 K, h_l -0.082 %
+s_l from P, all rows: linear -6.983 %, ln P 0.4777 %
+s_v from P, all rows: linear 0.250 %, ln P 0.0041 %
+h_v from P, all rows: linear -0.058 %, ln P 0.0074 %

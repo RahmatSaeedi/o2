@@ -1,0 +1,29 @@
+% Chapter 34: a girth ridge keeps a pool; level floor against a floor of 1:100
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % left: seen along the axis; the ridge follows the wall, the water stands in front of it
+  \begin{scope} \clip (-30mm,-1mm) rectangle (30mm,12mm); \fill[c5!45, even odd rule] (0,65mm) circle (65mm) (0,65mm) circle (62mm); \end{scope}
+  \begin{scope} \clip (-19.5mm,-1mm) rectangle (19.5mm,3mm); \fill[c1!45, fill opacity=.75] (0,65mm) circle (65mm); \end{scope}
+  \draw[c1, line width=.9pt] (-19.5mm,3mm)--(19.5mm,3mm);
+  \begin{scope} \clip (-30mm,-2mm) rectangle (30mm,12mm); \draw[cInkB, line width=2pt] (0,65mm) circle (65.6mm); \end{scope}
+  \draw[dimline] (-19.5mm,14mm)--(19.5mm,14mm) node[midway, above] {پهنای آب: $87\ \mathrm{mm}$};
+  \draw[cMuted, line width=.3pt] (-19.5mm,3.5mm)--(-19.5mm,15mm) (19.5mm,3.5mm)--(19.5mm,15mm);
+  \draw[cInkB, line width=.4pt] (-25mm,6.6mm)--(-25mm,-7mm) node[below] {گرده جوش محیطی: $2\ \mathrm{mm}$};
+  \node at (0,-17mm) {نگاه در راستای محور};
+  % right: section along the axis
+  \begin{scope}[xshift=52mm, yshift=10mm]
+    \fill[c1!45] (0,0) rectangle (64mm,3mm); \draw[c1, line width=.9pt] (0,3mm)--(64mm,3mm);
+    \draw[cInkB, line width=2pt] (0,-0.4mm)--(76mm,-0.4mm); \fill[c5!75] (64mm,0) .. controls (65mm,4mm) and (67mm,4mm) .. (68mm,0);
+    \node[anchor=south] at (32mm,4mm) {کف تراز: $0.16$ لیتر در همه طول};
+  \end{scope}
+  \begin{scope}[xshift=52mm, yshift=-9mm]
+    \fill[c1!45] (42mm,2.68mm)--(64mm,2.68mm)--(64mm,0)--cycle;
+    \draw[c1, line width=.9pt] (42mm,2.68mm)--(64mm,2.68mm);
+    \draw[cInkB, line width=2pt] (0,7.4mm)--(76mm,-1.86mm); \fill[c5!75] (64mm,-0.4mm) .. controls (65mm,3.6mm) and (67mm,3.4mm) .. (68mm,-0.9mm);
+    \draw[dimline] (42mm,-4mm)--(64mm,-4mm) node[midway, below] {$200\ \mathrm{mm}$};
+    \node[anchor=south west] at (22mm,6mm) {شیب ۱ در ۱۰۰: $9$ میلی‌لیتر};
+    \draw[flow] (70mm,3mm)--(78mm,2mm) node[right] {تخلیه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

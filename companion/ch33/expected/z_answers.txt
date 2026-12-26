@@ -1,0 +1,19 @@
+exm air: u 0.01575, own 2.099e-04, common 1.260e-03, group 1.469e-03 = 12.9 h;
+    dryer 5.996e-04 = 5.25 h; sum 18.1 h; one compressor 138 h
+exm service: q 4 of 4 0.06152, 3 of 4 0.002103, 4 of 5 0.002958; two services
+    of 5 days: 14.8 h; rest 25.2 h; share of time 0.0274; 3 of 4 in 240 h 0.50
+    h; 4 of 4 with common share 0.0593
+exm raw: cover 29.8 h, volume 2.177 x cover = 65 m3; no tank 24 h/a; one day
+    of raw water 52.2 m3
+exr1: one 16 h 0.9894; five 0.9481
+exr2: 5 x 8760 / 12 = 3650 h; 1/sqrt(12) = 0.29; 2832 to 5131
+exr3: t_r = 25.3 h
+exr5: 3u2-2u3 = 0.000736, formula 0.000736
+exr6: single controller 4.20 h; sum 25.6
+exr7: fixed 8 h: 2.38 h; exponential 3.96 h; fixed 5 h: 0; exponential 1.62
+exr10: u 0.0876; two trains 98.8; three 43.4; two at 24 h 4.9
+self d: generator 2 of 3 1.063e-04; 2 of 2 0.01189 = 104 h
+self e: second pass own 0.50 h, common 3.48 h
+self h: 24 h repair, cover 5.6: 0.79; 8 h 0.50; 2 h 0.060
+failures for 30 % and 10 %: [12, 100]; one train 2500 h: 3.4 years, two trains
+    1.7

@@ -1,0 +1,26 @@
+second pass: concentrate at recovery 0.75: 9.69 m3/d; hours 18.75
+shares of the day (%): generators 3.1, rinse 20.2, dialysis 48.9,
+      second_concentrate 24.9, losses 2.9
+two half trains, one lost: 14.4 m3/d
+catch-up: 4 h 10.1 h; two trains 2.2; 6 h 15.1
+wall silica at recovery 0.85: 161; margin 7.0 %
+feed saved by 0.75 in summer: 1.96 m3/d
+Langelier: log F 0.523, change 1.52, softener 1.73
+salt error if permeate were zero: 1.6 %
+flow rule: J A 0.1333; stage 2 1.10; stage 1 2.20; one line 1.90
+  self-test 1.88; 12 elements 2.53 and 1.27, recycle 0.10; 1.7 on 9 2.53, J A
+      0.189
+A_w with the loss of the test element: 39.43 (1.9 %)
+flux part of the pressure: 86 %
+seasons by hand: 10 to 26 C -0.442 MPa; 26 to 18 C 0.182
+carbon: 10.1 min, two trains 5.1, Kabul 8.7
+without return of the second-pass concentrate: 1.90; soft water +21 %
+high day by one train in 24 h: 96 %
+clinic: J 13.89, y 0.112, beta 1.082, mean 1664, pi per mg/L 8.060e-05
+  parts 0.638 + 0.145 + 0.0137 + 0.05 = 0.847 MPa
+wells: S 106.3, 78.0, ratio 0.73; limits 0.689, 0.746; concentrate 10.8 and
+      8.6
+exercise 1: 18.5; exercise 2: wall 96.8, T 288.5 K
+exercise 4: 0.610, sum 0.775
+exercise 8: factor 3.98, CO2 3.1 mg/L
+exercise 9: flux 26.2

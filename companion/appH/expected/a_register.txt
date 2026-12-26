@@ -1,0 +1,45 @@
+Register of appendix H, pages opened 2026-12-25
+chapters read: 45; appendices read: A B C D E F G
+
+designation                   seen at    date        chapters and appendices
+ISO 17665:2024                AFNOR      2024-03     11 17 19 21 22 24 41 42
+EN 285:2015 +A1:2021          BSI        2021-11-30  12 places
+ISO 11138-3:2017              BSI        2017-04-30  41
+ISO 11140-1:2014              DIN        2014-11     none
+ISO 11607-1:2019 +Amd 1:2023  AFNOR      2019-01     none
+ISO 15883-1:2024              AFNOR      2024-10     30
+ISO 23500-1:2024              DIN        2024-08     17 18 30 31 42
+ISO 23500-2:2024              DIN        2024-07     17 18 30 31 42
+ISO 23500-3:2024              DIN        2024-04     16 17 18 30 31 42
+ISO 23500-4:2024              DIN        2024-04     17 18 30 31 42
+ISO 23500-5:2024              DIN        2024-04     17 18 30 31 42
+ANSI/AAMI ST108:2023          BSI        2023-08-04  30
+ASTM D4189-23                 ASTM       2023-11-21  12
+ASME BPVC VIII-1:2025         AFNOR      2025-07     17 34 E
+EN 13445-3:2026               SN         2026-07-08  34
+ASME B31.1-2026               ASME       2026        37 E
+ASME B31.3-2024               ASME       2024        34 37
+EN 13480-1:2024               DIN        2024-12     37
+ASME BPVC IX:2025             AFNOR      2025-07     E
+ISO 15614-1:2017 +Amd 1:2019  DIN        2020-05     E
+ISO 9606-1:2012               DIN        2017-12     E
+ISO 5817:2023                 AFNOR      2023-02     E
+ISO 2553:2019                 AFNOR      2019-03     35
+EN 10204:2004                 BSI        2004-10-25  7 38
+EN 10029:2010                 BSI        2010-12-31  35
+EN ISO 18286:2010             AFNOR      2010-08     35
+IEC 61010-2-040:2020          IEC        2020-05-14  none
+IEC 60751:2022                IEC        2022-01-27  8
+IEC 61508-1:2010              IEC        2010-04-30  22
+IEC 61511-1:2016 +AMD1:2017   IEC        2017-08-16  22
+IEC 60034-1:2026              IEC        2026-03-13  45
+IEC 60364-1:2025              IEC        2025-09-05  39
+ANSI/ISA-5.1-2024             ISA        2024        9
+NAMUR NE 43:2021              NAMUR      2021-07-26  8
+EEMUA 191:2024                IHS        2024-11     8
+ASCE/SEI 7-22                 ASCE       no date     39
+NF EN 12195-1:2011            AFNOR      2011-01     39
+ISO 13485:2016                AFNOR      2016-02     41
+ISO 14971:2019                AFNOR      2019-12     none
+
+rows: 39; free texts: 22

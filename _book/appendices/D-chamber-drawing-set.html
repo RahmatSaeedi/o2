@@ -1,0 +1,2910 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fa" xml:lang="fa" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>پیوست D — مجموعه نقشه‌های محفظه – سامانه بخار و آب خالص بیمارستان</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../appendices/E-weld-documents.html" rel="next">
+<link href="../appendices/C-programs-guide.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-912e3443d4438a6cb831e304b969e28b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "نتیجه‌ای یافت نشد",
+    "search-matching-documents-text": "سندِ منطبق",
+    "search-copy-link-title": "کپیِ پیوندِ جست‌وجو",
+    "search-hide-matches-text": "پنهان‌کردنِ نتیجه‌های دیگر",
+    "search-more-match-text": "نتیجهٔ دیگر در این سند",
+    "search-more-matches-text": "نتیجهٔ دیگر در این سند",
+    "search-clear-button-title": "پاک‌کردن",
+    "search-text-placeholder": "جست‌وجو",
+    "search-detached-cancel-button-title": "انصراف",
+    "search-submit-button-title": "جست‌وجو",
+    "search-label": "جست‌وجو"
+  }
+}</script>
+<!-- MathJax config: make Persian (Arabic-script) text render correctly INSIDE
+     equations in HTML. By default MathJax types \text{...} in its own math font
+     (no Persian glyphs) and lays glyphs out individually, so Persian appears as
+     broken, disconnected left-to-right letters. `mtextInheritFont: true` makes
+     \text{...} use the surrounding page font (Vazirmatn), and the browser then
+     shapes the connected Arabic letters correctly. (PDF already renders these
+     correctly via LaTeX + babel.) -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [["$", "$"], ["\\(", "\\)"]],
+    displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+    processEscapes: true,
+    tags: "ams",
+    tagSide: "right"
+  },
+  chtml: { mtextInheritFont: true },
+  svg: { mtextInheritFont: true }
+};
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="نمایش/پنهان‌کردنِ نوارِ کناری" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-mathematics-and-units.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/D-chamber-drawing-set.html"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">مجموعه نقشه‌های محفظه</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="جست‌وجو" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">سامانه بخار و آب خالص بیمارستان</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="جست‌وجو"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پیش‌گفتار</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">بخش ۱: مسئله و ابزارهای نخست</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-system.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">از ابزار آلوده تا بسته استریل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-quantities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">یکا، محاسبه و عدم قطعیت</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-balances.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">موازنه جرم و انرژی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-water-and-steam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">آب، بخار و فشار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-heat-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">انتقال گرما و پاسخ گرمایی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-flow-and-pumps.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">جریان در لوله و پمپ</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">مواد، خوردگی و شکست</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-measurement-and-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">اندازه‌گیری و کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-drawings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">نقشه و مدرک مهندسی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">بخش ۲: دانش استریل‌سازی و غشا</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-lethality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">مرگ میکروب و کشندگی چرخه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-air-removal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">تخلیه هوا و نفوذ بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-water-chemistry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">شیمی آب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/13-membrane-transport.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">اسمز معکوس: عبور آب و نمک از غشا</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/14-membrane-arrays.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">آرایش غشاها، رسوب و گرفتگی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">بخش ۳: نیاز بیمارستان و مبنای طراحی</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/15-workload.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">بار کاری بخش استریل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/16-dialysis-water.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">آب دیالیز: چرا خلوص بیشتر لازم است؟</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/17-design-basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">داده محل، استانداردها و مبنای طراحی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/18-architecture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">انتخاب آرایش سامانه و مرز اجزا</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">بخش ۴: استریل‌کننده و بخار</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/19-cycles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">چرخه استریل‌سازی و مصرف لحظه‌ای</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/20-fleet.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">برنامه چرخه‌ها و تعداد استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/21-vacuum-and-piping.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">لوله‌کشی، خلأ و تخلیه استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/22-sterilizer-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">ابزار دقیق و کنترل استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/23-steam-generation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">تولید بخار و اندازه مولد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/24-steam-quality.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">کیفیت بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/25-steam-distribution.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">شبکه توزیع بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/26-condensate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">آب چگالیده، تله بخار و ضربه قوچ</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">بخش ۵: تولید و توزیع آب خالص</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/27-pretreatment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">پیش‌تصفیه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/28-ro-sizing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">محاسبه واحد اسمز معکوس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/29-ro-skid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">پمپ، لوله فشار و کنترل واحد</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/30-storage-and-loops.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">ذخیره و حلقه توزیع آب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/31-dialysis-system.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">سامانه آب دیالیز</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">بخش ۶: سامانه یکپارچه</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/32-integrated-control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">کنترل یکپارچه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/33-reliability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">قابلیت اطمینان و گسترش خرابی</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">بخش ۷: ساخت تجهیزات</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/34-chamber-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">طراحی محفظه و در استریل‌کننده</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/35-chamber-drawings.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">نقشه‌های ساخت محفظه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/36-welding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">جوشکاری و دستورالعمل جوشکاری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/37-piping-and-skid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">ساخت لوله‌کشی بخار و واحد اسمز معکوس</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/38-procurement.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">خرید، بازرسی و آزمون کارخانه</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">بخش ۸: نصب، آزمون و بهره‌برداری</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/39-installation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">آماده‌سازی محل و نصب</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/40-commissioning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">راه‌اندازی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/41-validation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">صلاحیت‌سنجی و اعتبارسنجی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/42-operation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">بهره‌برداری و نگه‌داری</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/43-troubleshooting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">عیب‌یابی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/44-safety-and-life-cycle.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">ایمنی، تداوم خدمت و هزینه چرخه عمر</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/45-herat-and-kabul.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">طراحی کامل: هرات و کابل</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">پیوست‌ها</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/A-mathematics-and-units.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">ریاضی و تبدیل یکاها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/B-steam-tables.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">جدول‌های آب و بخار</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/C-programs-guide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">راهنمای برنامه‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/D-chamber-drawing-set.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">مجموعه نقشه‌های محفظه</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/E-weld-documents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">مدارک جوش</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/F-process-documents.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">مدارک فرایند و کنترل</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/G-forms.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">فرم‌ها و فهرست‌های وارسی</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/H-standards-register.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">دفتر استانداردها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/I-data-and-equations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">داده‌ها، منابع و دفتر معادله‌ها</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/J-glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">J</span>&nbsp; <span class="chapter-title">واژه‌نامه فارسی، انگلیسی و دری</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">فهرست</h2>
+   
+  <ul>
+  <li><a href="#sec-app-d-use" id="toc-sec-app-d-use" class="nav-link active" data-scroll-target="#sec-app-d-use"><span class="header-section-number">D.1</span> کاربرد نخست: نشانه‌گذاری روی بدنه نوردشده</a></li>
+  <li><a href="#sec-app-d-notes" id="toc-sec-app-d-notes" class="nav-link" data-scroll-target="#sec-app-d-notes"><span class="header-section-number">D.2</span> فهرست برگه‌ها و قراردادها</a></li>
+  <li><a href="#sec-app-d-sheets" id="toc-sec-app-d-sheets" class="nav-link" data-scroll-target="#sec-app-d-sheets"><span class="header-section-number">D.3</span> برگه‌ها</a></li>
+  <li><a href="#sec-app-d-tables" id="toc-sec-app-d-tables" class="nav-link" data-scroll-target="#sec-app-d-tables"><span class="header-section-number">D.4</span> برگه <span class="ltr" dir="ltr">08</span>: قطعه‌ها، جوش‌ها، مونتاژ و بازرسی</a></li>
+  <li><a href="#sec-app-d-checks" id="toc-sec-app-d-checks" class="nav-link" data-scroll-target="#sec-app-d-checks"><span class="header-section-number">D.5</span> وارسی سازگاری برگه‌ها</a></li>
+  <li><a href="#sec-app-d-open" id="toc-sec-app-d-open" class="nav-link" data-scroll-target="#sec-app-d-open"><span class="header-section-number">D.6</span> پرسش‌های باز پیش از انتشار برای ساخت</a></li>
+  <li><a href="#sec-app-d-examples" id="toc-sec-app-d-examples" class="nav-link" data-scroll-target="#sec-app-d-examples"><span class="header-section-number">D.7</span> مثال‌های حل‌شده</a></li>
+  <li><a href="#sec-app-d-summary" id="toc-sec-app-d-summary" class="nav-link" data-scroll-target="#sec-app-d-summary"><span class="header-section-number">D.8</span> جمع‌بندی: طول روی متر نواری</a></li>
+  <li><a href="#sec-app-d-exercises" id="toc-sec-app-d-exercises" class="nav-link" data-scroll-target="#sec-app-d-exercises"><span class="header-section-number">D.9</span> تمرین‌ها</a></li>
+  <li><a href="#sec-app-d-data" id="toc-sec-app-d-data" class="nav-link" data-scroll-target="#sec-app-d-data"><span class="header-section-number">D.10</span> داده‌ها و منشأ عددها</a></li>
+  <li><a href="#sec-app-d-tools" id="toc-sec-app-d-tools" class="nav-link" data-scroll-target="#sec-app-d-tools"><span class="header-section-number">D.11</span> ابزارهای محاسباتی و وارسی</a></li>
+  <li><a href="#sec-app-d-scope" id="toc-sec-app-d-scope" class="nav-link" data-scroll-target="#sec-app-d-scope"><span class="header-section-number">D.12</span> محدوده پیوست</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../appendices/A-mathematics-and-units.html">پیوست‌ها</a></li><li class="breadcrumb-item"><a href="../appendices/D-chamber-drawing-set.html"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">مجموعه نقشه‌های محفظه</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-app-d" class="quarto-section-identifier">پیوست D — مجموعه نقشه‌های محفظه</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Plan: outline/plans/app-d-plan.md. Programs: companion/appD/. The sheets are drawn by appD_sheets.py. -->
+<p>بدنه محفظه نورد شده و درز <span class="ltr" dir="ltr">W1</span> آن جوش خورده است. ابراهیم باید جای سوراخ نازل بخار، <span class="ltr" dir="ltr">N1</span>، را روی بدنه نشانه بگذارد. متر نواری را از درز، روی سطح بیرونی، دور بدنه می‌کشد. نقشه گسترده می‌گوید فاصله <span class="ltr" dir="ltr">N1</span> از درز ۲۰۰۶ میلی‌متر است.</p>
+<p><strong>متر نواری باید چه طولی را نشان دهد؟</strong></p>
+<div id="fig-app-d-mark" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-mark-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-mark.svg" class="img-fluid figure-img" style="width:52.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-mark-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.1: مسیر متر نواری از درز <span class="ltr" dir="ltr">W1</span> تا <span class="ltr" dir="ltr">N1</span>. طولی که در برگه نوشته شده، طول روی ورق تخت است و پس از نورد فقط روی سطح میانی درست می‌ماند.
+</figcaption>
+</figure>
+</div>
+<p>حدس بزنید: همان ۲۰۰۶، کمتر، یا بیشتر؟ پاسخ در نخستین کاربرد این پیوست است (<a href="#sec-app-d-use" class="quarto-xref"><span>بخش D.1</span></a>).</p>
+<p>این پیوست مجموعه کامل نقشه‌های محفظه <span class="ltr" dir="ltr">CH-950</span> را گرد آورده است. دلیل هر ضخامت در <a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a> و دلیل هر رواداری در <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> است. اینجا خود برگه‌ها، با اندازه خوانا، کنار هم آمده‌اند. از جدول زیر برگه لازم را پیدا کنید.</p>
+<div id="tbl-app-d-map" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.1: کدام برگه به کدام نیاز پاسخ می‌دهد
+</figcaption>
+<div aria-describedby="tbl-app-d-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 59%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>دنبال چه هستید</th>
+<th>جا</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>شماره، نام و بازنگری برگه‌ها</td>
+<td><a href="#tbl-app-d-register" class="quarto-xref">جدول&nbsp;<span>D.2</span></a></td>
+</tr>
+<tr class="even">
+<td>قاعده‌هایی که برای همه برگه‌ها درست است</td>
+<td><a href="#sec-app-d-notes" class="quarto-xref"><span>بخش D.2</span></a></td>
+</tr>
+<tr class="odd">
+<td>طول کلی، پایه‌ها، جای نازل در طول</td>
+<td><a href="#fig-app-d-01" class="quarto-xref">شکل&nbsp;<span>D.2</span></a></td>
+</tr>
+<tr class="even">
+<td>ورق بدنه پیش از نورد</td>
+<td><a href="#fig-app-d-02" class="quarto-xref">شکل&nbsp;<span>D.3</span></a></td>
+</tr>
+<tr class="odd">
+<td>حلقه انتهایی، پنجره‌ها، شیار واشر</td>
+<td><a href="#fig-app-d-03" class="quarto-xref">شکل&nbsp;<span>D.4</span></a></td>
+</tr>
+<tr class="even">
+<td>ورق در و حلقه راهنما</td>
+<td><a href="#fig-app-d-041" class="quarto-xref">شکل&nbsp;<span>D.5</span></a></td>
+</tr>
+<tr class="odd">
+<td>زبانه، لایی تنظیم، واشر</td>
+<td><a href="#fig-app-d-042" class="quarto-xref">شکل&nbsp;<span>D.6</span></a></td>
+</tr>
+<tr class="even">
+<td>زاویه نازل‌ها و درزها</td>
+<td><a href="#fig-app-d-051" class="quarto-xref">شکل&nbsp;<span>D.7</span></a></td>
+</tr>
+<tr class="odd">
+<td>ورق‌های ژاکت بخار</td>
+<td><a href="#fig-app-d-052" class="quarto-xref">شکل&nbsp;<span>D.8</span></a></td>
+</tr>
+<tr class="even">
+<td>گلوی نازل‌ها</td>
+<td><a href="#fig-app-d-06" class="quarto-xref">شکل&nbsp;<span>D.9</span></a></td>
+</tr>
+<tr class="odd">
+<td>نماد و مقطع هر جوش</td>
+<td><a href="#fig-app-d-07" class="quarto-xref">شکل&nbsp;<span>D.10</span></a></td>
+</tr>
+<tr class="even">
+<td>طول نشانه‌گذاری با متر نواری</td>
+<td><a href="#tbl-app-d-marks" class="quarto-xref">جدول&nbsp;<span>D.4</span></a></td>
+</tr>
+<tr class="odd">
+<td>کار، اندازه، زاویه و شماره جوش هر نازل</td>
+<td><a href="#tbl-app-d-nozzles" class="quarto-xref">جدول&nbsp;<span>D.5</span></a></td>
+</tr>
+<tr class="even">
+<td>فهرست، ماده و جرم قطعه‌ها</td>
+<td><a href="#tbl-app-d-bom" class="quarto-xref">جدول&nbsp;<span>D.6</span></a></td>
+</tr>
+<tr class="odd">
+<td>شماره، نوع و طول هر جوش</td>
+<td><a href="#tbl-app-d-welds" class="quarto-xref">جدول&nbsp;<span>D.7</span></a></td>
+</tr>
+<tr class="even">
+<td>ترتیب مونتاژ و نقطه‌های توقف</td>
+<td><a href="#tbl-app-d-order" class="quarto-xref">جدول&nbsp;<span>D.8</span></a></td>
+</tr>
+<tr class="odd">
+<td>حدهای بازرسی ابعادی</td>
+<td><a href="#tbl-app-d-inspection" class="quarto-xref">جدول&nbsp;<span>D.9</span></a></td>
+</tr>
+<tr class="even">
+<td>سازگاری برگه‌ها با یکدیگر</td>
+<td><a href="#sec-app-d-checks" class="quarto-xref"><span>بخش D.5</span></a></td>
+</tr>
+<tr class="odd">
+<td>چه چیزی هنوز باز است</td>
+<td><a href="#sec-app-d-open" class="quarto-xref"><span>بخش D.6</span></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">هشدار</span>مثال آموزشی
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>هیچ یک از این برگه‌ها برای ساخت منتشر نشده است. محفظه تحت فشار را مهندس دارای صلاحیت، با استاندارد انتخاب‌شده و تأیید بازرس مستقل، طراحی و منتشر می‌کند. قاعده‌هایی که متن استانداردشان خوانده نشده، در <a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a> و <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> با «وارسی نشده» مشخص شده‌اند.</p>
+</div>
+</div>
+<section id="sec-app-d-use" class="level2" data-number="D.1">
+<h2 data-number="D.1" class="anchored" data-anchor-id="sec-app-d-use"><span class="header-section-number">D.1</span> کاربرد نخست: نشانه‌گذاری روی بدنه نوردشده</h2>
+<p>ورق در نورد خم می‌شود. لایه بیرونی آن کشیده و لایه درونی آن فشرده می‌شود. میان این دو، سطحی هست که طولش تغییر نمی‌کند. در ورق نازک این سطح نزدیک میانه ضخامت است (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>). پس طول نقشه گسترده، طول کمان روی سطح میانی است.</p>
+<p><strong>نقشه راه:</strong> (۱) کمان سطح میانی را می‌نویسیم؛ (۲) کمان سطح بیرونی را می‌نویسیم؛ (۳) تفاوت آن‌ها و خطای زاویه را حساب می‌کنیم.</p>
+<p><strong>۱. سطح میانی.</strong> نماد <span class="math inline">\(D_i\)</span> قطر درونی، <span class="math inline">\(t\)</span> ضخامت و <span class="math inline">\(\Delta\theta\)</span> زاویه از درز تا نازل بر حسب درجه است. قطر سطح میانی <span class="math inline">\(D_i+t\)</span> است. کمان، کسر <span class="math inline">\(\Delta\theta/360\)</span> از محیط است:</p>
+<p><span id="eq-app-d-flat"><span class="math display">\[
+x_m=\pi\,(D_i+t)\,\frac{\Delta\theta}{360}
+\tag{D.1}\]</span></span></p>
+<p><strong>۲. سطح بیرونی.</strong> متر نواری روی قطر <span class="math inline">\(D_i+2t\)</span> می‌نشیند:</p>
+<p><span id="eq-app-d-tape"><span class="math display">\[
+x_o=\pi\,(D_i+2t)\,\frac{\Delta\theta}{360}
+\tag{D.2}\]</span></span></p>
+<p><strong>۳. تفاوت.</strong> از تفریق دو رابطه، قطر <span class="math inline">\(D_i\)</span> حذف می‌شود:</p>
+<p><span id="eq-app-d-diff"><span class="math display">\[
+x_o-x_m=\pi\,t\,\frac{\Delta\theta}{360}
+\tag{D.3}\]</span></span></p>
+<p>درز <span class="ltr" dir="ltr">W1</span> در زاویه ۱۲۰ و نازل <span class="ltr" dir="ltr">N1</span> در زاویه صفر، یعنی ۳۶۰، است. پس <span class="math inline">\(\Delta\theta=240\)</span> درجه است. با <span class="math inline">\(D_i=950\)</span> و <span class="math inline">\(t=8\)</span> میلی‌متر:</p>
+<p><span class="math display">\[
+x_o=\pi\times966\times\frac{240}{360}=2023\ \mathrm{mm},\qquad
+x_o-x_m=\pi\times8\times\frac{240}{360}=16.8\ \mathrm{mm}
+\]</span></p>
+<p>متر نواری باید <strong>۲۰۲۳ میلی‌متر</strong> نشان دهد. اگر ابراهیم ۲۰۰۶ را به کار ببرد، سوراخ <span class="math inline">\(16.8/483=0.035\)</span> رادیان، یعنی ۲ درجه، پیش از جای درست خود بریده می‌شود. عدد ۴۸۳ شعاع بیرونی بدنه است. رواداری زاویه <span class="math inline">\(0.5\)</span> درجه است و خطا چهار برابر آن است.</p>
+<p>طول‌های آماده برای همه نازل‌ها در <a href="#tbl-app-d-marks" class="quarto-xref">جدول&nbsp;<span>D.4</span></a> است. خود روش یک وارسی ساده هم دارد: متر نواری، دور کامل بدنه را باید نزدیک <span class="math inline">\(\pi\times966=3035\)</span> میلی‌متر نشان دهد.</p>
+</section>
+<section id="sec-app-d-notes" class="level2" data-number="D.2">
+<h2 data-number="D.2" class="anchored" data-anchor-id="sec-app-d-notes"><span class="header-section-number">D.2</span> فهرست برگه‌ها و قراردادها</h2>
+<div id="tbl-app-d-register" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-register-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.2: فهرست مدارک مجموعه <span class="ltr" dir="ltr">CH-950</span>، بازنگری <span class="ltr" dir="ltr">B</span>، ۲۵ دسامبر ۲۰۲۶. وضعیت همه برگه‌ها: مثال آموزشی؛ برای ساخت منتشر نشده
+</figcaption>
+<div aria-describedby="tbl-app-d-register-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">شماره</th>
+<th style="text-align: left;">عنوان</th>
+<th style="text-align: left;">برگه‌هایی که با تغییر این برگه باید وارسی شوند</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-01</span></td>
+<td style="text-align: left;">چیدمان کلی</td>
+<td style="text-align: left;">همه</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-02</span></td>
+<td style="text-align: left;">نقشه گسترده بدنه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 05-1, 06, 07, 08</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-03</span></td>
+<td style="text-align: left;">حلقه انتهایی</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 04-1, 04-2, 07, 08</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-04-1</span></td>
+<td style="text-align: left;">در و حلقه راهنما</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 03, 04-2, 07, 08</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-04-2</span></td>
+<td style="text-align: left;">زبانه، لایی و واشر</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 03, 04-1, 08</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-05-1</span></td>
+<td style="text-align: left;">جهت نازل‌ها و درزها</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 02, 05-2, 06, 08</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-05-2</span></td>
+<td style="text-align: left;">دو نیمه ژاکت بخار</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 05-1, 06, 07, 08</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-06</span></td>
+<td style="text-align: left;">جزئیات نازل‌ها</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 02, 05-1, 05-2, 07, 08</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-07</span></td>
+<td style="text-align: left;">جزئیات جوش</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 02, 03, 04-1, 05-2, 06, 08</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">CH-950-08</span></td>
+<td style="text-align: left;">فهرست قطعات، مونتاژ، بازرسی؛ در این پیوست به شکل جدول</td>
+<td style="text-align: left;">همه</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>کادر عنوان</strong> (<span class="ltr" dir="ltr">title block</span>) بخش پایین هر برگه است. شماره، عنوان، امضاها و فهرست برگه‌های وابسته در آن می‌آید و گاهی مقیاس هم هست <span class="citation" data-cites="doe1016v1">(<a href="#ref-doe1016v1" role="doc-biblioref">U.S. Department of Energy 1993</a>)</span>. ما بازنگری، جرم و یکا را هم افزوده‌ایم. در این مجموعه جای تأیید عمداً «امضا نشده» است. <strong>نوار وضعیت</strong>، نوار سرخ بالای کادر، می‌گوید برگه برای چه کاری منتشر شده است. راهنمای نقشه‌کشی ناسا هم برای نقشه پیشنهادی، عبارتی می‌خواهد که ساخت از روی آن را منع کند <span class="citation" data-cites="ksc_gp435">(<a href="#ref-ksc_gp435" role="doc-biblioref">NASA Kennedy Space Center 2020</a>)</span>.</p>
+<p>کتاب ممکن است با اندازه دیگری چاپ یا روی صفحه دیده شود. در این حالت <strong>مقیاس</strong> نوشته‌شده درست نیست، ولی <strong>نوار مقیاس</strong> (<span class="ltr" dir="ltr">scale bar</span>) همراه شکل کوچک و بزرگ می‌شود. در برگه‌ای با چند مقیاس، بالای نوار نوشته شده است که برای کدام شکل است. نوار فقط برای برآورد با چشم است. اندازه را همیشه از عدد نقشه بخوانید.</p>
+<section id="یادداشتهای-عمومی" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="یادداشتهای-عمومی">یادداشت‌های عمومی</h5>
+<p>این یادداشت‌ها برای همه برگه‌ها هستند. شماره یادداشت حذف‌شده دوباره به کار نمی‌رود <span class="citation" data-cites="ksc_gp435">(<a href="#ref-ksc_gp435" role="doc-biblioref">NASA Kennedy Space Center 2020</a>)</span>. دلیل ما این است: ممکن است برگه‌ای هنوز به آن شماره ارجاع دهد.</p>
+<ol type="1">
+<li>مجموعه مثال آموزشی است و برای ساخت منتشر نشده است.</li>
+<li>یکای طول میلی‌متر و یکای زاویه درجه است. اندازه‌ها برای دمای ۲۰ درجه سلسیوس‌اند (فرض).</li>
+<li>سطح <span class="ltr" dir="ltr">A</span> روی حلقه انتهایی سمت استریل، مبنای طول است. محور محفظه، <span class="ltr" dir="ltr">B</span>، مبنای شعاع است. زاویه از بالا و در جهت عقربه‌های ساعت، با دید از سمت بارگذاری، شمرده می‌شود.</li>
+<li>رواداری اندازه‌ای که رواداری جداگانه ندارد: <span class="math inline">\(\pm0.5\)</span> برای سطح تراشیده و <span class="math inline">\(\pm2\)</span> برای لبه بریده یا جوش‌خورده. این دو عدد انتخاب این پیوست‌اند، نه نقل از استاندارد.</li>
+<li>فشار طراحی <span class="math inline">\(0.30\ \mathrm{MPa}\)</span> نسبی، دمای طراحی ۱۵۰ درجه سلسیوس و خلأ کامل در محفظه. فشار آزمون با آب <span class="math inline">\(0.39\ \mathrm{MPa}\)</span> نسبی.</li>
+<li>همه قطعه‌های فلزی مرز فشار از <span class="ltr" dir="ltr">316L</span> هستند و گواهی ماده دارند. شماره گواهی روی قطعه می‌ماند.</li>
+<li>هیچ جوشی پیش از دستورالعمل صلاحیت‌یافته و جوشکار صلاحیت‌دار اجرا نمی‌شود (<a href="E-weld-documents.html" class="quarto-xref"><span>پیوست E</span></a>).</li>
+<li>در برگه‌های <span class="ltr" dir="ltr">03</span> و <span class="ltr" dir="ltr">04-1</span>، سطح‌هایی که با خط سرخ پیوسته آمده‌اند، پس از پایان جوش‌های همان قطعه تراشیده می‌شوند.</li>
+<li>روش جا زدن ژاکت بخار از روی گلوهای برگه <span class="ltr" dir="ltr">06</span> هنوز معلوم نیست. تا پاسخ پرسش ۱ در <a href="#tbl-app-d-open" class="quarto-xref">جدول&nbsp;<span>D.12</span></a>، گلوها، سوراخ‌های بدنه و سوراخ‌های ژاکت بریده نمی‌شوند. نشانه‌گذاری جای آن‌ها مجاز است.</li>
+<li>نشانه‌گذاری روی قطعه نوردشده با <a href="#tbl-app-d-marks" class="quarto-xref">جدول&nbsp;<span>D.4</span></a> انجام می‌شود.</li>
+<li>با هر تغییر، برگه‌های ستون آخر <a href="#tbl-app-d-register" class="quarto-xref">جدول&nbsp;<span>D.2</span></a> وارسی می‌شوند. همه برگه‌هایی که عددشان عوض می‌شود، با هم بازنگری تازه می‌گیرند.</li>
+</ol>
+</section>
+<section id="تغییرهای-بازنگری-b" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="تغییرهای-بازنگری-b">تغییرهای بازنگری <span class="ltr" dir="ltr">B</span></h5>
+<p>مجموعه <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> بازنگری <span class="ltr" dir="ltr">A</span> بود. دو مورد نخست جدول زیر تصحیح شکل‌اند. مورد سوم یک حد تازه است. اندازه نهایی هیچ قطعه دیگری عوض نشده است.</p>
+<div id="tbl-app-d-revision" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-revision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.3: تغییرهای بازنگری <span class="ltr" dir="ltr">B</span> نسبت به بازنگری <span class="ltr" dir="ltr">A</span>
+</figcaption>
+<div aria-describedby="tbl-app-d-revision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 72%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">برگه</th>
+<th style="text-align: left;">تغییر</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: left;">جای محرک زبانه‌ها از شعاع ۱۵۰ به کمتر از ۱۲۵ رسید</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">06</span></td>
+<td style="text-align: left;">گلوی نازل‌های <span class="ltr" dir="ltr">DN25</span> با قطر بیرونی ۴۰٫۶ کشیده شد؛ شکل پیشین حدود ۳۴ بود</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span> و <span class="ltr" dir="ltr">08</span></td>
+<td style="text-align: left;">کمترین ضخامت بدنه پس از پرداخت <span class="math inline">\(7.4\)</span> است. محاسبه نخست، که فقط کمانش کشسان را می‌دید، <span class="math inline">\(7.3\)</span> می‌داد؛ با تسلیم فولاد <span class="math inline">\(7.38\)</span> لازم است</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">04</span> و <span class="ltr" dir="ltr">05</span></td>
+<td style="text-align: left;">هر کدام به دو برگه تقسیم شد</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span> و <span class="ltr" dir="ltr">05-2</span></td>
+<td style="text-align: left;">جدول نشانه‌گذاری با متر نواری افزوده شد</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+<td style="text-align: left;">لایی تنظیم کشیده شد؛ سطح پنجره در <span class="math inline">\(61.0+t_s\)</span> است</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">05-2</span></td>
+<td style="text-align: left;">نقشه گسترده دو نیمه ژاکت افزوده شد</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">06</span></td>
+<td style="text-align: left;">اندازه گلوی <span class="ltr" dir="ltr">N7</span> تا <span class="ltr" dir="ltr">N10</span> تعیین شد</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">07</span></td>
+<td style="text-align: left;">شماره جوش هر نازل جداگانه تعیین شد</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">همه</td>
+<td style="text-align: left;">کادر عنوان، یادداشت‌های عمومی و نوار وضعیت افزوده شد</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-app-d-sheets" class="level2" data-number="D.3">
+<h2 data-number="D.3" class="anchored" data-anchor-id="sec-app-d-sheets"><span class="header-section-number">D.3</span> برگه‌ها</h2>
+<p>روی هر برگه، عدد درون دایره شماره قطعه در <a href="#tbl-app-d-bom" class="quarto-xref">جدول&nbsp;<span>D.6</span></a> است. حرف درون چهارگوش نام مبناست. پیش از خواندن شکل، یادداشت‌های عمومی را بخوانید. نخست کار هر برگه را می‌گوییم؛ خود برگه‌ها پس از جدول‌ها می‌آیند.</p>
+<p>نام چند قطعه در همه برگه‌ها تکرار می‌شود (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>). <strong>حلقه انتهایی</strong> حلقه ضخیمی است که به هر سر بدنه جوش می‌خورد و سطح آب‌بندی روی آن است. <strong>پنجره</strong> سوراخی در لبه بیرون‌زده این حلقه است. <strong>زبانه</strong> تسمه‌ای است که در راستای شعاع به درون پنجره می‌رود و در را بسته نگه می‌دارد. <strong>گلو</strong> در این پیوست همیشه گلوی نازل است: لوله کوتاهی که به دیواره جوش می‌خورد.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">01</span>، چیدمان کلی</strong> (<a href="#fig-app-d-01" class="quarto-xref">شکل&nbsp;<span>D.2</span></a>). این برگه مرزها را تعیین می‌کند: طول کلی، جای پایه‌ها و جای نازل‌هایی که در این برش دیده می‌شوند. فاصله و زاویه <span class="ltr" dir="ltr">N7</span>، <span class="ltr" dir="ltr">N9</span> و <span class="ltr" dir="ltr">N10</span> در <a href="#tbl-app-d-nozzles" class="quarto-xref">جدول&nbsp;<span>D.5</span></a> است.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">02</span>، نقشه گسترده بدنه</strong> (<a href="#fig-app-d-02" class="quarto-xref">شکل&nbsp;<span>D.3</span></a>). طول‌ها برای ورق تخت‌اند. ورق پس از نورد نشانه‌گذاری و سوراخ می‌شود، پس طول کارگاهی از <a href="#tbl-app-d-marks" class="quarto-xref">جدول&nbsp;<span>D.4</span></a> می‌آید. فاصله محوری از لبه سمت بارگذاری اندازه گرفته می‌شود و مقدار اسمی آن <span class="math inline">\(1275-z\)</span> است. <span class="math inline">\(z\)</span> فاصله از سطح <span class="ltr" dir="ltr">A</span> است. لبه بدنه در سمت استریل ۷۵ میلی‌متر با این سطح فاصله دارد و بدنه ۱۲۰۰ میلی‌متر طول دارد: <span class="math inline">\(75+1200=1275\)</span>. برای نمونه، نازل <span class="ltr" dir="ltr">N6</span> در <span class="math inline">\(z=675\)</span> است، پس روی برگه <span class="ltr" dir="ltr">02</span> در <span class="math inline">\(1275-675=600\)</span> دیده می‌شود.</p>
+<p>هنگام نشانه‌گذاری، سطح <span class="ltr" dir="ltr">A</span> هنوز تراشیده نشده است. جای آن به مقدار جمع‌شدگی جوش‌ها بستگی دارد و چند میلی‌متر جابه‌جا می‌شود. برای همین، پس از گام ۳ جای آینده آن را روی هر دو حلقه خط می‌کشند و <span class="math inline">\(z\)</span> را از همان خط اندازه می‌گیرند.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">03</span>، حلقه انتهایی</strong> (<a href="#fig-app-d-03" class="quarto-xref">شکل&nbsp;<span>D.4</span></a>). مهم‌ترین عدد برگه، فاصله <span class="math inline">\(L_1=61.0\pm0.1\)</span> میان سطح آب‌بندی و جای تکیه زبانه است. زبانه روی لایی تنظیم تکیه می‌کند. پس سطح پنجره به اندازه ضخامت لایی، <span class="math inline">\(t_s\)</span>، دورتر تراشیده می‌شود: در <span class="math inline">\(61.0+t_s\)</span>. فاصله <span class="math inline">\(L_1\)</span> منهای ضخامت ورق در و زبانه، شکاف واشر است، یعنی فاصله حلقه انتهایی تا ورق در (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>).</p>
+<p><strong>برگه <span class="ltr" dir="ltr">04-1</span>، ورق در و حلقه راهنما</strong> (<a href="#fig-app-d-041" class="quarto-xref">شکل&nbsp;<span>D.5</span></a>). حلقه راهنما دو کار دارد: زبانه‌ها را هدایت می‌کند و ورق در را سخت‌تر می‌سازد. از میان هر شیار آن یک زبانه می‌گذرد. جای یکی از دو جوش آن، <span class="ltr" dir="ltr">W25</span>، هنوز باز است.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">04-2</span>، زبانه، لایی و واشر</strong> (<a href="#fig-app-d-042" class="quarto-xref">شکل&nbsp;<span>D.6</span></a>). لایی تنظیم میان زبانه و سطح پنجره است. ضخامت لایی هر پنجره جداگانه انتخاب می‌شود تا جای تماس هر ۱۲ زبانه یکسان شود. بخار یا هوای فشرده پشت واشر، آن را تا ۳ میلی‌متر به سوی در می‌راند.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">05-1</span>، جهت نازل‌ها و درزها</strong> (<a href="#fig-app-d-051" class="quarto-xref">شکل&nbsp;<span>D.7</span></a>). درزهای طولی محفظه و ژاکت زیر هم نیستند. پایه‌ها هم میان دو درز ژاکت می‌نشینند.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">05-2</span>، دو نیمه ژاکت بخار</strong> (<a href="#fig-app-d-052" class="quarto-xref">شکل&nbsp;<span>D.8</span></a>). عدد کنار هر نازل، فاصله آن از لبه سمت بارگذاری است. طول‌های پایین هر ورق برای ورق تخت‌اند.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">06</span>، جزئیات نازل‌ها</strong> (<a href="#fig-app-d-06" class="quarto-xref">شکل&nbsp;<span>D.9</span></a>). دیواره گلو در نازل‌های محفظه کلفت است، چون فلز بریده‌شده از بدنه را جبران می‌کند (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>). ژاکت ضخامت آزاد بیشتری دارد و گلوهای خودش نازک می‌مانند.</p>
+<p><strong>برگه <span class="ltr" dir="ltr">07</span>، جزئیات جوش</strong> (<a href="#fig-app-d-07" class="quarto-xref">شکل&nbsp;<span>D.10</span></a>). شماره کنار هر نماد، شماره جوش در <a href="#tbl-app-d-welds" class="quarto-xref">جدول&nbsp;<span>D.7</span></a> است. پرونده هر جوش با همین شماره در <a href="E-weld-documents.html" class="quarto-xref"><span>پیوست E</span></a> می‌آید.</p>
+<section id="جدولهای-نشانهگذاری-و-نازلها" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="جدولهای-نشانهگذاری-و-نازلها">جدول‌های نشانه‌گذاری و نازل‌ها</h5>
+<p>دو جدول زیر همراه برگه‌های <span class="ltr" dir="ltr">02</span>، <span class="ltr" dir="ltr">05-2</span> و <span class="ltr" dir="ltr">06</span> به کار می‌روند.</p>
+<div id="tbl-app-d-marks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-marks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.4: جدول نشانه‌گذاری: طول کمان از درز تا محور نازل، در جهت عقربه‌های ساعت، از <a href="#eq-app-d-flat" class="quarto-xref">معادله&nbsp;<span>D.1</span></a> و <a href="#eq-app-d-tape" class="quarto-xref">معادله&nbsp;<span>D.2</span></a> (میلی‌متر)
+</figcaption>
+<div aria-describedby="tbl-app-d-marks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 21%">
+<col style="width: 16%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">نازل</th>
+<th style="text-align: left;">قطعه</th>
+<th style="text-align: left;">از درز</th>
+<th style="text-align: right;">روی ورق تخت</th>
+<th style="text-align: right;">با متر نواری، روی سطح بیرونی</th>
+<th style="text-align: right;">از لبه سمت بارگذاری</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N1</span></td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: right;">۲۰۰۶</td>
+<td style="text-align: right;">۲۰۲۳</td>
+<td style="text-align: right;">۸۰۰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N2</span></td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: right;">۵۰۲</td>
+<td style="text-align: right;">۵۰۶</td>
+<td style="text-align: right;">۱۶۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N3</span></td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: right;">۲۰۰۶</td>
+<td style="text-align: right;">۲۰۲۳</td>
+<td style="text-align: right;">۴۰۰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N4</span></td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: right;">۲۰۰۶</td>
+<td style="text-align: right;">۲۰۲۳</td>
+<td style="text-align: right;">۲۰۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N5</span></td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: right;">۲۰۰۶</td>
+<td style="text-align: right;">۲۰۲۳</td>
+<td style="text-align: right;">۱۰۰۰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N6</span></td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: right;">۱۲۵۴</td>
+<td style="text-align: right;">۱۲۶۵</td>
+<td style="text-align: right;">۶۰۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N1</span>، <span class="ltr" dir="ltr">N3</span>، <span class="ltr" dir="ltr">N4</span>، <span class="ltr" dir="ltr">N5</span></td>
+<td style="text-align: left;">نیمه بالای ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W5</span></td>
+<td style="text-align: right;">۱۱۰۰</td>
+<td style="text-align: right;">۱۱۰۴</td>
+<td style="text-align: right;">مانند بدنه</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N6</span></td>
+<td style="text-align: left;">نیمه بالای ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W5</span></td>
+<td style="text-align: right;">۲۷۵</td>
+<td style="text-align: right;">۲۷۶</td>
+<td style="text-align: right;">۶۰۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N7</span></td>
+<td style="text-align: left;">نیمه بالای ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W5</span></td>
+<td style="text-align: right;">۵۵۰</td>
+<td style="text-align: right;">۵۵۲</td>
+<td style="text-align: right;">۱۰۰۰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N9</span></td>
+<td style="text-align: left;">نیمه بالای ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W5</span></td>
+<td style="text-align: right;">۱۳۷۴</td>
+<td style="text-align: right;">۱۳۸۰</td>
+<td style="text-align: right;">۲۰۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N10</span></td>
+<td style="text-align: left;">نیمه بالای ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W5</span></td>
+<td style="text-align: right;">۸۲۵</td>
+<td style="text-align: right;">۸۲۸</td>
+<td style="text-align: right;">۶۰۰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N2</span></td>
+<td style="text-align: left;">نیمه پایین ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W4</span></td>
+<td style="text-align: right;">۱۱۰۰</td>
+<td style="text-align: right;">۱۱۰۴</td>
+<td style="text-align: right;">۱۶۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N8</span></td>
+<td style="text-align: left;">نیمه پایین ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">W4</span></td>
+<td style="text-align: right;">۱۱۰۰</td>
+<td style="text-align: right;">۱۱۰۴</td>
+<td style="text-align: right;">۴۰</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>عددهای ستون «متر نواری» برای ضخامت و قطر اسمی‌اند. پیش از بریدن، محیط واقعی را اندازه بگیرید و کسر <span class="math inline">\(\Delta\theta/360\)</span> آن را به کار ببرید. به این ترتیب انحراف قطر هم در نظر گرفته می‌شود.</p>
+<div id="tbl-app-d-nozzles" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-nozzles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.5: جدول کامل نازل‌ها. <span class="math inline">\(z\)</span> از سطح <span class="ltr" dir="ltr">A</span> است. اندازه‌ها به میلی‌متر و زاویه‌ها به درجه‌اند
+</figcaption>
+<div aria-describedby="tbl-app-d-nozzles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 28%">
+<col style="width: 8%">
+<col style="width: 6%">
+<col style="width: 8%">
+<col style="width: 14%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">نازل</th>
+<th style="text-align: left;">کار</th>
+<th style="text-align: left;">اندازه</th>
+<th style="text-align: center;">زاویه</th>
+<th style="text-align: center;"><span class="math inline">\(z\)</span></th>
+<th style="text-align: center;">گلو: بیرونی × دیواره</th>
+<th style="text-align: center;">جوش به محفظه</th>
+<th style="text-align: center;">جوش به ژاکت</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N1</span></td>
+<td style="text-align: left;">بخار به محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN25</span></td>
+<td style="text-align: center;">۰</td>
+<td style="text-align: center;">۴۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(40.6\times7\)</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W8</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W14</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N2</span></td>
+<td style="text-align: left;">تخلیه و خلأ</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN50</span></td>
+<td style="text-align: center;">۱۸۰</td>
+<td style="text-align: center;">۱۱۱۵</td>
+<td style="text-align: center;"><span class="math inline">\(80\times13\)</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W9</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W15</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N3</span></td>
+<td style="text-align: left;">هوای استریل</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN25</span></td>
+<td style="text-align: center;">۰</td>
+<td style="text-align: center;">۸۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(40.6\times7\)</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W10</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W16</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N4</span></td>
+<td style="text-align: left;">شیر اطمینان محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN25</span></td>
+<td style="text-align: center;">۰</td>
+<td style="text-align: center;">۱۰۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(40.6\times7\)</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W11</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W17</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N5</span></td>
+<td style="text-align: left;">اندازه‌گیری فشار محفظه</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN25</span></td>
+<td style="text-align: center;">۰</td>
+<td style="text-align: center;">۲۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(40.6\times7\)</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W12</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W18</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N6</span></td>
+<td style="text-align: left;">حسگر دما و اتصال آزمون</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN25</span></td>
+<td style="text-align: center;">۲۷۰</td>
+<td style="text-align: center;">۶۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(40.6\times7\)</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W13</span></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W19</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N7</span></td>
+<td style="text-align: left;">بخار به ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN20</span></td>
+<td style="text-align: center;">۳۰۰</td>
+<td style="text-align: center;">۲۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(26.9\times3.2\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W20</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N8</span></td>
+<td style="text-align: left;">آب چگالیده ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN20</span></td>
+<td style="text-align: center;">۱۸۰</td>
+<td style="text-align: center;">۱۲۳۵</td>
+<td style="text-align: center;"><span class="math inline">\(26.9\times3.2\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W21</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N9</span></td>
+<td style="text-align: left;">شیر اطمینان ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN20</span></td>
+<td style="text-align: center;">۳۰</td>
+<td style="text-align: center;">۱۰۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(26.9\times3.2\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W22</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N10</span></td>
+<td style="text-align: left;">اندازه‌گیری فشار ژاکت</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">DN15</span></td>
+<td style="text-align: center;">۳۳۰</td>
+<td style="text-align: center;">۶۷۵</td>
+<td style="text-align: center;"><span class="math inline">\(21.3\times3.2\)</span></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><span class="ltr" dir="ltr">W23</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>نازل شیرهای اطمینان.</strong> اگر شیر کاهنده بخار باز بماند، ۲۷۰ کیلوگرم بخار در ساعت از آن می‌گذرد (<a href="../chapters/25-steam-distribution.html" class="quarto-xref"><span>فصل 25</span></a>). دهانه‌ای که شیر اطمینان برای این جریان می‌خواهد حدود ۱۹۰ میلی‌متر مربع برآورد شده است. سطح مسیر <span class="ltr" dir="ltr">N9</span> برابر <span class="math inline">\(\pi\times20.5^2/4=330\)</span> و سطح مسیر <span class="ltr" dir="ltr">N4</span> برابر <span class="math inline">\(\pi\times26.6^2/4=556\)</span> میلی‌متر مربع است. پس هیچ یک از این دو نازل تنگ‌ترین جای مسیر نیست. اندازه نهایی شیر و نازل را شخص صاحب صلاحیت تعیین می‌کند.</p>
+<div id="fig-app-d-01" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-01.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.2: برگه <span class="ltr" dir="ltr">01</span>. فاصله نازل‌ها از یک مبنا، سطح <span class="ltr" dir="ltr">A</span>، داده می‌شود تا رواداری‌ها روی هم جمع نشوند.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-02" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-02.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.3: برگه <span class="ltr" dir="ltr">02</span>. هیچ سوراخی روی درز طولی <span class="ltr" dir="ltr">W1</span> یا نزدیک آن نیست.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-03" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-03.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.4: برگه <span class="ltr" dir="ltr">03</span>. سطح آب‌بندی و سطح پنجره‌ها (خط سرخ) در یک بار بستن قطعه روی ماشین تراش تراشیده می‌شوند، چون فاصله میان آن‌ها شکاف واشر را تعیین می‌کند.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-041" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-041-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-04-1.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-041-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.5: برگه <span class="ltr" dir="ltr">04-1</span>. زبانه‌ها در حالت بسته‌اند. دایره میانی بزرگ‌ترین جای ممکن برای محرک زبانه‌ها است.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-042" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-042-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-04-2.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-042-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.6: برگه <span class="ltr" dir="ltr">04-2</span>. کورس طراحی زبانه ۳۳ میلی‌متر است. ورق در با ۲۸ میلی‌متر آزاد می‌شود و ۵ میلی‌متر لقی است.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-051" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-051-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-05-1.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-051-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.7: برگه <span class="ltr" dir="ltr">05-1</span>. هیچ نازل یا پایه‌ای در زاویه یک درز طولی نیست و درزهای محفظه و ژاکت هم هم‌زاویه نیستند.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-052" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-052-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-05-2.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-052-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.8: برگه <span class="ltr" dir="ltr">05-2</span>. محور سوراخ‌ها معلوم است، ولی شکل سوراخ به روش جا زدن ژاکت بستگی دارد.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-06" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-06-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-06.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-06-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.9: برگه <span class="ltr" dir="ltr">06</span>. نازل‌های محفظه از فضای ژاکت می‌گذرند و به هر دو دیواره جوش می‌خورند؛ <span class="ltr" dir="ltr">N7</span> تا <span class="ltr" dir="ltr">N10</span> فقط به ژاکت.
+</figcaption>
+</figure>
+</div>
+<div id="fig-app-d-07" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-07-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-07.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-07-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.10: برگه <span class="ltr" dir="ltr">07</span>. هر نماد نوع جوش را می‌گوید، ولی روش اجرا را دستورالعمل جوشکاری تعیین می‌کند.
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-app-d-tables" class="level2" data-number="D.4">
+<h2 data-number="D.4" class="anchored" data-anchor-id="sec-app-d-tables"><span class="header-section-number">D.4</span> برگه <span class="ltr" dir="ltr">08</span>: قطعه‌ها، جوش‌ها، مونتاژ و بازرسی</h2>
+<p><strong><span class="ltr" dir="ltr">CH-950-08</span>، بازنگری <span class="ltr" dir="ltr">B</span>. مثال آموزشی؛ برای ساخت منتشر نشده است.</strong> وارسی و تأیید: امضا نشده.</p>
+<div id="tbl-app-d-bom" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-bom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.6: فهرست قطعات و مواد. قطعه ۱۰ در این بازنگری افزوده شده است
+</figcaption>
+<div aria-describedby="tbl-app-d-bom-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 23%">
+<col style="width: 6%">
+<col style="width: 32%">
+<col style="width: 14%">
+<col style="width: 8%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">قطعه</th>
+<th style="text-align: left;">نام</th>
+<th style="text-align: center;">تعداد</th>
+<th style="text-align: left;">ماده خام</th>
+<th style="text-align: left;">برگه</th>
+<th style="text-align: right;">جرم هر کدام (<span class="math inline">\(\mathrm{kg}\)</span>)</th>
+<th style="text-align: right;">مجموع (<span class="math inline">\(\mathrm{kg}\)</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">۱</td>
+<td style="text-align: left;">بدنه محفظه</td>
+<td style="text-align: center;">۱</td>
+<td style="text-align: left;">ورق ۸، <span class="math inline">\(3010\times1200\)</span></td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span></td>
+<td style="text-align: right;">۲۳۰٫۶</td>
+<td style="text-align: right;">۲۳۰٫۶</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">حلقه انتهایی</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">آهنگری‌شده، ۴۰۴ کیلوگرم</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+<td style="text-align: right;">۲۰۱٫۶</td>
+<td style="text-align: right;">۴۰۳٫۲</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۳</td>
+<td style="text-align: left;">نیمه ژاکت بخار</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">ورق ۴، <span class="math inline">\(1649\times1200\)</span></td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">05-2</span></td>
+<td style="text-align: right;">۶۳٫۲</td>
+<td style="text-align: right;">۱۲۶٫۴</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۴</td>
+<td style="text-align: left;">ورق در</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">ورق ۳۵، قطر ۱۰۶۰</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: right;">۲۰۷٫۳</td>
+<td style="text-align: right;">۴۱۴٫۶</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۵</td>
+<td style="text-align: left;">حلقه راهنما</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">ورق ۵۰ یا آهنگری‌شده</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: right;">۶۷٫۲</td>
+<td style="text-align: right;">۱۳۴٫۳</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۶</td>
+<td style="text-align: left;">زبانه قفل</td>
+<td style="text-align: center;">۲۴</td>
+<td style="text-align: left;">تسمه <span class="math inline">\(40\times30\times400\)</span></td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-2</span></td>
+<td style="text-align: right;">۳٫۸</td>
+<td style="text-align: right;">۹۱٫۹</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۷</td>
+<td style="text-align: left;">پایه، ورق واسط و پیچ</td>
+<td style="text-align: center;">۱ دست</td>
+<td style="text-align: left;">فولاد زنگ‌نزن</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">05-1</span></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">حساب نشده</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۸</td>
+<td style="text-align: left;">واشر در</td>
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">لاستیک سیلیکونی</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-2</span></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">حساب نشده</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۹</td>
+<td style="text-align: left;">لایی تنظیم زبانه</td>
+<td style="text-align: center;">۲۴ و یدک</td>
+<td style="text-align: left;">تسمه نازک؛ باز</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-2</span></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">حساب نشده</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۱۰</td>
+<td style="text-align: left;">گلوی نازل</td>
+<td style="text-align: center;">۱۰</td>
+<td style="text-align: left;">میله یا لوله ضخیم</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">06</span></td>
+<td style="text-align: right;">۰٫۲ تا ۳٫۶</td>
+<td style="text-align: right;">۹٫۳</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"></td>
+<td style="text-align: left;">مجموع سطرهای حساب‌شده</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">۱۴۱۰</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>جرم ۱۴۱۰ کیلوگرم، جرم دستگاه آماده نصب نیست. پایه، لولا، محرک، قاب، عایق و لوله‌ها در آن نیستند. آب آزمون هم ۹۵۷ کیلوگرم می‌افزاید (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>).</p>
+<div id="tbl-app-d-welds" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-welds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.7: نقشه شماره جوش‌ها. شماره جوش هر نازل در <a href="#tbl-app-d-nozzles" class="quarto-xref">جدول&nbsp;<span>D.5</span></a> است
+</figcaption>
+<div aria-describedby="tbl-app-d-welds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 27%">
+<col style="width: 25%">
+<col style="width: 16%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">شماره</th>
+<th style="text-align: left;">درز</th>
+<th style="text-align: left;">نوع</th>
+<th style="text-align: center;">طول هر درز (<span class="math inline">\(\mathrm{mm}\)</span>)</th>
+<th style="text-align: center;">گام مونتاژ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: left;">طولی محفظه</td>
+<td style="text-align: left;">لب‌به‌لب، دو طرف</td>
+<td style="text-align: center;">۱۲۰۰</td>
+<td style="text-align: center;">۱</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W2</span>، <span class="ltr" dir="ltr">W3</span></td>
+<td style="text-align: left;">محفظه به حلقه انتهایی</td>
+<td style="text-align: left;">لب‌به‌لب، دو طرف</td>
+<td style="text-align: center;">۳۰۱۰</td>
+<td style="text-align: center;">۳</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W4</span>، <span class="ltr" dir="ltr">W5</span></td>
+<td style="text-align: left;">طولی ژاکت</td>
+<td style="text-align: left;">لب‌به‌لب، تسمه پشت درز</td>
+<td style="text-align: center;">۱۲۰۰</td>
+<td style="text-align: center;">۶</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W6</span>، <span class="ltr" dir="ltr">W7</span></td>
+<td style="text-align: left;">ژاکت به حلقه انتهایی</td>
+<td style="text-align: left;">لب‌به‌لب، تسمه پشت درز</td>
+<td style="text-align: center;">۳۲۹۹</td>
+<td style="text-align: center;">۶</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W8</span> تا <span class="ltr" dir="ltr">W13</span></td>
+<td style="text-align: left;">نازل به محفظه</td>
+<td style="text-align: left;">نفوذ کامل و گوشه ۵</td>
+<td style="text-align: center;">محیط گلو</td>
+<td style="text-align: center;">۴</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W14</span> تا <span class="ltr" dir="ltr">W23</span></td>
+<td style="text-align: left;">نازل به ژاکت</td>
+<td style="text-align: left;">گوشه؛ اندازه باز</td>
+<td style="text-align: center;">محیط گلو</td>
+<td style="text-align: center;">۶</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W24</span>، <span class="ltr" dir="ltr">W25</span></td>
+<td style="text-align: left;">حلقه راهنما به ورق در</td>
+<td style="text-align: left;">گوشه ۵؛ جای <span class="ltr" dir="ltr">W25</span> باز</td>
+<td style="text-align: center;">۲۴۳۰ و ۲۸۰۷، هر کدام در ۱۲ تکه</td>
+<td style="text-align: center;">جداگانه</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">W26</span>، <span class="ltr" dir="ltr">W27</span></td>
+<td style="text-align: left;">ورق واسط پایه به ژاکت</td>
+<td style="text-align: left;">گوشه؛ اندازه باز</td>
+<td style="text-align: center;">محیط ورق</td>
+<td style="text-align: center;">۶</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>جوش‌های حلقه راهنما دور کامل نیستند. ۱۲ شیار ۴۱ میلی‌متری روی ورق در باز می‌شوند و جوش از میان شیار نمی‌گذرد. پس از محیط هر دایره <span class="math inline">\(12\times41=492\)</span> میلی‌متر کم می‌شود: <span class="math inline">\(2\pi\times465-492=2430\)</span> و <span class="math inline">\(2\pi\times525-492=2807\)</span>. هر حلقه ۲۴ سر جوش در هر دایره دارد.</p>
+<div id="tbl-app-d-order" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-order-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.8: ترتیب مونتاژ. دلیل این ترتیب در <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> است
+</figcaption>
+<div aria-describedby="tbl-app-d-order-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 53%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">گام</th>
+<th style="text-align: left;">کار</th>
+<th style="text-align: left;">شرط یا نقطه توقف</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">۱</td>
+<td style="text-align: left;">نورد بدنه و جوش <span class="ltr" dir="ltr">W1</span></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">پرتونگاری <span class="ltr" dir="ltr">W1</span>، ناگردی، ضخامت</td>
+<td style="text-align: left;">نقطه توقف پس از این گام</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۳</td>
+<td style="text-align: left;">جوش <span class="ltr" dir="ltr">W2</span> و <span class="ltr" dir="ltr">W3</span>؛ سپس نشانه‌گذاری جای آینده سطح <span class="ltr" dir="ltr">A</span> و محور نازل‌ها</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۴</td>
+<td style="text-align: left;">بریدن سوراخ‌ها و گلوها، جوش <span class="ltr" dir="ltr">W8</span> تا <span class="ltr" dir="ltr">W13</span></td>
+<td style="text-align: left;">شرط شروع: پاسخ پرسش ۱ در <a href="#tbl-app-d-open" class="quarto-xref">جدول&nbsp;<span>D.12</span></a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۵</td>
+<td style="text-align: left;">آزمون جوش‌ها؛ آزمون فشار محفظه با آب، با درپوش موقت، <span class="math inline">\(0.39\ \mathrm{MPa}\)</span> نسبی</td>
+<td style="text-align: left;">نقطه توقف پس از این گام</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۶</td>
+<td style="text-align: left;">ژاکت: <span class="ltr" dir="ltr">W4</span> تا <span class="ltr" dir="ltr">W7</span>، <span class="ltr" dir="ltr">W14</span> تا <span class="ltr" dir="ltr">W23</span>، <span class="ltr" dir="ltr">W26</span>، <span class="ltr" dir="ltr">W27</span></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۷ الف</td>
+<td style="text-align: left;">آزمون فشار ژاکت با آب، <span class="math inline">\(0.39\ \mathrm{MPa}\)</span> نسبی، محفظه باز به هوا</td>
+<td style="text-align: left;">نقطه توقف پس از این گام</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۷ ب</td>
+<td style="text-align: left;">همان آزمون با محفظه خالی از آب، در <span class="math inline">\(10\ \mathrm{kPa}\)</span> مطلق و با درپوش موقت</td>
+<td style="text-align: left;">شرط شروع: موافقت کتبی طراح و بازرس؛ نقطه توقف پس از این گام</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۸</td>
+<td style="text-align: left;">تراش سطح‌های سرخ برگه <span class="ltr" dir="ltr">03</span></td>
+<td style="text-align: left;">شرط شروع: پاسخ پرسش ۲، چون سطح پنجره در <span class="math inline">\(61.0+t_s\)</span> است</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۹</td>
+<td style="text-align: left;">اندازه‌گیری فاصله سطح پنجره، <span class="math inline">\(61.0+t_s\)</span>، تختی، ناگردی، طول</td>
+<td style="text-align: left;">نقطه توقف پس از این گام</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۱۰</td>
+<td style="text-align: left;">پرداخت، ضخامت نهایی، سوار کردن لایی‌ها، اندازه‌گیری <span class="math inline">\(L_1\)</span>، سوار کردن درها</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۱۱</td>
+<td style="text-align: left;">آزمون فشار با آب، با درهای اصلی، <span class="math inline">\(0.39\ \mathrm{MPa}\)</span> نسبی؛ تماس زبانه‌ها، نشتی واشر</td>
+<td style="text-align: left;">شرط شروع: پاسخ پرسش ۳ با تحلیل عددی؛ نقطه توقف پس از این گام</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>در مرحله ۷ الف، محفظه از بیرون فقط <span class="math inline">\(0.39\ \mathrm{MPa}\)</span> می‌بیند. بار طراحی، یعنی بخار در ژاکت و خلأ در محفظه، <span class="math inline">\(0.30+0.101=0.401\)</span> است. مرحله ۷ ب در هرات فشار بیرونی را به <span class="math inline">\(0.39+0.091-0.010=0.471\)</span> می‌رساند، یعنی <span class="math inline">\(1.17\)</span> برابر بار طراحی (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>). در کارخانه‌ای در سطح دریا این فشار <span class="math inline">\(0.481\)</span> یا <span class="math inline">\(1.20\)</span> برابر است. نازک‌ترین دیواره پیش از پرداخت، ۷٫۶ میلی‌متر، تا <span class="math inline">\(0.550\ \mathrm{MPa}\)</span> را می‌پذیرد. درپوش‌های گام ۵ دوباره بسته می‌شوند. این بار باید فشار از بیرون را هم تاب بیاورند و محاسبه جداگانه می‌خواهند. هنگام این مرحله کسی نزدیک دستگاه نمی‌ماند.</p>
+<p>درها جداگانه آماده می‌شوند. نخست <span class="ltr" dir="ltr">W24</span> و <span class="ltr" dir="ltr">W25</span> جوش می‌خورند، سپس سطح آب‌بندی در تراشیده می‌شود.</p>
+<div id="tbl-app-d-inspection" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-inspection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.9: حدهای بازرسی ابعادی (میلی‌متر)
+</figcaption>
+<div aria-describedby="tbl-app-d-inspection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 44%">
+<col style="width: 21%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">برگه</th>
+<th style="text-align: left;">ویژگی</th>
+<th style="text-align: left;">حد نقشه</th>
+<th style="text-align: left;">گام</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">01</span></td>
+<td style="text-align: left;">طول میان دو سطح آب‌بندی</td>
+<td style="text-align: left;"><span class="math inline">\(1350\pm1\)</span></td>
+<td style="text-align: left;">۹</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">01</span>، <span class="ltr" dir="ltr">05-1</span></td>
+<td style="text-align: left;">جای نازل؛ زاویه نازل</td>
+<td style="text-align: left;"><span class="math inline">\(\pm3\)</span>؛ <span class="math inline">\(\pm0.5\)</span> درجه</td>
+<td style="text-align: left;">۴</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span></td>
+<td style="text-align: left;">ضخامت بدنه پیش از پرداخت</td>
+<td style="text-align: left;"><span class="math inline">\(\ge7.6\)</span></td>
+<td style="text-align: left;">۲</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span></td>
+<td style="text-align: left;">ضخامت بدنه پس از پرداخت</td>
+<td style="text-align: left;"><span class="math inline">\(\ge7.4\)</span></td>
+<td style="text-align: left;">۱۰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span></td>
+<td style="text-align: left;">ناگردی <span class="math inline">\(w_0\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\le1.9\)</span></td>
+<td style="text-align: left;">۲ و ۹</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">02</span></td>
+<td style="text-align: left;">ناهم‌ترازی لبه‌ها</td>
+<td style="text-align: left;"><span class="math inline">\(\le1.5\)</span></td>
+<td style="text-align: left;">پیش از جوش <span class="ltr" dir="ltr">W1</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+<td style="text-align: left;">فاصله <span class="math inline">\(L_1\)</span>، تا روی لایی</td>
+<td style="text-align: left;"><span class="math inline">\(61.0\pm0.1\)</span></td>
+<td style="text-align: left;">۱۰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span>، <span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: left;">تختی هر سطح آب‌بندی</td>
+<td style="text-align: left;"><span class="math inline">\(\le0.2\)</span></td>
+<td style="text-align: left;">حلقه: ۹؛ در: پس از تراش ورق در</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span>، <span class="ltr" dir="ltr">04-2</span></td>
+<td style="text-align: left;">ضخامت ورق در؛ ضخامت زبانه</td>
+<td style="text-align: left;"><span class="math inline">\(30\pm0.1\)</span></td>
+<td style="text-align: left;">پس از تراش همان قطعه</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: left;">بلندی شیار راهنما</td>
+<td style="text-align: left;"><span class="math inline">\(31^{+0}_{-0.2}\)</span></td>
+<td style="text-align: left;">پس از تراش حلقه راهنما</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-2</span></td>
+<td style="text-align: left;">تفاوت تماس ۱۲ زبانه</td>
+<td style="text-align: left;"><span class="math inline">\(\le0.03\)</span></td>
+<td style="text-align: left;">۱۱</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>بازه پذیرش از بازه نقشه تنگ‌تر است، چون عدم قطعیت ابزار از حد بالا کم و به حد پایین افزوده می‌شود (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>). برای نمونه، حد پایین ضخامت پس از پرداخت <span class="math inline">\(7.4\)</span> است. اگر عدم قطعیت ابزار <span class="math inline">\(0.05\)</span> باشد، فقط مقدار خوانده‌شده <span class="math inline">\(7.45\)</span> یا بیشتر پذیرفته می‌شود. پیش از پرداخت، این عدد <span class="math inline">\(7.65\)</span> است. نازک‌ترین ورق خام <span class="math inline">\(7.70\)</span> است. پس ابزاری با عدم قطعیت <span class="math inline">\(0.1\)</span> هیچ جایی باقی نمی‌گذارد.</p>
+</section>
+<section id="sec-app-d-checks" class="level2" data-number="D.5">
+<h2 data-number="D.5" class="anchored" data-anchor-id="sec-app-d-checks"><span class="header-section-number">D.5</span> وارسی سازگاری برگه‌ها</h2>
+<p>هر برگه می‌تواند به‌تنهایی درست باشد و باز با برگه دیگری سازگار نباشد. این بخش اندازه‌های برگه‌های مختلف را در یک رابطه کنار هم می‌گذارد. دو وارسی نخست را با هم حساب می‌کنیم؛ بقیه در <a href="#tbl-app-d-checks" class="quarto-xref">جدول&nbsp;<span>D.11</span></a> است.</p>
+<section id="جا-زدن-نیمه-ژاکت-از-روی-گلوها" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="جا-زدن-نیمه-ژاکت-از-روی-گلوها">جا زدن نیمه ژاکت از روی گلوها</h5>
+<p>در گام ۶، نیمه بالای ژاکت در یک خط راست به بدنه نزدیک می‌شود. گلوها در این گام از پیش به بدنه جوش خورده‌اند. نیمه بالا از ۲۴۰ تا ۶۰ درجه را می‌پوشاند. پس نخستین انتخاب برای راستای حرکت، وسط آن، یعنی ۳۳۰ درجه، است.</p>
+<div id="fig-app-d-fit" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-app-d-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../diagrams/appD-fit.svg" class="img-fluid figure-img" style="width:88.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-d-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+شکل&nbsp;D.11: نیمه بالای ژاکت، کمی پیش از رسیدن به گلوها. خط‌چین سرخ، مسیر گوشه گلو نسبت به نیمه ژاکت است. در راستای ۳۳۰ درجه، مسیر <span class="ltr" dir="ltr">N6</span> از نیمه ژاکت نمی‌گذرد، پس لبه نیمه به گلو برخورد می‌کند. در راستای ۳۱۵ درجه، هر دو مسیر از آن می‌گذرند.
+</figcaption>
+</figure>
+</div>
+<p><strong>نقشه راه:</strong> (۱) فاصله گوشه گلو از خط حرکت را می‌نویسیم؛ (۲) جایی از ژاکت را که در همین فاصله است پیدا می‌کنیم؛ (۳) آن را با لبه گلو در جای نهایی مقایسه می‌کنیم.</p>
+<p><strong>۱. فاصله گوشه.</strong> <span class="math inline">\(r_t\)</span> شعاع سر گلو از محور محفظه و <span class="math inline">\(w\)</span> نصف قطر بیرونی گلو است. محور گلو با خط حرکت زاویه <span class="math inline">\(\beta\)</span> می‌سازد. فاصله گوشه دورتر از خط حرکت:</p>
+<p><span id="eq-app-d-corner"><span class="math display">\[
+p=r_t\sin\beta+w\cos\beta
+\tag{D.4}\]</span></span></p>
+<p>هنگام حرکت، <span class="math inline">\(p\)</span> ثابت می‌ماند، چون حرکت موازی همان خط است.</p>
+<p><strong>۲. نقطه برخورد.</strong> نقطه‌ای از ژاکت که در زاویه <span class="math inline">\(\gamma\)</span> از خط حرکت است، از آن خط به اندازه <span class="math inline">\(R\sin\gamma\)</span> فاصله دارد. <span class="math inline">\(R=523\)</span> میلی‌متر شعاع سطح درونی ژاکت است، چون گلو باید از هر دو سطح ورق بگذرد و سطح درونی سخت‌گیرتر است. پس گوشه گلو در <span class="math inline">\(\sin\gamma=p/R\)</span> به ژاکت می‌رسد. اگر <span class="math inline">\(p&gt;R\)</span> باشد، چنین نقطه‌ای نیست و نیمه ژاکت در این راستا جا نمی‌رود.</p>
+<p><strong>۳. طول اضافه سوراخ.</strong> در جای نهایی، لبه گلو در زاویه <span class="math inline">\(\beta+\arcsin(w/R)\)</span> است. سوراخ باید در راستای محیط از این لبه تا <span class="math inline">\(\gamma\)</span> ادامه یابد. با زاویه‌ها بر حسب رادیان:</p>
+<p><span id="eq-app-d-slot"><span class="math display">\[
+s=R\left[\arcsin\frac{p}{R}-\beta-\arcsin\frac{w}{R}\right],\qquad p\le R
+\tag{D.5}\]</span></span></p>
+<p>رابطه برای گلویی است که از ژاکت بیرون می‌زند (<span class="math inline">\(r_t&gt;R\)</span>). ضخامت جوش و لقی برش در آن نیست و باید به <span class="math inline">\(s\)</span> افزوده شود.</p>
+<p>برای <span class="ltr" dir="ltr">N6</span> در راستای ۳۳۰ درجه، <span class="math inline">\(\beta=330-270=60\)</span> درجه، <span class="math inline">\(w=20.3\)</span> و <span class="math inline">\(r_t=640\)</span> میلی‌متر است:</p>
+<p><span class="math display">\[
+p=640\times0.866+20.3\times0.5=564\ \mathrm{mm}&gt;523\ \mathrm{mm}
+\]</span></p>
+<p>پس با گلوی تمام‌قد، نیمه بالا در راستای ۳۳۰ درجه جا نمی‌رود. آیا نقشه نشدنی است؟ پیش از خواندن ادامه، راستای دیگری را با همین دو رابطه امتحان کنید.</p>
+<p><span class="ltr" dir="ltr">N1</span> در صفر و <span class="ltr" dir="ltr">N6</span> در ۲۷۰ درجه است. راستای ۳۱۵ درست میان این دو است و <span class="math inline">\(\beta\)</span> برای هر دو ۴۵ درجه می‌شود:</p>
+<p><span class="math display">\[
+p=(640+20.3)\times0.707=467\ \mathrm{mm}&lt;523\ \mathrm{mm}
+\]</span></p>
+<p>حالا همه گلوها رد می‌شوند. ولی از <a href="#eq-app-d-slot" class="quarto-xref">معادله&nbsp;<span>D.5</span></a>، سوراخ‌ها باید ۱۴۶ میلی‌متر کشیده‌تر شوند. نیمه پایین در راستای ۱۵۰ درجه نزدیک می‌شود؛ پس برای <span class="ltr" dir="ltr">N2</span>، <span class="math inline">\(\beta=180-150=30\)</span> درجه است.</p>
+<div id="tbl-app-d-slot" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-slot-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.10: طول اضافه سوراخ ژاکت در راستای محیط، <span class="math inline">\(s\)</span>، از <a href="#eq-app-d-slot" class="quarto-xref">معادله&nbsp;<span>D.5</span></a> (میلی‌متر)
+</figcaption>
+<div aria-describedby="tbl-app-d-slot-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">نازل</th>
+<th style="text-align: center;">راستا (درجه)</th>
+<th style="text-align: center;"><span class="math inline">\(\beta\)</span> (درجه)</th>
+<th style="text-align: center;"><span class="math inline">\(r_t=640\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(r_t=560\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(r_t=545\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(r_t=530\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N1</span>، <span class="ltr" dir="ltr">N3</span>، <span class="ltr" dir="ltr">N4</span>، <span class="ltr" dir="ltr">N5</span></td>
+<td style="text-align: center;">۳۳۰</td>
+<td style="text-align: center;">۳۰</td>
+<td style="text-align: center;">۷۳</td>
+<td style="text-align: center;">۲۲</td>
+<td style="text-align: center;">۱۳</td>
+<td style="text-align: center;">۴</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N6</span></td>
+<td style="text-align: center;">۳۳۰</td>
+<td style="text-align: center;">۶۰</td>
+<td style="text-align: center;">ناممکن</td>
+<td style="text-align: center;">۸۲</td>
+<td style="text-align: center;">۴۵</td>
+<td style="text-align: center;">۱۴</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N1</span>، <span class="ltr" dir="ltr">N3</span> تا <span class="ltr" dir="ltr">N6</span></td>
+<td style="text-align: center;">۳۱۵</td>
+<td style="text-align: center;">۴۵</td>
+<td style="text-align: center;">۱۴۶</td>
+<td style="text-align: center;">۴۱</td>
+<td style="text-align: center;">۲۴</td>
+<td style="text-align: center;">۸</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="ltr" dir="ltr">N2</span></td>
+<td style="text-align: center;">۱۵۰</td>
+<td style="text-align: center;">۳۰</td>
+<td style="text-align: center;">۷۶</td>
+<td style="text-align: center;">۲۴</td>
+<td style="text-align: center;">۱۴</td>
+<td style="text-align: center;">۵</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>چرخاندن راستا هم حد دارد، چون لبه نیمه باید از کنار بدنه بگذرد. با ۱۵ درجه چرخش، فاصله این لبه تا محفظه <span class="math inline">\(523\cos15^\circ-483=22\)</span> میلی‌متر است و با حدود ۲۲ درجه صفر می‌شود. تسمه‌های پشت درز، اگر از پیش روی لبه حلقه‌ها بسته شده باشند، تا <span class="math inline">\(523(1-\cos15^\circ)=18\)</span> میلی‌متر در راه این لبه‌اند. نیمه باید کمی خم شود یا تسمه‌ها همراه آن بیایند.</p>
+<p>پس چند راه ممکن است و هر کدام بهایی دارد:</p>
+<ul>
+<li>گلو در گام ۴ تا شعاع ۵۴۵ بریده شود و ادامه آن بیرون از ژاکت جوش بخورد. در راستای ۳۱۵ درجه، سوراخ فقط ۲۴ میلی‌متر کشیده‌تر می‌شود و ورق پوششی دوتکه آن را می‌بندد. بهای آن چند جوش تازه است که باید آزموده شوند.</li>
+<li>گلوها تمام‌قد بمانند. سوراخ‌ها ۱۴۶ میلی‌متر کشیده‌تر و ورق‌های پوششی بزرگ‌تر می‌شوند.</li>
+<li>درزهای ژاکت جابه‌جا شوند یا ژاکت به تکه‌های بیشتر تقسیم شود. بهای آن درز بیشتر است.</li>
+<li><span class="ltr" dir="ltr">N6</span> پس از ژاکت جوش بخورد. آنگاه جوش <span class="ltr" dir="ltr">W13</span> پیش از پوشیده شدن آزموده نمی‌شود و این خلاف قاعده ترتیب مونتاژ است (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>).</li>
+</ul>
+<p>انتخاب با سازنده و مهندس طراح است، پس این پیوست آن را باز می‌گذارد.</p>
+</section>
+<section id="جای-محرک-زبانهها" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="جای-محرک-زبانهها">جای محرک زبانه‌ها</h5>
+<p>در حالت بسته، سر زبانه در شعاع ۵۵۸ است. ورق در وقتی آزاد می‌شود که سر زبانه از پنجره حلقه انتهایی، با شعاع درونی ۵۳۰، بیرون بیاید: <span class="math inline">\(558-530=28\)</span> میلی‌متر. برای لقی، زبانه را تا لبه ورق در، شعاع ۵۲۵، عقب می‌بریم. پس کورس طراحی زبانه <span class="math inline">\(558-525=33\)</span> میلی‌متر است. زبانه ۴۰۰ میلی‌متر طول دارد و سر درونی آن از شعاع ۱۵۸ به ۱۲۵ می‌رسد. محرکی با شعاع ۱۵۰ به زبانه برخورد می‌کند، حتی اگر لقی را حذف کنیم (<span class="math inline">\(158-28=130\)</span>).</p>
+<p>آیا زبانه‌ها در حالت باز به هم می‌رسند؟ دو زبانه همسایه، با پهنای <span class="math inline">\(b_w=40\)</span> و زاویه ۳۰ درجه، در شعاع <span class="math inline">\((b_w/2)/\tan15^\circ=75\)</span> میلی‌متر به هم می‌رسند. ۱۲۵ از آن بزرگ‌تر است و برخوردی نیست.</p>
+</section>
+<section id="وارسیهای-دیگر" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="وارسیهای-دیگر">وارسی‌های دیگر</h5>
+<div id="tbl-app-d-checks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-checks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.11: وارسی‌های میان برگه‌ها
+</figcaption>
+<div aria-describedby="tbl-app-d-checks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 15%">
+<col style="width: 53%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">پرسش</th>
+<th style="text-align: left;">برگه‌ها</th>
+<th style="text-align: left;">نتیجه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">آیا نازلی روی درز است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">02, 05-1, 07</span></td>
+<td style="text-align: left;">نه. کمترین فاصله لبه تا لبه ۲۷ میلی‌متر، میان <span class="ltr" dir="ltr">N8</span> و درز ژاکت به حلقه انتهایی؛ پس از آن ۵۰ میلی‌متر، میان پایه سمت استریل و درز همان سمت</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آیا گلوی <span class="ltr" dir="ltr">N2</span> با پایه یا <span class="ltr" dir="ltr">N8</span> برخورد دارد؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 05-2</span></td>
+<td style="text-align: left;">نه. فاصله تا پایه ۷۰ و تا <span class="ltr" dir="ltr">N8</span> حدود ۶۷ میلی‌متر</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">آیا تقویت پیرامون سوراخ هر ده نازل کافی است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">02, 06</span></td>
+<td style="text-align: left;">برای <span class="ltr" dir="ltr">N2</span> و چهار نازل ژاکت بله. برای پنج نازل <span class="ltr" dir="ltr">DN25</span> محفظه نه، با کمبود حدود ۱ درصد؛ متن زیر</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آیا ورق در، درون حلقه انتهایی جا می‌شود؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03, 04-1</span></td>
+<td style="text-align: left;">بله. لقی شعاعی <span class="math inline">\((1060-1050)/2=5\)</span> میلی‌متر است، به شرطی که جوش <span class="ltr" dir="ltr">W25</span> از لبه در بیرون نزند</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">آیا هر جوش دو سطح برای تکیه و جای کافی دارد؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1, 07</span></td>
+<td style="text-align: left;">برای <span class="ltr" dir="ltr">W25</span> نه؛ متن زیر</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آیا <span class="math inline">\(L_1\)</span> با ضخامت لایی سازگار است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03, 04-2</span></td>
+<td style="text-align: left;">بله، چون سطح پنجره در <span class="math inline">\(61.0+t_s\)</span> تراشیده می‌شود؛ مقدار <span class="math inline">\(t_s\)</span> باز است</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">آیا دایره واشر در برگه و در محاسبه نیرو یکی است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span> و <a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a></td>
+<td style="text-align: left;">نه. قطر ۱۰۰۰ در برگه، قطر میانی شیار است؛ در محاسبه نیرو، قطری است که فشار تا آن اثر می‌کند</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">آیا ژاکت، فشار هوای بیرون را هنگام خلأ درون خودش تاب می‌آورد؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">05-2</span></td>
+<td style="text-align: left;">نشان داده نشده؛ متن زیر</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>تقویت پیرامون سوراخ.</strong> سوراخ، فلزی را برمی‌دارد که دیواره برای تحمل فشار لازم داشت. فلز اضافه دیواره و گلو باید جای آن را بگیرد (<a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>):</p>
+<p><span id="eq-app-d-opening"><span class="math display">\[
+A_r=d\,t_r,\qquad A_{av}=(t-t_r)\,d+2\,t_n h,\qquad h=2.5\min(t,t_n)
+\tag{D.6}\]</span></span></p>
+<p><span class="math inline">\(A_r\)</span> سطح مقطع لازم و <span class="math inline">\(A_{av}\)</span> سطح مقطع موجود است. <span class="math inline">\(d\)</span> قطر سوراخ، <span class="math inline">\(t\)</span> ضخامت دیواره و <span class="math inline">\(t_n\)</span> ضخامت گلو، همه پس از خوردگی‌اند. <span class="math inline">\(t_r\)</span> ضخامتی است که فشار می‌خواهد. <span class="math inline">\(h\)</span> ارتفاعی از گلو است که به حساب می‌آید؛ ضریب <span class="math inline">\(2.5\)</span> قاعده استاندارد است و وارسی نشده.</p>
+<p>برای <span class="ltr" dir="ltr">N1</span>، <span class="math inline">\(d=26.6+2=28.6\)</span>، <span class="math inline">\(t=6.4\)</span>، <span class="math inline">\(t_n=7-1=6\)</span> و <span class="math inline">\(t_r=7.38-1=6.38\)</span> میلی‌متر است (<a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a>). ضخامت کوچک‌تر ۶ است، پس <span class="math inline">\(h=2.5\times6=15\)</span> میلی‌متر:</p>
+<p><span class="math display">\[
+\begin{aligned}
+A_r&amp;=28.6\times6.38=182.5\ \mathrm{mm^2}\\
+A_{av}&amp;=0.02\times28.6+2\times6\times15=180.5\ \mathrm{mm^2}
+\end{aligned}
+\]</span></p>
+<p>پس گلوی ۷ میلی‌متری حدود ۱ درصد کم دارد. گلوی ۸ پس از خوردگی ۷ است و <span class="math inline">\(2\times7\times(2.5\times6.4)=224\)</span> می‌دهد. پس بازنگری بعدی گلوی ۸ دارد (پرسش ۱۵). برای <span class="ltr" dir="ltr">N2</span> لازم <span class="math inline">\(357.3\)</span> و موجود <span class="math inline">\(385.1\)</span> است.</p>
+<p>سوراخ‌های <span class="ltr" dir="ltr">N1</span> تا <span class="ltr" dir="ltr">N6</span> در ژاکت، اگر گرد باشند، با همین روش کافی‌اند. سوراخ‌های کشیده ژاکت با ورق پوششی حساب نشده‌اند.</p>
+<p><strong>جوش <span class="ltr" dir="ltr">W25</span>.</strong> لبه بیرونی حلقه راهنما و لبه ورق در هر دو در شعاع ۵۲۵ هستند. جوش گوشه به دو سطح عمود بر هم نیاز دارد، ولی اینجا دو لبه هم‌سطح‌اند. جوشی با ساق ۵ که از لبه بیرون بزند، به شعاع <span class="math inline">\(525+5=530\)</span> می‌رسد. این همان شعاع درونی حلقه انتهایی در جای پنجره‌ها است و لقی صفر می‌شود. دو راه هست: قطر بیرونی حلقه ۱۰۴۰ شود، یا لبه حلقه پخ بخورد و جوش تا قطر ۱۰۵۰ تراشیده شود. در راه نخست حلقه باریک‌تر است و تنش پل آن، یعنی بخش پیوسته حلقه روی شیارها، با همان محاسبه دستی <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>، از ۱۲۹ به ۱۳۵ مگاپاسکال می‌رسد.</p>
+<p><strong>دایره واشر.</strong> نیروی بخار روی در، فشار طراحی <span class="math inline">\(P_d\)</span> ضرب در سطح دایره‌ای به قطر <span class="math inline">\(D\)</span> است: <span class="math inline">\(F=P_d\,\pi D^2/4\)</span>. شیار ۱۲٫۵ میلی‌متر پهنا دارد. پس لبه بیرونی آن روی قطر <span class="math inline">\(1000+12.5=1012.5\)</span> است و بخار می‌تواند تا آنجا برسد:</p>
+<p><span class="math display">\[
+\begin{aligned}
+D=1000:&amp;\quad F=0.30\times\frac{\pi\times1000^2}{4}=235.6\ \mathrm{kN}\\
+D=1012.5:&amp;\quad F=0.30\times\frac{\pi\times1012.5^2}{4}=241.5\ \mathrm{kN}
+\end{aligned}
+\]</span></p>
+<p>نیروی دوم ۲٫۵ درصد بزرگ‌تر است. تا سازنده واشر پاسخ نداده است، همین عدد بزرگ‌تر به کار می‌رود.</p>
+<p><strong>خلأ در ژاکت.</strong> اگر شیرهای ژاکت بسته باشند و بخار درون آن چگالیده شود، هوای بیرون به ژاکت فشار می‌آورد. ضخامت ژاکت پس از انحراف ورق و خوردگی ۲٫۷ میلی‌متر است. قطر بیرونی آن <span class="math inline">\(d_o=1053.4\)</span> و طول آن میان دو حلقه انتهایی <span class="math inline">\(\ell=1200\)</span> میلی‌متر است. رابطه فروریزش استوانه کوتاه زیر فشار بیرونی، <a href="../chapters/34-chamber-design.html#eq-ch34-short" class="quarto-xref">معادله&nbsp;<span>34.8</span></a>، با <span class="math inline">\(E_Y=186\,000\ \mathrm{MPa}\)</span> و <span class="math inline">\(\nu=0.3\)</span> چنین می‌دهد:</p>
+<p><span class="math display">\[
+\begin{aligned}
+P_{\mathrm{cr}}&amp;=\frac{2.42\,E_Y}{(1-\nu^2)^{3/4}}\cdot\frac{(t/d_o)^{5/2}}{\ell/d_o-0.45\sqrt{t/d_o}}\\
+&amp;=\frac{2.42\times186\,000}{0.932}\times\frac{3.33\times10^{-7}}{1.116}=0.144\ \mathrm{MPa}
+\end{aligned}
+\]</span></p>
+<p>این فشار <span class="math inline">\(1.6\)</span> برابر فشار جو در هرات و <span class="math inline">\(1.4\)</span> برابر فشار جو در سطح دریاست، ولی همان فصل برای فشار بیرونی نسبت ۳ می‌خواهد. پیشنهاد ما یک <strong>شیر خلأشکن</strong> برای هر دستگاه است: <span class="ltr" dir="ltr">VB-1n01</span> روی خط <span class="ltr" dir="ltr">ST-228n</span>، پس از شیر بخار ژاکت <span class="ltr" dir="ltr">XV-1n06</span>، تا شیر بسته راه هوا را نبندد. <span class="math inline">\(n\)</span> شماره دستگاه است (<a href="F-process-documents.html" class="quarto-xref"><span>پیوست F</span></a>). راه دیگر، محاسبه‌ای است که اثر گلوها و پایه‌ها را هم نشان دهد.</p>
+</section>
+</section>
+<section id="sec-app-d-open" class="level2" data-number="D.6">
+<h2 data-number="D.6" class="anchored" data-anchor-id="sec-app-d-open"><span class="header-section-number">D.6</span> پرسش‌های باز پیش از انتشار برای ساخت</h2>
+<p>جدول زیر پرسش‌هایی را گرد آورده که پیش از انتشار برای ساخت باید پاسخ بگیرند. ستون آخر می‌گوید چه کسی پاسخ می‌دهد.</p>
+<div id="tbl-app-d-open" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-open-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.12: پرسش‌های باز مجموعه، بازنگری <span class="ltr" dir="ltr">B</span>
+</figcaption>
+<div aria-describedby="tbl-app-d-open-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 58%">
+<col style="width: 12%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">شماره</th>
+<th style="text-align: left;">پرسش</th>
+<th style="text-align: left;">برگه</th>
+<th style="text-align: left;">پاسخ‌دهنده</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">۱</td>
+<td style="text-align: left;">ژاکت در کدام راستا و با چه گلو و سوراخی جا می‌رود؟ ورق پوششی سوراخ‌های کشیده کافی است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">05-2, 06</span></td>
+<td style="text-align: left;">سازنده و مهندس طراح</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۲</td>
+<td style="text-align: left;">ضخامت، جنس و سختی لایی تنظیم چیست؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03, 04-2</span></td>
+<td style="text-align: left;">مهندس طراح</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۳</td>
+<td style="text-align: left;">تنش در پل حلقه راهنما (بخش پیوسته حلقه روی شیارها)، <span class="math inline">\(129\ \mathrm{MPa}\)</span>، از تنش مجاز ۱۱۵ بیشتر است. چه تغییر می‌کند؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: left;">مهندس طراح، با تحلیل عددی</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۴</td>
+<td style="text-align: left;">شعاع گوشه پنجره‌ها و شیارها چقدر است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03, 04-1</span></td>
+<td style="text-align: left;">مهندس طراح، با تحلیل عددی</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۵</td>
+<td style="text-align: left;">لولا، محرک، کلیدهای وضعیت و قفل ایمنی کجا می‌نشینند؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+<td style="text-align: left;">سازنده در و مهندس کنترل</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۶</td>
+<td style="text-align: left;">ژاکت با شیر خلأشکن <span class="ltr" dir="ltr">VB-1n01</span> محافظت می‌شود (پیشنهاد ما) یا با محاسبه؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">05-2</span></td>
+<td style="text-align: left;">مهندس طراح و مهندس فرایند</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۷</td>
+<td style="text-align: left;">قطر واقعی دایره واشر چقدر است؟ تا پاسخ، <span class="math inline">\(1012.5\)</span> میلی‌متر و <span class="math inline">\(241.5\ \mathrm{kN}\)</span> به کار می‌رود.</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+<td style="text-align: left;">سازنده واشر</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۸</td>
+<td style="text-align: left;">آیا درز باریک میان تسمه پشت و ورق ژاکت، با خطر خوردگی شکافی، پذیرفتنی است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">07</span></td>
+<td style="text-align: left;">مهندس جوش</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۹</td>
+<td style="text-align: left;">اندازه جوش <span class="ltr" dir="ltr">W14</span> تا <span class="ltr" dir="ltr">W23</span>، <span class="ltr" dir="ltr">W26</span> و <span class="ltr" dir="ltr">W27</span> چقدر است؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">07</span></td>
+<td style="text-align: left;">مهندس طراح</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۱۱</td>
+<td style="text-align: left;">آیا آزمون با درهای اصلی در <span class="math inline">\(0.39\ \mathrm{MPa}\)</span> مجاز است؟ تا پاسخ پرسش ۳ انجام نمی‌شود.</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">08</span></td>
+<td style="text-align: left;">مهندس طراح و بازرس</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۱۲</td>
+<td style="text-align: left;">آیا قاعده‌های «وارسی نشده» با متن استاندارد مطابقت دارند؟</td>
+<td style="text-align: left;">همه</td>
+<td style="text-align: left;">مهندس دارای صلاحیت</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۱۳</td>
+<td style="text-align: left;">جوش <span class="ltr" dir="ltr">W25</span> کجا می‌نشیند: حلقه با قطر ۱۰۴۰، یا لبه پخ‌خورده و تراشیده؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1, 07</span></td>
+<td style="text-align: left;">مهندس طراح و مهندس جوش</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۱۴</td>
+<td style="text-align: left;">اگر یک زبانه از کار بیفتد، تنش زبانه کناری <span class="math inline">\(117\ \mathrm{MPa}\)</span> است، بیشتر از ۱۱۵. زبانه <span class="math inline">\(50\times30\)</span> با ۹۴ پذیرفته می‌شود؟ محاسبه: <a href="../chapters/35-chamber-drawings.html#eq-ch35-bar-lost" class="quarto-xref">معادله&nbsp;<span>35.22</span></a></td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03, 04-1, 04-2</span></td>
+<td style="text-align: left;">مهندس طراح</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">۱۵</td>
+<td style="text-align: left;">گلوی <span class="ltr" dir="ltr">N1</span> و <span class="ltr" dir="ltr">N3</span> تا <span class="ltr" dir="ltr">N6</span> از ۷ به ۸ میلی‌متر برسد؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">06</span></td>
+<td style="text-align: left;">مهندس طراح</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">۱۶</td>
+<td style="text-align: left;">آیا گواهی ورق بدنه، تنش تسلیم دست‌کم <span class="math inline">\(150\ \mathrm{MPa}\)</span> را در ۱۵۰ درجه سلسیوس تضمین می‌کند؟</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">02, 08</span></td>
+<td style="text-align: left;">خریدار ورق و مهندس طراح</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>دو پرسش بسته شده‌اند. اندازه <span class="ltr" dir="ltr">DN50</span> برای <span class="ltr" dir="ltr">N2</span> در محاسبه لوله‌ها کافی است (<a href="../chapters/21-vacuum-and-piping.html" class="quarto-xref"><span>فصل 21</span></a>). پرسش ۱۰ درباره آبی بود که میان <span class="ltr" dir="ltr">N2</span> و درِ سمت بارگذاری، با عمق بیشینه ۲٫۴ میلی‌متر، روی کف می‌ماند. طرح این آب را می‌پذیرد و این نقطه هر سال بازدید می‌شود. کف را سنگ نمی‌زنیم، چون دیواره فلز اضافه کافی ندارد. شماره ۱۰ دوباره به کار نمی‌رود، مانند شماره یادداشت‌ها.</p>
+</section>
+<section id="sec-app-d-examples" class="level2" data-number="D.7">
+<h2 data-number="D.7" class="anchored" data-anchor-id="sec-app-d-examples"><span class="header-section-number">D.7</span> مثال‌های حل‌شده</h2>
+<p>مثال نخست کامل است. در مثال دوم گام آخر با شماست. مثال سوم فقط نقشه راه و پاسخ را دارد.</p>
+<div id="exm-app-d-mark" class="theorem example">
+<p><span class="theorem-title"><strong>مثال D.1 (سوراخ <span class="ltr" dir="ltr">N6</span> روی بدنه نوردشده)</strong></span> <strong>پرسش.</strong> محور <span class="ltr" dir="ltr">N6</span> در زاویه ۲۷۰ درجه است. متر نواری از <span class="ltr" dir="ltr">W1</span> باید چه طولی را نشان دهد؟ اگر طول برگه <span class="ltr" dir="ltr">02</span> به کار برود، خطای زاویه چقدر است؟</p>
+<p><strong>۱. زاویه از درز.</strong> <span class="math inline">\(\Delta\theta=270-120=150\)</span> درجه.</p>
+<p><strong>۲. طول روی سطح بیرونی،</strong> از <a href="#eq-app-d-tape" class="quarto-xref">معادله&nbsp;<span>D.2</span></a>:</p>
+<p><span class="math display">\[
+x_o=\pi\times966\times\frac{150}{360}=1264.5\ \mathrm{mm}
+\]</span></p>
+<p><strong>۳. تفاوت با ورق تخت،</strong> از <a href="#eq-app-d-diff" class="quarto-xref">معادله&nbsp;<span>D.3</span></a>:</p>
+<p><span class="math display">\[
+x_o-x_m=\pi\times8\times\frac{150}{360}=10.5\ \mathrm{mm}
+\]</span></p>
+<p><strong>۴. خطای زاویه.</strong> شعاع بیرونی ۴۸۳ است: <span class="math inline">\(10.5/483=0.0217\)</span> رادیان یا <span class="math inline">\(1.24\)</span> درجه.</p>
+<p><strong>وارسی.</strong> نسبت خطا به خود زاویه باید برای همه نازل‌ها یکی باشد. برای <span class="ltr" dir="ltr">N1</span>، <span class="math inline">\(1.99/240=0.0083\)</span> و برای <span class="ltr" dir="ltr">N6</span>، <span class="math inline">\(1.24/150=0.0083\)</span> است.</p>
+<p><strong>نتیجه.</strong> متر نواری باید ۱۲۶۵ میلی‌متر نشان دهد. اگر طول برگه <span class="ltr" dir="ltr">02</span> به کار برود، خطای زاویه حدود <span class="math inline">\(2.5\)</span> برابر رواداری <span class="math inline">\(0.5\)</span> درجه است.</p>
+</div>
+<div id="exm-app-d-slot" class="theorem example">
+<p><span class="theorem-title"><strong>مثال D.2 (گلوی کوتاه <span class="ltr" dir="ltr">N1</span>)</strong></span> <strong>پرسش.</strong> گلوی <span class="ltr" dir="ltr">N1</span> در شعاع ۵۴۵ بریده شده است. نیمه بالا در راستای ۳۳۰ درجه جا می‌رود. سوراخ ژاکت در راستای محیط چقدر باید کشیده‌تر شود؟</p>
+<p><strong>۱. زاویه با خط حرکت.</strong> <span class="ltr" dir="ltr">N1</span> در ۳۶۰ درجه است، پس <span class="math inline">\(\beta=360-330=30\)</span> درجه است.</p>
+<p><strong>۲. فاصله گوشه،</strong> از <a href="#eq-app-d-corner" class="quarto-xref">معادله&nbsp;<span>D.4</span></a> با <span class="math inline">\(w=20.3\)</span>:</p>
+<p><span class="math display">\[
+p=545\times0.5+20.3\times0.866=290.1\ \mathrm{mm}
+\]</span></p>
+<p><strong>۳. زاویه برخورد.</strong> <span class="math inline">\(\arcsin(290.1/523)=33.69\)</span> درجه و <span class="math inline">\(\arcsin(20.3/523)=2.22\)</span> درجه.</p>
+<p><strong>۴. گام شما.</strong> این زاویه‌ها را در <a href="#eq-app-d-slot" class="quarto-xref">معادله&nbsp;<span>D.5</span></a> بگذارید. یادتان باشد زاویه به رادیان تبدیل شود.</p>
+<p><strong>پاسخ.</strong> <span class="math inline">\(s=523\times(33.69-30-2.22)\times\pi/180=13\)</span> میلی‌متر، برابر <a href="#tbl-app-d-slot" class="quarto-xref">جدول&nbsp;<span>D.10</span></a>.</p>
+</div>
+<div id="exm-app-d-change" class="theorem example">
+<p><span class="theorem-title"><strong>مثال D.3 (یک تغییر در چند برگه)</strong></span> <strong>پرسش.</strong> مهندس طراح تنش مجاز ورق در را به جای <span class="math inline">\(115\)</span> برابر <span class="math inline">\(100\ \mathrm{MPa}\)</span> می‌گیرد. ضخامت لازم ۳۱٫۰ میلی‌متر می‌شود و او ۳۲ را انتخاب می‌کند. کدام عددها و برگه‌ها عوض می‌شوند، اگر شکاف اسمی واشر همان ۱ میلی‌متر بماند؟</p>
+<p><strong>نقشه راه:</strong> (۱) <span class="math inline">\(L_1\)</span> برابر است با مجموع ضخامت ورق در، ضخامت زبانه و شکاف اسمی، پس <span class="math inline">\(32+30+1=63\)</span>؛ (۲) پنجره با <span class="math inline">\(L_1\)</span> جابه‌جا می‌شود؛ (۳) بیرون‌زدگی حلقه انتهایی از سطح <span class="ltr" dir="ltr">A</span> و طول کلی بزرگ‌تر می‌شوند؛ (۴) جرم‌ها از حجم تازه حساب می‌شوند.</p>
+<p><strong>پاسخ.</strong> در <a href="#tbl-app-d-change" class="quarto-xref">جدول&nbsp;<span>D.13</span></a> آمده است. پنج برگه با هم بازنگری تازه می‌گیرند: <span class="ltr" dir="ltr">01</span>، <span class="ltr" dir="ltr">03</span>، <span class="ltr" dir="ltr">04-1</span>، <span class="ltr" dir="ltr">04-2</span> و <span class="ltr" dir="ltr">08</span>. در <span class="ltr" dir="ltr">04-2</span> فقط ورق درِ کشیده‌شده کنار زبانه عوض می‌شود. برگه <span class="ltr" dir="ltr">07</span> هم وارسی می‌شود، ولی عددی در آن عوض نمی‌شود. نازل‌ها جابه‌جا نمی‌شوند، چون فاصله آن‌ها از سطح <span class="ltr" dir="ltr">A</span> است و این سطح تکان نخورده است.</p>
+<div id="tbl-app-d-change" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-change-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.13: تغییر عددهای برگه‌ها وقتی ضخامت ورق در از ۳۰ به ۳۲ میلی‌متر برسد (میلی‌متر، مگر جرم)
+</figcaption>
+<div aria-describedby="tbl-app-d-change-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 52%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">اندازه</th>
+<th style="text-align: center;">بازنگری <span class="ltr" dir="ltr">B</span></th>
+<th style="text-align: center;">با ورق در ۳۲ میلی‌متری</th>
+<th style="text-align: left;">برگه</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ضخامت ورق در</td>
+<td style="text-align: center;">۳۰</td>
+<td style="text-align: center;">۳۲</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">فاصله <span class="math inline">\(L_1\)</span></td>
+<td style="text-align: center;">۶۱٫۰</td>
+<td style="text-align: center;">۶۳٫۰</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">آغاز پنجره از سطح <span class="ltr" dir="ltr">A</span></td>
+<td style="text-align: center;">۲۸</td>
+<td style="text-align: center;">۳۰</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">بیرون‌زدگی حلقه انتهایی از سطح <span class="ltr" dir="ltr">A</span></td>
+<td style="text-align: center;">۹۰</td>
+<td style="text-align: center;">۹۲</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">طول کلی</td>
+<td style="text-align: center;">۱۵۳۰</td>
+<td style="text-align: center;">۱۵۳۴</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">جرم هر ورق در (<span class="math inline">\(\mathrm{kg}\)</span>)</td>
+<td style="text-align: center;">۲۰۷٫۳</td>
+<td style="text-align: center;">۲۲۱٫۱</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">04-1, 08</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">جرم هر حلقه انتهایی (<span class="math inline">\(\mathrm{kg}\)</span>)</td>
+<td style="text-align: center;">۲۰۱٫۶</td>
+<td style="text-align: center;">۲۰۳٫۲</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">03, 08</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">جرم مجموع سطرهای حساب‌شده (<span class="math inline">\(\mathrm{kg}\)</span>)</td>
+<td style="text-align: center;">۱۴۱۰</td>
+<td style="text-align: center;">۱۴۴۱</td>
+<td style="text-align: left;"><span class="ltr" dir="ltr">01, 08</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>ورق خام ۳۵ هنوز کافی است، چون با انحراف مجاز ورق نازک‌ترین نقطه آن <span class="math inline">\(34.7\)</span> است و <span class="math inline">\(34.7-32=2.7\)</span> میلی‌متر برای تراش می‌ماند.</p>
+</div>
+</section>
+<section id="sec-app-d-summary" class="level2" data-number="D.8">
+<h2 data-number="D.8" class="anchored" data-anchor-id="sec-app-d-summary"><span class="header-section-number">D.8</span> جمع‌بندی: طول روی متر نواری</h2>
+<p>پرسش آغاز این بود: متر نواری از درز <span class="ltr" dir="ltr">W1</span> تا <span class="ltr" dir="ltr">N1</span> باید چه طولی را نشان دهد؟</p>
+<p>پاسخ <strong>۲۰۲۳ میلی‌متر</strong> است، نه ۲۰۰۶. نقشه گسترده طول سطح میانی را می‌دهد و متر نواری روی سطح بیرونی می‌نشیند. تفاوت <span class="math inline">\(\pi t\,\Delta\theta/360=16.8\)</span> میلی‌متر است و سوراخ را ۲ درجه جابه‌جا می‌کند. رواداری فقط <span class="math inline">\(0.5\)</span> درجه است.</p>
+<p><strong>تصمیم:</strong> ابراهیم نخست محیط واقعی بدنه را اندازه می‌گیرد. دو سوم آن را، در جهت عقربه‌های ساعت از <span class="ltr" dir="ltr">W1</span>، نشانه می‌گذارد. ولی هنوز سوراخ را نمی‌برد، چون گام ۴ تا پاسخ پرسش ۱ در <a href="#tbl-app-d-open" class="quarto-xref">جدول&nbsp;<span>D.12</span></a> شروع نمی‌شود.</p>
+<div id="tbl-app-d-summary" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.14: رابطه‌هایی که برگه‌ها را به هم وصل می‌کنند
+</figcaption>
+<div aria-describedby="tbl-app-d-summary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 44%">
+<col style="width: 32%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">ابزار</th>
+<th style="text-align: left;">رابطه</th>
+<th style="text-align: left;">شرط</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">طول روی ورق تخت</td>
+<td style="text-align: left;"><span class="math inline">\(x_m=\pi(D_i+t)\Delta\theta/360\)</span></td>
+<td style="text-align: left;">ورق نازک: طول سطح میانی در نورد ثابت می‌ماند</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">طول با متر نواری، روی سطح بیرونی</td>
+<td style="text-align: left;"><span class="math inline">\(x_o=\pi(D_i+2t)\Delta\theta/360\)</span></td>
+<td style="text-align: left;">بدنه گرد</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">جا رفتن نیمه ژاکت</td>
+<td style="text-align: left;"><span class="math inline">\(r_t\sin\beta+w\cos\beta\le R\)</span></td>
+<td style="text-align: left;">نیمه صلب، حرکت در خط راست، <span class="math inline">\(R\)</span> شعاع سطح درونی ژاکت</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">تقویت پیرامون سوراخ</td>
+<td style="text-align: left;"><a href="#eq-app-d-opening" class="quarto-xref">معادله&nbsp;<span>D.6</span></a></td>
+<td style="text-align: left;">سوراخ گرد؛ ضریب <span class="math inline">\(2.5\)</span> وارسی نشده</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">طول اضافه سوراخ در راستای محیط</td>
+<td style="text-align: left;"><a href="#eq-app-d-slot" class="quarto-xref">معادله&nbsp;<span>D.5</span></a></td>
+<td style="text-align: left;">همان شرط و <span class="math inline">\(r_t&gt;R\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">کورس طراحی زبانه</td>
+<td style="text-align: left;">شعاع سر زبانه منهای شعاع ورق در</td>
+<td style="text-align: left;">لقی ۵ میلی‌متری تا حلقه انتهایی را در بر دارد</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-app-d-exercises" class="level2" data-number="D.9">
+<h2 data-number="D.9" class="anchored" data-anchor-id="sec-app-d-exercises"><span class="header-section-number">D.9</span> تمرین‌ها</h2>
+<div id="exr-app-d-1" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین D.1</strong></span> محور <span class="ltr" dir="ltr">N9</span> در زاویه ۳۰ درجه و درز <span class="ltr" dir="ltr">W5</span> در زاویه ۲۴۰ است. ژاکت قطر درونی ۱۰۴۶ و ضخامت ۴ دارد. طول روی ورق تخت و طول با متر نواری روی سطح بیرونی را حساب کنید.</p>
+</div>
+<div id="exr-app-d-2" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین D.2</strong></span> طراح محرک زبانه‌ها می‌خواهد شعاع محرک ۱۵۰ میلی‌متر بماند. زبانه حداکثر چقدر طول داشته باشد تا در حالت باز به محرک برخورد نکند؟ سر زبانه در حالت بسته در شعاع ۵۵۸ و کورس طراحی ۳۳ میلی‌متر است.</p>
+</div>
+<div id="exr-app-d-3" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین D.3</strong></span> گلوی <span class="ltr" dir="ltr">N2</span> با قطر بیرونی ۸۰ در شعاع ۵۴۵ بریده شده است و <span class="math inline">\(\beta=30\)</span> درجه دارد. سوراخ ژاکت در راستای محیط چقدر باید کشیده‌تر شود؟</p>
+</div>
+<div id="exr-app-d-4" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین D.4</strong></span> محفظه کوچکی قطر درونی ۶۰۰ و دیواره ۶ دارد. سوراخی ۹۰ درجه از درز فاصله دارد. دو طول نشانه‌گذاری را حساب کنید. آیا خطای زاویه از خطای محفظه بزرگ، برای همان <span class="math inline">\(\Delta\theta\)</span>، بیشتر است؟</p>
+</div>
+<div id="exr-app-d-5" class="theorem exercise">
+<p><span class="theorem-title"><strong>تمرین D.5</strong></span> سامیار برگه <span class="ltr" dir="ltr">03</span> را با بازنگری <span class="ltr" dir="ltr">B</span> و برگه <span class="ltr" dir="ltr">04-1</span> را با بازنگری <span class="ltr" dir="ltr">C</span> در کارگاه می‌یابد. در بازنگری <span class="ltr" dir="ltr">C</span>، ضخامت ورق در به ۳۲ میلی‌متر رسیده است. اگر قطعه‌ها از روی همین دو برگه ساخته شوند، چه رخ می‌دهد؟</p>
+</div>
+<section id="پاسخها" class="level5 unnumbered">
+<h5 class="unnumbered anchored" data-anchor-id="پاسخها">پاسخ‌ها</h5>
+<p><strong>۱.</strong> <span class="math inline">\(\Delta\theta=360+30-240=150\)</span> درجه. روی ورق تخت <span class="math inline">\(\pi\times1050\times150/360=1374.4\)</span> و با متر نواری <span class="math inline">\(\pi\times1054\times150/360=1379.7\)</span> میلی‌متر.</p>
+<p><strong>۲.</strong> سر درونی در حالت باز در شعاع <span class="math inline">\(558-L-33\)</span> است و باید از ۱۵۰ کمتر نباشد. پس <span class="math inline">\(L\le375\)</span> میلی‌متر. زبانه ۳۵۰ میلی‌متری سر درونی را به شعاع ۱۷۵ می‌برد و ۲۵ میلی‌متر حاشیه می‌گذارد. زبانه کوتاه‌تر هنوز باید در شیار حلقه راهنما هدایت شود.</p>
+<p><strong>۳.</strong> از <a href="#eq-app-d-corner" class="quarto-xref">معادله&nbsp;<span>D.4</span></a> و <a href="#eq-app-d-slot" class="quarto-xref">معادله&nbsp;<span>D.5</span></a>:</p>
+<p><span class="math display">\[
+\begin{aligned}
+p&amp;=545\times0.5+40\times0.866=307.1\ \mathrm{mm}\\
+\arcsin\frac{307.1}{523}&amp;=35.96^\circ,\qquad \arcsin\frac{40}{523}=4.39^\circ\\
+s&amp;=523\times(35.96-30-4.39)\times\frac{\pi}{180}=14\ \mathrm{mm}
+\end{aligned}
+\]</span></p>
+<p><strong>۴.</strong> روی ورق تخت <span class="math inline">\(\pi\times606/4=476.0\)</span> و با متر نواری <span class="math inline">\(\pi\times612/4=480.7\)</span> میلی‌متر. خطای زاویه برابر <span class="math inline">\(\Delta\theta\,t/(D_i+2t)\)</span> است. نسبت <span class="math inline">\(t/(D_i+2t)\)</span> برای محفظه کوچک <span class="math inline">\(6/612=0.0098\)</span> و برای محفظه بزرگ <span class="math inline">\(8/966=0.0083\)</span> است. پس خطای محفظه کوچک بیشتر است.</p>
+<p><strong>۵.</strong> ضخامت ورق در و زبانه با هم <span class="math inline">\(32+30=62\)</span> میلی‌متر است، ولی <span class="math inline">\(L_1\)</span> همان ۶۱٫۰ است. زبانه در پنجره جا نمی‌رود. کار متوقف می‌شود تا هر دو برگه با یک بازنگری برسند.</p>
+</section>
+</section>
+<section id="sec-app-d-data" class="level2" data-number="D.10">
+<h2 data-number="D.10" class="anchored" data-anchor-id="sec-app-d-data"><span class="header-section-number">D.10</span> داده‌ها و منشأ عددها</h2>
+<div id="tbl-app-d-data" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-app-d-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;D.15: ورودی‌های پیوست و منشأ آن‌ها
+</figcaption>
+<div aria-describedby="tbl-app-d-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 34%">
+<col style="width: 28%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">کمیت</th>
+<th style="text-align: left;">مقدار</th>
+<th style="text-align: left;">منشأ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">همه اندازه‌های قطعه‌های ۱ تا ۶ و حدهای بازرسی</td>
+<td style="text-align: left;">جدول‌ها و برگه‌ها</td>
+<td style="text-align: left;">محاسبه و انتخاب <a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a> و <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">فشار و دمای طراحی</td>
+<td style="text-align: left;">یادداشت ۵</td>
+<td style="text-align: left;">داده طراحی کتاب</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">تنش مجاز ورق در و زبانه</td>
+<td style="text-align: left;"><span class="math inline">\(115\ \mathrm{MPa}\)</span></td>
+<td style="text-align: left;"><a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a>؛ مقدار استاندارد وارسی نشده</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ضخامت لازم و حد ضخامت بدنه</td>
+<td style="text-align: left;"><span class="math inline">\(7.38\)</span> و <span class="math inline">\(7.4\)</span></td>
+<td style="text-align: left;">محاسبه بازنگری‌شده با تنش تسلیم <span class="math inline">\(150\ \mathrm{MPa}\)</span>؛ گواهی ورق باز</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">عدم قطعیت ضخامت‌سنج</td>
+<td style="text-align: left;"><span class="math inline">\(0.05\)</span></td>
+<td style="text-align: left;">فرض</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">تنش زبانه کنار زبانه ازکارافتاده</td>
+<td style="text-align: left;">۱۱۷ و ۹۴</td>
+<td style="text-align: left;"><a href="../chapters/35-chamber-drawings.html#eq-ch35-bar-lost" class="quarto-xref">معادله&nbsp;<span>35.22</span></a>؛ محاسبه بازنگری‌شده، ضریب <span class="math inline">\(1.75\)</span> برابر سهم عادی</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">جریان بخار با شیر کاهنده بازمانده؛ دهانه لازم</td>
+<td style="text-align: left;">۲۷۰ کیلوگرم بر ساعت؛ ۱۹۰ میلی‌متر مربع</td>
+<td style="text-align: left;"><a href="../chapters/25-steam-distribution.html" class="quarto-xref"><span>فصل 25</span></a>؛ ضریب تخلیه شیر فرض</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">گلوی <span class="ltr" dir="ltr">N7</span> تا <span class="ltr" dir="ltr">N10</span></td>
+<td style="text-align: left;"><span class="math inline">\(26.9\times3.2\)</span> و <span class="math inline">\(21.3\times3.2\)</span></td>
+<td style="text-align: left;">اندازه رایج لوله؛ در این کتاب با منبع وارسی نشده <span class="ltr" dir="ltr">A-164</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">شعاع سر گلوها</td>
+<td style="text-align: left;">۶۴۰</td>
+<td style="text-align: left;">از شکل <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a>؛ <span class="ltr" dir="ltr">A-164</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">رواداری‌های عمومی</td>
+<td style="text-align: left;"><span class="math inline">\(\pm0.5\)</span> و <span class="math inline">\(\pm2\)</span></td>
+<td style="text-align: left;">انتخاب پیوست <span class="ltr" dir="ltr">A-164</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">تنش مجاز ورق در، در مثال سوم</td>
+<td style="text-align: left;"><span class="math inline">\(100\ \mathrm{MPa}\)</span></td>
+<td style="text-align: left;">فرض آموزشی</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">محتوای اصلی کادر عنوان</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">سند خوانده‌شده <span class="citation" data-cites="doe1016v1">(<a href="#ref-doe1016v1" role="doc-biblioref">U.S. Department of Energy 1993</a>)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">شماره یادداشت‌ها و عبارت منع ساخت</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">سند خوانده‌شده <span class="citation" data-cites="ksc_gp435">(<a href="#ref-ksc_gp435" role="doc-biblioref">NASA Kennedy Space Center 2020</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ضریب ۳ برای فشار بیرونی</td>
+<td style="text-align: left;">۳</td>
+<td style="text-align: left;"><a href="../chapters/34-chamber-design.html" class="quarto-xref"><span>فصل 34</span></a>؛ وارسی نشده</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>پرسش‌هایی که در این پیوست تازه پیدا شدند، در دفتر کتاب با شناسه‌های <span class="ltr" dir="ltr">U-072</span>، <span class="ltr" dir="ltr">U-073</span>، <span class="ltr" dir="ltr">U-074</span> و <span class="ltr" dir="ltr">U-078</span> تا <span class="ltr" dir="ltr">U-080</span> ثبت شده‌اند. پرسش‌های ۳، ۸ و ۱۱ از <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> آمده‌اند و با شناسه <span class="ltr" dir="ltr">U-068</span> ثبت شده‌اند.</p>
+</section>
+<section id="sec-app-d-tools" class="level2" data-number="D.11">
+<h2 data-number="D.11" class="anchored" data-anchor-id="sec-app-d-tools"><span class="header-section-number">D.11</span> ابزارهای محاسباتی و وارسی</h2>
+<p>سه برنامه در پوشه <code>companion/appD</code> این پیوست را می‌سازند. <code>appD_data.py</code> رابطه‌ها و وارسی‌های میان برگه‌ها را دارد. <code>appD_results.py</code> عددهای متن را چاپ می‌کند. <code>appD_sheets.py</code> برگه‌ها را می‌کشد.</p>
+<ul>
+<li><strong>برگه‌ها:</strong> اندازه‌های اصلی از برنامه <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> خوانده می‌شوند. چند اندازه کوچک، مانند ضخامت لایی و برجستگی جوش، برای خوانایی کشیده شده‌اند و مبنای ساخت نیستند.</li>
+<li><strong>جدول نازل‌ها:</strong> زاویه، اندازه و جای هر ده نازل با جدول <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> مقایسه و برابر شد.</li>
+<li><strong>نشانه‌گذاری:</strong> کمان با جمع بیست هزار وتر کوتاه هم حساب شد و همان عدد به دست آمد.</li>
+<li><strong>ژاکت:</strong> نیمه ژاکت در برنامه‌ای جداگانه نیم‌میلی‌متر به نیم‌میلی‌متر جلو برده شد. طول سوراخ در دو راستای ۳۳۰ و ۳۱۵ درجه تا <span class="math inline">\(0.3\)</span> میلی‌متر با <a href="#eq-app-d-slot" class="quarto-xref">معادله&nbsp;<span>D.5</span></a> برابر شد. هر دو راه نیمه را صلب می‌گیرند و تسمه‌های پشت درز را نمی‌بینند.</li>
+<li><strong>فهرست برگه‌ها:</strong> برنامه وارسی می‌کند که وابستگی برگه‌ها در <a href="#tbl-app-d-register" class="quarto-xref">جدول&nbsp;<span>D.2</span></a> دوطرفه باشد.</li>
+<li><strong>تنش پل حلقه راهنما:</strong> همان رابطه‌های <a href="../chapters/35-chamber-drawings.html" class="quarto-xref"><span>فصل 35</span></a> برای حلقه‌ای با قطر بیرونی ۱۰۴۰ دوباره حساب شد؛ این وارسی مستقل نیست.</li>
+</ul>
+<p>این وارسی‌ها درستی هندسه را می‌سنجند. درباره تنش در گوشه‌ها، خستگی یا کیفیت جوش چیزی نمی‌گویند.</p>
+</section>
+<section id="sec-app-d-scope" class="level2" data-number="D.12">
+<h2 data-number="D.12" class="anchored" data-anchor-id="sec-app-d-scope"><span class="header-section-number">D.12</span> محدوده پیوست</h2>
+<p>لولا، محرک، پایه، قاب، عایق و نمای بیرونی دستگاه در این مجموعه کشیده نشده‌اند. پانزده پرسش باز در <a href="#tbl-app-d-open" class="quarto-xref">جدول&nbsp;<span>D.12</span></a> مانده است. این مجموعه نشان می‌دهد نقشه ساخت چگونه مرتب و وارسی می‌شود. این مجموعه اجازه ساخت، خرید یا استفاده برای بیمار نیست.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-ksc_gp435" class="csl-entry" role="listitem">
+NASA Kennedy Space Center. 2020. <em><span>Engineering Drawing Practices, Volume I: Aerospace and Ground Support Equipment</span></em>. KSC-GP-435, Vol. I, Rev. H. <span>National Aeronautics and Space Administration</span>. <a href="https://ntrs.nasa.gov/api/citations/20205010487/downloads/KSC-GP-435_Vol1_RevH-Final-Signed.pdf">https://ntrs.nasa.gov/api/citations/20205010487/downloads/KSC-GP-435_Vol1_RevH-Final-Signed.pdf</a>.
+</div>
+<div id="ref-doe1016v1" class="csl-entry" role="listitem">
+U.S. Department of Energy. 1993. <em><span>DOE</span> Fundamentals Handbook: Engineering Symbology, Prints, and Drawings, Volume 1 of 2</em>. DOE-HDBK-1016/1-93; copy opened at PDHonline, course G253. <a href="https://pdhonline.com/courses/g253/Engineering_Drawings.pdf">https://pdhonline.com/courses/g253/Engineering_Drawings.pdf</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "کپی شد");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "کپی شد");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../appendices/C-programs-guide.html" class="pagination-link" aria-label="راهنمای برنامه‌ها">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">راهنمای برنامه‌ها</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../appendices/E-weld-documents.html" class="pagination-link" aria-label="مدارک جوش">
+        <span class="nav-page-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">مدارک جوش</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

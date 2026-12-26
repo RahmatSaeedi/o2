@@ -1,0 +1,30 @@
+% Chapter 27, lesson e: the bed during a run and the hardness at the outlet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[shift={(96mm,0)}]
+    \fill[c2!45] (0,26mm) rectangle (22mm,44mm);
+    \shade[top color=c2!45, bottom color=c1!18] (0,17mm) rectangle (22mm,26mm);
+    \fill[c1!18] (0,0) rectangle (22mm,17mm);
+    \draw[cInkB, line width=0.8pt] (0,0) rectangle (22mm,44mm);
+    \draw[flow] (11mm,55mm)--(11mm,45mm); \draw[flow] (11mm,-1mm)--(11mm,-9mm);
+    \node[anchor=south] at (11mm,55mm) {آب سخت}; \node[anchor=north] at (11mm,-9mm) {آب نرم};
+    \node[anchor=west, align=right] at (23mm,35mm) {رزین مصرف‌شده};
+    \node[anchor=west, align=right] at (23mm,21.5mm) {ناحیه تبادل};
+    \node[anchor=west, align=right] at (23mm,8mm) {رزین تازه};
+    \draw[flow, draw=c5] (-3mm,30mm)--(-3mm,14mm);
+  \end{scope}
+  \begin{scope}
+    \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(0,46mm);
+    \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(82mm,0);
+    \draw[sLimit] (0,38mm)--(76mm,38mm);
+    \draw[s1] (0,2mm)--(50mm,2mm) .. controls (57mm,3mm) and (59mm,37mm) .. (66mm,38mm)--(76mm,38mm);
+    \draw[cRule, line width=0.6pt] (50mm,0)--(50mm,38mm);
+    \node[anchor=south] at (24mm,38mm) {سختی آب ورودی};
+    \node[anchor=south] at (24mm,3mm) {نشت سختی};
+    \node[anchor=north, align=center] at (50mm,-1mm) {آغاز احیا};
+    \node[anchor=north, text=cInkB] at (74mm,-6mm) {حجم آب گذشته};
+    \node[anchor=south, rotate=90, text=cInkB] at (-1mm,20mm) {سختی آب خروجی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

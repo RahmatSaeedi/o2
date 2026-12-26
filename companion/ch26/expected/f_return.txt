@@ -1,0 +1,51 @@
+running: lines 4.017 + jackets 8.205 = 12.22 kg/h, flash 1.129 kg/h, x
+      0.0924, vapour 2.09 m3/h
+DN25 return header, 40 m, at 90.75 kPa
+* running: 12.2 kg/h, x 0.0924, u 0.96 m/s, void 0.9945, rho 5.804, G 5.55
+  homogeneous 0.122 to 0.456 kPa (f 0.0320 to 0.1198); separate phases, C=5:
+      0.056 kPa
+  Re liquid 485 vapour 1173; liquid alone 0.00250, vapour alone 0.0191 kPa;
+      as water only 0.0058 m/s
+* five jackets warming: 156.0 kg/h, x 0.0695, u 9.21 m/s, void 0.9925, rho
+      7.698, G 70.88
+  homogeneous 11.026 to 17.207 kPa (f 0.0236 to 0.0368); separate phases,
+      C=20: 8.352 kPa
+  Re liquid 6345 vapour 11266; liquid alone 0.12157, vapour alone 1.0579
+      kPa; as water only 0.0738 m/s
+* one jacket warming: 31.2 kg/h, x 0.0695, u 1.84 m/s, void 0.9925, rho
+      7.698, G 14.18
+  homogeneous 0.510 to 0.878 kPa (f 0.0273 to 0.0469); separate phases, C=5:
+      0.121 kPa
+  Re liquid 1269 vapour 2253; liquid alone 0.00655, vapour alone 0.0367 kPa;
+      as water only 0.0148 m/s
+* three traps blow off together: 110.3 kg/h, x 0.1391, u 12.98 m/s, void
+      0.9965, rho 3.863, G 50.13
+  homogeneous 11.213 to 18.761 kPa (f 0.0240 to 0.0402); separate phases,
+      C=20: 8.823 kPa
+  Re liquid 4152 vapour 15943; liquid alone 0.05829, vapour alone 1.9765
+      kPa; as water only 0.0522 m/s
+* running and one trap failed open: 21.7 kg/h, x 0.4884, u 8.93 m/s, void
+      0.9994, rho 1.103, G 9.85
+  homogeneous 1.815 to 4.259 kPa (f 0.0288 to 0.0675); separate phases,
+      C=12: 1.621 kPa
+  Re liquid 485 vapour 11003; liquid alone 0.00250, vapour alone 1.0141 kPa;
+      as water only 0.0103 m/s
+other diameters, homogeneous model, kPa (vapour to liquid viscosity) and
+      m/s:
+  running, DN20: 0.35 to 1.08, 1.5 m/s
+  running, DN25: 0.12 to 0.46, 1.0 m/s
+  running, DN32: 0.03 to 0.15, 0.6 m/s
+  running and one trap failed open, DN20: 5.30 to 10.07, 13.7 m/s
+  running and one trap failed open, DN25: 1.82 to 4.26, 8.9 m/s
+  running and one trap failed open, DN32: 0.47 to 1.42, 5.2 m/s
+  five jackets warming, DN20: 33.58 to 48.67, 14.2 m/s
+  five jackets warming, DN25: 11.03 to 17.21, 9.2 m/s
+  five jackets warming, DN32: 2.70 to 4.63, 5.3 m/s
+five jackets warming together, at several jacket pressures: drop in the
+      return, pressure difference that the traps have, kPa
+  91 kPa: x 0.0000, 0.09 to 0.14, against 7
+  100 kPa: x 0.0050, 0.88 to 1.37, against 16
+  120 kPa: x 0.0147, 2.40 to 3.74, against 36
+  200 kPa: x 0.0435, 6.94 to 10.83, against 116
+  304 kPa: x 0.0695, 11.03 to 17.21, against 220
+  four hot jackets press on the cold fifth: 7.1 to 11.7 against 6.6

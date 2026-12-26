@@ -1,0 +1,29 @@
+% Chapter 36: single and double V groove, 8 mm plate, scale 1 mm = 5.5 mm; root pass 7.5 mm2 and five fill passes of 10.15 mm2
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=5.5mm, y=5.5mm]
+  \fill[cFill] (-9,0)--(-1,0)--(-5.62,8)--(-9,8)--cycle; \fill[cFill] (9,0)--(1,0)--(5.62,8)--(9,8)--cycle;
+  \fill[c2!45] (-1,0)--(1,0)--(2.31,2.27)--(-2.31,2.27)--cycle;
+  \fill[c2!32] (-2.31,2.27)--(2.31,2.27)--(3.35,4.06)--(-3.35,4.06)--cycle;
+  \fill[c2!20] (0,4.06)--(-3.35,4.06)--(-4.79,6.56)--(0,6.56)--cycle;
+  \fill[c2!28] (0,4.06)--(3.35,4.06)--(4.79,6.56)--(0,6.56)--cycle;
+  \fill[c2!36] (-4.79,6.56)--(4.79,6.56)--(5.36,7.56)--(-5.36,7.56)--cycle;
+  \fill[c2!48] (-5.36,7.56)--(5.36,7.56)--(5.62,8) .. controls (3,9.2) and (-3,9.2) .. (-5.62,8)--cycle;
+  \draw[cInkB, line width=0.7pt] (-9,0)--(-1,0)--(-5.62,8)--(-9,8) (9,0)--(1,0)--(5.62,8)--(9,8);
+  \draw[cInkB, line width=0.5pt] (-5.62,8) .. controls (-3,9.2) and (3,9.2) .. (5.62,8);
+  \draw[cInkB, line width=0.4pt] (-2.31,2.27)--(2.31,2.27) (-3.35,4.06)--(3.35,4.06) (0,4.06)--(0,6.56) (-4.79,6.56)--(4.79,6.56) (-5.36,7.56)--(5.36,7.56);
+  \node at (0,1.2) {$1$}; \node at (0,3.17) {$2$}; \node at (-2,5.3) {$3$}; \node at (2,5.3) {$4$}; \node at (0,7.06) {$5$}; \node at (0,8.2) {$6$};
+  \draw[dimline] (-8.3,0)--(-8.3,8) node[midway, fill=cFill, inner sep=1.5pt] {$8$};
+  \draw[dimline] (-1,-0.7)--(1,-0.7); \node[note, anchor=north] at (0,-0.9) {درز ریشه $2$};
+  \draw[cRule, line width=0.4pt] (5.62,8)--(7.35,11); \draw[cRule, line width=0.4pt] (-5.62,8)--(-7.35,11);
+  \node[note, anchor=south] at (0,10.2) {زاویه شیار $60^\circ$}; \node[note, anchor=south] at (0,8.8) {گرده جوش};
+  \node[anchor=north] at (0,-2.3) {شیار یک‌طرفه: $53.0\ \mathrm{mm^2}$};
+  \begin{scope}[xshift=100mm]
+    \fill[cFill] (-6,0)--(-3.31,0)--(-1,4)--(-3.31,8)--(-6,8)--cycle; \fill[cFill] (6,0)--(3.31,0)--(1,4)--(3.31,8)--(6,8)--cycle;
+    \fill[c2!28] (-3.31,0)--(3.31,0)--(1,4)--(3.31,8)--(-3.31,8)--(-1,4)--cycle;
+    \draw[cInkB, line width=0.7pt] (-6,0)--(-3.31,0)--(-1,4)--(-3.31,8)--(-6,8) (6,0)--(3.31,0)--(1,4)--(3.31,8)--(6,8);
+    \draw[cInkB, line width=0.4pt] (-3.31,0)--(3.31,0) (-3.31,8)--(3.31,8);
+    \node[anchor=north] at (0,-2.3) {شیار دوطرفه: $34.5\ \mathrm{mm^2}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

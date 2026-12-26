@@ -1,0 +1,16 @@
+% Chapter 22: dip of the drain temperature
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=0, xmax=4.75, ymin=132, ymax=137.6, xtick={0,1,2,3,4}, ytick={132,133,134,135,136,137},
+      xlabel={زمان از آغاز مرحله تماس (دقیقه)}, ylabel={دمای زهکش (درجه سلسیوس)}]
+    \draw[sLimit] (axis cs:0,134)--(axis cs:4.75,134); \draw[sLimit] (axis cs:0,137)--(axis cs:4.75,137);
+    \node[note, anchor=north east] at (axis cs:4.75,136.95) {حد بالای بازه}; \node[note, anchor=north west] at (axis cs:0.05,133.95) {حد پایین بازه};
+    \addplot[s1] table[col sep=comma, x=t, y=seen] {data/ch22-dip.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] table[col sep=comma, x=t, y=seen] {data/ch22-minute.csv};
+    \node[note, anchor=south] at (axis cs:1.5,135.7) {نقطه: نوار یک‌دقیقه‌ای}; \node[note, anchor=east] at (axis cs:3.2,132.8) {خط: رکورد یک‌ثانیه‌ای}; 
+    \draw[cInkB, line width=0.5pt, |-|] (axis cs:2.5,136.4)--(axis cs:3.5,136.4); \node[note, anchor=south] at (axis cs:3,136.42) {شیر بخار بسته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

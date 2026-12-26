@@ -1,0 +1,20 @@
+% Chapter 41: two corrections of probe 7
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=0.4, xmax=4.4, ymin=133.8, ymax=134.7,
+      xtick={1,2,3}, xticklabels={اجرای ۱, اجرای ۲, اجرای ۳}, ytick={133.8,134.0,134.2,134.4,134.6},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1},
+      ylabel={دمای نقطه ۷ (درجه سلسیوس)}]
+    \draw[s5, solid] (axis cs:0.4,134)--(axis cs:3.5,134);
+    \draw[sLimit] (axis cs:0.4,134.242)--(axis cs:3.5,134.242);
+    \draw[cInkB, line width=0.8pt] (axis cs:1,134.05)--(axis cs:1,134.50) (axis cs:2,133.99)--(axis cs:2,134.44) (axis cs:3,133.94)--(axis cs:3,134.39);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(1,134.50) (2,134.44) (3,134.39)};
+    \addplot[only marks, mark=square*, mark size=2.4pt, color=c2] coordinates {(1,134.05) (2,133.99) (3,133.94)};
+    \node[anchor=west, align=right] at (axis cs:3.12,134.41) {با تصحیح\\پیش از آزمون};
+    \node[anchor=west, align=right] at (axis cs:3.12,133.90) {با تصحیح\\پس از آزمون};
+    \node[anchor=west] at (axis cs:3.52,134.242) {حد پذیرش};
+    \node[anchor=west] at (axis cs:3.52,134.03) {حد پایین محدوده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

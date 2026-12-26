@@ -1,0 +1,41 @@
+% Written by companion/appD/appD_sheets.py: change the program, not this file
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{#1}}
+\newcommand{\IT}[1]{\tikz[baseline=(q.base)]\node[circle, draw=cInk, fill=white, line width=0.4pt, inner sep=0.3pt, minimum size=3.7mm, font=\scriptsize, text=cInk] (q) {\T{#1}};}
+\tikzset{lab/.style={font=\scriptsize, text=cInk, align=center, inner sep=1pt},
+  dl/.style={lab, fill=white}, big/.style={lab, font=\footnotesize\bfseries},
+  dm/.style={{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]}, line width=0.35pt, draw=cInkB}, ext/.style={draw=cInkB, line width=0.25pt}, ld/.style={draw=cInkB, line width=0.35pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.45pt}, jack/.style={draw=c2, fill=c2!30, line width=0.45pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.5pt}, door/.style={draw=c4, fill=c4!22, line width=0.5pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.5pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  red/.style={draw=c5, line width=1.3pt}, hid/.style={draw=cInkB, line width=0.4pt, dash pattern=on 2.2pt off 1.5pt},
+  axis/.style={draw=cInkB, line width=0.35pt, dash pattern=on 7pt off 2pt on 1.5pt off 2pt}, thinl/.style={draw=cInk, line width=0.5pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=4.8mm, font=\scriptsize}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\scriptsize, x=1mm, y=1mm]
+\draw[draw=c1, fill=c1!8, line width=1.3pt] (36.000,40.000) circle (20.597);
+\draw[thinl, fill=cInkB!28] (36.873,60.769)--(36.873,67.520)--(35.127,67.520)--(35.127,60.769)--cycle;
+\draw[thinl, fill=cInkB!28] (15.231,40.873)--(8.480,40.873)--(8.480,39.127)--(15.231,39.127)--cycle;
+\draw[draw=c2, line width=1.3pt] (48.241,63.949) arc[start angle=30.000, end angle=210.000, radius=22.575];
+\draw[flow, line width=0.9pt] (12.780,80.218)--(16.650,73.515);
+\draw[axis] (15.360,75.750)--(41.375,30.690);
+\draw[c5, line width=0.9pt, dash pattern=on 3pt off 2pt] (41.173,60.072)--(29.563,80.181);
+\draw[c5, line width=0.9pt, dash pattern=on 3pt off 2pt] (12.780,31.679)--(1.170,51.788);
+\node[lab, anchor=east] at (34.280,65.800) {\T{N1}};
+\node[lab, anchor=south] at (12.565,41.720) {\T{N6}};
+\node[lab] at (36.000,40.000) {محفظه};
+\node[big] at (36.000,12.480) {راستای \T{330\textdegree}};
+\draw[draw=c1, fill=c1!8, line width=1.3pt] (112.000,40.000) circle (20.597);
+\draw[thinl, fill=cInkB!28] (112.873,60.769)--(112.873,67.520)--(111.127,67.520)--(111.127,60.769)--cycle;
+\draw[thinl, fill=cInkB!28] (91.231,40.873)--(84.480,40.873)--(84.480,39.127)--(91.231,39.127)--cycle;
+\draw[draw=c2, line width=1.3pt] (121.213,61.625) arc[start angle=30.000, end angle=210.000, radius=22.575];
+\draw[flow, line width=0.9pt] (79.162,72.838)--(84.635,67.365);
+\draw[axis] (82.811,69.189)--(119.601,32.399);
+\draw[c5, line width=0.9pt, dash pattern=on 3pt off 2pt] (118.954,61.439)--(102.535,77.858);
+\draw[c5, line width=0.9pt, dash pattern=on 3pt off 2pt] (90.561,33.046)--(74.142,49.465);
+\node[lab, anchor=east] at (110.280,65.800) {\T{N1}};
+\node[lab, anchor=south] at (88.565,41.720) {\T{N6}};
+\node[lab] at (112.000,40.000) {محفظه};
+\node[big] at (112.000,12.480) {راستای \T{315\textdegree}};
+\end{tikzpicture}}
+\end{document}

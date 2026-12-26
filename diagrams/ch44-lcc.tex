@@ -1,0 +1,15 @@
+% Chapter 44, lesson i: parts of the life-cycle cost (thousand USD, present value).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=0.076mm, y=1mm]
+  \foreach \a/\b/\c in {0/900/c1!55, 900/1341.8/c2!60, 1341.8/1532.3/c3!55, 1532.3/1597.6/c4!45, 1597.6/1616.5/c5!55}
+    \fill[\c, draw=white, line width=0.8pt] (\a,0) rectangle (\b,14);
+  \node at (450,7) {خرید و نصب: ۹۰۰};
+  \node at (1121,7) {نگه‌داری: ۴۴۲};
+  \node[align=center] at (1437,7) {برق:\\۱۹۰};
+  \draw[cInkB] (1565,14)--(1540,20) node[above] {آب: ۶۵};
+  \draw[cInkB] (1607,14)--(1660,20) node[above right, xshift=-2mm] {نمک: ۱۹};
+  \draw[dimline] (0,-4)--(1616.5,-4);
+  \node[below] at (808,-4) {هزینه چرخه عمر: ۱۶۱۶ هزار دلار};
+\end{tikzpicture}}
+\end{document}

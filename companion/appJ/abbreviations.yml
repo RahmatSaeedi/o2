@@ -1,0 +1,50 @@
+# Abbreviations of the book that are not rows of the glossary. c: a chapter where it is used ("" = many).
+# Codes of instruments (PI, TT, PSV ...) are taught in chapter 9 and listed in appendix F: not repeated here.
+# Only PT is, because the same letters are a weld test in the glossary.
+- {a: PT, en: pressure transmitter, fa: فرستنده فشار؛ کد ابزار روی نقشه, c: 9}
+- {a: ABS, en: American Bureau of Shipping, fa: مؤسسه رده‌بندی کشتی آمریکا؛ راهنمای خستگی جوش, c: 7}
+- {a: AAMI, en: Association for the Advancement of Medical Instrumentation, fa: انجمن آمریکایی ابزار پزشکی, c: H}
+- {a: AFNOR, en: Association française de normalisation, fa: نهاد استاندارد فرانسه, c: H}
+- {a: ANSI, en: American National Standards Institute, fa: نهاد ملی استاندارد آمریکا, c: H}
+- {a: ASCE, en: American Society of Civil Engineers, fa: انجمن مهندسان عمران آمریکا, c: 39}
+- {a: ASME, en: American Society of Mechanical Engineers, fa: انجمن مهندسان مکانیک آمریکا, c: 34}
+- {a: ASTM, en: ASTM International, fa: ناشر استاندارد مواد و آزمون در آمریکا, c: H}
+- {a: BPVC, en: Boiler and Pressure Vessel Code, fa: آیین‌نامه دیگ و مخزن تحت فشار انجمن مهندسان مکانیک آمریکا, c: 34}
+- {a: BSI, en: British Standards Institution, fa: نهاد استاندارد بریتانیا, c: H}
+- {a: CDC, en: Centers for Disease Control and Prevention, fa: مرکز پیشگیری و کنترل بیماری آمریکا, c: H}
+- {a: CFR, en: Code of Federal Regulations, fa: مجموعه مقررات فدرال آمریکا, c: H}
+- {a: CMS, en: Centers for Medicare and Medicaid Services, fa: مرکز خدمات بیمه درمانی دولتی آمریکا, c: H}
+- {a: DIN, en: Deutsches Institut für Normung, fa: نهاد استاندارد آلمان, c: H}
+- {a: EEMUA, en: Engineering Equipment and Materials Users Association, fa: انجمن کاربران تجهیزات مهندسی, c: H}
+- {a: EN, en: European standard, fa: استاندارد اروپایی, c: H}
+- {a: EPA, en: Environmental Protection Agency, fa: اداره حفاظت محیط زیست آمریکا, c: 12}
+- {a: EPDM, en: ethylene propylene diene monomer, fa: لاستیک اتیلن‌پروپیلن, c: 7}
+- {a: FKM, en: fluorocarbon elastomer, fa: لاستیک فلوئوردار, c: 7}
+- {a: HSE, en: Health and Safety Executive, fa: اداره ایمنی کار بریتانیا, c: H}
+- {a: HTM, en: Health Technical Memorandum, fa: راهنمای فنی مراکز درمانی بریتانیا, c: H}
+- {a: IAPWS, en: International Association for the Properties of Water and Steam, fa: انجمن جهانی خواص آب و بخار, c: 4}
+- {a: IF97, en: IAPWS Industrial Formulation 1997, fa: معادله‌های خواص آب و بخار این کتاب, c: 4}
+- {a: IEC, en: International Electrotechnical Commission, fa: کمیسیون جهانی الکتروتکنیک, c: H}
+- {a: INSO, en: Iranian National Standards Organization, fa: سازمان ملی استاندارد ایران, c: H}
+- {a: ISA, en: International Society of Automation, fa: انجمن جهانی اتوماسیون, c: 9}
+- {a: ISIRI, en: Institute of Standards and Industrial Research of Iran, fa: نام پیشین سازمان ملی استاندارد ایران, c: H}
+- {a: ISO, en: International Organization for Standardization, fa: سازمان جهانی استاندارد, c: H}
+- {a: LAL, en: Limulus amebocyte lysate, fa: لیزات آمبوسیت لیمولوس، برای آزمون اندوتوکسین, c: 16}
+- {a: MHRA, en: Medicines and Healthcare products Regulatory Agency, fa: اداره دارو و تجهیزات پزشکی بریتانیا, c: H}
+- {a: NAMUR, en: User Association of Automation Technology in Process Industries, fa: انجمن کاربران اتوماسیون صنایع فرایندی, c: 8}
+- {a: NCR, en: nonconformity report, fa: گزارش عدم انطباق, c: G}
+- {a: NIST, en: National Institute of Standards and Technology, fa: مؤسسه ملی استاندارد و فناوری آمریکا, c: B}
+- {a: NTU, en: nephelometric turbidity unit, fa: یکای کدورت, c: 12}
+- {a: OOL, en: out of limits, fa: نتیجه بیرون از حد, c: G}
+- {a: PEEK, en: polyether ether ketone, fa: پلاستیک پلی‌اتراترکتون, c: 5}
+- {a: pH, en: pH value, fa: لگاریتم منفی فعالیت یون هیدروژن, c: 12}
+- {a: ppm, en: parts per million, fa: قسمت در میلیون؛ در متن آب معمولاً نسبت جرمی, c: A}
+- {a: psi, en: pound-force per square inch, fa: پوند-نیرو بر اینچ مربع، یکای فشار, c: A}
+- {a: psig, en: "pound-force per square inch, gauge", fa: همان یکا، برای فشار نسبی, c: A}
+- {a: PID, en: "proportional, integral, derivative", fa: کنترل تناسبی، انتگرالی و مشتقی, c: 8}
+- {a: PLC, en: programmable logic controller, fa: کنترل‌کننده برنامه‌پذیر, c: 22}
+- {a: PTFE, en: polytetrafluoroethylene, fa: پلاستیک تفلون, c: 7}
+- {a: PVC, en: polyvinyl chloride, fa: پلاستیک پلی‌وینیل کلرید, c: 37}
+- {a: SEI, en: Structural Engineering Institute, fa: بخش سازه انجمن مهندسان عمران آمریکا, c: H}
+- {a: SHTM, en: Scottish Health Technical Memorandum, fa: راهنمای فنی مراکز درمانی اسکاتلند, c: H}
+- {a: TWI, en: The Welding Institute, fa: مؤسسه جوش بریتانیا, c: 35}

@@ -1,0 +1,25 @@
+% Chapter 14, lesson e: silica at the membrane surface of the last element against recovery.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=78mm, xmin=60, xmax=86, ymin=40, ymax=190, xtick={60,65,70,75,80,85},
+      ytick={50,75,95.9,116.7,150}, yticklabels={50,75,95.9,116.7,150},
+      xlabel={بازیابی (درصد)}, ylabel={سیلیس کنار غشا ($\mathrm{mg/L}$)}]
+    \addplot[draw=none, fill=c5!9] coordinates {(80,40) (86,40) (86,190) (80,190)} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=Y, y=wall] {data/ch14-silica.csv};
+    \addplot[s2] table[col sep=comma, x=Y, y=film] {data/ch14-silica.csv};
+    \draw[sLimit] (axis cs:60,95.9)--(axis cs:86,95.9);
+    \draw[sLimit] (axis cs:60,116.7)--(axis cs:86,116.7);
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(75,85.9) (77.45,95.9) (85,147.5)};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(74.51,95.9) (75,98.2)};
+    \node[anchor=south west] at (axis cs:60.3,96.3) {انحلال‌پذیری در ۱۵ درجه};
+    \node[anchor=south west] at (axis cs:60.3,117.1) {انحلال‌پذیری در ۲۵ درجه};
+    \node[anchor=north west] at (axis cs:75,84) {بازیابی ۷۵ درصد};
+    \node[anchor=west, text=cInk] at (axis cs:60.3,158) {منحنی پیوسته: $\beta$ از قاعده سازنده};
+    \node[anchor=west, text=cInk] at (axis cs:60.3,146) {منحنی خط‌چین: $\beta$ از رابطه شوک و میکل};
+    \node[anchor=north west] at (axis cs:77.5,96) {$77.4$};
+    \node[anchor=south east] at (axis cs:74.6,97) {$74.5$};
+    \node[align=center, text=cInkB] at (axis cs:83,58) {دبی شورابه\\کمتر از $3\ \mathrm{m^3/h}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

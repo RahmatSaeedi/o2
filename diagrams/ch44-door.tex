@@ -1,0 +1,26 @@
+% Chapter 44, lesson b: residual pressure on the door, section and force scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % chamber section, door at the right
+  \draw[line width=2pt, cInk] (0,0)--(38mm,0) (0,34mm)--(38mm,34mm);
+  \draw[line width=1pt, cInkB, decorate, decoration={random steps, segment length=3mm, amplitude=1mm}] (0,0)--(0,34mm);
+  \fill[c5!10] (1mm,1mm) rectangle (38mm,33mm);
+  \draw[fill=cFill, line width=0.8pt] (40mm,-3mm) rectangle (44mm,37mm);
+  \fill[c2] (38mm,-1.4mm) rectangle (40mm,0.6mm) (38mm,33.4mm) rectangle (40mm,35.4mm);
+  \foreach \y in {5,11,17,23,29} \draw[->, c5, line width=0.9pt] (29mm,\y mm)--(39.3mm,\y mm);
+  \node[align=center] at (15mm,17mm) {فشار مطلق درون\\\mbox{$P$}};
+  \node[anchor=west, align=center] at (46mm,28mm) {فشار جو \mbox{$P_{\mathrm{atm}}$}};
+  \draw[->, cInk, line width=1.6pt] (44mm,17mm)--(60mm,17mm) node[right] {$F=(P-P_{\mathrm{atm}})\,A$};
+  \node[note] at (42mm,-7mm) {درِ محفظه؛ سطح دایره واشر: \mbox{$0.785\ \mathrm{m^2}$}};
+  % scale
+  \begin{scope}[xshift=2mm, yshift=-26mm]
+    \draw[line width=0.8pt, cInk, ->] (0,0)--(112mm,0) node[right] {$\mathrm{kPa}$};
+    \foreach \x/\p/\f in {10/1/۸۰, 30/3/۲۴۰, 50/5/۴۰۰, 91.7/9.17/۷۳۴} {
+      \draw[line width=0.8pt] (\x mm,-1.5mm)--(\x mm,1.5mm);
+      \node[above=1.5mm] at (\x mm,0) {$\p$};
+      \node[below=1.5mm] at (\x mm,0) {\f\ کیلوگرم}; }
+    \node[note, anchor=west] at (0,-11mm) {بالا: فشار باقی‌مانده. پایین: جرمی که وزن آن برابر نیروی وارد بر در است.};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

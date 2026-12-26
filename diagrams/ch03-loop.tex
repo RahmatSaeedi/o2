@@ -1,0 +1,18 @@
+% Chapter 3: two boundaries of a loop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA] (tk) at (60mm,0) {مخزن};
+  \node[blk] (p) at (60mm,-26mm) {پمپ حلقه};
+  \draw[flow] (100mm,0)--(tk) node[midway, above] {آب تازه};
+  \draw[flow] (tk)--(p);
+  \draw[flow] (p.west)--(-20mm,-26mm) node[pos=.35, below] {$3.0$};
+  \draw[line width=.8pt, cInk] (-20mm,-26mm)--(-20mm,0);
+  \draw[flow] (-20mm,0)--(tk.west) node[pos=.55, above] {بازگشت $2.2$};
+  \draw[flow] (-20mm,-13mm)--(-46mm,-13mm) node[pos=.8, above] {مصرف $0.8$};
+  \draw[boundary] (-30mm,-36mm) rectangle (76mm,10mm);
+  \draw[boundary, draw=c2] (-26mm,-19mm) rectangle (-14mm,-7mm);
+  \node[note, anchor=south] at (23mm,10.5mm) {مرز بزرگ: کل حلقه};
+  \node[note, anchor=west] at (-13mm,-13mm) {مرز کوچک: محل برداشت};
+\end{tikzpicture}}
+\end{document}

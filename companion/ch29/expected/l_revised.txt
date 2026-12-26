@@ -1,0 +1,14 @@
+1:1:1 winter: feed 1.2671 MPa, drop 170.4 kPa, least concentrate 0.700 m3/h,
+    highest element recovery 0.145
+  hydraulic power / that of 2:1 with recycle 0.504: 0.912
+  Kv of the recycle valve winter 0.0620, summer 0.0870
+herat: needed 108.8 m; 19 stages 113.1 m (+0.039), 23 stages by 23/19: 136.9
+    m (+0.258), speed 0.902
+_kabul: needed 118.2 m; 19 stages 112.0 m (-0.052), 23 stages by 23/19:
+    135.6 m (+0.147), speed 0.941
+  recovery 0.55, permeability 0.72 of new: needed 132.6 m at 2.18 m3/h, 23
+    stages 132.7 m
+closed valve, 23 stages: rise 1.516 MPa; with suction 0.20, 0.30, 0.39:
+    1.716, 1.816, 1.906
+film factor 1.438; diluted silica 18.5 mg/L: limit 0.694, drain 0.530 m3/h
+second pass off, silica 22.0: limit 0.635, drain 0.689 m3/h

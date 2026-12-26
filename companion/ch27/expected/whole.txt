@@ -1,0 +1,36 @@
+raw water                52.24 m3/d  hardness 268
+backwash to drain         3.31 m3/d  hardness 268
+brine and rinse           1.77 m3/d  hardness 
+softened, to RO          24.34 m3/d  hardness 5
+softened, process        22.82 m3/d  hardness 5
+hardness taken by the resin 12.42 kg/d (load without the leakage 12.66)
+chloride of the salt 18.4 kg/d; raw water carries 4.6 kg/d
+softened water / raw water 90.3 %; losses 3.4 % brine, 6.3 % backwash
+salt for 30 mean days 663 kg; for 30 design days 911 kg; year 7.7 t
+availability 6000/(6000+8) = 0.99867, 11.7 h/a
+raw water, low / expected / high demand: 28.4 / 52.2 / 83.8 m3/d
+balance over the line, kg/d (rinse water is raw water):
+  hardness in 14.02 = backwash 0.89 + waste 12.90 + soft water 0.24
+  chloride in 4.60 + salt 18.43 = backwash 0.29 + waste 18.58 + soft water
+      4.15
+low demand: soft water 25.55 m3/d, factor 0.542, regenerations 0.46, salt
+      16.5 kg/d; line 3.09 m3/h = 5.5 m/h in the 0.85 m filter; 290 L of
+      carbon 17.4 min; Kabul with the same factor 0.89 regenerations, 26.9 h
+high demand: soft water 75.87 m3/d, factor 1.609, regenerations 1.36, salt
+      48.9 kg/d; line 8.46 m3/h = 14.9 m/h in the 0.85 m filter; 290 L of
+      carbon 7.2 min; Kabul with the same factor 2.65 regenerations, 9.1 h
+salt of a year 30.4 x 0.727 x 350 = 7732 kg
+soft-water tank for 4 h of mean process flow 5.7 m3
+backwash every second day saves 1.66 m3/d; raw water with backwash at 50 m/h
+      53.7 m3/d
+clean drops kPa: filter 6, softener 21, carbon 5; sum 32
+with filter +60 and cartridge at 100: 192; plus 200 at the pump: 392 kPa gauge
+Kabul: raw 58.3, soft 51.50, load 24.72, ratio 1.953 = 1.789 x 1.092
+Kabul filter flow 5.48 m3/h, velocity 9.65 m/h; resin for one regeneration a
+      day 494 L
+Kabul with softened process water only: load 10.68 kg/d, salt 25.6 kg/d
+500 L in 0.75 m: bed 1.13 m, velocity 12.4 m/h; run 52.1 m3
+Kabul salt per year 15.1 t
+  water +10 %: regenerations 0.93, salt 33.4
+  hardness +10 %: regenerations 0.93, salt 33.4
+  capacity 55 g/L: regenerations 0.77, salt 27.5

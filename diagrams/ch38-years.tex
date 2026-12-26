@@ -1,0 +1,18 @@
+% Chapter 38, total cost against the years counted; data ch38-years.csv.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center}}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, xmin=0, xmax=21.5, ymin=320, ymax=760, xtick={0,5,10,15,20}, xlabel={تعداد سال‌هایی که حساب می‌شود}, ylabel={هزار دلار}]
+  \addplot[s1] table[x=n,y=A,col sep=comma]{data/ch38-years.csv};
+  \addplot[s2] table[x=n,y=B,col sep=comma]{data/ch38-years.csv};
+  \addplot[s3] table[x=n,y=C,col sep=comma]{data/ch38-years.csv};
+  \legend{الف,ب,پ}
+  \node[lab, anchor=west] at (axis cs:20.1,730) {الف}; \node[lab, anchor=west] at (axis cs:20.1,648) {ب}; \node[lab, anchor=west] at (axis cs:20.1,683) {پ};
+  \draw[sLimit] (axis cs:6.78,320)--(axis cs:6.78,518); \node[note, anchor=north west] at (axis cs:7,400) {از سال هفتم\\ب ارزان‌تر از پ است};
+  \end{axis}
+
+\end{tikzpicture}}
+\end{document}

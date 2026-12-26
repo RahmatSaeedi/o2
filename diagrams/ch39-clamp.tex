@@ -1,0 +1,29 @@
+% Chapter 39: one fixed support, guides, and the expansion leg; cold and hot position
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[draw=c1!45, line width=3pt] (128mm,0)--(16mm,0)--(16mm,-34mm);
+  \draw[draw=c2, line width=1.6pt, densely dashed] (16mm,0)--(6mm,0) to[out=-90,in=90, looseness=0.7] (16mm,-34mm);
+  % fixed support
+  \fill[cInkB] (125mm,-4mm) rectangle (131mm,4mm);
+  \fill[cRule] (122mm,4mm) rectangle (134mm,9mm);
+  \node[anchor=south, align=center] at (128mm,10mm) {تکیه‌گاه ثابت};
+  % guides
+  \foreach \x in {100,72,44} {
+    \draw[draw=cInkB, line width=1.1pt] (\x mm-3mm,3mm)--(\x mm+3mm,3mm) (\x mm-3mm,-3mm)--(\x mm+3mm,-3mm);
+    \draw[draw=cInkB, line width=0.8pt] (\x mm,3mm)--(\x mm,9mm);
+    \fill[cRule] (\x mm-5mm,9mm) rectangle (\x mm+5mm,12mm);
+  }
+  \node[anchor=south, align=center] at (72mm,13mm) {تکیه‌گاه راهنما};
+  \draw[flow, draw=c2, line width=1.1pt] (92mm,-8mm)--(52mm,-8mm);
+  \node[anchor=north] at (72mm,-9mm) {لوله داغ به این سو دراز می‌شود};
+  \draw[dimline] (6mm,6mm)--(16mm,6mm);
+  \node[anchor=south] at (11mm,7mm) {$36\ \mathrm{mm}$};
+  \draw[dimline] (24mm,0mm)--(24mm,-34mm);
+  \node[anchor=west, align=center] at (26mm,-22mm) {بازوی انبساط، \mbox{$2.4\ \mathrm m$}\\فقط برای همین تکه};
+  \fill[cInkB] (12mm,-38mm) rectangle (20mm,-34mm);
+  \draw[draw=cMuted, line width=0.3pt] (16mm,10mm)--(16mm,29mm) (128mm,18mm)--(128mm,29mm);
+  \draw[dimline] (128mm,26mm)--(16mm,26mm);
+  \node[anchor=south] at (72mm,27mm) {تکه مستقیم، \mbox{$15\ \mathrm m$}};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,26 @@
+% Chapter 24, lesson f: flask test and expansion tube
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt, fill=c2!10] (112mm,54mm) rectangle (-40mm,64mm); \draw[flow, draw=c2] (108mm,59mm)--(84mm,59mm); \node at (66mm,59mm) {لوله بخار};
+  \draw[line width=2pt, cInk] (40mm,59mm)--(20mm,59mm) (20mm,59mm)--(20mm,48mm);
+  \draw[line width=3pt, cInkB] (20mm,48mm) .. controls (20mm,38mm) and (24mm,40mm) .. (24mm,30mm)--(24mm,6mm);
+  \draw[cInkB, line width=1pt] (8mm,-8mm)--(8mm,22mm)--(14mm,30mm)--(14mm,35mm) (34mm,35mm)--(34mm,30mm)--(40mm,22mm)--(40mm,-8mm);
+  \draw[cInkB, line width=1pt] (8mm,-8mm)--(40mm,-8mm);
+  \fill[c1!22] (8.6mm,-7.4mm) rectangle (39.4mm,14mm); \draw[c1] (8.6mm,14mm)--(39.4mm,14mm);
+  \draw[line width=3pt, cInkB] (24mm,30mm)--(24mm,0);
+  \fill[cInk!55] (14.4mm,30mm) rectangle (33.6mm,34.5mm); \draw[line width=3pt, cInkB] (24mm,34.6mm)--(24mm,29.8mm);
+  \draw[cInk, line width=1pt] (31mm,40mm)--(31mm,4mm); \fill[cInk] (31mm,4mm) circle (0.9mm);
+  \node[anchor=west] at (42mm,3mm) {آب سرد $m_w$، از $T_0$ تا $T_1$}; \node[anchor=west] at (42mm,-6mm) {آب افزوده $m_c$};
+  \draw[cRule] (32mm,38mm)--(42mm,38mm); \node[anchor=west] at (42mm,38mm) {حسگر دما}; \draw[cRule] (34mm,31mm)--(42mm,28mm); \node[anchor=west] at (42mm,28mm) {فلاسک خلأ و درپوش};
+  \draw[cRule] (20mm,52mm)--(38mm,48mm); \node[anchor=west] at (38mm,48mm) {لوله پیتو};
+  \begin{scope}[shift={(-54mm,0)}]
+    \draw[line width=2pt, cInk] (40mm,59mm)--(20mm,59mm)--(20mm,44mm);
+    \draw[cInkB, line width=1pt, fill=white] (14mm,8mm)--(14mm,44mm)--(26mm,44mm)--(26mm,8mm); 
+    \foreach \y in {40,36} \draw[c2, line width=0.8pt, -{Stealth[length=1.5mm]}] (20mm,\y mm)--(20mm,\y mm-3mm);
+    \draw[cInk, line width=1pt] (4mm,24mm)--(20mm,24mm); \fill[cInk] (20mm,24mm) circle (0.9mm);
+    \draw[flow, draw=c2] (20mm,14mm)--(20mm,-4mm); \node[anchor=north] at (20mm,-4mm) {به فشار جو};
+    \node[anchor=east] at (4mm,24mm) {$T_x$}; \node[anchor=east] at (12mm,40mm) {لوله انبساط};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

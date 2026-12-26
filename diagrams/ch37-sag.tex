@@ -1,0 +1,16 @@
+% Chapter 37, figure sag: height of the pipe axis with supports every 2.1 m and every 4.2 m, slope 1:100.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=72mm, xmin=0, xmax=4.4, ymin=-88, ymax=8, xtick={0,1,2,3,4},
+     xlabel={طول در جهت جریان بخار (متر)}, ylabel={ارتفاع محور لوله (میلی‌متر)}]
+    \addplot[s1] table[col sep=comma, x=x, y=two] {data/ch37-sag.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=four] {data/ch37-sag.csv};
+    \addplot[only marks, mark=triangle*, mark size=3pt, color=cInk] coordinates {(0,-3.5) (2.1,-24.5) (4.2,-45.5)};
+    \node[anchor=south west, font=\footnotesize, text=c1] at (axis cs:2.15,-18) {تکیه‌گاه هر {\babelsublr{$2.1\ \mathrm m$}}: همه‌جا رو به پایین};
+    \node[anchor=north east, font=\footnotesize, text=c2] at (axis cs:1.35,-62) {تکیه‌گاه هر {\babelsublr{$4.2\ \mathrm m$}}};
+    \node[anchor=north, font=\footnotesize] at (axis cs:2.9,-76) {آب در گودی می‌ماند};
+  \end{axis}
+\end{tikzpicture}}
+
+\end{document}

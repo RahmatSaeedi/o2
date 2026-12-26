@@ -1,0 +1,18 @@
+% Chapter 43: faults on the plane of the two normalized permeabilities
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=118mm, height=80mm, xmin=0.6, xmax=1.45, ymin=0.6, ymax=4, xtick={0.6,0.8,1,1.2,1.4}, ytick={1,2,3,4},
+     xlabel={تراوایی آب، نسبت به مرجع}, ylabel={تراوایی نمک، نسبت به مرجع}]
+    \draw[cRule] (axis cs:1,0.6)--(axis cs:1,4); \draw[cRule] (axis cs:0.6,1)--(axis cs:1.45,1);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(1,1)(1.004,1.012)};
+    \addplot[only marks, mark=square*, mark size=2.4pt, color=c2] coordinates {(0.73,0.93)(0.89,1.31)};
+    \addplot[only marks, mark=triangle*, mark size=3pt, color=c5] coordinates {(1.30,3.45)(1.03,3.18)};
+    \node[anchor=north west] at (axis cs:1.01,0.98) {سالم، تابستان و زمستان};
+    \node[anchor=south] at (axis cs:0.745,1.0) {گرفتگی طبقه اول};
+    \node[anchor=south] at (axis cs:0.86,1.42) {رسوب در طبقه دوم};
+    \node[anchor=south] at (axis cs:1.29,3.55) {آسیب کلر};
+    \node[anchor=east] at (axis cs:1.02,3.25) {نشت حلقه آب‌بند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

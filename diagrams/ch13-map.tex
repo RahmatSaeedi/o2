@@ -1,0 +1,18 @@
+% Chapter 13, map: the question of each lesson.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=14mm}]
+  \node[blk]  (a) at (152mm,0) {فشار اسمزی\\از کجا می‌آید};
+  \node[blk]  (b) at (114mm,0) {اندازه آن در\\چاه و دریا};
+  \node[blkA] (c) at (76mm,0)  {شار آب};
+  \node[blkA] (d) at (38mm,0)  {شار نمک};
+  \node[blkA] (e) at (0,0)     {موازنه آب\\و نمک};
+  \node[blkC] (f) at (0,-26mm)    {برگه مشخصات};
+  \node[blkC] (g) at (38mm,-26mm) {اثر دما};
+  \node[blkC] (h) at (76mm,-26mm) {ماده‌های دیگر};
+  \node[blkD] (i) at (114mm,-26mm) {آزمون مدل};
+  \node[blkB] (j) at (152mm,-26mm){فشار لازم برای\\خلوص معین};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+\end{tikzpicture}}
+\end{document}

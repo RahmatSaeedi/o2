@@ -1,0 +1,17 @@
+first design: day 20.63 m3, night 0.070 m3/h, balancing 1.76, reserve 5.90, 
+      sum / 0.85 = 9.01
+   least autonomy 5.62 h, one tank 2.09 h; after an outage 10-14: one train 
+      12.9 h, two 5.5 h; band 0.5 m3 lasts 7.1 h
+second pass all night: day 22.10 m3, night 0.282 m3/h, balancing 1.76, reserve
+       5.90, sum / 0.85 = 9.01
+   least autonomy 5.62 h, one tank 2.09 h; after an outage 10-14: one train 
+      14.1 h, two 5.5 h; band 0.5 m3 lasts 1.8 h
+whole revised day: day 22.24 m3, night 0.282 m3/h, balancing 1.87, reserve 
+      5.94, sum / 0.85 = 9.19
+   least autonomy 5.54 h, one tank 1.98 h; after an outage 10-14: one train 
+      14.2 h, two 5.5 h; band 0.5 m3 lasts 1.8 h
+holiday, second pass all day: concentrate 6.56, use 8.17 m3, residence 25.0 h
+both trains on one carbon line: feed 3.43 m3/h, contact 6.0 min in 340 L
+dialysis loop 22.1 mm: 0.83 m3/h 0.60 m/s, 0.43 m3/h 0.31 m/s
+CO2 12.4 mg/L, no bicarbonate: pH 4.96, 4.3 uS/cm
+CO2 10.7 mg/L, no bicarbonate: pH 4.99, 4.0 uS/cm

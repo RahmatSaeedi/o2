@@ -1,0 +1,42 @@
+{
+  "feed_hardness_at_calcite_saturation": {
+    "value": 6.48,
+    "unit": "mg/L as CaCO3",
+    "note": "hardness of softened water at which the concentrate is just saturated with calcite, Herat, 25 C, second pass stopped",
+    "tag": "computed",
+    "source": "companion/ch27/ch27_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "feed_hardness_at_calcite_saturation_kabul": {
+    "value": 12.95,
+    "unit": "mg/L as CaCO3",
+    "note": "the same for Kabul",
+    "tag": "computed",
+    "source": "companion/ch27/ch27_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "bisulfite_per_chlorine": {
+    "value": 1.3406,
+    "unit": "g/g",
+    "note": "sodium metabisulfite that reduces 1 g of chlorine, stoichiometric",
+    "tag": "computed",
+    "source": "companion/ch27/ch27_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_volume_for_both_sites": {
+    "value": 340,
+    "unit": "L",
+    "note": "proposed carbon volume that keeps 10 min in Herat and Kabul; not in the project numbers",
+    "tag": "computed",
+    "source": "companion/ch27/ch27_results.py",
+    "retrieved": "2026-12-25"
+  },
+  "salt_stoichiometric": {
+    "value": 1.1678,
+    "unit": "g/g",
+    "note": "NaCl per CaCO3 exchanged, smallest amount",
+    "tag": "computed",
+    "source": "companion/ch27/ch27_results.py",
+    "retrieved": "2026-12-25"
+  }
+}

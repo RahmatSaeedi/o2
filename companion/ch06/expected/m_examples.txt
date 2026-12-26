@@ -1,0 +1,26 @@
+exm 1: water 60 C rho 983.2 mu 0.4660; 5 m3/h in 41 mm, L 50, eps 0.045, K 6,
+      no lift
+  u 1.0520, Re 90994, f 0.02269, factor 33.68, rho u2/2 544.0 Pa, dp 18.32
+      kPa, head 1.900 m, P 25.4 W, shaft eta 0.5 51 W
+exm 2: d 42 mm: u 2.406, Re 100709, f 0.0182, loss 9.13 m
+exm 2: d 53 mm: u 1.511, Re 79807, f 0.0190, loss 3.09 m
+exm 2: d 63 mm: u 1.069, Re 67139, f 0.0197, loss 1.38 m
+exm 2: d 78 mm: u 0.698, Re 54228, f 0.0206, loss 0.52 m
+exm 3: 82 kPa, 30 C, loss 0.8: Psat 4.247, rho 995.6, NPSHA at zero lift
+      7.16, lift with 1.25 x 3.0: 3.41; at 101.325 kPa 5.39
+exm 2, own step: 11.82 m3/h; estimate of d 51.6 mm
+ex 1: 3 m3/h in 25 and 32 mm: 1.70, 1.04 m/s
+ex 2: venturi 50/25 mm, dp 4 kPa: u2 2.924 m/s, V 5.17 m3/h
+ex 3: 20 mm, 0.5 m/s: Re 9966; smooth f 0.0309, laminar formula 0.0064, ratio
+      4.81; loss per m 193 Pa
+ex 4: 4 to 6 m3/h: loss x 2.25, hydraulic friction power x 3.375
+ex 5: Kv 25, 40 kPa, 60 C: 15.95 m3/h; Kv for 8 m3/h at 20 kPa: 17.9
+ex 6: H = 40 - 0.08 V2, Hs = 10 + 0.12 V2: V 12.25, H 28.0; two in parallel
+      14.64; no lift: one 14.14, two 16.90; series 15.81
+ex 7: speed for 10 m3/h: 0.8660, of 1450 rpm 1256; affinity alone 0.816
+ex 8: 98 C open tank, level 3 m, loss 0.4: NPSHA 3.34; 120 C closed at Psat:
+      2.60
+ex 9: x 0.15 -> 0.1633; P1 400 kPa: liquid 60, true 65.3 kPa, speed ratio
+      1.195; half the length 31.2
+ex 10: 41 mm pipe: V 8.85, H 24.17, eta 0.592, shaft 982, kWh/m3 0.111, loss
+      at 9: 12.59, f 0.0291

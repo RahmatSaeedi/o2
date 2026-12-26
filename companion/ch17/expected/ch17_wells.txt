@@ -1,0 +1,29 @@
+wells with a complete analysis: 186
+                            min     10 %   median     90 %       max
+calcium                  29.200   49.950   77.150  117.000   537.000
+magnesium                12.400   28.050   71.250  150.000  2174.000
+sodium                   12.700   36.950   82.800  232.500  6375.000
+potassium                 1.700    2.450    6.100   17.600   115.000
+bicarbonate             147.000  270.000  464.000  653.000   998.000
+sulfate                  19.000   40.000   93.000  428.000 12356.000
+chloride                  7.500   27.950   98.550  330.500  7400.000
+nitrate                   0.000   10.500   40.900  128.500   415.000
+fluoride                  0.000    0.070    0.215    0.486     1.710
+silica                   12.000   18.100   25.350   32.350    39.300
+hardness                176.749  272.807  491.586  885.165 10293.496
+tds                     354.160  605.587 1018.424 2050.985 29283.903
+measured                156.000  741.500 1272.500 2745.000 33100.000
+charge_balance_error     -2.121   -1.615   -0.843    0.329     2.490
+ratio                     0.364    0.863    0.909    0.954     8.585
+recovery                  0.480    0.572    0.665    0.761     0.841
+recovery limit >= 0.60: 148 wells, 79.6 %
+recovery limit >= 0.65: 105 wells, 56.5 %
+recovery limit >= 0.70: 64 wells, 34.4 %
+charge balance outside 5 %: 0
+well 28: calculated 1339, measured 156 uS/cm, charge error -0.37 %, tds 1135
+well 82: calculated 1353, measured 557 uS/cm, charge error -1.32 %, tds 1163
+well 83: calculated 539, measured 1480 uS/cm, charge error -0.31 %, tds 476
+well 100: calculated 839, measured 515 uS/cm, charge error -1.29 %, tds 740
+well 101: calculated 1447, measured 902 uS/cm, charge error -1.05 %, tds 1261
+samples for the worst tenth: 90 % 22, 95 % 29; worst quarter 90 % 9
+chance with 1, 4, 12 samples (tenth): 0.10 0.344 0.718

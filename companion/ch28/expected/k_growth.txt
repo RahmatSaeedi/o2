@@ -1,0 +1,30 @@
+Kabul
+2:1: recycle 0.000 pump 2.000 p 1.2658 drop 60 kPa least 0.591 ymax 0.1841 cf
+      906 cp 14.71 q*p 0.7032 kW
+2:1, all above 0.70: recycle 0.218 pump 2.218 p 1.2780 drop 80 kPa least
+      0.700 ymax 0.1602 cf 1037 cp 15.65 q*p 0.7875 kW
+1:1:1: recycle 0.000 pump 2.000 p 1.3589 drop 193 kPa least 0.800 ymax 0.1300
+      cf 906 cp 14.39 q*p 0.7549 kW
+12 elements, 1.7 m3/h, Herat, winter, aged
+1:1:1: recycle 0.000 pump 2.429 p 1.4185 drop 314 kPa least 0.729 ymax 0.1413
+      cf 716 cp 13.21 q*p 0.9569 kW
+2:1: recycle 0.000 pump 2.429 p 1.2559 drop 90 kPa least 0.631 ymax 0.1832 cf
+      716 cp 13.35 q*p 0.8473 kW
+2:1, all above 0.70: recycle 0.140 pump 2.568 p 1.2666 drop 107 kPa least
+      0.700 ymax 0.1682 cf 805 cp 14.16 q*p 0.9036 kW
+30 stations, second-pass concentrate 5.13: day 23.2 m3, one train 19.4 h
+30 stations, second-pass concentrate 6.41: day 24.5 m3, one train 20.5 h
+no dialysis: day 4.96 m3; permeate of today is 4.2 times that
+soft water per m3 really used: 1.63
+Langelier index of softened concentrate, recovery 0.7, factor at the wall
+      1.000: -0.03
+Langelier index of softened concentrate, recovery 0.7, factor at the wall
+      1.111: +0.10
+Langelier index of softened concentrate, recovery 0.75, factor at the wall
+      1.000: +0.20
+Langelier index of softened concentrate, recovery 0.75, factor at the wall
+      1.111: +0.33
+line of nine at F_F 0.72: p 1.381; 2:1: 1.297 MPa
+salt ageing 2.0: winter p -0.6 kPa
+salt ageing 3.0: winter p -1.7 kPa
+osmotic pressure as NaCl, summer: permeate 28.14 mg/L

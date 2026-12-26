@@ -1,0 +1,83 @@
+{
+  "tank_least_autonomy": {
+    "value": 5.621,
+    "unit": "h",
+    "note": "shortest time from loss of all RO production to an empty tank, both tanks in use, design day",
+    "tag": "computed",
+    "source": "companion/ch30",
+    "retrieved": "2026-12-25"
+  },
+  "tank_least_autonomy_one_tank": {
+    "value": 2.088,
+    "unit": "h",
+    "note": "the same with one tank out of service",
+    "tag": "computed",
+    "source": "companion/ch30",
+    "retrieved": "2026-12-25"
+  },
+  "tank_autonomy_profile": {
+    "value": [
+      12.254,
+      11.301,
+      10.349,
+      9.396,
+      8.443,
+      7.491,
+      6.681,
+      6.42,
+      6.212,
+      6.026,
+      6.023,
+      5.874,
+      5.746,
+      5.658,
+      5.621,
+      5.788,
+      13.106,
+      13.863,
+      13.893,
+      13.845,
+      13.745,
+      13.742,
+      13.625,
+      13.195
+    ],
+    "unit": "h",
+    "note": "the same for an outage that starts at full hour 0..23",
+    "tag": "computed",
+    "source": "companion/ch30",
+    "retrieved": "2026-12-25"
+  },
+  "tank_start_band": {
+    "value": 0.5,
+    "unit": "m3",
+    "note": "level drop below full at which the RO train starts",
+    "tag": "assumed",
+    "source": "chosen in chapter 30, inside the margin of the tank",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_conductivity_summer_as_nacl": {
+    "value": 60.59,
+    "unit": "uS/cm",
+    "note": "water at the OUTLET of the first pass, summer, if all salt were NaCl, 25 C; the tank is weaker, see rinse_tank_tds_peak",
+    "tag": "computed",
+    "source": "companion/ch30",
+    "retrieved": "2026-12-25"
+  },
+  "rinse_tank_tds_peak": {
+    "value": 16.55,
+    "unit": "mg/L",
+    "note": "salt of the tank water in the rinsing hours, highest hourly mean, summer, second pass running and its surplus returned",
+    "tag": "computed",
+    "source": "companion/ch30",
+    "retrieved": "2026-12-25"
+  },
+  "dead_leg_limit": {
+    "value": 2,
+    "unit": "d",
+    "note": "longest branch without flow, from the axis of the loop, in branch diameters",
+    "tag": "assumed",
+    "source": "chosen in chapter 30 from the measurements of Austen 2005 at loop velocities near 0.6 m/s",
+    "retrieved": "2026-12-25"
+  }
+}

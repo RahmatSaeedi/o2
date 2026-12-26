@@ -1,0 +1,8 @@
+chi-square, 3 balances, 95 %: 7.81
+wet steam 0.97: h 2674.1; steam 3.588 t; water balance 3.450
+  difference/u 2.5
+share of evaporation in steam energy 0.804
+spreading 0.60: ratio 4.1; Vf -> 11.69, change/u -3.4
+  Vc -> 3.025
+boiler water 0.3 t warmer by 10 K: 12.5 MJ
+largest leak not excluded: 0.39 m3/day

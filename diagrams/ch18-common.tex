@@ -1,0 +1,21 @@
+% Chapter 18: common
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+\tikzset{lab/.style={font=\footnotesize, text=cInk}}
+% scale: 1.2 mm for one hour a year, right to left
+\foreach \y/\t in {0/{یک واحد}, -14/{دو واحد}, -28/{سه واحد}} \node[lab, anchor=west] at (3mm,\y mm) {\t};
+\foreach \y in {0,-14,-28} \fill[c5!65, draw=c5] (0,\y mm+4mm) rectangle (-5.00mm,\y mm-4mm);
+\fill[c1!30, draw=c1] (-5.00mm,4mm) rectangle (-99.96mm,-4mm);
+\fill[c1!30, draw=c1] (-5.00mm,-10mm) rectangle (-5.86mm,-18mm);
+\node[lab] at (-52mm,0) {بخش مستقل $79.1$};
+\node[lab, anchor=east] at (-102mm,0) {$83.3\ \mathrm{h}$};
+\node[lab, anchor=east] at (-8mm,-14mm) {جمع $4.88\ \mathrm{h}$؛ بخش مستقل $0.71$};
+\node[lab, anchor=east] at (-8mm,-28mm) {جمع $4.17\ \mathrm{h}$؛ بخش مستقل $0.006$};
+\draw[cInkB, line width=0.5pt] (0,-36mm)--(-100mm,-36mm);
+\foreach \x in {0,20,40,60,80} {\draw[cInkB, line width=0.5pt] (-1.2*\x mm,-36mm)-- ++(0,-1.5mm); \node[lab, anchor=north] at (-1.2*\x mm,-38mm) {$\x$};}
+\node[lab] at (-48mm,-46mm) {ساعت در سال بدون تراوه گذر نخست};
+\fill[c5!65, draw=c5] (-60mm,8.5mm) rectangle (-64mm,11.5mm); \node[lab, anchor=west] at (-59mm,10mm) {بخش ناشی از علت مشترک $4.16$};
+\end{tikzpicture}}
+\end{document}

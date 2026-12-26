@@ -1,0 +1,11 @@
+end force: 9.60 kN at 1.184 MPa, 16.77 kN at 300 psi = 2.068 MPa; area 81.07
+    cm2
+highest possible pressure (closed valves) 1.452 MPa: 11.77 kN
+drop stage 1 22.0 kPa, stage 2 29.7 kPa; push on the stack 179 and 241 N
+limits 0.1 MPa per element and 0.35 MPa per housing, three elements 0.30:
+    2432 N
+shut-off head 127.7 m = 1.252 MPa; with suction 0.30: 1.55 MPa
+entrance flow stage 1 0.950, stage 2 1.082 m3/h per housing
+stored energy in 27 L at 1.18 MPa: water 9 J, air 58 kJ, bulk modulus 2.10
+    GPa
+fibre angle 54.7 degrees

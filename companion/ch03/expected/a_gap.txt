@@ -1,0 +1,17 @@
+missing at first 1.10; in the tank 0.50; left 0.60 m3 (u 0.147, ratio 4.1)
+concentrate from chloride: 3.634 m3 (u 0.111); recovery 0.6997
+  each input alone (Vf, cf, cp, cc): 0.0363, 0.0749, 0.0079, 0.0732
+  from the water balance 3.60, u 0.144
+share of concentrate in feed (cf-cp)/(cc-cp) = 0.3003; meter 3.00, difference
+    0.634
+  difference / u = 5.5
+fault at                    Vf     Vp     Vc    Cl in   Cl out  in-out  (in-
+    out)/u
+concentrate pipe           12.10   8.50   3.60    1210    1199      11    0.3
+    u 37.7
+permeate, rinse, generator 12.10   9.10   3.00    1210    1005     205    5.9
+    u 34.9
+raw water before RO        11.50   8.50   3.00    1150    1004     146    4.3
+    u 33.8
+bucket: 2.941 L/min -> 3.529 m3/day (u 0.071); at 3.00 m3/day the bucket needs
+    240 s, at 3.60 200 s

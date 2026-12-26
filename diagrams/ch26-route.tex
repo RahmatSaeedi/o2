@@ -1,0 +1,27 @@
+% Chapter 26, lesson i: condensate routes: clean return and contaminated drain. Flow from right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=30mm, minimum height=13mm}]
+  \node[blkB] (l) at (120mm,0) {خط بخار و انشعاب‌ها\\هشت تله};
+  \node[blkB] (j) at (120mm,-20mm) {پنج ژاکت\\پنج تله};
+  \node[blkA] (r) at (76mm,-10mm) {مخزن جمع‌آوری\\باز به جو، با پمپ};
+  \node[blkD, minimum width=24mm] (q) at (38mm,-10mm) {رسانایی\\کم است؟};
+  \node[blkA, minimum width=24mm] (f) at (0,-10mm) {مخزن\\آب تغذیه};
+  \draw[flow, draw=c1] (l.west)--(98mm,0)--(98mm,-8mm)--(91mm,-8mm);
+  \draw[flow, draw=c1] (j.west)--(98mm,-20mm)--(98mm,-12mm)--(91mm,-12mm);
+  \draw[flow, draw=c1] (r)--(q);
+  \draw[flow, draw=c1] (q)--node[above, font=\footnotesize]{بله}(f);
+  \draw[flowinfo] (r.north)--(76mm,8mm)--(0,8mm)--(f.north);
+  \node[note, anchor=south] at (40mm,8.5mm) {بخار ناگهانی به فضای بالای آب مخزن تغذیه};
+  % contaminated side
+  \node[blkWarn] (c) at (120mm,-58mm) {پنج محفظه و\\پمپ‌های خلأ};
+  \node[blk]     (m) at (76mm,-58mm) {خنک کردن تا\\۶۰ درجه};
+  \node[blkWarn, minimum width=24mm] (d) at (0,-58mm) {فاضلاب\\فاصله هوایی};
+  \draw[flow, draw=c5] (c)--(m); \draw[flow, draw=c5] (m)--(d);
+  \node[blk, minimum width=24mm] (k) at (38mm,-38mm) {خنک کردن تا\\۶۰ درجه};
+  \draw[flow] (q)--node[right, pos=0.3, font=\footnotesize]{خیر}(k);
+  \draw[flow] (k.west)--(0,-38mm)--(d.north);
+  \draw[boundary, draw=c5] (-14mm,-27.8mm)--(60mm,-27.8mm)--(60mm,-38mm)--(137mm,-38mm);
+  \node[anchor=south west, text=cInkB] at (62mm,-37.5mm) {مرز آلودگی: از سوی آلوده به سوی پاک راهی نیست};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,39 @@
+dia     34.8
+back    2.0545
+supply  4.0545
+u       1.1841
+re      36191
+f       0.022507
+dp      54.359
+tau     3.941
+head    25.989
+power   0.6366
+volume  114.14
+t       15
+length  120
+pe      200
+tube  16.0: return 0.434, supply 2.434, velocity 3.36, drop 907 kPa
+tube  22.1: return 0.829, supply 2.829, velocity 2.05, drop 252 kPa
+tube  34.8: return 2.054, supply 4.054, velocity 1.18, drop 54 kPa
+tube  47.5: return 3.828, supply 5.828, velocity 0.91, drop 23 kPa
+water 15 C: rho 999.1, mu 1.1376e-03; Re = 4000 at 0.131 m/s
+return: Re 18338, f 0.0265, drop on 60 m 8.21 kPa, shear 1.191 Pa, layer 5 
+      nu/u* 165 um
+tube of 30.3 mm at 0.25 m/s, 20 C: Re 7549, f 0.0336, shear 0.262 Pa; ours is 
+      4.5 and 17 times (0.07 Pa: value of the paper)
+valve at 80 C, Herat: (P1 - Psat) / (P1 - P2) = 1.23
+loop water replaced in 200 s (no draw)
+peak draw   supply 4.054 u 1.18/0.60 drop 27.2/8.2 head 23.21 valve 191.8 Kv 
+      1.48 speed 0.954 hydr 256 W
+one washer  supply 3.054 u 0.89/0.60 drop 16.5/8.2 head 22.12 valve 191.8 Kv 
+      1.48 speed 0.897 hydr 184 W
+no draw     supply 2.054 u 0.60/0.60 drop 8.2/8.2 head 21.27 valve 191.8 Kv 
+      1.48 speed 0.853 hydr 119 W
+fixed speed, no draw: 4.22 m3/h, 1.23 m/s, head 25.57 m, hydraulic 293 W, 
+      users 221 kPa, a = 0.3048
+margin of the design head 2.78 m; real roughness no change
+valve loss 109 W; pump heats the day's water by 0.64 K
+NPSHA Herat 26 C: 8.74 m  (Patm 90.75, Psat 3.36, rho 996.8)
+NPSHA Herat 80 C: 4.35 m  (Patm 90.75, Psat 47.41, rho 971.8)
+NPSHA Kabul 26 C: 7.80 m  (Patm 81.58, Psat 3.36, rho 996.8)
+NPSHA Kabul 80 C: 3.38 m  (Patm 81.58, Psat 47.41, rho 971.8)

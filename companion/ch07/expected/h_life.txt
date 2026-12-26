@@ -1,0 +1,6 @@
+passive loss of 2.54 mm: 9716 years
+class D seam: 167 years; class W seam, half depth: 2.2 years
+active pit through 3 mm: 44.9 h
+SCC through 3 mm: at 30 mm/year 37 days; at 0.6 mm/year 5 years
+ratio passive/pit: 1.9e+06
+6 mm wall: range 136.5 MPa, class D 199 years

@@ -1,0 +1,11 @@
+small clinic (example 1): 60 units, 6 places, filling 0.75, 40 min, 9 h, 
+      efficiency 0.8
+  loads 14, capacity 10.80, machines 1.296 -> 2
+  six loads, 2 machines, 50 min, interval 0: ['08:00', '08:10', '08:50', 
+      '09:00', '09:40', '09:50'], last out 10:40
+  six loads, 2 machines, 50 min, interval 15: ['08:00', '08:15', '08:50', 
+      '09:05', '09:40', '09:55'], last out 10:45
+  Friday example: use 0.7, 45 min: wait 52.5; use 0.9: 202.5
+  high case, 7 machines: interval 0: last out 23:55, interval 10: last out 
+      24:26, interval 14: last out 29:52
+  4 of 6, 3 of 4 with 0.95: 0.9978 0.9860

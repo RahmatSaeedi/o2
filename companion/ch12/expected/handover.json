@@ -1,0 +1,26 @@
+{
+  "saturation_index_field": {
+    "value": -0.261,
+    "unit": "",
+    "note": "teaching well water at its field pH; hand route, 25 C",
+    "tag": "computed",
+    "source": "companion/ch12/ch12_water.py",
+    "retrieved": "2026-12-25"
+  },
+  "saturation_index_lab": {
+    "value": 0.839,
+    "unit": "",
+    "note": "the same water at the pH of the laboratory; hand route, 25 C",
+    "tag": "computed",
+    "source": "companion/ch12/ch12_water.py",
+    "retrieved": "2026-12-25"
+  },
+  "amorphous_silica_solubility_25C": {
+    "value": 116.7,
+    "unit": "mg/L as SiO2",
+    "note": "neutral water, 25 C",
+    "tag": "computed",
+    "source": "companion/ch12/ch12_water.py with the constant of phreeqc.dat",
+    "retrieved": "2026-12-25"
+  }
+}

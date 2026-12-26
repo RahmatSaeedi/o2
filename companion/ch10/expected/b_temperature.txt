@@ -1,0 +1,39 @@
+lot S-308 (Mesa): 2.6e6 spores, D121 1.7 min, 8 of 20 without growth at 12 min
+  mean left ln(20/8) = 0.9163, D = 1.860 min
+  forecast with D 1.7 at 12 min: mean 0.227, no growth 15.9 of 20
+  forecast at 14 min: D 1.7 19.7, D 1.86 18.5 of 20; mean 0.0770
+lethal rate, z = 10 / z = 7.5 / Arrhenius
+   100.0 C    0.0078    0.0015    0.0059   D = 193.2374 min
+   105.0 C    0.0245    0.0071    0.0210   D =  61.1070 min
+   111.1 C    0.1000    0.0464    0.0942   D =  15.0000 min
+   115.0 C    0.2455    0.1537    0.2401   D =   6.1107 min
+   121.0 C    0.9772    0.9698    0.9772   D =   1.5349 min
+   121.1 C    1.0000    1.0000    1.0000   D =   1.5000 min
+   124.0 C    1.9498    2.4359    1.9404   D =   0.7693 min
+   126.0 C    3.0903    4.5013    3.0478   D =   0.4854 min
+   127.0 C    3.8905    6.1188    3.8133   D =   0.3856 min
+   131.1 C   10.0000   21.5443    9.4463   D =   0.1500 min
+   132.0 C   12.3027   28.4010   11.4994   D =   0.1219 min
+   134.0 C   19.4984   52.4807   17.7471   D =   0.0769 min
+   135.5 C   27.5423   83.1764   24.5051   D =   0.0545 min
+   137.0 C   38.9045  131.8257   33.7568   D =   0.0386 min
+recommended pairs, F0:
+  15.0 min at 121 C: 14.7
+   3.0 min at 134 C: 58.5
+  30.0 min at 121 C: 29.3
+   4.0 min at 132 C: 49.2
+   3.5 min at 134 C: 68.2
+error -1.0 C: factor 0.794
+error +0.5 C: factor 1.122
+error +1.0 C: factor 1.259
+error +2.0 C: factor 1.585
+boiling at 97 C: D 6.4 h; at 100 C 3.2 h
+certificate: D121 / D134 = 5.7
+activation energy 297.6 kJ/mol; z at 134 C 10.33, at 105 C 9.59
+Arrhenius against constant z: 134 C 0.910, 105 C 0.854
+Q10 = 2: z = 33.2 C, E = 90 kJ/mol
+Q10 = 2.2: z = 29.2 C, E = 102 kJ/mol
+Q10 = 4.6: z = 15.1 C, E = 197 kJ/mol
+Q10 = 10: z = 10.0 C, E = 298 kJ/mol
+Q10 = 18: z = 8.0 C, E = 374 kJ/mol
+spores: E for z = 7.5: 397 kJ/mol

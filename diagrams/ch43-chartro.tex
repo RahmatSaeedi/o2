@@ -1,0 +1,22 @@
+% Chapter 43: diagnostic flowchart of the RO train
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, dia/.style={blkA, diamond, aspect=2.1, inner sep=1pt, minimum width=36mm}, res/.style={blk, minimum width=43mm, minimum height=12mm}, yn/.style={font=\footnotesize, text=cInkB}]
+  \node[blkWarn, minimum width=52mm] (s) at (0,24mm) {فشار خوراک یا شوری تراوه زیاد شده است};
+  \node[dia] (z) at (0,3mm) {عدد با سنجه دستی\\تأیید می‌شود؟};
+  \node[res] (rz) at (-67mm,3mm) {حسگر را\\کالیبره کنید};
+  \node[dia] (a) at (0,-24mm) {پس از هم‌شرط‌سازی باز\\هم تغییر دیده می‌شود؟};
+  \node[dia] (b) at (0,-52mm) {تراوایی آب\\کم شده است؟};
+  \node[dia] (c) at (0,-81mm) {پرش نمک در یک\\اتصال هست؟};
+  \node[res] (ra) at (-67mm,-24mm) {دما یا شوری خوراک:\\غشا خراب نیست};
+  \node[res] (rb) at (-67mm,-46mm) {طبقه اول: ذره، زیست‌لایه\\پیش‌تصفیه را ببینید};
+  \node[res] (rb2) at (-67mm,-60mm) {طبقه دوم: رسوب\\سختی‌گیر را ببینید};
+  \node[res] (rc) at (-67mm,-81mm) {حلقه آب‌بند همان اتصال};
+  \node[res] (rd) at (0,-105mm) {آسیب غشا: کلر کل پس از\\کربن فعال را ببینید};
+  \draw[flow] (s)--(z); \draw[flow] (z)--node[yn,right]{بله}(a); \draw[flow] (z)--node[yn,above]{نه}(rz);
+  \draw[flow] (a)--node[yn,right]{بله}(b); \draw[flow] (b)--node[yn,right]{نه}(c); \draw[flow] (c)--node[yn,right]{نه}(rd);
+  \draw[flow] (a)--node[yn,above]{نه}(ra);
+  \draw[flow] (b.west)--node[yn,above]{بله}++(-11mm,0)|-(rb.east); \draw[flow] (b.west)--++(-11mm,0)|-(rb2.east);
+  \draw[flow] (c)--node[yn,above]{بله}(rc);
+\end{tikzpicture}}
+\end{document}

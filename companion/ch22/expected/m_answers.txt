@@ -1,0 +1,22 @@
+ex a: 121 C cycle, P_sat(121) 205.04; pressure 214 -> T_sat 122.36; drain
+    121.6: gap 0.76, air 2.36 %; P_sat(121.6) 208.94
+   slope at 121: 0.1549 C/kPa
+ex b: door 0.70 m: area 0.3848 m2, 5 kPa 1.92 kN, 60 C off; limit 100 N 0.260
+    kPa
+ex c: rate 0.05, 3 months, beta 0.1: one 6.224e-03, two 6.666e-04, times 0.2
+    -> 1.33e-04
+   hand: 4.219e-05 + 6.250e-04
+   121 C: v_g - v_l 0.8643, h_fg 2199.3
+self a3: T_sat(312) 134.87; gap 0.77; air 2.21 %
+1: T_sat(325) 136.28; gap to 135.4 0.88; linear air 2.5; exact 2.50 %; slope
+    136 0.1072
+2: Kabul gauge for 135.5: 236.2; Herat 227.0; Herat setting in Kabul: P
+    308.61, T 134.49
+3: evacuation 4 min: pump 38.9 m3/h; first from Kabul 2.01 min
+5: bleed 3 kg/h: 1.11 C/min; time for 1.5 C 1.35 min; for 1.03 C 0.92 min
+6: force at 0.5 kPa 393 N; gauge for 150 N 0.191 kPa
+   10 kPa through 2 mm gap 0.36 s
+7: one more input: 3407872
+10: 2:25 to 6:40 = 255 s, minus 15 = 240 s
+8: one switch monthly 8.33e-04; two yearly beta .05 6.18e-04; equal at 22.6
+    days

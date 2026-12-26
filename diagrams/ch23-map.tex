@@ -1,0 +1,20 @@
+% Chapter 23: map of the chapter
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=31mm, minimum height=13mm}}
+  \node[blkA,b] (a) at (105mm,0) {مصرف یک\\چرخه};
+  \node[blkA,b] (b) at (70mm,0) {جمع چند\\استریل‌کننده};
+  \node[blkA,b] (c) at (35mm,0) {گرمای هر\\کیلوگرم بخار};
+  \node[blkA,b] (d) at (0,0) {ذخیره گرما\\و مولد سوم};
+  \node[blkB,b] (e) at (0,-22mm) {آغاز روز};
+  \node[blkB,b] (f) at (35mm,-22mm) {منبع بخار};
+  \node[blkB,b] (g) at (70mm,-22mm) {آب تغذیه و\\هوازدایی};
+  \node[blkB,b] (h) at (105mm,-22mm) {زیرآب‌زنی};
+  \node[blk,b] (i) at (105mm,-44mm) {کنترل فشار};
+  \node[blk,b] (j) at (70mm,-44mm) {حفاظت و\\جداسازی};
+  \node[blkC,b, minimum width=52mm] (k) at (16mm,-44mm) {هر مولد چند کیلوگرم بر ساعت؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j); \draw[flow] (j)--(k);
+\end{tikzpicture}}
+\end{document}

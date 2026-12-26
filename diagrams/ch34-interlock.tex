@@ -1,0 +1,14 @@
+% Chapter 34: opening sequence
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=46mm, minimum height=13mm}]
+  \node[blkA] (a) at (112mm,0) {بخار بسته؛\\محفظه تخلیه شده};
+  \node[blkA] (b) at (56mm,0) {شیر تهویه باز؛ در هر دو حسگر\\اختلاف فشار با اتاق کمتر از حد};
+  \node[blkB] (c) at (0,0) {واشر عقب می‌رود؛\\زبانه‌ها آزاد می‌شوند};
+  \node[blkC] (d) at (0,-24mm) {درِ محفظه تا $8\ \mathrm{mm}$ باز\\می‌شود و ضامن آن را نگه می‌دارد};
+  \node[blkC] (e) at (56mm,-24mm) {ضامن ایمنی جداگانه\\آزاد می‌شود};
+  \node[blkC] (f) at (112mm,-24mm) {درِ محفظه کامل باز می‌شود};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \node[blkWarn] (g) at (56mm,22mm) {دست‌کم یک حسگر بیش از حد می‌خواند:\\درِ محفظه قفل می‌ماند}; \draw[flow, draw=c5] (b)--(g);
+\end{tikzpicture}}
+\end{document}

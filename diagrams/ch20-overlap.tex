@@ -1,0 +1,25 @@
+% Chapter 20: steam admissions of two cycles, 10 and 14.5 min apart
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\cyc}[4]{% x-shift, y, colour, label
+    \begin{scope}[shift={(#1*2.6mm,#2)}]
+      \draw[cRule] (10*2.6mm,0)--(27*2.6mm,0);
+      \draw[fill=#3!55, draw=#3] (12.5*2.6mm,0) rectangle (14*2.6mm,11.3mm);
+      \draw[fill=#3!55, draw=#3] (16.5*2.6mm,0) rectangle (18*2.6mm,6.2mm);
+      \draw[fill=#3!55, draw=#3] (20.5*2.6mm,0) rectangle (22*2.6mm,4.0mm);
+      \draw[fill=#3!55, draw=#3] (22*2.6mm,0) rectangle (27*2.6mm,4.4mm);
+    \end{scope}
+    \node[anchor=east, align=right, text=cInk] at (10*2.6mm,#2+3mm) {#4};}
+  \fill[c5!16] (22.5*2.6mm,-30mm) rectangle (24*2.6mm,13mm);
+  \cyc{0}{0}{c1}{چرخه نخست}
+  \cyc{10}{-15mm}{c2}{}
+  \node[anchor=east, text=cInk] at (10*2.6mm,-12mm) {چرخه دوم، فاصله ۱۰ دقیقه};
+  \cyc{14.5}{-30mm}{c3}{}
+  \node[anchor=east, text=cInk] at (10*2.6mm,-27mm) {چرخه دوم، فاصله ۱۴٫۵ دقیقه};
+  \draw[cInkB] (10*2.6mm,-33mm)--(42*2.6mm,-33mm);
+  \foreach \m in {10,15,...,40} \draw[cInkB] (\m*2.6mm,-33mm)--++(0,-1.5mm) node[below, font=\footnotesize, text=cInkB] {$\m$};
+  \node[note] at (26*2.6mm,-42mm) {دقیقه پس از آغاز بارگیری چرخه نخست};
+  \node[note, anchor=south west] at (24.4*2.6mm,8mm) {هم‌زمانی تپ نخست با گرم کردن};
+\end{tikzpicture}}
+\end{document}

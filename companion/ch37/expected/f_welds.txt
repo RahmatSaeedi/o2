@@ -1,0 +1,11 @@
+spool 6 m: 2.38 L; changes to 50 ppm 8.34; with 10 ppm in the argon 8.56;
+      time at 8 L/min 2.55 min; 70 ppm: 8.16
+after 3 changes 10430 ppm; pushed out in one block it would take 1 change
+closed branch 100 mm: L2/D = 500 s (D 2e-5 m2/s)
+random sample of 15 welds, 2 bad: chance to see none
+  sample 1: 0.867
+  sample 2: 0.743
+  sample 3: 0.629
+  sample 6: 0.343
+  sample 13: 0.010
+  sample 14: 0.000

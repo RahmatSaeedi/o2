@@ -1,0 +1,25 @@
+% Chapter 6: friction factor against Reynolds number
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=138mm, height=92mm, xmode=log, ymode=log, xmin=600, xmax=1e8, ymin=0.0055, ymax=0.11,
+      ytick={0.01,0.02,0.03,0.05,0.1}, yticklabels={0.01,0.02,0.03,0.05,0.1}, xmajorgrids=true,
+      xlabel={عدد رینولدز}, ylabel={ضریب اصطکاک دارسی}]
+    \addplot[s1, domain=640:2300, samples=20] {64/x};
+    \addplot[s5, domain=2300:4000, samples=2] coordinates {(2300,0.0278) (4000,0.0399)};
+    \addplot[sInk] table[col sep=comma, x=re, y=f0, restrict expr to domain={\thisrow{re}}{4000:1e8}] {data/ch06-moody.csv};
+    \pgfplotsinvokeforeach{1,2,3,4,5}{\addplot[color=c2, line width=0.9pt] table[col sep=comma, x=re, y=f#1, restrict expr to domain={\thisrow{re}}{4000:1e8}] {data/ch06-moody.csv};}
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.05e8,0.0572) {$0.03$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.05e8,0.0379) {$0.01$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.05e8,0.0292) {$0.0043$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.05e8,0.0197) {$0.001$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.05e8,0.0120) {$0.0001$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:1.05e8,0.0080) {لوله صاف};
+    \node[anchor=south, align=center, font=\footnotesize] at (axis cs:1.6e8,0.066) {$\varepsilon/d$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:680,0.0225) {جریان آرام، $64/\mathrm{Re}$};
+    \node[anchor=south, align=center, font=\footnotesize] at (axis cs:3050,0.045) {ناحیه\\گذار};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(60425,0.03067)};
+    \draw[cInkB, line width=0.4pt] (axis cs:60425,0.0315)--(axis cs:1.2e5,0.047) node[anchor=south, font=\footnotesize] {لوله $35\ \mathrm{mm}$، $6\ \mathrm{m^3/h}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

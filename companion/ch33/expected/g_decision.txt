@@ -1,0 +1,24 @@
+option               dialysis h/a   gain   sterile h/a  gain
+base                    11.89      0.00      45.07     0.00
+third_train             11.55      0.33      44.73     0.33
+third_second_pass       11.39      0.49      45.07     0.00
+tank                     8.24      3.65      44.02     1.05
+repair                   8.76      3.13      39.24     5.83
+second_line              8.21      3.68      34.00    11.07
+6000 draws, every time x 1/3..3, gamma 0.01..0.2:
+  second line beats third train (dialysis) 0.806; with 0.6 gamma for three
+    trains 0.628
+  best for dialysis: third_train 0.07 third_second_pass 0.13 tank 0.36
+    second_line 0.44
+  best for both services: third_train 0.06 third_second_pass 0.04 tank 0.09
+    second_line 0.81
+  dialysis hours a year: 5 % 4.3, middle 18.9, 95 % 68.8
+third train wins (dialysis) when an RO repair takes longer than 65 h = 2.7
+    days
+common share of three trains 0.05: third train gains 0.71 h/a without tank,
+    0.33 with; threshold dialysis 65 h, both services 89 h
+common share of three trains 0.03: third train gains 2.37 h/a without tank,
+    1.47 with; threshold dialysis 42 h, both services 64 h
+soft-water tank for 8 h: sterile service gains 7.37 h/a
+both services: second line 14.74, double tank 4.70; bypass must cover 0.86 of
+    the pretreatment hours to equal the line

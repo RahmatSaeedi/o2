@@ -1,0 +1,18 @@
+% Chapter 20: eight places in the round chamber (950 x 1350 mm), 1 mm = 25 mm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInk, line width=1pt, fill=c1!6] (0,0) circle (19mm);
+  \foreach \x in {-12mm,0mm} \foreach \y in {-12mm,0mm} \draw[fill=c2!25, draw=c2, line width=0.7pt] (\x,\y) rectangle ++(12mm,12mm);
+  \draw[dimline] (-12mm,-23mm)--(12mm,-23mm) node[midway, below, font=\footnotesize] {$600\ \mathrm{mm}$};
+  \draw[dimline] (-19mm,-32mm)--(19mm,-32mm) node[midway, below, font=\footnotesize] {$950\ \mathrm{mm}$};
+  \node[text=cInk] at (0,25mm) {از روبه‌رو};
+  \begin{scope}[shift={(45mm,0)}]
+    \draw[cInk, line width=1pt, fill=c1!6] (0,-19mm) rectangle (54mm,19mm);
+    \foreach \x in {3mm,27mm} \foreach \y in {-12mm,0mm} \draw[fill=c2!25, draw=c2, line width=0.7pt] (\x,\y) rectangle ++(24mm,12mm);
+    \draw[dimline] (3mm,-23mm)--(27mm,-23mm) node[midway, below, font=\footnotesize] {$600\ \mathrm{mm}$};
+    \draw[dimline] (0,-32mm)--(54mm,-32mm) node[midway, below, font=\footnotesize] {$1350\ \mathrm{mm}$};
+    \node[text=cInk] at (27mm,25mm) {از پهلو};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

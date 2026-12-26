@@ -1,0 +1,10 @@
+feed 1.7143, concentrate 0.5143, recycle 0.1857, pump 1.9000 m3/h
+day: feed 29.465, concentrate 8.8396, second-pass concentrate 5.1287,
+      softened 24.3367
+share of second-pass concentrate 0.17406; fresh feed 715.83 mg/L
+pump suction by hand: 875.44
+salt in kg/d: softened 20.179, back 0.914, concentrate 20.762, permeate 0.330
+concentrate if no salt passed 2386.1; with recycle, element recovery of the
+      train 0.6316
+softened water per permeate used 1.5704
+system rejection summer 0.96087, winter 0.97763

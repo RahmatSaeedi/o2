@@ -1,0 +1,17 @@
+% Chapter 39: allowed error of support height against spacing, slope 1 in 100
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=3, ymin=0, ymax=17, xlabel={فاصله دو تکیه‌گاه (متر)},
+    ylabel={خطای مجاز تراز (میلی‌متر)}, xtick={0,0.5,1,1.5,2,2.5,3}, ytick={0,5,10,15}]
+    \addplot[s1] table[col sep=comma, x=span, y=e] {data/ch39-support.csv};
+    \addplot[s2] table[col sep=comma, x=span, y=each] {data/ch39-support.csv};
+    \draw[sLimit] (axis cs:2.0,0)--(axis cs:2.0,12.4);
+    \fill[c1] (axis cs:2.0,12.4) circle (1.2mm);
+    \fill[c2] (axis cs:2.0,4.5) circle (1.2mm);
+    \node[font=\footnotesize, anchor=south] at (axis cs:1.55,13.5) {تک‌دهانه: تفاوت دو تکیه‌گاه همسایه};
+    \node[font=\footnotesize, anchor=north, fill=white, inner sep=1pt] at (axis cs:1.55,3.3) {پیوسته: هر تکیه‌گاه، بالا یا پایین};
+    \node[font=\footnotesize, anchor=east] at (axis cs:1.95,7.4) {انتخاب ما};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

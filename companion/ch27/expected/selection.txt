@@ -1,0 +1,27 @@
+Herat: concentration factor 3.333; index of the concentrate at 25 C:
+  not softened: speciation +1.57, short formula +1.70
+  not softened, winter 10 C: +1.40
+  feed hardness   2 mg/L: -0.51  short -0.43
+  feed hardness   5 mg/L: -0.11  short -0.03
+  feed hardness  10 mg/L: +0.19  short +0.27
+  feed hardness  20 mg/L: +0.49  short +0.57
+  feed hardness  50 mg/L: +0.88  short +0.97
+  index 0 at feed hardness 6.5 mg/L; short formula 5.4
+  reached by a bypass of 0.56 % of raw water (leakage 5 mg/L)
+  while the second pass runs: factor 2.80, not softened +1.40, at 5 mg/L
+      -0.29, index 0 at 9.8 mg/L
+  by hand 1.75: limit 4.7 mg/L; from the program's 1.57: 7.2; recovery 0.25:
+      +0.56
+Kabul: concentration factor 2.500; index of the concentrate at 25 C:
+  not softened: speciation +1.51, short formula +1.61
+  not softened, winter 8 C: +1.30
+  feed hardness   2 mg/L: -0.81  short -0.77
+  feed hardness   5 mg/L: -0.41  short -0.37
+  feed hardness  10 mg/L: -0.11  short -0.07
+  feed hardness  20 mg/L: +0.19  short +0.23
+  feed hardness  50 mg/L: +0.58  short +0.63
+  index 0 at feed hardness 13.0 mg/L; short formula 11.8
+  reached by a bypass of 1.67 % of raw water (leakage 5 mg/L)
+  while the second pass runs: factor 2.16, not softened +1.36, at 5 mg/L
+      -0.57, index 0 at 18.5 mg/L
+at the wall, factor 1.1: calcium and bicarbonate 0.08, with pH 0.12

@@ -1,0 +1,46 @@
+gauge at 134 C     213.45
+vacuum pump        50.652
+sterilizers duty   4
+one generator      40
+permeate           20.626
+recovery           0.7
+feed pressure      1.1837
+permeate tank      10
+resin              300
+salt               30.375
+concentrate        8.8396
+raw water          52.239
+elevation 920 -> 977 m: 0 of 12 change
+silica 22 -> 32 mg/L: 6 of 12 change
+    recovery           0.7 -> 0.55 (-21 %)
+    feed pressure      1.1837 -> 1.1703 (-1 %)
+    permeate tank      10 -> 9 (-10 %)
+    salt               30.375 -> 35.54 (+17 %)
+    concentrate        8.8396 -> 16.868 (+91 %)
+    raw water          52.239 -> 60.961 (+17 %)
+winter water 10 -> 5 C: 5 of 12 change
+    recovery           0.7 -> 0.65 (-7 %)
+    feed pressure      1.1837 -> 1.3879 (+17 %)
+    salt               30.375 -> 31.83 (+5 %)
+    concentrate        8.8396 -> 11.103 (+26 %)
+    raw water          52.239 -> 54.583 (+4 %)
+Ca and Mg +50 %: 4 of 12 change
+    feed pressure      1.1837 -> 1.2073 (+2 %)
+    resin              300 -> 400 (+33 %)
+    salt               30.375 -> 45.578 (+50 %)
+    raw water          52.239 -> 53.142 (+2 %)
+stations 24 -> 30: 6 of 12 change
+    permeate           20.626 -> 23.906 (+16 %)
+    feed pressure      1.1837 -> 1.0611 (-10 %)
+    permeate tank      10 -> 11 (+10 %)
+    salt               30.375 -> 32.967 (+9 %)
+    concentrate        8.8396 -> 10.245 (+16 %)
+    raw water          52.239 -> 56.415 (+8 %)
+units per case 2.5 -> 3: 7 of 12 change
+    sterilizers duty   4 -> 5 (+25 %)
+    one generator      40 -> 60 (+50 %)
+    permeate           20.626 -> 21.307 (+3 %)
+    permeate tank      10 -> 11 (+10 %)
+    salt               30.375 -> 33.357 (+10 %)
+    concentrate        8.8396 -> 9.1314 (+3 %)
+    raw water          52.239 -> 57.444 (+10 %)

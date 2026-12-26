@@ -1,0 +1,56 @@
+% Appendix F: P&ID of the steam plant: feed tank, generator 1 of 3, main, branch 1 of 5. Right to left.
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\small #1}}
+\tikzset{st/.style={draw=c2, line width=1.4pt}, wa/.style={draw=c1, line width=1.3pt}, pe/.style={draw=c3, line width=1.3pt},
+  dr/.style={draw=cInkB, line width=1pt, dash pattern=on 4pt off 2pt}, sig/.style={draw=cInkB, line width=0.6pt, densely dashed},
+  vs/.style={draw=cInk, line width=0.7pt, fill=white}, ln/.style={draw=cInk, line width=0.6pt}, ar/.style={-{Stealth[length=2.3mm]}},
+  lab/.style={font=\footnotesize, text=cInk, align=center}, box/.style={draw=cInkB, line width=0.8pt, fill=cFill, align=center, font=\footnotesize, rounded corners=1.5pt},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=10.6mm, inner sep=0pt, align=center},
+  smp/.style={circle, draw=c4, line width=0.8pt, fill=white, minimum size=10.6mm, inner sep=0pt, align=center}}
+\newcommand{\Vh}[2]{\draw[vs] (#1mm-2.8mm,#2mm-1.8mm)--(#1mm+2.8mm,#2mm+1.8mm)--(#1mm+2.8mm,#2mm-1.8mm)--(#1mm-2.8mm,#2mm+1.8mm)--cycle;}
+\newcommand{\Vv}[2]{\draw[vs] (#1mm-1.8mm,#2mm-2.8mm)--(#1mm+1.8mm,#2mm+2.8mm)--(#1mm-1.8mm,#2mm+2.8mm)--(#1mm+1.8mm,#2mm-2.8mm)--cycle;}
+\newcommand{\Act}[2]{\draw[ln] (#1mm,#2mm)--(#1mm,#2mm+3.6mm); \draw[vs] (#1mm-2mm,#2mm+3.6mm) rectangle (#1mm+2mm,#2mm+7mm);}
+\newcommand{\Actv}[2]{\draw[ln] (#1mm,#2mm)--(#1mm+3.6mm,#2mm); \draw[vs] (#1mm+3.6mm,#2mm-2mm) rectangle (#1mm+7mm,#2mm+2mm);}
+\newcommand{\ChkL}[2]{\draw[vs] (#1mm+2.6mm,#2mm-2mm)--(#1mm+2.6mm,#2mm+2mm)--(#1mm-2.6mm,#2mm)--cycle; \draw[cInk, line width=1pt] (#1mm-2.6mm,#2mm-2mm)--(#1mm-2.6mm,#2mm+2mm);}
+\newcommand{\ChkR}[2]{\draw[vs] (#1mm-2.6mm,#2mm-2mm)--(#1mm-2.6mm,#2mm+2mm)--(#1mm+2.6mm,#2mm)--cycle; \draw[cInk, line width=1pt] (#1mm+2.6mm,#2mm-2mm)--(#1mm+2.6mm,#2mm+2mm);}
+\newcommand{\In}[3]{\node[inst] at (#1mm,#2mm) {\babelsublr{\small\shortstack{#3}}};}
+\newcommand{\Sm}[3]{\node[smp] at (#1mm,#2mm) {\babelsublr{\small\shortstack{#3}}};}
+\newcommand{\Trap}[2]{\draw[vs] (#1mm-2.4mm,#2mm-2.4mm) rectangle (#1mm+2.4mm,#2mm+2.4mm); \fill[cInk] (#1mm-2.4mm,#2mm-2.4mm)--(#1mm+2.4mm,#2mm-2.4mm)--(#1mm+2.4mm,#2mm+2.4mm)--cycle;}
+\newcommand{\PumpL}[2]{\draw[cInkB, line width=0.9pt, fill=c1!12] (#1mm,#2mm) circle (4.5mm); \draw[cInkB, line width=0.8pt] (#1mm,#2mm+4.5mm)--(#1mm-4.5mm,#2mm)--(#1mm,#2mm-4.5mm);}
+\newcommand{\PumpR}[2]{\draw[cInkB, line width=0.9pt, fill=c1!12] (#1mm,#2mm) circle (4.5mm); \draw[cInkB, line width=0.8pt] (#1mm,#2mm+4.5mm)--(#1mm+4.5mm,#2mm)--(#1mm,#2mm-4.5mm);}
+\newcommand{\Rel}[2]{\draw[vs] (#1mm-2.3mm,#2mm+4mm)--(#1mm+2.3mm,#2mm+4mm)--(#1mm,#2mm)--cycle;}
+\newcommand{\Lb}[4][]{\node[lab,#1] at (#2mm,#3mm) {#4};}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % feed tank and pump
+  \node[box, fill=c1!10, minimum width=20mm, minimum height=16mm] at (176mm,0) {\T{T-2201}\\مخزن آب\\تغذیه};
+  \draw[pe,ar] (176mm,22mm)--(176mm,8.2mm); \Vv{176}{14.5} \Lb[anchor=west]{179}{14.5}{\T{LCV-2201}} \Lb[anchor=south]{176}{22}{\T{PW-4203}}
+  \draw[ln] (186mm,3mm)--(192mm,3mm); \In{197}{3}{LT\\2201} \draw[ln] (182mm,-8mm)--(182mm,-13mm); \In{182}{-18}{TT\\2201}
+  \draw[wa,ar] (166mm,0)--(140.2mm,0); \PumpL{158}{0} \Lb{158}{-7.5}{\T{P-2211}} \ChkL{147.5}{0} \Lb{147.5}{-5}{\T{CV-2211}} \Lb[anchor=south]{151}{5}{\T{FW-2211}}
+  % generator
+  \node[box, fill=c2!10, draw=c2, minimum width=24mm, minimum height=20mm] at (128mm,0) {\T{SG-2210}\\مولد ۱ از ۳};
+  \draw[ln] (139mm,10mm)--(139mm,20mm); \In{139}{25}{LT\\2211} \draw[ln] (133mm,10mm)--(133mm,15mm)--(128mm,15mm)--(128mm,20mm); \In{128}{25}{PSH\\2212}
+  \draw[ln] (118mm,10mm)--(118mm,12mm)--(115mm,12mm)--(115mm,20mm); \In{115}{25}{PT\\2211}
+  \draw[st] (122mm,10mm)--(122mm,34mm); \Rel{122}{34} \draw[st] (122mm,38mm)--(122mm,42mm); \Lb[anchor=west]{125}{36.5}{\T{PSV-2211}}
+  \draw[ln] (138mm,-10mm)--(138mm,-15mm); \In{138}{-20}{LSLL\\2213} \draw[ln] (133mm,-10mm)--(133mm,-13mm)--(126mm,-13mm)--(126mm,-15mm); \In{126}{-20}{CT\\2211}
+  \draw[dr,ar] (118mm,-10mm)--(118mm,-47mm); \Vv{118}{-29} \Vv{118}{-38} \Actv{118}{-38} \Lb[anchor=east]{115}{-29}{\T{HV-2212}} \Lb[anchor=east]{115}{-38}{\T{XV-2211}} \Lb[anchor=north]{118}{-47.5}{\T{T-2202}\,، با فاصله هوایی}
+  % to header
+  \draw[st] (116mm,0)--(92mm,0); \ChkL{109}{0} \Lb{110}{-5}{\T{CV-2212}} \Vh{99}{0} \Lb{101}{4.5}{\T{HV-2211}}
+  \draw[st, line width=2.4pt] (92mm,-10mm)--(92mm,14mm); \Lb[anchor=south]{95}{14}{از مولد ۲ و ۳}
+  \draw[dr] (92mm,-10mm)--(92mm,-17mm); \Trap{92}{-19.5} \Lb[anchor=north]{92}{-23}{\T{TRP-2251}}
+  \draw[st] (92mm,8mm)--(4mm,8mm); \Vh{83}{8} \Lb{83}{12.5}{\T{HV-2251}} \draw[st, line width=0.9pt] (89mm,8mm)--(89mm,1mm)--(77mm,1mm)--(77mm,8mm); \Vh{83}{1} \Lb{83}{-3.5}{\T{HV-2252}}
+  \draw[ln] (69mm,8mm)--(69mm,20mm); \In{69}{25}{PT\\2251} \Lb[anchor=south]{50}{9}{\T{ST-2251}}
+  \draw[ln] (32mm,8mm)--(32mm,15mm); \node[box, fill=white] at (32mm,18mm) {\T{VB-2251}}; \draw[ln] (16mm,8mm)--(16mm,15mm); \node[box, fill=white] at (14mm,18mm) {\T{AV-2251}};
+  \draw[ln] (4mm,8mm)--(4mm,24mm); \In{4}{29}{PT\\2252}
+  \draw[dr] (4mm,8mm)--(4mm,-3mm); \Trap{4}{-5.4} \Lb[anchor=north]{4}{-9}{\T{TRP-2252}}
+  \draw[dr] (25mm,8mm)--(25mm,-3mm); \Trap{25}{-5.4} \Lb[anchor=north]{25}{-9}{\T{TRP-2253}}
+  % branch
+  \draw[st] (62mm,8mm)--(62mm,-55mm)--(-12mm,-55mm); \fill[c2] (62mm,8mm) circle (0.8mm); \Lb[anchor=west]{63}{-34}{\T{ST-2261}} \Vv{62}{-46} \Lb[anchor=west]{65}{-46}{\T{HV-2261}}
+  \node[box, fill=white, minimum width=7mm, minimum height=9mm] at (55mm,-55mm) {}; \Lb{51.5}{-47}{\T{SEP-2261}} \draw[dr] (55mm,-59.5mm)--(55mm,-66mm); \Trap{55}{-68.4} \Lb[anchor=north]{55}{-72}{\T{TRP-2261}}
+  \draw[vs] (47mm,-55mm)--(44mm,-57mm)--(41mm,-55mm)--(44mm,-53mm)--cycle; \Lb{43}{-60}{\T{S-2261}}
+  \draw[ln] (38mm,-55mm)--(38mm,-42mm); \In{38}{-37}{PI\\2261} \draw[ln] (35.5mm,-55mm)--(35.5mm,-66mm); \Sm{35.5}{-71}{SN\\2261}
+  \Vh{29}{-55} \draw[ln] (29mm,-55mm)--(29mm,-50.5mm) (26.5mm,-50.5mm) arc (180:0:2.5mm)--cycle; \Lb{28}{-60}{\T{PCV-2271}}
+  \draw[st] (21mm,-55mm)--(21mm,-42mm); \Rel{21}{-42} \draw[st] (21mm,-38mm)--(21mm,-33mm); \Lb[anchor=east]{18}{-40}{\T{PSV-2271}}
+  \draw[ln] (12mm,-55mm)--(12mm,-66mm); \In{12}{-71}{PI\\2271} \Lb[anchor=south]{3}{-54}{\T{ST-2271}} \draw[st,ar] (-5mm,-55mm)--(-13mm,-55mm); \Lb[anchor=east]{-14}{-55}{استریل‌کننده ۱\\\T{HV-1101}}
+\end{tikzpicture}}
+\end{document}

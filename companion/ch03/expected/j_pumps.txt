@@ -1,0 +1,4 @@
+RO pump 0.605 m3/h, 1.5 MPa, 0.55: 458 W; useful 252 W; per kg 2.727 kJ
+warming in the pump 0.294 K, after the valve 0.652 K
+loop: 0.75 kW into 3.0 m3: 0.215 K/h; 60 h: 12.9 K
+RO pump, motor 0.80: electricity 0.573 kW; loop pump 0.75 kW = 2700 kJ/h

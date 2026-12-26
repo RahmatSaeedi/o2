@@ -1,0 +1,958 @@
+{
+  "osmotic_coefficient": {
+    "value": 0.93,
+    "unit": "",
+    "note": "first value 0.95; chapter 13 derives 0.93 for natural water",
+    "tag": "assumed",
+    "source": "chapter 13",
+    "retrieved": "2026-12-25"
+  },
+  "raw_osmotic_pressure": {
+    "value": 0.041153,
+    "unit": "MPa",
+    "note": "first value 0.0420; coefficient 0.93 for 0.95",
+    "tag": "computed",
+    "source": "first value x 0.93 / 0.95",
+    "retrieved": "2026-12-25"
+  },
+  "raw_conductivity": {
+    "value": 1090.0,
+    "unit": "uS/cm",
+    "note": "first value 987; the formula reads 9 % low against 186 wells (chapter 17); an estimate until it is measured",
+    "tag": "computed",
+    "source": "first value / 0.909",
+    "retrieved": "2026-12-25"
+  },
+  "raw_calcite_index": {
+    "value": 0.29244,
+    "unit": "",
+    "note": "first value 0.18 by the short Langelier formula; this one with activities and ion pairs",
+    "tag": "computed",
+    "source": "speciation program of chapter 12, 25 C",
+    "retrieved": "2026-12-25"
+  },
+  "raw_carbon_dioxide": {
+    "value": 10.694,
+    "unit": "mg/L",
+    "note": "first value 12.4 without activity coefficients",
+    "tag": "computed",
+    "source": "speciation program of chapter 12, 25 C",
+    "retrieved": "2026-12-25"
+  },
+  "raw_osmotic_pressure_kabul": {
+    "value": 0.047799,
+    "unit": "MPa",
+    "note": "first value 0.0488; coefficient 0.93 for 0.95",
+    "tag": "computed",
+    "source": "first value x 0.93 / 0.95",
+    "retrieved": "2026-12-25"
+  },
+  "raw_conductivity_kabul": {
+    "value": 1250.0,
+    "unit": "uS/cm",
+    "note": "first value 1134; the formula reads 9 % low against 186 wells (chapter 17); an estimate until it is measured",
+    "tag": "computed",
+    "source": "first value / 0.909",
+    "retrieved": "2026-12-25"
+  },
+  "raw_calcite_index_kabul": {
+    "value": 0.54154,
+    "unit": "",
+    "note": "first value 0.45 by the short Langelier formula; this one with activities and ion pairs",
+    "tag": "computed",
+    "source": "speciation program of chapter 12, 25 C",
+    "retrieved": "2026-12-25"
+  },
+  "raw_carbon_dioxide_kabul": {
+    "value": 20.244,
+    "unit": "mg/L",
+    "note": "first value 24.0 without activity coefficients",
+    "tag": "computed",
+    "source": "speciation program of chapter 12, 25 C",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_array": {
+    "value": [
+      1,
+      1,
+      1
+    ],
+    "unit": "housings",
+    "note": "first value 2:1, where first-stage elements fall below 0.70 m3/h; three housings of three elements in line keep every element inside the limits",
+    "tag": "computed",
+    "source": "chapter 28 and this program",
+    "retrieved": "2026-12-25"
+  },
+  "first_housing_pressure_drop": {
+    "value": 87.219,
+    "unit": "kPa",
+    "note": "clean, winter; in the first array one housing carried half the flow; range of the transmitter 0 to 0.2 MPa, first 0 to 0.1",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_pressure_drop": {
+    "value": 170.37,
+    "unit": "kPa",
+    "note": "clean, winter, three housings in line; first reference value 52 kPa",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_first_winter_fouled": {
+    "value": 1.3687,
+    "unit": "MPa gauge",
+    "note": "recovery of the first winter, permeability at 0.72 of new: the highest need of the pump",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_least_element_concentrate": {
+    "value": 0.7,
+    "unit": "m3/h",
+    "note": "first array 0.541; limit 0.70",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_highest_element_recovery": {
+    "value": 0.14517,
+    "unit": "",
+    "note": "first array 0.198; limit 0.17 for this water",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recycle_flow": {
+    "value": 0.18571,
+    "unit": "m3/h",
+    "note": "first value 0.186",
+    "tag": "computed",
+    "source": "0.70 m3/h in the last housing - concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_winter": {
+    "value": 1.2671,
+    "unit": "MPa gauge",
+    "note": "first value 1.184; higher because all water passes nine elements in line",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_winter_fouled": {
+    "value": 1.3809,
+    "unit": "MPa gauge",
+    "note": "the same with water permeability at 0.72 of new (first design counts 0.80)",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pump_power": {
+    "value": 1.2725,
+    "unit": "kW",
+    "note": "first value 1.038 with efficiency 0.50",
+    "tag": "computed",
+    "source": "flow x pressure rise / read efficiency x motor 0.88 x drive 0.95",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pump_efficiency": {
+    "value": 0.44261,
+    "unit": "",
+    "note": "first value 0.50 was an assumption; read pump x motor x drive",
+    "tag": "computed",
+    "source": "chapter 29 pump curve",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pump_margin": {
+    "value": 0.25792,
+    "unit": "",
+    "note": "head at the design flow, full speed / head needed - 1",
+    "tag": "computed",
+    "source": "curve of chapter 29 scaled by the number of stages",
+    "retrieved": "2026-12-25"
+  },
+  "first_housing_pressure_drop_kabul": {
+    "value": 96.22,
+    "unit": "kPa",
+    "note": "clean, winter; in the first array one housing carried half the flow; range of the transmitter 0 to 0.2 MPa, first 0 to 0.1",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "membrane_pressure_drop_kabul": {
+    "value": 192.69,
+    "unit": "kPa",
+    "note": "clean, winter, three housings in line; first reference value 52 kPa",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_first_winter_fouled_kabul": {
+    "value": 1.5001,
+    "unit": "MPa gauge",
+    "note": "recovery of the first winter, permeability at 0.72 of new: the highest need of the pump",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_least_element_concentrate_kabul": {
+    "value": 0.8,
+    "unit": "m3/h",
+    "note": "first array 0.591; limit 0.70",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_highest_element_recovery_kabul": {
+    "value": 0.13001,
+    "unit": "",
+    "note": "first array 0.184; limit 0.17 for this water",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_recycle_flow_kabul": {
+    "value": 0.0,
+    "unit": "m3/h",
+    "note": "first value 0.000",
+    "tag": "computed",
+    "source": "0.70 m3/h in the last housing - concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_winter_kabul": {
+    "value": 1.3589,
+    "unit": "MPa gauge",
+    "note": "first value 1.266; higher because all water passes nine elements in line",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_feed_pressure_winter_fouled_kabul": {
+    "value": 1.4817,
+    "unit": "MPa gauge",
+    "note": "the same with water permeability at 0.72 of new (first design counts 0.80)",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_pump_power_kabul": {
+    "value": 1.4515,
+    "unit": "kW",
+    "note": "first value 1.184 with efficiency 0.50",
+    "tag": "computed",
+    "source": "flow x pressure rise / read efficiency x motor 0.88 x drive 0.95",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pump_efficiency_kabul": {
+    "value": 0.44357,
+    "unit": "",
+    "note": "first value 0.50 was an assumption; read pump x motor x drive",
+    "tag": "computed",
+    "source": "chapter 29 pump curve",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pump_margin_kabul": {
+    "value": 0.1472,
+    "unit": "",
+    "note": "head at the design flow, full speed / head needed - 1",
+    "tag": "computed",
+    "source": "curve of chapter 29 scaled by the number of stages",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_permeate_tds": {
+    "value": 27.509,
+    "unit": "mg/L",
+    "note": "first value 28.0; summer, aged membranes",
+    "tag": "computed",
+    "source": "march of chapter 28",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pump_stages": {
+    "value": 23,
+    "unit": "",
+    "note": "first pump 19 stages; too weak for 1:1:1 in Kabul; stage count scaled linearly, the maker's own curve decides",
+    "tag": "assumed",
+    "source": "this program",
+    "retrieved": "2026-12-25"
+  },
+  "highest_skid_pressure": {
+    "value": 1.7156,
+    "unit": "MPa gauge",
+    "note": "first value 1.452 with 19 stages; closed valve, suction 0.20, full speed",
+    "tag": "computed",
+    "source": "suction + shut-off head",
+    "retrieved": "2026-12-25"
+  },
+  "pump_suction_pressure_limit": {
+    "value": 0.3,
+    "unit": "MPa gauge",
+    "note": "no first value: it was only an example; largest suction at zero flow, held by a pressure-reducing valve at the inlet and a relief valve before the pump; without it the pipe pressure is not proved",
+    "tag": "assumed",
+    "source": "chosen, this program",
+    "retrieved": "2026-12-25"
+  },
+  "highest_skid_pressure_booster_shut": {
+    "value": 1.8156,
+    "unit": "MPa gauge",
+    "note": "the same with the largest suction allowed at zero flow, 0.30",
+    "tag": "computed",
+    "source": "0.30 + shut-off head",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_stop": {
+    "value": 1.55,
+    "unit": "MPa gauge",
+    "note": "first value 1.35, below the pressure that 1:1:1 needs in Kabul",
+    "tag": "assumed",
+    "source": "chosen between the highest need and the closed-valve pressure",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pipe_design_pressure": {
+    "value": 1.9,
+    "unit": "MPa gauge",
+    "note": "first value 1.6; must lie above the closed-valve pressure",
+    "tag": "assumed",
+    "source": "chosen, this program",
+    "retrieved": "2026-12-25"
+  },
+  "high_pressure_pipe_test_pressure": {
+    "value": 2.85,
+    "unit": "MPa gauge",
+    "note": "first value 2.40; steel pipe alone, without the housings",
+    "tag": "computed",
+    "source": "1.5 x design pressure",
+    "retrieved": "2026-12-25"
+  },
+  "first_winter_recovery": {
+    "value": 0.65,
+    "unit": "",
+    "note": "design value 0.70 stays; first winter one step lower until a silica balance closes",
+    "tag": "assumed",
+    "source": "this program",
+    "retrieved": "2026-12-25"
+  },
+  "silica_polarisation_factor": {
+    "value": 1.4382,
+    "unit": "",
+    "note": "first value 1.10, from a maker's rule for a larger element and warmer water; last element, winter, correlation not tested on this element",
+    "tag": "computed",
+    "source": "film model of chapter 14",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_second_pass_off": {
+    "value": 0.6,
+    "unit": "",
+    "note": "design value 0.70; no second-pass concentrate dilutes the silica then",
+    "tag": "computed",
+    "source": "film model of chapter 14 with the silica of the well",
+    "retrieved": "2026-12-25"
+  },
+  "silica_wall_ratio_design": {
+    "value": 1.0217,
+    "unit": "",
+    "note": "silica at the wall / solubility at the design recovery with second-pass concentrate returned",
+    "tag": "computed",
+    "source": "film model of chapter 14",
+    "retrieved": "2026-12-25"
+  },
+  "silica_wall_ratio_first_winter": {
+    "value": 0.88986,
+    "unit": "",
+    "note": "the same one step lower",
+    "tag": "computed",
+    "source": "film model of chapter 14",
+    "retrieved": "2026-12-25"
+  },
+  "first_winter_recovery_kabul": {
+    "value": 0.55,
+    "unit": "",
+    "note": "design value 0.60 stays; first winter one step lower until a silica balance closes",
+    "tag": "assumed",
+    "source": "this program",
+    "retrieved": "2026-12-25"
+  },
+  "silica_polarisation_factor_kabul": {
+    "value": 1.4294,
+    "unit": "",
+    "note": "first value 1.10, from a maker's rule for a larger element and warmer water; last element, winter, correlation not tested on this element",
+    "tag": "computed",
+    "source": "film model of chapter 14",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_second_pass_off_kabul": {
+    "value": 0.5,
+    "unit": "",
+    "note": "design value 0.60; no second-pass concentrate dilutes the silica then",
+    "tag": "computed",
+    "source": "film model of chapter 14 with the silica of the well",
+    "retrieved": "2026-12-25"
+  },
+  "silica_wall_ratio_design_kabul": {
+    "value": 1.0385,
+    "unit": "",
+    "note": "silica at the wall / solubility at the design recovery with second-pass concentrate returned",
+    "tag": "computed",
+    "source": "film model of chapter 14",
+    "retrieved": "2026-12-25"
+  },
+  "silica_wall_ratio_first_winter_kabul": {
+    "value": 0.88307,
+    "unit": "",
+    "note": "the same one step lower",
+    "tag": "computed",
+    "source": "film model of chapter 14",
+    "retrieved": "2026-12-25"
+  },
+  "silica_recovery_limit": {
+    "value": 0.6935,
+    "unit": "",
+    "note": "first value 0.721 with the factor 1.10; film model, second-pass concentrate returned",
+    "tag": "computed",
+    "source": "1 - factor x diluted silica / solubility",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_first_winter": {
+    "value": 0.64615,
+    "unit": "m3/h",
+    "note": "first value 0.514; recovery 0.65",
+    "tag": "computed",
+    "source": "1.2 x (1 / recovery - 1)",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_alarm_first_winter": {
+    "value": 0.61,
+    "unit": "m3/h",
+    "note": "5 % below the drain flow of the first winter",
+    "tag": "computed",
+    "source": "0.95 x drain flow",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_trip_first_winter": {
+    "value": 0.54,
+    "unit": "m3/h",
+    "note": "drain flow at the silica limit of the film model, rounded up; valid until the silica balance closes",
+    "tag": "computed",
+    "source": "1.2 x (1 / limit - 1)",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_second_pass_off": {
+    "value": 0.8,
+    "unit": "m3/h",
+    "note": "no first value; second pass standing, permeate 1.2 m3/h, recovery 0.60",
+    "tag": "computed",
+    "source": "permeate x (1 / recovery - 1)",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_alarm_second_pass_off": {
+    "value": 0.76,
+    "unit": "m3/h",
+    "note": "no first value; 5 % below that drain flow",
+    "tag": "computed",
+    "source": "0.95 x drain flow",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_trip_second_pass_off": {
+    "value": 0.7,
+    "unit": "m3/h",
+    "note": "no first value; wall silica reaches the solubility at 0.692 m3/h; above the first-winter trip, so two settings are needed",
+    "tag": "computed",
+    "source": "film model of chapter 14 without second-pass concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "silica_recovery_limit_kabul": {
+    "value": 0.58459,
+    "unit": "",
+    "note": "first value 0.630 with the factor 1.10; film model, second-pass concentrate returned",
+    "tag": "computed",
+    "source": "1 - factor x diluted silica / solubility",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_first_winter_kabul": {
+    "value": 0.98182,
+    "unit": "m3/h",
+    "note": "first value 0.800; recovery 0.55",
+    "tag": "computed",
+    "source": "1.2 x (1 / recovery - 1)",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_alarm_first_winter_kabul": {
+    "value": 0.93,
+    "unit": "m3/h",
+    "note": "5 % below the drain flow of the first winter",
+    "tag": "computed",
+    "source": "0.95 x drain flow",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_trip_first_winter_kabul": {
+    "value": 0.86,
+    "unit": "m3/h",
+    "note": "drain flow at the silica limit of the film model, rounded up; valid until the silica balance closes",
+    "tag": "computed",
+    "source": "1.2 x (1 / limit - 1)",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_second_pass_off_kabul": {
+    "value": 1.0,
+    "unit": "m3/h",
+    "note": "no first value; second pass standing, permeate 1.0 m3/h, recovery 0.50",
+    "tag": "computed",
+    "source": "permeate x (1 / recovery - 1)",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_alarm_second_pass_off_kabul": {
+    "value": 0.95,
+    "unit": "m3/h",
+    "note": "no first value; 5 % below that drain flow",
+    "tag": "computed",
+    "source": "0.95 x drain flow",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_trip_second_pass_off_kabul": {
+    "value": 0.86,
+    "unit": "m3/h",
+    "note": "no first value; wall silica reaches the solubility at 0.822 m3/h; the first-winter trip serves both states",
+    "tag": "computed",
+    "source": "film model of chapter 14 without second-pass concentrate",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_flow_second_pass_off_kabul": {
+    "value": 1.0,
+    "unit": "m3/h",
+    "note": "first value 1.2; keeps the feed at 2.0 m3/h with recovery 0.50",
+    "tag": "assumed",
+    "source": "this program",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_run_hours": {
+    "value": 24.0,
+    "unit": "h/d",
+    "note": "first value 18.75; the loop water never stands still",
+    "tag": "assumed",
+    "source": "decision, chapter 31",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_design_day": {
+    "value": 6.5647,
+    "unit": "m3/d",
+    "note": "first value 5.13",
+    "tag": "computed",
+    "source": "0.2735 m3/h x 24 h",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_returned": {
+    "value": 5.0684,
+    "unit": "m3/d",
+    "note": "part made while the first pass runs; it joins the feed after the carbon",
+    "tag": "computed",
+    "source": "flow x running hours of the first pass",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_drained": {
+    "value": 1.4963,
+    "unit": "m3/d",
+    "note": "part made while the first pass stands; first design had no place for it",
+    "tag": "computed",
+    "source": "flow x idle hours of the first pass",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_design_day": {
+    "value": 22.236,
+    "unit": "m3/d",
+    "note": "first value 20.63; second pass runs all night, more make-up for the generators",
+    "tag": "computed",
+    "source": "hourly demand of chapter 30",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_run_hours_design_day": {
+    "value": 18.53,
+    "unit": "h/d",
+    "note": "first value 17.19",
+    "tag": "computed",
+    "source": "permeate / 1.2 m3/h",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_tds_winter": {
+    "value": 45.787,
+    "unit": "mg/L",
+    "note": "first value 178.1 (summer) ignores the dilution of the tank; mean of the day",
+    "tag": "computed",
+    "source": "salt balance of the permeate tank, second pass 24 h",
+    "retrieved": "2026-12-25"
+  },
+  "tank_tds_winter": {
+    "value": 7.0478,
+    "unit": "mg/L",
+    "note": "mean of the day; first-pass permeate diluted by returned second-pass water",
+    "tag": "computed",
+    "source": "salt balance of the permeate tank",
+    "retrieved": "2026-12-25"
+  },
+  "second_pass_concentrate_tds_summer": {
+    "value": 81.167,
+    "unit": "mg/L",
+    "note": "first value 178.1 (summer) ignores the dilution of the tank; mean of the day",
+    "tag": "computed",
+    "source": "salt balance of the permeate tank, second pass 24 h",
+    "retrieved": "2026-12-25"
+  },
+  "tank_tds_summer": {
+    "value": 12.494,
+    "unit": "mg/L",
+    "note": "mean of the day; first-pass permeate diluted by returned second-pass water",
+    "tag": "computed",
+    "source": "salt balance of the permeate tank",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_need": {
+    "value": 7.8076,
+    "unit": "m3",
+    "note": "first value 7.66; usable, against 8.5",
+    "tag": "computed",
+    "source": "balancing + 4 h reserve",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_least_cover": {
+    "value": 5.5363,
+    "unit": "h",
+    "note": "time to empty at the worst hour, no production, both tanks",
+    "tag": "computed",
+    "source": "chapter 30, new night demand",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_tank_least_cover_one": {
+    "value": 1.9835,
+    "unit": "h",
+    "note": "the same with one of the two tanks",
+    "tag": "computed",
+    "source": "chapter 30, new night demand",
+    "retrieved": "2026-12-25"
+  },
+  "permeate_line_height_limit": {
+    "value": 3.0,
+    "unit": "m",
+    "note": "highest point above the lowest housing; back pressure at a stop at most 0.03 MPa; 0.05 MPa is a value in operation",
+    "tag": "computed",
+    "source": "0.03 MPa / (density x g), rounded down",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_volume_total": {
+    "value": 340.0,
+    "unit": "L",
+    "note": "first value 290; two beds of 170 L in both cities",
+    "tag": "assumed",
+    "source": "chapter 27",
+    "retrieved": "2026-12-25"
+  },
+  "filter_diameter": {
+    "value": 0.6,
+    "unit": "m",
+    "note": "first value one filter of 0.85; now two, washed one after the other",
+    "tag": "assumed",
+    "source": "chapter 27",
+    "retrieved": "2026-12-25"
+  },
+  "filter_count": {
+    "value": 2,
+    "unit": "",
+    "note": "first value 1",
+    "tag": "assumed",
+    "source": "chapter 27",
+    "retrieved": "2026-12-25"
+  },
+  "filter_backwash_flow": {
+    "value": 14.137,
+    "unit": "m3/h",
+    "note": "first value 19.9 (0.85 m at 35 m/h); one 0.60 m filter at 50 m/h",
+    "tag": "computed",
+    "source": "area x velocity",
+    "retrieved": "2026-12-25"
+  },
+  "drain_flow_backwash_evening": {
+    "value": 17.837,
+    "unit": "m3/h",
+    "note": "first value 23.6 on the evening of chapter 43; the drain carries 20 to 26",
+    "tag": "computed",
+    "source": "new backwash + the other flows of that evening",
+    "retrieved": "2026-12-25"
+  },
+  "resin_volume_per_vessel": {
+    "value": 300.0,
+    "unit": "L",
+    "note": "first value 300; two vessels, 0.90 regenerations on the design day",
+    "tag": "assumed",
+    "source": "chapters 27 and 45",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_second_pass_off": {
+    "value": 10.2,
+    "unit": "min",
+    "note": "first value 10.2 with 290 L; one train; recovery 0.60 in Herat and 0.50 with 1.0 m3/h in Kabul",
+    "tag": "computed",
+    "source": "340 L / 2.0 m3/h",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_first_winter": {
+    "value": 12.972,
+    "unit": "min",
+    "note": "no first value; one train, recovery of the first winter, second pass on",
+    "tag": "computed",
+    "source": "340 L / (fresh feed - returned concentrate)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day_first_winter": {
+    "value": 60.224,
+    "unit": "m3/d",
+    "note": "first value 52.24; recovery 0.65: the supply connection is asked for this one; steam test cycles of the morning (at most 1.05 m3/d) are not in it",
+    "tag": "computed",
+    "source": "the same balance at the lower recovery",
+    "retrieved": "2026-12-25"
+  },
+  "softener_regenerations_first_winter": {
+    "value": 0.94177,
+    "unit": "1/d",
+    "note": "first value 0.84",
+    "tag": "computed",
+    "source": "hardness of the day / capacity of one vessel, first winter",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_second_pass_on": {
+    "value": 14.159,
+    "unit": "min",
+    "note": "one train, second-pass concentrate joins after the carbon",
+    "tag": "computed",
+    "source": "340 L / (fresh feed - returned concentrate)",
+    "retrieved": "2026-12-25"
+  },
+  "filter_design_flow": {
+    "value": 5.3855,
+    "unit": "m3/h",
+    "note": "first value 5.28 in both lists; Kabul needs more feed",
+    "tag": "computed",
+    "source": "fresh feed + 2.5 x mean process flow",
+    "retrieved": "2026-12-25"
+  },
+  "filter_velocity": {
+    "value": 9.5237,
+    "unit": "m/h",
+    "note": "both filters in service, guide 8 to 12",
+    "tag": "computed",
+    "source": "flow / area",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_design_day": {
+    "value": 50.193,
+    "unit": "m3/d",
+    "note": "first value 47.16",
+    "tag": "computed",
+    "source": "to RO + process",
+    "retrieved": "2026-12-25"
+  },
+  "softener_regenerations_design_day": {
+    "value": 0.89805,
+    "unit": "1/d",
+    "note": "first value 0.84",
+    "tag": "computed",
+    "source": "hardness of the day / capacity of one vessel",
+    "retrieved": "2026-12-25"
+  },
+  "softener_salt_design_day": {
+    "value": 32.33,
+    "unit": "kg/d",
+    "note": "first value 30.4",
+    "tag": "computed",
+    "source": "regenerated resin x 0.12 kg/L",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day": {
+    "value": 57.689,
+    "unit": "m3/d",
+    "note": "first value 52.24; night running, backwash at 50 m/h, first filtrate to the drain, fourth evacuation, more make-up",
+    "tag": "computed",
+    "source": "softened + brine + backwash + first filtrate",
+    "retrieved": "2026-12-25"
+  },
+  "resin_volume_per_vessel_kabul": {
+    "value": 500.0,
+    "unit": "L",
+    "note": "first value 300; two vessels, 1.05 regenerations on the design day",
+    "tag": "assumed",
+    "source": "chapters 27 and 45",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_second_pass_off_kabul": {
+    "value": 10.2,
+    "unit": "min",
+    "note": "first value 8.7 with 290 L; one train; recovery 0.60 in Herat and 0.50 with 1.0 m3/h in Kabul",
+    "tag": "computed",
+    "source": "340 L / 2.0 m3/h",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_first_winter_kabul": {
+    "value": 10.69,
+    "unit": "min",
+    "note": "no first value; one train, recovery of the first winter, second pass on",
+    "tag": "computed",
+    "source": "340 L / (fresh feed - returned concentrate)",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day_first_winter_kabul": {
+    "value": 67.846,
+    "unit": "m3/d",
+    "note": "first value 58.26; recovery 0.55: the supply connection is asked for this one; steam test cycles of the morning (at most 1.05 m3/d) are not in it",
+    "tag": "computed",
+    "source": "the same balance at the lower recovery",
+    "retrieved": "2026-12-25"
+  },
+  "softener_regenerations_first_winter_kabul": {
+    "value": 1.1193,
+    "unit": "1/d",
+    "note": "first value 1.65",
+    "tag": "computed",
+    "source": "hardness of the day / capacity of one vessel, first winter",
+    "retrieved": "2026-12-25"
+  },
+  "carbon_contact_time_second_pass_on_kabul": {
+    "value": 11.816,
+    "unit": "min",
+    "note": "one train, second-pass concentrate joins after the carbon",
+    "tag": "computed",
+    "source": "340 L / (fresh feed - returned concentrate)",
+    "retrieved": "2026-12-25"
+  },
+  "filter_design_flow_kabul": {
+    "value": 5.5822,
+    "unit": "m3/h",
+    "note": "first value 5.28 in both lists; Kabul needs more feed",
+    "tag": "computed",
+    "source": "fresh feed + 2.5 x mean process flow",
+    "retrieved": "2026-12-25"
+  },
+  "filter_velocity_kabul": {
+    "value": 9.8715,
+    "unit": "m/h",
+    "note": "both filters in service, guide 8 to 12",
+    "tag": "computed",
+    "source": "flow / area",
+    "retrieved": "2026-12-25"
+  },
+  "softened_water_design_day_kabul": {
+    "value": 54.917,
+    "unit": "m3/d",
+    "note": "first value 51.49",
+    "tag": "computed",
+    "source": "to RO + process",
+    "retrieved": "2026-12-25"
+  },
+  "softener_regenerations_design_day_kabul": {
+    "value": 1.0546,
+    "unit": "1/d",
+    "note": "first value 1.65",
+    "tag": "computed",
+    "source": "hardness of the day / capacity of one vessel",
+    "retrieved": "2026-12-25"
+  },
+  "softener_salt_design_day_kabul": {
+    "value": 63.274,
+    "unit": "kg/d",
+    "note": "first value 59.3",
+    "tag": "computed",
+    "source": "regenerated resin x 0.12 kg/L",
+    "retrieved": "2026-12-25"
+  },
+  "raw_water_design_day_kabul": {
+    "value": 64.251,
+    "unit": "m3/d",
+    "note": "first value 58.26; night running, backwash at 50 m/h, first filtrate to the drain, fourth evacuation, more make-up",
+    "tag": "computed",
+    "source": "softened + brine + backwash + first filtrate",
+    "retrieved": "2026-12-25"
+  },
+  "water_plant_energy_design_day": {
+    "value": 82.175,
+    "unit": "kWh/d",
+    "note": "first value 66.97; array 1:1:1, read efficiency of the first pump, second pass all night at 0.50",
+    "tag": "computed",
+    "source": "power x hours",
+    "retrieved": "2026-12-25"
+  },
+  "water_plant_energy_design_day_read_efficiency": {
+    "value": 87.792,
+    "unit": "kWh/d",
+    "note": "the same if the second pump has the efficiency of the first",
+    "tag": "computed",
+    "source": "power x hours",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_design_day_water_change": {
+    "value": 15.207,
+    "unit": "kWh/d",
+    "note": "to be added to the first total of the design day for the water side alone",
+    "tag": "computed",
+    "source": "revised - first water plant",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_design_day": {
+    "value": 928.72,
+    "unit": "kWh/d",
+    "note": "first value 762.1; steam, water plant and sterilizer cycles, second pump at 0.50",
+    "tag": "computed",
+    "source": "revised_steam + revised water plant",
+    "retrieved": "2026-12-25"
+  },
+  "water_plant_energy_design_day_kabul": {
+    "value": 85.493,
+    "unit": "kWh/d",
+    "note": "first value 69.46; array 1:1:1, read efficiency of the first pump, second pass all night at 0.50",
+    "tag": "computed",
+    "source": "power x hours",
+    "retrieved": "2026-12-25"
+  },
+  "water_plant_energy_design_day_read_efficiency_kabul": {
+    "value": 91.004,
+    "unit": "kWh/d",
+    "note": "the same if the second pump has the efficiency of the first",
+    "tag": "computed",
+    "source": "power x hours",
+    "retrieved": "2026-12-25"
+  },
+  "electric_energy_design_day_water_change_kabul": {
+    "value": 16.03,
+    "unit": "kWh/d",
+    "note": "to be added to the first total of the design day for the water side alone",
+    "tag": "computed",
+    "source": "revised - first water plant",
+    "retrieved": "2026-12-25"
+  },
+  "first_pass_specific_energy": {
+    "value": 1.0604,
+    "unit": "kWh/m3",
+    "note": "first value 0.865",
+    "tag": "computed",
+    "source": "power / permeate",
+    "retrieved": "2026-12-25"
+  },
+  "sterile_service_availability_second_line": {
+    "value": 0.99593,
+    "unit": "",
+    "note": "first value 0.9947 against the wanted 0.995; same groups with two pretreatment lines",
+    "tag": "computed",
+    "source": "one of two lines in place of the single line; four sterilizers needed, failures only",
+    "retrieved": "2026-12-25"
+  },
+  "soft_water_tank_4h": {
+    "value": 5.7053,
+    "unit": "m3",
+    "note": "usable; NOT part of the revised design, only the alternative if the second line is refused",
+    "tag": "computed",
+    "source": "4 h x mean process flow of 16 working hours",
+    "retrieved": "2026-12-25"
+  },
+  "soft_water_tank_4h_saving": {
+    "value": 4.5896,
+    "unit": "h/a",
+    "note": "of 11.66 h/a; a second line saves 11.07",
+    "tag": "computed",
+    "source": "exponential repair times, mean 8 h",
+    "retrieved": "2026-12-25"
+  }
+}

@@ -1,0 +1,27 @@
+items: equipment 137, lines 119, valves 241, instruments 246
+printed rows: equipment 43, lines 54, valves 78, instruments 85
+tags in all 743; tags of the chapters found 123, mapped 150
+tags in the figures: 210
+problems: none
+
+old names with more than one meaning: 20
+  HV-302: HV-1102, HV-3302
+  HV-303: HV-1103, HV-3303
+  PSV-301: PSV-1101, PSV-1301
+  PT-101: PT-1101, PT-1103
+  PT-301: PT-1101, PT-1301, PT-3301
+  PT-302: PT-1102, PT-1302, PT-3302
+  PT-303: PT-1303, PT-3303
+  PT-304: PT-1304, PT-3304
+  PT-401: PT-1401, PT-3401
+  PT-402: PT-1402, PT-3402
+  PT-403: PT-1403, PT-3403
+  PT-404: PT-1404, PT-3404
+  TT-301: TT-1101, TT-1301, TT-3301
+  TT-302: TT-1121, TT-1302
+  TT-401: TT-1401, TT-3401
+  XV-301: XV-1101, XV-3301
+  XV-306: XV-1106, XV-3306
+  XV-307: XV-1107, XV-3307
+  XV-308: XV-1108, XV-3308
+  XV-309: XV-1109, XV-3309

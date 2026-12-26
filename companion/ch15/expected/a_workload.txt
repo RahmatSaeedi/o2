@@ -1,0 +1,101 @@
+Units of the sterile service (one unit = 54 L)
+
+low       cases  50.0 surgery  100.0 wards  34.0 today  154.0
+          growth 1.1046 year  170.1 peak  195.6 DESIGN  215.2
+expected  cases  66.0 surgery  165.0 wards  34.0 today  219.0
+          growth 1.2190 year  267.0 peak  333.7 DESIGN  367.1
+high      cases  84.0 surgery  252.0 wards  34.0 today  306.0
+          growth 1.3439 year  411.2 peak  555.2 DESIGN  610.7
+
+Three routes, units per working day
+  days_per_week              6.712
+  volume_week               36.796
+  note                     101.515
+  model                    219.000
+  trays_week              2833.216
+  trays_day                422.091
+  tray1                    422.091
+  tray2                    211.046
+  tray3                    140.697
+  trays_per_unit_model       1.927
+  trays_per_unit_note        4.158
+  dutch_load                17.745
+  dutch_days_in_stock       11.563
+
+Spread of one day
+  mean                     219.000
+  var_cases                 11.566
+  kind                     148.500
+  number                    72.290
+  rest                      54.000
+  sd                        16.577
+Peak limit, season factor 1.0
+  limit                   273.7500
+  first                   247.0000
+  sd_first                 17.3766
+  other                   214.3333
+  sd_other                 16.4397
+  z1                        1.5394
+  z2                        3.6142
+  p1                        0.0619
+  p2                        0.0002
+  days                      3.1377
+Peak limit, season factor 1.05
+  limit                   273.7500
+  first                   259.3500
+  sd_first                 17.3766
+  other                   225.0500
+  sd_other                 16.4397
+  z1                        0.8287
+  z2                        2.9623
+  p1                        0.2036
+  p2                        0.0015
+  days                     10.6398
+First day only 0.13 more: mean 237.2 z 2.14 p 0.0163 days 0.88
+1 % day over the mean: 0.00: 1.176, 0.13: 1.205, 0.20: 1.246
+After a holiday, 5 per room: mean 254.0 sd 17.57 z 1.12 p 0.131
+
+Operations to count for half-width 0.5 0.25 0.1 0.04: 35 138 864 5402
+
+Machines, units a day, years until the design day passes them (1, 2, 3 %)
+  2   185.8  -48.53  -24.39  -16.34
+  3   278.7   -7.78   -3.91   -2.62
+  4   371.6   21.13   10.62    7.11
+  5   464.5   43.55   21.88   14.66
+  4 whole loads 367.2: 10.02 years, units per operation 2.501, unrounded 2.541
+
+Whole loads and least filling: first cycle, revised cycle (58.75 min)
+  4  54 0.8497    52 0.8824   longest start interval 14.69 min
+  5  68 0.6748    65 0.7059   longest start interval 11.75 min
+  6  81 0.5665    78 0.5883   longest start interval 9.79 min
+  7  95 0.4830    91 0.5042   longest start interval 8.39 min
+  4 revised: 353.6 units a day, units per operation 2.378
+  starts in 15 h, one every 14 min: 64, with lost time 54
+
+Waiting units on the design day (fluid model)
+  3 rate 21.86/h most 89.6 at 19.00 h, longest wait 4.10 h
+    mean wait 2.04 h, empty at 25.12 h, mean queue 46.8
+    with lost time: rate 18.58/h most 119.1 at 19.00 h, longest wait 6.41 h
+  4 rate 29.14/h most 30.9 at 18.00 h, longest wait 1.06 h
+    mean wait 0.47 h, empty at 23.00 h, mean queue 10.8
+    with lost time: rate 24.77/h most 63.4 at 19.00 h, longest wait 2.56 h
+  5 rate 36.43/h most 7.3 at 8.00 h, longest wait 0.20 h
+    mean wait 0.02 h, empty at 23.00 h, mean queue 0.4
+    with lost time: rate 30.96/h most 21.4 at 17.00 h, longest wait 0.69 h
+
+One input at a time, units of the design day
+  units_per_case              311.8  422.4
+  elective_cases_per_room     308.4  425.7
+  workload_growth_rate        332.6  404.7
+  peak_day_factor             337.7  396.4
+  emergency_cases_per_day     358.7  383.8
+  rss_low 279.5 rss_high 468.1 low 215.2 high 610.7
+Packing room today: hours 77.9 present 11.5 employed 18.2
+Packing room design year: hours 95.0 present 14.0 employed 22.2
+Packing room design day: hours 130.6 present 19.2 employed 30.6
+Units in a year: today 76650, design year 93436
+Note route on the design day: 170.2 units, 25.0 loads
+Filling 0.850: 54 loads, 4 sterilizers at work
+Filling 0.591: 78 loads, 6 sterilizers at work
+Filling 0.500: 92 loads, 7 sterilizers at work
+Chamber space a day: model 257.6, note 203.0 units

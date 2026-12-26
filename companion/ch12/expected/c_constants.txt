@@ -1,0 +1,17 @@
+at  10 C: K1 6.463 K2 10.488 Kw 14.531 KH 1.269 calcite 8.410
+at  18 C: K1 6.396 K2 10.396 Kw 14.235 KH 1.381 calcite 8.444
+at  25 C: K1 6.352 K2 10.329 Kw 13.995 KH 1.468 calcite 8.480
+at  60 C: K1 6.290 K2 10.144 Kw 13.015 KH 1.784 calcite 8.759
+at  80 C: K1 6.338 K2 10.126 Kw 12.589 KH 1.899 calcite 8.989
+at  10 C: K1 - K2 + calcite = 4.386
+at  18 C: K1 - K2 + calcite = 4.443
+at  25 C: K1 - K2 + calcite = 4.503
+at  60 C: K1 - K2 + calcite = 4.905
+at  80 C: K1 - K2 + calcite = 5.201
+ion pairs, log10 K at 25 C: CaCO3 3.23 CaHCO3 1.11 MgCO3 2.98 MgHCO3 1.07
+    CaSO4 2.14 MgSO4 2.42 NaSO4 0.94 NaHCO3 -0.31
+at   5 C: gypsum 4.511 barite 10.162 fluorite 10.772 silica 2.888 A 0.4942
+at  10 C: gypsum 4.512 barite 10.084 fluorite 10.725 silica 2.842 A 0.4976
+at  25 C: gypsum 4.549 barite 9.887 fluorite 10.614 silica 2.712 A 0.5094
+at  60 C: gypsum 4.787 barite 9.617 fluorite 10.477 silica 2.454 A 0.5458
+log gamma1 -0.0563 gamma1 0.878; log gamma2 -0.2254 gamma2 0.595

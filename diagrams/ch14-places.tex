@@ -1,0 +1,19 @@
+% Chapter 14, lesson f: which deposit is met first at which end of the array.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \i in {0,...,11}{
+    \pgfmathsetmacro{\s}{8+4.2*(11-\i)}
+    \draw[cInkB, line width=0.6pt, fill=c1!\s, rounded corners=1pt] (10.2mm*\i,0) rectangle (10.2mm*\i+9mm,9mm);
+    \pgfmathtruncatemacro{\n}{12-\i}
+    \node at (10.2mm*\i+4.5mm,4.5mm) {$\n$};}
+  \draw[cInkB, line width=0.6pt, densely dashed] (60.6mm,-3mm)--(60.6mm,13mm);
+  \node[anchor=south] at (91.5mm,10mm) {طبقه ۱}; \node[anchor=south] at (30mm,10mm) {طبقه ۲};
+  \draw[flow] (136mm,4.5mm)--(123mm,4.5mm); \draw[flow] (-1mm,4.5mm)--(-13mm,4.5mm);
+  \node[anchor=south] at (130mm,6mm) {خوراک}; \node[anchor=south] at (-8mm,6mm) {شورابه};
+  \fill[c4!55] (121mm,-9mm)--(121mm,-17mm)--(45mm,-9mm)--cycle;
+  \fill[c5!55] (0,-22mm)--(0,-30mm)--(66mm,-22mm)--cycle;
+  \node[anchor=east] at (42mm,-12mm) {ذره‌ها و زیست‌لایه: نخستین المان‌ها};
+  \node[anchor=west] at (68mm,-25mm) {رسوب‌گذاری: آخرین المان‌ها};
+\end{tikzpicture}}
+\end{document}

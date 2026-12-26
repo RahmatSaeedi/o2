@@ -1,0 +1,12 @@
+case        chamber wall   jacket wall   door   (inside - outside, MPa)
+vacuum        -0.2942       0.2134    -0.0808
+pulse         -0.1542       0.2134     0.0592
+exposure       0.0000       0.2134     0.2134
+open          -0.2134       0.2134     0.0000
+design: chamber wall outside over inside 0.40132 MPa = 0.3 + 0.101325
+design pressure / gauge pressure at 134 C: 1.405
+load diagonal 848.53 mm; volume 0.95691 m3; box 660 mm 0.58806 m3; ratio 1.627
+volume use 0.4515; extra volume 0.3688 m3
+same clearance on both: 30 mm 1.488, 50 mm 1.442
+fill steam 3.816 kg a cycle; the extra volume takes 1.471 kg = 11.5 % of 12.82
+    kg

@@ -1,0 +1,12 @@
+Herat: first 66.97 kWh/d; revised first pass 23.58 + second 43.32 + loop
+    15.27 = 82.18; second pump also at read efficiency 87.79
+whole design day, Herat: 929 kWh, first 762.1; second pump at read efficiency
+    934
+Kabul: first 69.46 kWh/d; revised first pass 26.90 + second 43.32 + loop
+    15.27 = 85.49; second pump also at read efficiency 91.00
+night running alone: 9.48 kWh/d
+pretreatment out: one line 11.66 h/a, two lines 0.60 h/a
+sterile service 0.99467 -> 0.99593 with a second line (wanted 0.995)
+soft-water tank for 4 h: 5.7 m3 usable, 6.7 nominal; saves 4.6 h/a
+soft-water tank for 8 h: 11.4 m3 usable, 13.4 nominal; saves 7.4 h/a
+2 m3 usable cover 1.4 h and save 1.9 h/a

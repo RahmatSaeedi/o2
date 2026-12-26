@@ -1,0 +1,27 @@
+% Chapter 14, lesson b: the 2:1 array of the example plant at 75 % recovery, 15 C (companion/ch14/expected/cold75.txt).
+\input{_preamble}
+\begin{document}
+\newcommand{\Vessel}[2]{%
+  \draw[cInkB, line width=0.8pt, fill=cFill, rounded corners=1.5pt] (#1mm,#2mm) rectangle (#1mm+42mm,#2mm+8mm);
+  \foreach \i in {0,...,5}{\draw[c1, line width=0.6pt, fill=c1!16] (#1mm+1.6mm+6.6mm*\i,#2mm+1.4mm) rectangle (#1mm+7.4mm+6.6mm*\i,#2mm+6.6mm);}}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \Vessel{74}{22}\Vessel{74}{0}\Vessel{14}{11}
+  \draw[flow] (140mm,15mm)--(127mm,15mm)--(127mm,26mm)--(116.3mm,26mm);
+  \draw[flow] (127mm,15mm)--(127mm,4mm)--(116.3mm,4mm);
+  \draw[line width=0.8pt] (74mm,26mm)--(65mm,26mm)--(65mm,4mm)--(74mm,4mm);
+  \draw[flow] (65mm,15mm)--(56.3mm,15mm);
+  \draw[flow] (14mm,15mm)--(-2mm,15mm);
+  \draw[flow, draw=c3] (95mm,22mm)--(95mm,17.5mm)--(108mm,17.5mm);
+  \draw[flow, draw=c3] (95mm,8mm)--(95mm,12.5mm)--(108mm,12.5mm);
+  \draw[flow, draw=c3] (35mm,11mm)--(35mm,3mm);
+  \node[align=center] at (117mm,15mm) {تراوه\\$8.76$};
+  \node[align=center, anchor=north] at (35mm,2.5mm) {تراوه $3.24$};
+  \node[align=center, anchor=south] at (138mm,16mm) {خوراک\\$16.00$};
+  \node[anchor=north] at (138mm,14mm) {$1000$};
+  \node[align=center, anchor=south] at (65mm,28mm) {میان دو طبقه\\$7.24$ و $2197$};
+  \node[align=center, anchor=south] at (4mm,16mm) {شورابه\\$4.00$};
+  \node[anchor=north] at (4mm,14mm) {$3954$};
+  \node[anchor=south, font=\small\bfseries] at (95mm,32mm) {طبقه ۱: دو لوله فشار};
+  \node[anchor=south, font=\small\bfseries] at (35mm,21mm) {طبقه ۲: یک لوله فشار};
+\end{tikzpicture}}
+\end{document}

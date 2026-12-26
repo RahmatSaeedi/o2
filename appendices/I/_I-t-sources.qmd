@@ -1,0 +1,33 @@
+<!-- Written by companion/appI/appI_tables.py. Do not edit. -->
+
+| نوع مدرک | تعداد | با شناسه دیجیتال | فقط با نشانی اینترنتی | بدون نشانی |
+|:----------------------------------------|:----------|:------------------|:----------------------|:--------------|
+| صفحه، برگه مشخصات یا مدرک دیگر | ۲۴۱ | ۰ | ۲۳۹ | ۲ |
+| گزارش فنی یا راهنما | ۶۸ | ۰ | ۶۵ | ۳ |
+| مقاله علمی | ۴۰ | ۲۵ | ۱۳ | ۲ |
+| کتاب | ۷ | ۰ | ۷ | ۰ |
+| دفترچه سازنده | ۷ | ۰ | ۷ | ۰ |
+| مقاله همایش | ۴ | ۰ | ۴ | ۰ |
+| پایان‌نامه | ۳ | ۰ | ۳ | ۰ |
+| **جمع** | **۳۷۰** | **۲۵** | **۳۳۸** | **۷** |
+
+: منابع کتاب بر اساس نوع {#tbl-app-i-kinds}
+
+| منبع | عنوان | فصل‌ها |
+|:--------------------------|:--------------------------------------------------|:----------------------------|
+| [[@iapws_if97]]{.ltr} | [Revised Release on the IAPWS Industrial Formulation 1997 for the Thermodynamic Properties of Water and Steam]{.ltr} | ۲، ۳، ۴، ۵، ۶، ۷، ۸، ۹، ۱۱، ۱۳، ۱۹، ۲۲، ۲۳، ۲۴، ۲۵، ۲۶، ۳۰، ۳۲، ۳۷، ۳۹، ۴۰، ۴۲، ۴۴، ۴۵ |
+| [[@htm0101c]]{.ltr} | [Health Technical Memorandum 01-01: Management and Decontamination of Surgical Instruments (Medical Devices) Used in Acute Care. Part C: Steam Sterilization]{.ltr} | ۱، ۱۰، ۱۱، ۱۷، ۱۸، ۱۹، ۲۲، ۲۳، ۲۴، ۲۵، ۲۶، ۳۷، ۳۸، ۴۰، ۴۱، ۴۳ |
+| [[@filmtec2009]]{.ltr} | [FILMTEC Reverse Osmosis Membranes: Technical Manual]{.ltr} | ۷، ۱۳، ۱۴، ۱۷، ۲۷، ۳۱، ۳۷، ۴۲، ۴۳ |
+| [[@shtm0101c]]{.ltr} | [Scottish Health Technical Memorandum 01-01: Decontamination of medical devices in a Central Decontamination Unit. Part C: Sterilization by steam]{.ltr} | ۱۰، ۱۱، ۱۵، ۱۹، ۲۱، ۲۲، ۴۰، ۴۱، ۴۲ |
+| [[@cdc2008steam]]{.ltr} | [Guideline for Disinfection and Sterilization in Healthcare Facilities (2008): Steam Sterilization]{.ltr} | ۴، ۱۰، ۱۱، ۱۷، ۱۹، ۲۲، ۲۴ |
+| [[@iapws_viscosity]]{.ltr} | [Release on the IAPWS Formulation 2008 for the Viscosity of Ordinary Water Substance]{.ltr} | ۶، ۱۳، ۱۴، ۲۴، ۲۵، ۳۰ |
+| [[@cms2026esrd]]{.ltr} | [State Operations Manual, Appendix H: Guidance to Surveyors, End Stage Renal Disease Facilities, Transmittal 246]{.ltr} | ۱۶، ۱۷، ۲۷، ۳۱، ۴۲ |
+| [[@phreeqcdat]]{.ltr} | [phreeqc.dat: Thermodynamic Database of PHREEQC Version 3]{.ltr} | ۱۲، ۱۴، ۱۷، ۲۸، ۴۵ |
+| [[@cdc2008practices]]{.ltr} | [Guideline for Disinfection and Sterilization in Healthcare Facilities (2008): Sterilizing Practices]{.ltr} | ۱، ۱۰، ۲۰، ۴۲ |
+| [[@filmtec2026manual]]{.ltr} | [FilmTec Reverse Osmosis Membranes Technical Manual, Version 20]{.ltr} | ۱۲، ۲۸، ۲۹، ۴۰ |
+| [[@hse_gs4]]{.ltr} | [Safety Requirements for Pressure Testing, Guidance Note GS4, Fourth Edition]{.ltr} | ۳۶، ۳۷، ۳۹، ۴۰ |
+| [[@hse_pm73]]{.ltr} | [Safety requirements for autoclaves]{.ltr} | ۲۲، ۳۴، ۳۵، ۴۴ |
+| [[@jcgm106]]{.ltr} | [Evaluation of Measurement Data: The Role of Measurement Uncertainty in Conformity Assessment]{.ltr} | ۱۷، ۳۵، ۳۸، ۴۱ |
+| [[@ukkidney2016water]]{.ltr} | [Guideline on water treatment systems, dialysis water and dialysis fluid quality for haemodialysis and related therapies]{.ltr} | ۱۶، ۱۸، ۳۱، ۴۲ |
+
+: منابعی که دست‌کم چهار فصل به آن‌ها استناد می‌کنند {#tbl-app-i-sources}

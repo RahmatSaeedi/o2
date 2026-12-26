@@ -1,0 +1,29 @@
+% Chapter 35: one bearing face stands higher
+\input{_preamble}
+\newcommand{\T}[1]{\babelsublr{\footnotesize #1}}
+\newcommand{\Tt}[1]{\babelsublr{\scriptsize #1}}
+\tikzset{lab/.style={font=\footnotesize, text=cInk, align=center},
+  dm/.style={dimline}, ext/.style={draw=cInkB, line width=0.3pt}, ld/.style={draw=cInkB, line width=0.4pt},
+  shell/.style={draw=c1, fill=c1!30, line width=0.5pt}, jack/.style={draw=c2, fill=c2!30, line width=0.5pt},
+  ring/.style={draw=cInk, fill=cInkB!28, line width=0.6pt}, door/.style={draw=c4, fill=c4!22, line width=0.6pt},
+  lbar/.style={draw=c3!80!black, fill=c3!35, line width=0.6pt}, gask/.style={draw=c5, fill=c5!60, line width=0.4pt},
+  weld/.style={draw=cInk, fill=cInk, line width=0.3pt}, axis/.style={draw=cInkB, line width=0.4pt, dash pattern=on 8pt off 2pt on 1.5pt off 2pt},
+  bal/.style={circle, draw=cInk, fill=white, line width=0.5pt, inner sep=0pt, minimum size=5.4mm, font=\footnotesize}}
+\newcommand{\Bal}[4]{\draw[ld] (#1)--(#2); \fill[cInk] (#1) circle (0.45mm); \node[bal] at (#2) {\Tt{#3}}; #4}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+\begin{scope}
+  \draw[door] (0,0) rectangle (120mm,6mm);
+  \foreach \x/\h in {12/0,44/0,76/0,108/0} {\draw[lbar] (\x mm-6mm,6mm) rectangle (\x mm+6mm,14mm);}
+  \foreach \x in {12,44,108} {\draw[ring] (\x mm-8mm,16mm) rectangle (\x mm+8mm,22mm);}
+  \draw[ring] (68mm,14mm) rectangle (84mm,22mm);
+  \draw[c5, line width=1.4pt] (68mm,14mm)--(84mm,14mm);
+  \draw[ext] (84mm,14mm)--(94mm,14mm) (100mm,16mm)--(90mm,16mm); \draw[-{Stealth[length=1.3mm]}, draw=cInkB] (92mm,10mm)--(92mm,14mm); \draw[-{Stealth[length=1.3mm]}, draw=cInkB] (92mm,20mm)--(92mm,16mm);
+  \node[lab, anchor=south] at (92mm,20.5mm) {$\delta$};
+  \foreach \x in {4,20,...,116} {\draw[-{Stealth[length=1.6mm]}, draw=c1, line width=0.6pt] (\x mm,-8mm)--(\x mm,-0.8mm);}
+  \node[lab] at (60mm,-12mm) {نیروی بخار روی در};
+  \draw[-{Stealth[length=2mm]}, draw=c5, line width=1.2pt] (76mm,31mm)--(76mm,22.5mm); \node[lab] at (76mm,34mm) {نخستین تماس: همه بار افزوده در اینجا};
+  \node[lab, anchor=east] at (-2mm,10mm) {زبانه}; \node[lab, anchor=east] at (-2mm,19mm) {سطح پنجره}; \node[lab, anchor=east] at (-2mm,3mm) {لبه در};
+\end{scope}
+\end{tikzpicture}}
+\end{document}

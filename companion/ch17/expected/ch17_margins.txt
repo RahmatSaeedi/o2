@@ -1,0 +1,16 @@
+design-day units 367.07; chain 1.2190 x 1.25 x 1.1 = 1.6761
+  elective_cases_per_room      308.41   425.73
+  emergency_cases_per_day      358.69   383.83
+  units_per_case               311.76   422.38
+  workload_growth_rate         332.63   404.69
+  peak_day_factor              337.70   396.44
+root of squares 274.2 to 462.2; all together 215.19 to 610.69
+three hidden margins of 20 %: 1.728 -> 634.3 units, 6.83 sterilizers
+loads 53.98, machines 3.953
+capacity 371.6 units/d, design day at opening 301.12
+  growth 0.01: full after 21.1 years; need at 20 years 3.96 machines
+  growth 0.02: full after 10.6 years; need at 20 years 4.82 machines
+  growth 0.03: full after 7.1 years; need at 20 years 5.85 machines
+mean day of the first year: five machines are busy 37.6 % of 16 h
+units today (14 x 4 + 10) x 2.5 + 34.0 + 20.0 = 219.0
+one train 24 h 28.8 / 20.626 = 1.396

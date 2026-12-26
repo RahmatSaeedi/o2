@@ -1,0 +1,8 @@
+states 6, inputs 8: 2^8 = 256 per state, 1536 cases
+right program: 0 broken rules
+program that trusts a failed sensor: weak lid rule finds 0,
+  strong lid rule finds 224 broken cases
+condition forgotten: 12 broken rules in 1536 cases, states ['hold']
+normal cycle, forgotten condition: ready > heat > hold > cool > done > ready,
+  broken rules seen: 0
+force on a lid of 0.10 m2 at 10 kPa gauge: 1000 N; at 203 kPa: 20290 N

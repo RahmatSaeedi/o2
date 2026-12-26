@@ -1,0 +1,17 @@
+% Chapter 20: states of five sterilizers in which at least four work
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \r in {0,...,5} {
+    \foreach \i in {1,...,5} {
+      \ifnum\r=\i
+        \draw[fill=c5!12, draw=c5, line width=0.7pt] (\i*13mm,-\r*9mm) rectangle ++(10mm,6.5mm);
+        \draw[c5, line width=0.9pt] (\i*13mm+2.5mm,-\r*9mm+1.3mm)--++(5mm,3.9mm) (\i*13mm+7.5mm,-\r*9mm+1.3mm)--++(-5mm,3.9mm);
+      \else
+        \draw[fill=c3!18, draw=c3, line width=0.7pt] (\i*13mm,-\r*9mm) rectangle ++(10mm,6.5mm);
+      \fi}}
+  \node[anchor=west, text=cInk] at (80mm,3.2mm) {هر پنج سالم: $A_v^5$};
+  \draw[decorate, decoration={brace, amplitude=2mm}, cInkB] (78mm,-2.5mm)--(78mm,-45mm);
+  \node[anchor=west, text=cInk] at (82mm,-23.7mm) {یکی خراب، به پنج راه: $5A_v^4(1-A_v)$};
+\end{tikzpicture}}
+\end{document}

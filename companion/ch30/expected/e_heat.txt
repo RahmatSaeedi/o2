@@ -1,0 +1,13 @@
+loop: water 114.0 kg, cw 4.183, steel 181 kg, capacity 568 kJ/K, heat 36.9 MJ 
+      = 10.2 kWh
+loss at 80 C: insulated 40.7 W/K, 2.36 kW; bare 8.33 kW
+heater 6 kW: 127 min; without loss 102 min
+heater 12 kW: 56 min; without loss 51 min
+tank: 641 kWh = 63 times the loop
+expansion: water leaves 3.21 L; 60 m of tube grows 62 mm
+600 s at 80 C equals      1.0 min at 90 C
+600 s at 80 C equals     10.0 min at 80 C
+600 s at 80 C equals     31.6 min at 75 C
+600 s at 80 C equals    100.0 min at 70 C
+600 s at 80 C equals    316.2 min at 65 C
+600 s at 80 C equals   1000.0 min at 60 C

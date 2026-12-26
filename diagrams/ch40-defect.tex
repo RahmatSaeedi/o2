@@ -1,0 +1,17 @@
+% Chapter 40: path of a deficiency.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+\tikzset{b/.style={minimum width=30mm, minimum height=13mm}}
+  \node[blkWarn,b] (a) at (114mm,0) {نتیجه بیرون از\\معیار پذیرش};
+  \node[blk,b] (b) at (76mm,0) {ثبت در فهرست\\نقص‌ها};
+  \node[blkA,b] (c) at (38mm,0) {یافتن علت};
+  \node[blkA,b] (d) at (0,0) {اصلاح و ثبت\\تغییر};
+  \node[blkB,b] (e) at (0,-24mm) {تعیین آزمون‌هایی\\که باید تکرار شوند};
+  \node[blkB,b] (f) at (38mm,-24mm) {آزمون دوباره با\\همان معیار};
+  \node[blkC,b] (g) at (114mm,-24mm) {اجازه ادامه};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (f)--node[note, above] {پذیرفته} (g);
+  \draw[flow, draw=c5] (f.north)--node[note, right] {رد} (c.south);
+\end{tikzpicture}}
+\end{document}

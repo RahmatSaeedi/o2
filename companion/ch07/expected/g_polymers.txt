@@ -1,0 +1,12 @@
+Ea 116 kJ/mol: life(134)/life(121) = 0.323; life(121)/life(150) = 11.31; +10 K
+    at 134: 0.440
+Ea 82 kJ/mol: life(134)/life(121) = 0.450; life(121)/life(150) = 5.56; +10 K
+    at 134: 0.560
+test 1000 h at 150 C: life at 121 C 11312 h (116)
+life(60)/life(150): 7384 (116 all the way); 28.4 x 50.9 = 1447 (82 below 111
+    C); quotient 5.1
+EPDM: 160 e-6 per K; volume growth over 110 K: 5.29 % ; steel groove 0.53 % ;
+    ratio 10.0
+steps of 20.0 C to 134 C on a 500 mm ring: rubber 8.81 mm, steel 0.88 mm
+membrane: 200 and 1000 ppm h at 0.05 mg/L: 4000 and 20000 h; at 1 mg/L 200 h
+steel: chromium bound by 0.08 % C: 1.33 %; by 0.03 % C: 0.50 %

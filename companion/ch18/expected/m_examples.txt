@@ -1,0 +1,11 @@
+ex1 laundry: steam 5x: ratio at 300 m 0.0716, cost 0.0734, break-even 400 m
+ex2 repair 24 h: u 0.009509 group beyond 4 h 4.6089e-04 4.037 h/a; common 
+      3.525
+ex2 repair 8 h: u 0.003190 group beyond 4 h 1.0011e-04 0.877 h/a; common 0.847
+exercise 3 of 4 units, u=.01: 5.9203e-04; with .05 1.0344e-03 -> 9.06 h/a
+exercise unit up 4000 rep 40: u 0.00990 86.7 h
+exercise tank needed to halve, rep 24: 16.64 h; rep 8: 5.55 h
+exercise three second-pass: 0.494 h/a
+exercise electricity 0.06: break-even ratio -0.3428; electric 0.0450
+exercise fired fuel 0.04: length 998 m
+Kabul: raw 58.26 m3/d; 400 abs gauge 318.42

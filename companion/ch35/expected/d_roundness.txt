@@ -1,0 +1,7 @@
+collapse pressure 1.2699 MPa, radius 479.2, wall 6.4
+force per mm 192.3 N/mm, amplification 1.4620
+membrane 30.05, bending at w0 = 1.9 mm 78.26, sum 108.30 MPa
+largest w0 2.063 mm
+collapse pressure at the wall 6.263: 1.2030 (chapter 34: 1.2040)
+stress at 1.3 times the design pressure 1.37 S
+same deviation, wall 7: 87.4 MPa

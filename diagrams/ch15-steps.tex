@@ -1,0 +1,16 @@
+% Chapter 15, summary: from the annual mean to the design day.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cRule, line width=0.6pt] (0,0)--(142mm,0);
+  \foreach \x/\q/\h/\c/\t in {
+     2/210/21/cInkB/{میانگین\\همه سال}, 30/219/21.9/c1/{روز کاری\\میانگین امروز}, 58/267/26.7/c1/{میانگین\\ده سال بعد},
+     86/334/33.4/c1/{روز اوج\\ده سال بعد}, 114/367/36.7/c2/{روز\\طراحی}}{
+    \fill[\c!75] (\x mm,0) rectangle (\x mm+22mm,\h mm);
+    \node[anchor=south, font=\small\bfseries] at (\x mm+11mm,\h mm) {$\q$};
+    \node[anchor=north, align=center] at (\x mm+11mm,-1.5mm) {\t};}
+  \draw[cInk, line width=0.8pt] (139.5mm,21.5mm)--(139.5mm,61.1mm) (138mm,21.5mm)--(141mm,21.5mm) (138mm,61.1mm)--(141mm,61.1mm);
+  \node[anchor=west] at (141.5mm,21.5mm) {$215$}; \node[anchor=west] at (141.5mm,61.1mm) {$611$};
+  \node[anchor=south west, text=cInkB] at (0,42mm) {بسته در روز (واحد)};
+\end{tikzpicture}}
+\end{document}

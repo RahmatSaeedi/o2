@@ -1,0 +1,16 @@
+% Appendix A: normal distribution, areas within one and two standard deviations
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=64mm, xmin=-3.6, xmax=3.6, ymin=0, ymax=0.47,
+      xtick={-3,-2,-1,0,1,2,3}, ytick=\empty, xlabel={فاصله از میانگین، بر حسب انحراف معیار}, ylabel={چگالی احتمال}]
+    \addplot[draw=none, fill=c1!12, restrict x to domain=-2.001:2.001] table[col sep=comma, x=x, y=p] {data/appA-normal.csv} \closedcycle;
+    \addplot[draw=none, fill=c1!32, restrict x to domain=-1.001:1.001] table[col sep=comma, x=x, y=p] {data/appA-normal.csv} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=x, y=p] {data/appA-normal.csv};
+    \draw[dimline] (axis cs:-1,0.14)--(axis cs:1,0.14);
+    \node[anchor=south] at (axis cs:0,0.145) {$68$ درصد};
+    \draw[dimline] (axis cs:-2,0.03)--(axis cs:2,0.03);
+    \node[anchor=south] at (axis cs:0,0.035) {$95$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

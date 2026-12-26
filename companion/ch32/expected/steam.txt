@@ -1,0 +1,56 @@
+chamber steam of one cycle 11.286 kg; base flow 10.58 kg/h
+steam left for chambers: 2 gen 1.1570 kg/min, 1 gen 0.4903 kg/min
+water enthalpy 800/780/650/520 kPa: 721.02 716.43 684.22 646.60
+reserve to 650 kPa: 2 gen 4.626 kg, 1 gen 2.313 kg
+reserve to 520 kPa: 2 gen 9.354 kg, 1 gen 4.677 kg
+4 together, 14.5 min: want 47.70 kg, heaters give 19.33
+endless row: 2 gen 9.75 min, 1 gen 23.02 min
+burst of 4 (lower bound): 6.84 min
+program: shortest interval for 650 kPa 9.4 min
+
+interval min | lowest pressure kPa | at min
+    0      250     15.0  (stopped at 250)
+    2      271     21.0
+    4      362     25.0
+    6      483     26.0
+    7      517     29.0
+    8      553     32.0
+    9      615     35.0
+   10      693     18.0
+   11      695     15.0
+   12      695     16.0
+   14      724     18.0
+
+rule | generators | starts (min) | lowest kPa | at min
+no rule        2  0.0 0.0 0.0 0.0  250  15.0
+interval only  2  0.0 14.0 28.0 42.0  724  18.0
+pressure only  2  0.0 0.0 0.0 0.0  250  15.0
+both           2  0.0 14.0 28.0 42.0  724  18.0
+no rule        1  0.0 0.0 0.0 0.0  249  3.8
+interval only  1  0.0 14.0 28.0  250  41.8
+pressure only  1  0.0 0.0 0.0 0.0  249  3.8
+both           1  0.0 24.9 49.9 74.8  546  17.0
+1 gen, start at 700: 0.0 22.5 45.5 68.5  lowest 532
+1 gen, start at 740: 0.0 23.7 47.4 71.2  lowest 546
+1 gen, start at 760: 0.0 24.3 48.7 73.0  lowest 546
+1 gen, start at 780: 0.0 24.9 49.9 74.8  lowest 546
+1 gen, start at 790: 0.0 25.2 50.5 75.7  lowest 546
+one start, one generator: lowest 546 at 17.0
+one start, two generators: lowest 739
+1 gen, 10 min and 780: 0.0 24.9 49.9 74.8  lowest 546
+generator pressure needed at 520 kPa: 501 kPa; volume ratio 1.503
+
+design day, starts by the schedule of chapter 20:
+start interval  0: 54 loads, shortest gap 14 min, last start 1379
+start interval 10: 54 loads, shortest gap 14 min, last start 1379
+
+cut of 10 min: 1.76 kg leaves, 740 kPa, back at 780 after 1.03 min
+after the cut: starts 1.0 15.0 29.0 43.0, lowest 724 kPa, last door 89 min
+same, one generator: starts 1.2 26.2 51.1 76.0, lowest 546 kPa, last door 122
+min
+one cycle, one generator: 4.18 kg must come from the store; store to 650 2.31,
+to 520 4.68
+lowest generator pressure that still feeds the sterilizer: 504 kPa
+flows to one chamber, kg/h: pulses 141.4 78.0 50.0, heating 54.6; first pulse
+on a heating with four jackets 203
+masses, kg: pulses 3.54 1.95 1.25, heating 4.55

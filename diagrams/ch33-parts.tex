@@ -1,0 +1,16 @@
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, ybar, bar width=11mm, ymode=log, log origin=infty, ymin=1, ymax=700, xmin=-0.6, xmax=4.6, xtick={0,1,2,3,4}, ytick={1,10,100},
+      yticklabels={1,10,100}, xlabel={تعداد قطعه یدکی در انبار}, ylabel={ساعت بدون تراوه در سال}]
+    \addplot[draw=c1, fill=c1!25] table[col sep=comma, x=s, y=h] {data/ch33-parts.csv};
+    \draw[sLimit] (axis cs:-0.6,94.9)--(axis cs:4.6,94.9);
+    \node[anchor=south east] at (axis cs:4.6,98) {سه واحد، بدون قطعه یدکی};
+    \draw[sLimit] (axis cs:-0.6,4.88)--(axis cs:4.6,4.88);
+    \node[anchor=south east, fill=white, inner sep=1pt] at (axis cs:4.6,12) {تعمیر همیشه ۲۴ ساعت};
+    \draw[cRule, line width=0.4pt] (axis cs:4.3,12)--(axis cs:4.3,4.88);
+  \end{axis}
+
+\end{tikzpicture}}
+\end{document}

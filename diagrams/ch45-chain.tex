@@ -1,0 +1,19 @@
+% Chapter 45: from the activity of the hospital to the raw water. Right to left. Numbers: expected/a_verify.txt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=33mm, minimum height=15mm}]
+  \node[blk]  (a) at (126mm,0)   {واحدهای استریل‌سازی\\\mbox{$n_u=367$}};
+  \node[blkB] (b) at (84mm,0)    {آب استریل‌کننده‌ها\\و شوینده‌ها\\\mbox{$22.8\ \mathrm{m^3/d}$}};
+  \node[blk]  (c) at (126mm,-26mm) {۲۴ ایستگاه\\دیالیز، ۳ نوبت};
+  \node[blkA] (d) at (84mm,-26mm) {تراوه گذر نخست\\\mbox{$20.6\ \mathrm{m^3/d}$}};
+  \node[blkA] (e) at (42mm,-26mm) {آب تازه\\خوراک اسمز\\\mbox{$24.3\ \mathrm{m^3/d}$}};
+  \node[blkC] (f) at (42mm,0)    {آب نرم\\\mbox{$47.2\ \mathrm{m^3/d}$}};
+  \node[blkD] (g) at (0,0)       {آب خام\\\mbox{$52.2\ \mathrm{m^3/d}$}};
+  \draw[flow] (a)--(b); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (b)--(f); \draw[flow] (e)--(f); \draw[flow] (f)--(g);
+  \draw[flow] (a.south) |- (105mm,-13mm) -| (d.north);
+  \node[note] at (63mm,-37mm) {بازیابی};
+  \draw[cInkB, line width=0.4pt] (63mm,-34.5mm)--(63mm,-27mm);
+  \node[note, align=center] at (0,-18mm) {احیای سختی‌گیر و\\شست‌وشوی فیلتر};
+  \draw[flowinfo] (0,-12.5mm)--(18.6mm,-1mm);
+\end{tikzpicture}}
+\end{document}

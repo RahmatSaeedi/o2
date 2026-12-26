@@ -1,0 +1,93 @@
+Quantities of the design year
+  ratio              0.7273
+  water_plant       66.9665
+  vacuum           103.0482
+  day              762.0847
+  year          193985.1926
+  raw            13297.2000
+  salt            7731.8182
+Factor 9.8181 a; yearly 72980 USD; life-cycle cost 1616529 USD
+  electricity      19399 USD/a   26.6 % of yearly  present worth    190458
+    11.8 %
+  water             6649 USD/a    9.1 % of yearly  present worth     65277
+    4.0 %
+  salt              1933 USD/a    2.6 % of yearly  present worth     18978
+    1.2 %
+  maintenance      45000 USD/a   61.7 % of yearly  present worth    441817
+    27.3 %
+  investment share 55.7 %; equal yearly cost 164647 USD/a; units 93436/a; 1.76
+    USD/unit
+  steam electricity per unit 0.1613 USD
+  specific: 2.076 kWh/unit, 142 L/unit
+  Kabul: yearly 75652, life 1642767, more 26237
+Changes of the life-cycle cost, thousand USD
+  investment     -402.5    402.5
+  rate           -171.4    275.3
+  maintenance    -132.5    132.5
+  electricity     -57.1     57.1
+  water           -19.6     19.6
+  salt             -5.7      5.7
+Energy of a day: fixed 185.6 (steam 122.9) kWh, 1.5705 kWh/unit
+  mean day of the design year 604.9 kWh; design rule 554.2; year 211702 kWh,
+    more by 1772 USD/a
+  at opening 529.5 kWh/d, fixed share 35 %
+Revised design day: pumps 23.58 + 43.32 + 15.27 = 82.2 kWh
+  steam 735.5 + pumps 82.2 + cycles 111.0 = 929 kWh; first design 762.1
+Record: fit of 12 months 162.6 + 1.6804 n, s = 3.2 kWh
+  month 6 left out: line 112.2 + 1.906 n, month 6 off by 14.5, standard
+    deviation of such a prediction 5.8
+  design line: month 5: 2.476 kWh/unit, month 6: 2.650 kWh/unit
+  month  1: 214 units/d  520.2 kWh/d  2.431 kWh/unit  residual   -2.0
+  month  2: 221 units/d  535.8 kWh/d  2.424 kWh/unit  residual    1.8
+  month  3: 226 units/d  539.2 kWh/d  2.386 kWh/unit  residual   -3.2
+  month  4: 219 units/d  527.7 kWh/d  2.409 kWh/unit  residual   -3.0
+  month  5: 205 units/d  502.0 kWh/d  2.449 kWh/unit  residual   -5.1
+  month  6: 172 units/d  454.4 kWh/d  2.642 kWh/unit  residual    2.8
+  month  7: 224 units/d  544.1 kWh/d  2.429 kWh/unit  residual    5.1
+  month  8: 228 units/d  546.2 kWh/d  2.396 kWh/unit  residual    0.5
+  month  9: 231 units/d  554.6 kWh/d  2.401 kWh/unit  residual    3.8
+  month 10: 226 units/d  542.0 kWh/d  2.398 kWh/unit  residual   -0.3
+  month 11: 233 units/d  553.9 kWh/d  2.377 kWh/unit  residual   -0.2
+  month 12: 221 units/d  533.8 kWh/d  2.415 kWh/unit  residual   -0.2
+  month 13: 229 units/d  570.3 kWh/d  2.490 kWh/unit  residual   22.8  sum
+    22.8
+  month 14: 176 units/d  502.1 kWh/d  2.853 kWh/unit  residual   43.8  sum
+    66.6
+  month 15: 230 units/d  584.9 kWh/d  2.543 kWh/unit  residual   35.8  sum
+    102.4
+  month 16: 226 units/d  578.5 kWh/d  2.560 kWh/unit  residual   36.2  sum
+    138.6
+  month 17: 235 units/d  579.5 kWh/d  2.466 kWh/unit  residual   22.0  sum
+    160.6
+  month 18: 224 units/d  561.9 kWh/d  2.509 kWh/unit  residual   22.9  sum
+    183.5
+Proposals
+  unit_steam       0.2410
+  warming        120.9020
+  fixed_steam      9.3577
+  fewer            4.1327
+  kwh_full     12913.2612
+  m3_full        365.4719
+  salt_per_m3      0.6441
+  seal          1676.3593
+  conc          2250.0800
+  exposure_kwh   396.4018
+  idle_kwh      6673.0664
+  hot             16.9998
+  exposure         39.6 USD/a = 0.054 % of the yearly cost
+  idle            667.3 USD/a = 0.914 % of the yearly cost
+  full           1532.9 USD/a = 2.100 % of the yearly cost
+  concentrate    1125.0 USD/a = 1.542 % of the yearly cost
+  seal           1108.1 USD/a = 1.518 % of the yearly cost
+Growing upkeep, present value: 69090 USD for one machine, 345449 for five
+Economic life
+  sqrt(2 I / g) = 15.49 years
+   5 years:    32000 USD/a; discounted    37901
+  10 years:    22500 USD/a; discounted    27755
+  14 years:    21071 USD/a; discounted    25829
+  15 years:    21000 USD/a; discounted    25614
+  16 years:    21000 USD/a; discounted    25462
+  20 years:    21500 USD/a; discounted    25259
+  25 years:    22800 USD/a; discounted    25467
+  30 years:    24500 USD/a; discounted    25849
+  best discounted 20 years

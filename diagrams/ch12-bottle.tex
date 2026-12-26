@@ -1,0 +1,24 @@
+% Chapter 12, lesson d: CO2 leaves the bottle, bicarbonate and calcium stay
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \s/\sx in {0/0,1/74}{
+    \begin{scope}[shift={(\sx mm,0)}]
+      \fill[c1!14] (0,0) rectangle (30mm,28mm);
+      \draw[cInkB, line width=0.8pt] (0,34mm)--(0,0)--(30mm,0)--(30mm,34mm);
+      \draw[c1, line width=0.6pt] (0,28mm)--(30mm,28mm);
+      \node at (9mm,22mm) {$\mathrm{Ca^{2+}}$}; \node at (21mm,18mm) {$\mathrm{HCO_3^-}$}; \node at (10mm,12mm) {$\mathrm{HCO_3^-}$};
+    \end{scope}}
+  \draw[cInkB, line width=1.6pt] (-1mm,34.5mm)--(31mm,34.5mm);
+  \foreach \x/\y in {5/5,13/4,22/6,25/11,17/24,24/24,4/16}{\fill[c2] (\x mm,\y mm) circle (1.1mm);}
+  \foreach \x/\y in {80/6}{\fill[c2] (\x mm,\y mm) circle (1.1mm);}
+  \foreach \x/\y in {80/36,88/41,95/37,99/44,84/47}{\fill[c2] (\x mm,\y mm) circle (1.1mm);}
+  \draw[flow, draw=c2] (89mm,30mm)--(89mm,38mm);
+  \draw[flow] (36mm,14mm)--(68mm,14mm) node[midway, above, align=center] {باز ماندن\\و تکان خوردن};
+  \node[anchor=south, font=\small\bfseries] at (15mm,37mm) {بطری بسته، سر چاه};
+  \node[anchor=south, font=\small\bfseries] at (89mm,50mm) {آزمایشگاه، چند روز بعد};
+  \node[anchor=north, align=center] at (15mm,-2mm) {$\mathrm{pH}=6.8$\\ $\mathrm{CO_2}$: $70\ \mathrm{mg/L}$\\ قلیاییت: $5.11\ \mathrm{meq/L}$};
+  \node[anchor=north, align=center] at (89mm,-2mm) {$\mathrm{pH}=7.9$\\ $\mathrm{CO_2}$: $5.5\ \mathrm{mg/L}$\\ قلیاییت: $5.11\ \mathrm{meq/L}$};
+  \fill[c2] (112mm,8mm) circle (1.1mm); \node[anchor=west] at (114mm,8mm) {$\mathrm{CO_2}$ حل‌شده یا گاز};
+\end{tikzpicture}}
+\end{document}

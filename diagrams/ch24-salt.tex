@@ -1,0 +1,12 @@
+% Chapter 24, lesson h: dissolved solids from generator to condensate, numbers from expected/salt.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=34mm, minimum height=17mm}]
+  \node[blkA] (a) at (120mm,0) {آب مولد\\$500$};
+  \node[blkA] (b) at (72mm,0) {بخار با\\$1$ درصد قطره\\$5$};
+  \node[blkC] (c) at (22mm,0) {پس از جداکننده\\$0.25$};
+  \draw[flow] (a)--(b) node[midway, above] {$\times\,0.01$}; \draw[flow] (b)--(c) node[midway, above] {$\times\,0.05$};
+  \node[anchor=north] at (72mm,-12mm) {مواد حل‌شده در آب مولد و در بخار چگالیده (میلی‌گرم بر لیتر)};
+  \node[note, anchor=south] at (22mm,10mm) {کلرید: $0.15$؛ حد خوردگی: $0.1$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 11, lesson h: air column in a tube with one closed end.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\p/\f in {0/{پس از خلأ: \mbox{$10\ \mathrm{kPa}$}}/90,-17/{در تماس، بدون آمیختن: \mbox{$304\ \mathrm{kPa}$}}/3} {
+    \fill[c1!14] (0,\y mm) rectangle (90mm,\y mm+6mm); \fill[c2!60] (0,\y mm) rectangle (\f mm,\y mm+6mm);
+    \draw[cInkB, line width=1pt] (90mm,\y mm)--(0,\y mm)--(0,\y mm+6mm)--(90mm,\y mm+6mm);
+    \node[anchor=west] at (94mm,\y mm+3mm) {\p}; }
+  \fill[c1!14] (0,-34mm) rectangle (90mm,-28mm); \shade[left color=c2!60, right color=c1!14] (0,-34mm) rectangle (55mm,-28mm);
+  \draw[cInkB, line width=1pt] (90mm,-34mm)--(0,-34mm)--(0,-28mm)--(90mm,-28mm);
+  \node[anchor=west] at (94mm,-31mm) {در تماس، با پخش};
+  \node[anchor=north] at (0,-35mm) {انتهای مسدود}; \node[anchor=north] at (90mm,-35mm) {دهانه باز};
+\end{tikzpicture}}
+\end{document}
